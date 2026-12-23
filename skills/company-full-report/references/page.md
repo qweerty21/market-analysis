@@ -25,20 +25,34 @@ Without Node, copy the template and replace the sample `R`, the `<title>` and th
 - Single: `{n:'Net profit',v:43.4,u:'Rp|tn',p:'9M 2026',s:'q3',g:'reported'}`
 - Series: `{n:'Net profit',x:['2024','2025'],v:[54.8,57.5],u:'Rp|tn',s:'ar',g:'reported'}`, with `null` for a gap and `e:'2026'` if values from that key on are forecasts.
 - Every fact with a value needs `p` (or `x`), `g` and `s`. `s` lists only the sources the values came from, all of them primary if the fact is `reported`. A cross-check goes in `note`.
-- Assumption of yours: `{n:'Assumed return',v:9,u:'|%',p:'2027',g:'estimate'}`, with no source.
+- Assumption of yours: `{n:'Assumed return',v:9,u:'|%',p:'2027',g:'estimate',note:'The average of the last five years'}`, with no source. `note` says why this value, and the build asks for it.
 - Calculated: `{n:'Growth',f:F=>pct(F.new,F.old),u:'|%'}`. Never type a figure you worked out by hand, or data inside a formula: both are refused, apart from unit constants such as 100 or 1000. Helpers are `pct(new,old)`, `share(part,whole)` and `ser(a,b,(x,y)=>x/y)` for two series. One point of a series is `F.rev['2025']`.
-- `u` is the unit, as `before|after`: `'$|m'`, `'|%'`, `'| kt'`. Write 5.2 for 5.2%. `g` is `reported` (read in a primary source), `press` (anyone else's account of it), `market` (a closing price, yield or exchange rate from a data service) or `estimate` (yours or a named forecaster's). `d` fixes the decimals (give rates and yields `d:2`, so 6.25% isn't printed as 6.3%), and `note` shows in the tooltip.
+- `u` is the unit, as `before|after`: `'$|m'`, `'|%'`, `'| kt'`. Write 5.2 for 5.2%. `g` is `reported` (read in a primary source), `press` (anyone else's account of it), `market` (a closing price, yield or exchange rate from a data service) or `estimate` (yours or a named forecaster's). `d` fixes the decimals, and is worth setting on calculated rates and yields (`d:2`). A single percentage you enter keeps the decimals you gave it. If a calculated series turns into a forecast, give it `e` too, so that only the later points count as estimates. `note` shows in the tooltip, so write it for the reader: basis and definition. Anything about how you worked goes in `memo`, which is never printed.
 - Keys such as `2025`, `2025-09`, `2025-09-17` and `Q3 2025` follow a true time scale. Anything else is spaced evenly.
 
-**In text**, `{{id}}`, `{{id[2025]}}`, `{{id[last]}}` and `{{id[first]}}` print a fact. Add `|+` for a plus sign, `|abs` to drop the minus, `|bare` to drop the unit after it, or `|0` for the decimals. `[[q3]]` cites a source. Digits typed by hand are refused, except dates, quarters and phrases listed in `R.allow`. A source is `[title, publisher, https address, date, true if primary]`. Primary means the body that produced the figure: the filing, the exchange, the central bank, the statistics office. A site that republishes it is not, however reliable. Link the dated document or archive page itself, not a home page, a download page or a "latest" page that is overwritten. For an estimate, name who made it. If a page has no date, use the day you read it and add "undated" to its title.
+**In text**, `{{id}}`, `{{id[2025]}}`, `{{id[last]}}` and `{{id[first]}}` print a fact. Add `|+` for a plus sign, `|abs` to drop the minus, `|bare` to drop the unit after it, or `|0` for the decimals. `[[q3]]` cites a source. Digits typed by hand are refused, except dates, quarters and phrases listed in `R.allow`. A source is `[title, publisher, https address, date, true if primary]`. Primary means the body that produced the figure: the filing, the exchange, the central bank, the statistics office. A site that republishes it is not, however reliable. Link the dated document or archive page itself, not a home page, a download page or a "latest" page that is overwritten. For an estimate, name who made it. If a page has no date, use the day you read it and add "undated" to its title; it is then printed as "read on".
 
 **Kind.** `R.kind` is `market`, or for the company reports `full`, `results` or `event`. The build then asks for the parts such a report can't do without. Mark the block that holds one with `is:'board'` (or a list of them); the build names what is lacking. If a part can't be had, say in `R.missing`, such as `{holders:'…'}`, where you looked and why, and the page prints it.
 
+**Claims.** Words that claim an order, an extreme or a whole must be true by the page's own figures: "more than made up for", "most of", "largest", "record", "stayed", "every year", "in a row", "since the low", "no cheaper", "gives back". The build looks for them and wants an entry in `R.claims` for each, with the words as they stand in `data.js`:
+
+```js
+claims:[['food made up for most of the drop',(F)=>F.food_ch>-F.cloth_ch/2],
+ ['since the low of 12 May 2026',(F,low)=>F.px['2026-05-12']===low(F.px)],
+ ['a record crop','Conab calls it the largest since its series began [[conab]]']]
+```
+
+The function gets the facts and the helpers `low(series)` and `high(series)`. When it comes out false, the sentence is wrong, so change the sentence. Don't look for a synonym that gets past the check.
+
+**One year.** `hero.year` is the id of the change over the last twelve months in the price, rate or index, or a sentence on why there is none. Kinds `market` and `full` need it. A key figure measured from the lowest or highest point of the year says so in its label.
+
 **Returns.** `hero.returns` is `{price:'px_g',total:'tr_g',paid:['div']}`: the price change, the return over the same dates with every payment added, and the payments themselves. For something that pays nothing, or a page not about a price, write a sentence saying so instead. Pages of kind `results` and `event` may leave it out, unless they discuss how the share did.
 
-**Tests.** `R.tests` is `{basis, rest, second, omitted}`, one or two sentences each on what you tested and found, with the figures. The page prints them.
+**Tests.** `R.tests` is `{basis, rest, second, omitted}`, and for a company also `oneoff`: one or two sentences each on what you tested and found, with the figures. The page prints them. `second` is `['sentence', F=>…]`, where the function is the headline's own claim on another start date, measure or contract. If it is false, the headline depends on the date you picked, and the build refuses it: write a headline that holds on both.
 
-**Blocks** (`t`): `q` for a question (`sure` is firm, likely or open, and `against` is one or two sentences with the strongest evidence against the answer, shown beside the grade; a firm answer needs a figure or a source there), `text`, `chart` for words beside a chart, `figs` for charts side by side, `table`, `risks` (risk, path, size, sign, odds, damage), `dates`, `sure`, `gloss`, `owners`. Any block takes `fold:'All holders above 1%'`, which closes it behind that line until the reader opens it; use it for long lists. A table row is a label with one series, or a label with one reference per column, where `text:…` holds words. `cols` leaves out the label column. `'nim|1'` in a cell sets its decimals. Use `dates` for the turning points too. `owners` draws who holds whom: `{t:'owners',title:'…',of:'The company',items:[[name,share ref or null,note,[the owners above it, same shape]]]}`. The last owner in each chain needs a source mark in its note, or is named `Not disclosed`.
+**Left out.** Helpers flag facts that cut against the obvious story. Each flagged one is used on the page or answered in `R.left`, as `{own_f3:'why it is not on the page, or where it is dealt with'}`. This is for you and isn't printed.
+
+**Blocks** (`t`): `q` for a question (`sure` is firm, likely or open, and `against` is one or two sentences with the strongest evidence against the answer, shown beside the grade; a firm answer needs a figure or a source there), `text`, `chart` for words beside a chart, `figs` for charts side by side, `table`, `risks` (risk, path, size, sign, odds, damage), `dates`, `sure`, `gloss`, `owners`. Any block takes `fold:'All holders above 1%'`, which closes it behind that line until the reader opens it; use it for long lists. A table row is a label with one series, or a label with one reference per column, where `text:…` holds words. `cols` leaves out the label column, and for a row with one series it lists that series' keys. `'nim|1'` in a cell sets its decimals. Use `dates` for the turning points too. `owners` draws who holds whom: `{t:'owners',title:'…',of:'The company',items:[[name,share ref or null,note,[the owners above it, same shape]]]}`. The last owner in each chain needs a source mark in its note, or is named `Not disclosed`.
 
 **Charts** (`type`), all with `title`, `sub` (unit, period, basis) and optional `note`:
 
@@ -47,20 +61,24 @@ Without Node, copy the template and replace the sample `R`, the `<title>` and th
 | `line` | change over time | `series:[[id,name]]`, `events:[[key,label]]` |
 | `col` | amounts by period | `series`, `stack:true` |
 | `bar` | ranking or comparison | `rows:[[label,ref,…]]`, `names` when a row has several |
-| `bridge` | why a total changed | `start` (`0` for none), `steps`, `end`, which must sum, or `tol` |
+| `bridge` | why a total changed, or what adds up to it | `start` (`0` when the first bar is itself a part), `steps`, `end`, which must sum, or `tol` |
 | `dots` | before and after | `rows:[[label,refA,refB]]`, `names` |
 | `scatter` | peers on two measures, ours first | `points:[[label,x,y]]`, `xn`, `yn` |
 | `heat` | two assumptions at once | `rows`, `cols`, `f:(r,c,F)=>…`, `u`, `mid`, `base`, `hu`, `lowgood`, `abs:true` if the axes are levels, not changes |
 | `split` | parts of a whole | `parts:[[label,ref]]` |
 
-One unit per chart and six series at most. To compare a cause with its effect, put two line charts with the same dates in one block's `charts`, one above the other.
+One unit per chart, and six series or parts at most. To compare a cause with its effect, put two line charts with the same dates in one block's `charts`, one above the other.
 
 ## Before handing over
 
-1. Run the build until it prints PASS. It names every problem, such as an unknown fact, a bridge that doesn't sum, a typed number or a broken source entry. It also refuses a page where under 65% of the sourced facts are primary (`market` prices aren't counted), or where the hero rests on a press figure (closing prices graded `market` are fine there). The cure is to find the original. Only when it can't be had, set `R.weak` to a sentence saying which figures lack one and why. The page prints it. Never relabel a source to get past the check. PASS can't tell whether a link opens, a fact is true or an explanation is sound.
-2. Compare the ten figures the argument rests on with the rows in `notes.md` or the quotes in `pool.json`. Reopen the source for the headline figures, for any you didn't save as an exact row, and for any that look odd.
-3. Try to break your own headline, using the list under "Getting it right".
-4. Look at the page if you can take a picture of it, wide and at phone width.
-5. Read only the headline, section titles and short answers. They should tell the whole story.
+1. **Build until it prints PASS.** It names every problem, such as an unknown fact, a bridge that doesn't sum, a typed number, a claim your figures don't support, a remark about how you worked, or a broken source entry. It also refuses a page where under 65% of the sourced facts are primary (`market` prices aren't counted), or where the hero rests on a press figure (closing prices graded `market` are fine there). The cure is to find the original. Only when it can't be had, set `R.weak` to a sentence saying which figures lack one and why. The page prints it. Never relabel a source or reword a sentence just to get past a check. PASS can't tell whether a link opens, a fact is true or an explanation is sound.
+2. **Compare the ten figures the argument rests on** with the rows in `notes.md` or the quotes in `pool.json`. Reopen the source for the headline figures, for any you didn't save as an exact row, and for any that look odd. Do the same for each sentence that names a cause and cites a source: does the source say that, and that firmly?
+3. **Have it read with fresh eyes.** The build also writes `report.txt`: the page as text with every chart's numbers, then what was collected and left out. Give it to a new subagent (Sonnet at medium effort is enough, and it takes one or two minutes) with this:
+
+   > Read `<skill>/references/review.md` and follow it. The reader asked: "[their words]". The file: `<folder>/report.txt`. Read nothing else. Reply with the findings.
+
+   Without a pool, the build adds `notes.md` from the folder of `data.js`. Without subagents, do the same reading yourself from `report.txt`, not from memory. In tests this step found what the build had passed: a headline that held only from one start month, a "more than made up for" that wasn't, and facts already collected that contradicted the page.
+4. **Settle every finding** against the figures: fix it, or know why it is wrong. If one touches the headline, change the headline, not the small print. Then build again. One round is enough, unless the headline or a whole question is new: then have that text read once more.
+5. **Look at the page** if you can take a picture of it, wide and at phone width. Then read only the headline, section titles and short answers. They should tell the whole story, and answer what the user asked.
 
 Deliver it as an interactive page in whatever way this session offers, such as a private artifact, or otherwise as the HTML file. In the chat give the main finding in two or three sentences, the link, and what is still uncertain or was checked only lightly. Leave sharing to the user.
