@@ -25,6 +25,15 @@ Write in English unless asked otherwise. If they want something short, answer in
 
 If data are missing, say so on the page. A gap that is named is fine, and an invented number ruins the rest.
 
+## Opening pages
+
+Opening web pages is usually the slowest part, and often limited per hour, with the limit shared by everyone working at the same time. A finished report cites 25 to 35 pages, so plan for about 40 opens and keep 8 of them for the final recheck. With helpers, divide the 40 between them.
+
+- **Take what doesn't count first:** connected data tools, and files the shell can download. A price history is one data call or one file, never a page per date. Some sites refuse downloads, among them IDX and Bank Indonesia. Don't try to get around that: open the page with the web tool, or ask the user to attach the PDF.
+- **Choose from the search results** before opening. Go to the filing or the data table, not to three articles about it.
+- **Open once and ask for everything:** every row you may need from that document, copied exactly, with its period, unit and basis. Save the rows with the address and date in `notes.md`, and work from there.
+- **When refused, don't wait and don't retry in a loop.** Go on with searches, arithmetic, charts and prose, and try again once at the end. If it is still refused, finish the report and name on the page the figures that were read only once.
+
 ## The page
 
 Merge or rename freely. Each section title states what you found ("Volume did the work and price undid most of it"), so no two reports share headings.
@@ -155,7 +164,7 @@ One unit per chart and six series at most. To compare a cause with its effect, p
 ## Before handing over
 
 1. Run the build until it prints PASS. It names every problem, such as an unknown fact, a bridge that doesn't sum, a typed number or a broken source entry. It also refuses a page where under 65% of the sourced facts are primary (`market` prices aren't counted), or where the hero rests on a press figure (closing prices graded `market` are fine there). The cure is to find the original. Only when it can't be had, set `R.weak` to a sentence saying which figures lack one and why. The page prints it. Never relabel a source to get past the check. PASS can't tell whether a link opens, a fact is true or an explanation is sound.
-2. Reopen the sources for the ten figures the argument rests on, and compare them again.
+2. Compare the ten figures the argument rests on with the rows in `notes.md`. Reopen the source for the headline figures, for any you didn't save as an exact row, and for any that look odd.
 3. Try to break your own headline, using the list under "Getting it right".
 4. Look at the page if you can take a picture of it, wide and at phone width.
 5. Read only the headline, section titles and short answers. They should tell the whole story.
