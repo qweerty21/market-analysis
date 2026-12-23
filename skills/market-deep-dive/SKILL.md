@@ -15,8 +15,9 @@ Write in English unless asked otherwise. If they want something short, answer in
 2. **Collect facts from primary sources** (filings, the exchange, the central bank, the statistics office, the issuer). Use connected market data tools if there are any, and open the documents themselves. Search snippets are not sources.
 3. **Split the big moves** into pieces that add up.
 4. **Find dated evidence** for the largest pieces, then test the obvious story.
-5. **Write the report's data file** for the page template, choosing charts as you go. Write the prose last.
-6. **Check, look, fix**, as described under "Before handing over".
+5. **Attack your own answers before writing.** List the headline and each answer you plan to give. For each, look for the best evidence against it: in its own sources, in the newest data, and in one search for the opposite claim ("copper shortage" if you say surplus). Work out how much of the move your causes explain. Then change the answer, lower its grade, or keep it and print the objection in `against`. An answer that survives unchanged every time means you didn't look hard enough.
+6. **Write the report's data file** for the page template, choosing charts as you go. Write the prose last.
+7. **Check, look, fix**, as described under "Before handing over".
 
 If data are missing, say so on the page. A gap that is named is fine, and an invented number ruins the rest.
 
@@ -61,7 +62,7 @@ These come from errors found when twelve finished reports were checked. Every on
 - **Newest quarter:** check it alone against a year earlier before writing "recovering" or "growing". A nine-month gain can hide a third quarter that has already turned.
 - **More than two dates:** compare at least five before saying two things moved together. For a statistical link use 24 points or more, and test whether it leads or only coincides.
 - **Income:** for anything that pays dividends, distributions or coupons, collect every payment in the period with its ex date. Show the price change and the total return together, and take payments out before splitting a fall into the market's part and its own.
-- **Contrary evidence:** before calling a claim firm or putting it in a section title, reread its own sources for the strongest fact against it, such as a record or an earlier rise, and print it. "Stopped" or "gone" needs a quantity, not only a price.
+- **Strong words:** "stopped", "gone", "all" and "only" need a quantity, not only a price. If a source says "record", so must you.
 - **Both sides:** if a sold business or a one-off comes out of this year, take it out of last year too. The same goes for any adjusted figure.
 - **Part year and full year:** when a running total stands beside a full-year forecast, work out what the remaining months must bring and say whether that is believable.
 - **Order of a split:** price times volume gives different pieces depending on the order. Average both orders, as the sample does.
@@ -128,7 +129,9 @@ Without Node, copy the template and replace the sample `R`, the `<title>` and th
 
 **In text**, `{{id}}`, `{{id[2025]}}`, `{{id[last]}}` and `{{id[first]}}` print a fact. Add `|+` for a plus sign, `|abs` to drop the minus, `|bare` to drop the unit after it, or `|0` for the decimals. `[[q3]]` cites a source. Digits typed by hand are refused, except dates, quarters and phrases listed in `R.allow`. A source is `[title, publisher, https address, date, true if primary]`. Primary means the body that produced the figure: the filing, the exchange, the central bank, the statistics office. A site that republishes it is not, however reliable. Link the dated document or archive page itself, not a home page, a download page or a "latest" page that is overwritten. For an estimate, name who made it.
 
-**Blocks** (`t`): `q` for a question (`sure` is firm, likely or open), `text`, `chart` for words beside a chart, `figs` for charts side by side, `table`, `risks` (risk, path, size, sign, odds, damage), `dates`, `sure`, `gloss`. A table row is a label with one series, or a label with one reference per column, where `text:…` holds words. `cols` leaves out the label column. Use `dates` for the turning points too.
+**Returns.** `hero.returns` is `{price:'px_g',total:'tr_g',paid:['div']}`: the price change, the return over the same dates with every payment added, and the payments themselves. For something that pays nothing, or a page not about a price, write a sentence saying so instead.
+
+**Blocks** (`t`): `q` for a question (`sure` is firm, likely or open, and `against` is one or two sentences with the strongest evidence against the answer, shown beside the grade; a firm answer needs a figure or a source there), `text`, `chart` for words beside a chart, `figs` for charts side by side, `table`, `risks` (risk, path, size, sign, odds, damage), `dates`, `sure`, `gloss`. A table row is a label with one series, or a label with one reference per column, where `text:…` holds words. `cols` leaves out the label column. Use `dates` for the turning points too.
 
 **Charts** (`type`), all with `title`, `sub` (unit, period, basis) and optional `note`:
 
