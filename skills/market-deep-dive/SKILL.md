@@ -38,7 +38,7 @@ Aim for 18 to 30 charts of at least six types and 2,500 to 4,500 words. Fewer go
 
 ## Explaining a number
 
-- **Split it with arithmetic that sums.** Growth into volume, price, currency and one-offs. Margin into yield and cost. Share price into earnings and multiple. Total return into income, price and currency. Keep "everything else" visible, and choose another split if it is bigger than the piece you talk about.
+- **Split it with arithmetic that sums.** Growth into volume, price, currency and one-offs. Margin into yield and cost. Share price into earnings and multiple. Total return into income, price and currency. Keep "everything else" visible, and choose another split if it is bigger than the piece you talk about. When the named causes are smaller than the move, print the unexplained part and call it that. Holding a price down can't explain a rise in cost. If one cost line jumps while another drops, check whether costs were moved between them.
 - **Tie the largest pieces to events, with dates**, from the body that published them: the policy move, the price index, the tariff, the competitor's cut. For example, a bank's margin thins because the central bank cut and loans reprice before deposits do.
 - **Test the obvious story.** Did the cause come first, by a plausible lag? Did peers with the same exposure move too? The usual explanation often starts after the move it is meant to explain. When it fails, say so, because that is often the best paragraph on the page.
 - **Say how sure you are**, and what evidence would prove you wrong. Management's explanation is a claim, so attribute it. Never state a cause the company didn't give as if it had.
@@ -49,18 +49,21 @@ Look forward. Each risk has a path (event, what changes, which line or price mov
 
 ## Getting it right
 
-These come from errors found when ten finished reports were checked. Every one of the ten had at least one.
+These come from errors found when twelve finished reports were checked. Every one had at least one.
 
 **Before collecting**
 - Compare like with like: group or parent, reported or adjusted, average or period end, calendar or fiscal year, running total or single quarter, before or after minorities, restated or original, adjusted for splits. Record the basis in the fact's `note`.
-- Prices, yields and rates are the last close before the report date. Name the kind of price: list, cash, negotiated and realised prices differ.
+- Prices, yields and rates are the last close before the report date. Name the kind of price: list, cash, negotiated and realised prices differ. Keep one basis per page, or say where it changes.
 - Take exchange rates from the filing. If units are unclear, use shares of a total instead of growth rates. Use auction or market prices over proxies.
 - A figure quoted in a newsletter usually exists in a filing. Go and get it.
 
 **Before claiming**
 - **Newest quarter:** check it alone against a year earlier before writing "recovering" or "growing". A nine-month gain can hide a third quarter that has already turned.
 - **More than two dates:** compare at least five before saying two things moved together. For a statistical link use 24 points or more, and test whether it leads or only coincides.
-- **Both sides:** if a sold business or a one-off comes out of this year, take it out of last year too.
+- **Income:** for anything that pays dividends, distributions or coupons, collect every payment in the period with its ex date. Show the price change and the total return together, and take payments out before splitting a fall into the market's part and its own.
+- **Contrary evidence:** before calling a claim firm or putting it in a section title, reread its own sources for the strongest fact against it, such as a record or an earlier rise, and print it. "Stopped" or "gone" needs a quantity, not only a price.
+- **Both sides:** if a sold business or a one-off comes out of this year, take it out of last year too. The same goes for any adjusted figure.
+- **Part year and full year:** when a running total stands beside a full-year forecast, work out what the remaining months must bring and say whether that is believable.
 - **Order of a split:** price times volume gives different pieces depending on the order. Average both orders, as the sample does.
 - **Soft inputs:** print the result for a low and a high value of the softest input. If a tenth more or less breaks the headline, soften the headline.
 - **Second method:** build the headline figure another way. If the two disagree, the answer is "open".
@@ -117,13 +120,15 @@ Without Node, copy the template and replace the sample `R`, the `<title>` and th
 
 - Single: `{n:'Net profit',v:43.4,u:'Rp|tn',p:'9M 2026',s:'q3',g:'reported'}`
 - Series: `{n:'Net profit',x:['2024','2025'],v:[54.8,57.5],u:'Rp|tn',s:'ar',g:'reported'}`, with `null` for a gap and `e:'2026'` if values from that key on are forecasts.
-- Calculated: `{n:'Growth',f:F=>pct(F.new,F.old),u:'|%'}`. Never type a figure you worked out by hand. Helpers are `pct(new,old)`, `share(part,whole)` and `ser(a,b,(x,y)=>x/y)` for two series. One point of a series is `F.rev['2025']`.
-- `u` is the unit, as `before|after`: `'$|m'`, `'|%'`, `'| kt'`. Write 5.2 for 5.2%. `g` is `reported` (read in a primary source), `press` (anyone else's account of it), `market` (a closing price, yield or exchange rate from a data service) or `estimate`. `d` fixes the decimals (give rates and yields `d:2`, so 6.25% isn't printed as 6.3%), and `note` shows in the tooltip.
+- Every fact with a value needs `p` (or `x`), `g` and `s`. `s` lists only the sources the values came from, all of them primary if the fact is `reported`. A cross-check goes in `note`.
+- Assumption of yours: `{n:'Assumed return',v:9,u:'|%',p:'2027',g:'estimate'}`, with no source.
+- Calculated: `{n:'Growth',f:F=>pct(F.new,F.old),u:'|%'}`. Never type a figure you worked out by hand, or data inside a formula: both are refused, apart from unit constants such as 100 or 1000. Helpers are `pct(new,old)`, `share(part,whole)` and `ser(a,b,(x,y)=>x/y)` for two series. One point of a series is `F.rev['2025']`.
+- `u` is the unit, as `before|after`: `'$|m'`, `'|%'`, `'| kt'`. Write 5.2 for 5.2%. `g` is `reported` (read in a primary source), `press` (anyone else's account of it), `market` (a closing price, yield or exchange rate from a data service) or `estimate` (yours or a named forecaster's). `d` fixes the decimals (give rates and yields `d:2`, so 6.25% isn't printed as 6.3%), and `note` shows in the tooltip.
 - Keys such as `2025`, `2025-09`, `2025-09-17` and `Q3 2025` follow a true time scale. Anything else is spaced evenly.
 
-**In text**, `{{id}}`, `{{id[2025]}}`, `{{id[last]}}` and `{{id[first]}}` print a fact. Add `|+` for a plus sign, `|abs` to drop the minus, `|bare` to drop the unit after it, or `|0` for the decimals. `[[q3]]` cites a source. Digits typed by hand are refused, except dates, quarters and phrases listed in `R.allow`. A source is `[title, publisher, https address, date, true if primary]`. Primary means the body that produced the figure: the filing, the exchange, the central bank, the statistics office. A site that republishes it is not, however reliable. Link the document or data page itself, not a home page.
+**In text**, `{{id}}`, `{{id[2025]}}`, `{{id[last]}}` and `{{id[first]}}` print a fact. Add `|+` for a plus sign, `|abs` to drop the minus, `|bare` to drop the unit after it, or `|0` for the decimals. `[[q3]]` cites a source. Digits typed by hand are refused, except dates, quarters and phrases listed in `R.allow`. A source is `[title, publisher, https address, date, true if primary]`. Primary means the body that produced the figure: the filing, the exchange, the central bank, the statistics office. A site that republishes it is not, however reliable. Link the dated document or archive page itself, not a home page, a download page or a "latest" page that is overwritten. For an estimate, name who made it.
 
-**Blocks** (`t`): `q` for a question (`sure` is firm, likely or open), `text`, `chart` for words beside a chart, `figs` for charts side by side, `table`, `risks` (risk, path, size, sign, odds, damage), `dates`, `sure`, `gloss`. A table row is a label with one series, or a label with one reference per column, where `text:…` holds words. Use `dates` for the turning points too.
+**Blocks** (`t`): `q` for a question (`sure` is firm, likely or open), `text`, `chart` for words beside a chart, `figs` for charts side by side, `table`, `risks` (risk, path, size, sign, odds, damage), `dates`, `sure`, `gloss`. A table row is a label with one series, or a label with one reference per column, where `text:…` holds words. `cols` leaves out the label column. Use `dates` for the turning points too.
 
 **Charts** (`type`), all with `title`, `sub` (unit, period, basis) and optional `note`:
 
@@ -135,14 +140,14 @@ Without Node, copy the template and replace the sample `R`, the `<title>` and th
 | `bridge` | why a total changed | `start`, `steps`, `end`, which must sum, or `tol` |
 | `dots` | before and after | `rows:[[label,refA,refB]]`, `names` |
 | `scatter` | peers on two measures, ours first | `points:[[label,x,y]]`, `xn`, `yn` |
-| `heat` | two assumptions at once | `rows`, `cols`, `f:(r,c,F)=>…`, `u`, `mid`, `base`, `hu`, `lowgood` |
+| `heat` | two assumptions at once | `rows`, `cols`, `f:(r,c,F)=>…`, `u`, `mid`, `base`, `hu`, `lowgood`, `abs:true` if the axes are levels, not changes |
 | `split` | parts of a whole | `parts:[[label,ref]]` |
 
 One unit per chart and six series at most. To compare a cause with its effect, put two line charts with the same dates in one block's `charts`, one above the other.
 
 ## Before handing over
 
-1. Run the build until it prints PASS. It names every problem, such as an unknown fact, a bridge that doesn't sum, a typed number or a broken source entry. It also refuses a page where under 65% of the sourced facts are primary, or where the hero rests on a press figure. The cure is to find the original. Only when it can't be had, set `R.weak` to a sentence saying which figures lack one and why. The page prints it. Never relabel a source to get past the check. PASS can't tell whether a link opens, a fact is true or an explanation is sound.
+1. Run the build until it prints PASS. It names every problem, such as an unknown fact, a bridge that doesn't sum, a typed number or a broken source entry. It also refuses a page where under 65% of the sourced facts are primary, or where the hero rests on a press figure (closing prices graded `market` are fine there). The cure is to find the original. Only when it can't be had, set `R.weak` to a sentence saying which figures lack one and why. The page prints it. Never relabel a source to get past the check. PASS can't tell whether a link opens, a fact is true or an explanation is sound.
 2. Reopen the sources for the ten figures the argument rests on, and compare them again.
 3. Try to break your own headline, using the list under "Getting it right".
 4. Look at the page if you can take a picture of it, wide and at phone width.

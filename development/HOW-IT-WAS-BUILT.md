@@ -9,7 +9,7 @@ Built on 23 December 2026. The starting point was one deep dive report on BBCA, 
 3. **Judge them.** Novo Nordisk came first, because 92% of its sourced figures came from original filings and trials. Six things in it were corrected or added.
 4. **Review all ten.** One independent reviewer, who had written none of them, rechecked every report against its sources (`briefs/reviewer-brief.md`). Every report had at least one claim that needed changing.
 5. **Fix and redraw.** The errors were fixed and weak explanations and charts were replaced.
-6. **Fold it into one skill.** The outline, the lessons from the errors and a compact version of the chart page went into one `SKILL.md`, so the skill needs no other files. The compact page was tested with the data of all ten reports, on wide and phone screens.
+6. **Fold it into one skill.** The outline, the lessons from the errors and a compact version of the chart page went into one `SKILL.md`, so the skill needed no other files. The page has since moved to its own file. The compact page was tested with the data of all ten reports, on wide and phone screens.
 
 ## The ten reports and their worst error
 
@@ -30,7 +30,7 @@ The full list for each report, with old text, new text and source addresses, is 
 
 ## What is still weak
 
-- **The skill has not been run on a brand new subject yet.** The ten reports were made with the original toolkit in `format/`, and the skill came out of them.
+- **Only two runs on new subjects so far**, Unilever Indonesia and copper (`test-runs/2026-12-23.md`). The rules added after them have not been tested by another run. The ten reports above were made with the original toolkit in `format/`.
 - **Sourcing:** the bond report (62% of its sourced figures have no original source) and the Nikkei report (47%) are the weakest.
 - **Only lightly checked:** Telkom's US inquiry and share price, peer comparisons for HDFC and CapitaLand, HDFC's governance, Novo's accounts, gold mining costs, and the Nikkei's yen and bank sections.
 - **Never found:** HDFC's September presentation and Pillar 3 report, whether Telkom's tax appeal was filed, and Paragon mall's own income at CapitaLand.

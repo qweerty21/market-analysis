@@ -1,10 +1,10 @@
 # How to update the skill
 
-`skills/market-deep-dive/SKILL.md` is the only file the skill uses. Changing anything in `development/` does not change the skill.
+The skill uses only the files in `skills/market-deep-dive/`: `SKILL.md`, `assets/template.html` and `scripts/build.mjs`. Changing anything in `development/` does not change the skill.
 
 ## Where to make a change
 
-| You want to change | Section of `SKILL.md` |
+| You want to change | Section of `SKILL.md`, or file |
 |---|---|
 | When the skill starts by itself | `description` at the top |
 | The order of work | Work in this order |
@@ -14,7 +14,8 @@
 | Accuracy rules | Getting it right |
 | Tone and wording | Writing |
 | Rules for banks, bonds, crypto and so on | By kind of instrument |
-| Colors, layout and chart drawing | Template |
+| Colors, layout, chart drawing and the page's own checks | `assets/template.html` |
+| How the page is put together | `scripts/build.mjs` |
 
 ## A good way to improve it
 
@@ -28,7 +29,14 @@ You can also give Claude this folder and say, for example: "Read `development/FI
 
 ## Test a change
 
-**The page template.** Copy the template from the end of `SKILL.md` into `report.html`, then run the two commands shown under "Before handing over" in `SKILL.md`. It should print PASS. Then open the page and look at it, wide and on a phone.
+**The page template.** Build the sample report that sits inside the template. From the repository's top folder:
+
+```bash
+sed -n '/===== REPORT/,/^<\/script>/p' skills/market-deep-dive/assets/template.html | sed '$d' > data.js
+node skills/market-deep-dive/scripts/build.mjs data.js report.html
+```
+
+It should print PASS. Then break something in `data.js`, such as a source address, and see that it is refused. Open the page and look at it, wide and on a phone.
 
 **The original toolkit**, from the `development` folder:
 
@@ -52,3 +60,4 @@ If you installed the plugin, also raise `version` in `.claude-plugin/plugin.json
 | Date | Change |
 |---|---|
 | 23 December 2026 | First version |
+| 24 December 2026 | 1.1.0. Template moved out of `SKILL.md`, with a build script. The check now refuses broken or mislabelled sources, under 65% primary sourcing without a stated reason, and data typed inside formulas. Four rules added after two test runs (`test-runs/2026-12-23.md`): income payments, contrary evidence, part year against full year, unexplained remainders |
