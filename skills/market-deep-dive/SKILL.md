@@ -15,7 +15,11 @@ Write in English unless asked otherwise. If they want something short, answer in
 2. **Collect facts from primary sources** (filings, the exchange, the central bank, the statistics office, the issuer). Use connected market data tools if there are any, and open the documents themselves. Search snippets are not sources.
 3. **Split the big moves** into pieces that add up.
 4. **Find dated evidence** for the largest pieces, then test the obvious story.
-5. **Attack your own answers before writing.** List the headline and each answer you plan to give. For each, look for the best evidence against it: in its own sources, in the newest data, and in one search for the opposite claim ("copper shortage" if you say surplus). Work out how much of the move your causes explain. Then change the answer, lower its grade, or keep it and print the objection in `against`. An answer that survives unchanged every time means you didn't look hard enough.
+5. **Attack your own answers before writing.** List the headline and each answer you plan to give. For each, look for the best evidence against it: in its own sources, in the newest data, and in one search for the opposite claim ("copper shortage" if you say surplus). Work out how much of the move your causes explain. Then change the answer, lower its grade, or keep it and print the objection in `against`. Run the four tests in `R.tests` now, while the answers can still change:
+   - `basis`: do the figures you compare share a period, a tax treatment and annualising? A sale price after tax over nine months of profit can't be set beside a full-year multiple.
+   - `rest`: where a part-year figure meets a full-year forecast, what must the remaining months bring, and is that believable?
+   - `second`: does the headline survive another measure, contract, peer or start date? A fall from a peak often shrinks on a second contract.
+   - `omitted`: what is the strongest figure in your own sources that disagrees with the page and isn't on it?
 6. **Write the report's data file** for the page template, choosing charts as you go. Write the prose last.
 7. **Check, look, fix**, as described under "Before handing over".
 
@@ -64,10 +68,8 @@ These come from errors found when twelve finished reports were checked. Every on
 - **Income:** for anything that pays dividends, distributions or coupons, collect every payment in the period with its ex date. Show the price change and the total return together, and take payments out before splitting a fall into the market's part and its own.
 - **Strong words:** "stopped", "gone", "all" and "only" need a quantity, not only a price. If a source says "record", so must you.
 - **Both sides:** if a sold business or a one-off comes out of this year, take it out of last year too. The same goes for any adjusted figure.
-- **Part year and full year:** when a running total stands beside a full-year forecast, work out what the remaining months must bring and say whether that is believable.
 - **Order of a split:** price times volume gives different pieces depending on the order. Average both orders, as the sample does.
 - **Soft inputs:** print the result for a low and a high value of the softest input. If a tenth more or less breaks the headline, soften the headline.
-- **Second method:** build the headline figure another way. If the two disagree, the answer is "open".
 - **One-offs:** look for releases, write-downs and index weighting before praising a multiple or a growth rate.
 - **News of the day:** search the date of a sudden move before blaming mood or positioning.
 - **Leftovers:** categories such as "other" or over-the-counter demand are guesses. Don't rest the argument on them.
@@ -127,9 +129,11 @@ Without Node, copy the template and replace the sample `R`, the `<title>` and th
 - `u` is the unit, as `before|after`: `'$|m'`, `'|%'`, `'| kt'`. Write 5.2 for 5.2%. `g` is `reported` (read in a primary source), `press` (anyone else's account of it), `market` (a closing price, yield or exchange rate from a data service) or `estimate` (yours or a named forecaster's). `d` fixes the decimals (give rates and yields `d:2`, so 6.25% isn't printed as 6.3%), and `note` shows in the tooltip.
 - Keys such as `2025`, `2025-09`, `2025-09-17` and `Q3 2025` follow a true time scale. Anything else is spaced evenly.
 
-**In text**, `{{id}}`, `{{id[2025]}}`, `{{id[last]}}` and `{{id[first]}}` print a fact. Add `|+` for a plus sign, `|abs` to drop the minus, `|bare` to drop the unit after it, or `|0` for the decimals. `[[q3]]` cites a source. Digits typed by hand are refused, except dates, quarters and phrases listed in `R.allow`. A source is `[title, publisher, https address, date, true if primary]`. Primary means the body that produced the figure: the filing, the exchange, the central bank, the statistics office. A site that republishes it is not, however reliable. Link the dated document or archive page itself, not a home page, a download page or a "latest" page that is overwritten. For an estimate, name who made it.
+**In text**, `{{id}}`, `{{id[2025]}}`, `{{id[last]}}` and `{{id[first]}}` print a fact. Add `|+` for a plus sign, `|abs` to drop the minus, `|bare` to drop the unit after it, or `|0` for the decimals. `[[q3]]` cites a source. Digits typed by hand are refused, except dates, quarters and phrases listed in `R.allow`. A source is `[title, publisher, https address, date, true if primary]`. Primary means the body that produced the figure: the filing, the exchange, the central bank, the statistics office. A site that republishes it is not, however reliable. Link the dated document or archive page itself, not a home page, a download page or a "latest" page that is overwritten. For an estimate, name who made it. If a page has no date, use the day you read it and add "undated" to its title.
 
 **Returns.** `hero.returns` is `{price:'px_g',total:'tr_g',paid:['div']}`: the price change, the return over the same dates with every payment added, and the payments themselves. For something that pays nothing, or a page not about a price, write a sentence saying so instead.
+
+**Tests.** `R.tests` is `{basis, rest, second, omitted}`, one or two sentences each on what you tested and found, with the figures. The page prints them.
 
 **Blocks** (`t`): `q` for a question (`sure` is firm, likely or open, and `against` is one or two sentences with the strongest evidence against the answer, shown beside the grade; a firm answer needs a figure or a source there), `text`, `chart` for words beside a chart, `figs` for charts side by side, `table`, `risks` (risk, path, size, sign, odds, damage), `dates`, `sure`, `gloss`. A table row is a label with one series, or a label with one reference per column, where `text:…` holds words. `cols` leaves out the label column. Use `dates` for the turning points too.
 
@@ -140,7 +144,7 @@ Without Node, copy the template and replace the sample `R`, the `<title>` and th
 | `line` | change over time | `series:[[id,name]]`, `events:[[key,label]]` |
 | `col` | amounts by period | `series`, `stack:true` |
 | `bar` | ranking or comparison | `rows:[[label,ref,…]]`, `names` when a row has several |
-| `bridge` | why a total changed | `start`, `steps`, `end`, which must sum, or `tol` |
+| `bridge` | why a total changed | `start` (`0` for none), `steps`, `end`, which must sum, or `tol` |
 | `dots` | before and after | `rows:[[label,refA,refB]]`, `names` |
 | `scatter` | peers on two measures, ours first | `points:[[label,x,y]]`, `xn`, `yn` |
 | `heat` | two assumptions at once | `rows`, `cols`, `f:(r,c,F)=>…`, `u`, `mid`, `base`, `hu`, `lowgood`, `abs:true` if the axes are levels, not changes |
@@ -150,7 +154,7 @@ One unit per chart and six series at most. To compare a cause with its effect, p
 
 ## Before handing over
 
-1. Run the build until it prints PASS. It names every problem, such as an unknown fact, a bridge that doesn't sum, a typed number or a broken source entry. It also refuses a page where under 65% of the sourced facts are primary, or where the hero rests on a press figure (closing prices graded `market` are fine there). The cure is to find the original. Only when it can't be had, set `R.weak` to a sentence saying which figures lack one and why. The page prints it. Never relabel a source to get past the check. PASS can't tell whether a link opens, a fact is true or an explanation is sound.
+1. Run the build until it prints PASS. It names every problem, such as an unknown fact, a bridge that doesn't sum, a typed number or a broken source entry. It also refuses a page where under 65% of the sourced facts are primary (`market` prices aren't counted), or where the hero rests on a press figure (closing prices graded `market` are fine there). The cure is to find the original. Only when it can't be had, set `R.weak` to a sentence saying which figures lack one and why. The page prints it. Never relabel a source to get past the check. PASS can't tell whether a link opens, a fact is true or an explanation is sound.
 2. Reopen the sources for the ten figures the argument rests on, and compare them again.
 3. Try to break your own headline, using the list under "Getting it right".
 4. Look at the page if you can take a picture of it, wide and at phone width.

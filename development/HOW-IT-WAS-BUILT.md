@@ -30,7 +30,7 @@ The full list for each report, with old text, new text and source addresses, is 
 
 ## What is still weak
 
-- **Only two runs on new subjects so far**, Unilever Indonesia and copper (`test-runs/2026-12-23.md`). The rules added after them have not been tested by another run. The ten reports above were made with the original toolkit in `format/`.
+- **Only two new subjects so far**, Unilever Indonesia and copper, each run twice (`test-runs/`). Reasoning is still the weakest score, 6 out of 10 in the second round. The four tests added after it have not been run. The ten reports above were made with the original toolkit in `format/`.
 - **Sourcing:** the bond report (62% of its sourced figures have no original source) and the Nikkei report (47%) are the weakest.
 - **Only lightly checked:** Telkom's US inquiry and share price, peer comparisons for HDFC and CapitaLand, HDFC's governance, Novo's accounts, gold mining costs, and the Nikkei's yen and bank sections.
 - **Never found:** HDFC's September presentation and Pillar 3 report, whether Telkom's tax appeal was filed, and Paragon mall's own income at CapitaLand.
