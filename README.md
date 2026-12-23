@@ -1,27 +1,35 @@
 # Market analysis
 
-A Claude skill that researches one market instrument and builds an interactive, chart-heavy report page. It explains why the numbers moved, ties them to market conditions and sizes the risks ahead.
+Four Claude skills that research a company or a market and build an interactive, chart-heavy report page. They explain why the numbers moved, tie them to market conditions and size the risks ahead.
 
-It covers companies, banks, insurers, REITs, bonds, currencies, commodities, crypto assets, indexes and ETFs, in any country.
+| Skill | Use it for | Ask, for example |
+|---|---|---|
+| `company-full-report` | A company you don't know yet: economy, industry, competitors, owners and board, financials, valuation, risks | "full report on Mayora" |
+| `company-financial-report` | The newest results of a company you already know, with no profile | "laporan keuangan BBCA kuartal ini" |
+| `company-event-report` | One extraordinary event, such as a takeover, lawsuit, default or sale, and what it does to the accounts and the ownership | "impact of Unilever Indonesia selling its food business" |
+| `market-deep-dive` | Gold and other commodities, currencies, bonds, crypto, indexes and funds | "deep dive on gold" |
+
+In the company skills, smaller helper agents collect the facts and the main chat checks them, thinks and writes. Run the main chat on Opus at high effort. Without helpers the skills still work, only slower.
 
 ## What's inside
 
 | Path | What it is |
 |---|---|
-| `skills/market-deep-dive/` | The skill, and all you need to use it: the guide (`SKILL.md`), the page template (`assets/template.html`) and the build script with its checks (`scripts/build.mjs`). Keep the three together. |
+| `skills/` | The four skills. Each folder works alone and holds the guide (`SKILL.md`), more guide pages (`references/`), the page template (`assets/`) and the scripts (`scripts/`). Keep a folder whole. |
+| `shared/` | The master copies of the files the skills have in common. Edit them here, then run `node shared/sync.mjs`. |
 | `.claude-plugin/` | Two small files that let Claude Code install this repository as a plugin. |
-| `examples/` | The ten finished test reports, as web pages. Download one and open it in a browser. |
+| `examples/` | Finished test reports, as web pages: ten from the first version, and `bbca-results-9m-2026.html` from `company-financial-report`. Download one and open it in a browser. |
 | `development/HOW-IT-WAS-BUILT.md` | How the skill was made, step by step, and what is still weak. |
-| `development/HOW-TO-UPDATE.md` | How to change the skill and test the change. |
+| `development/HOW-TO-UPDATE.md` | How to change the skills and test the change. |
 | `development/FIX-LOG.md` | The worst error in each report, what was left open, and 15 general lessons. |
-| `development/test-runs/` | Later runs of the finished skill on new subjects, and how a judge scored them. |
+| `development/test-runs/` | Later runs of the finished skills on new subjects, and how a judge scored them. |
 | `development/reports/<name>/` | For each report: the data after the review, the data before it, the writer's own check, and the full review with old and new claims and sources. |
 | `development/briefs/` | The instructions given to the writers and to the reviewer. |
 | `development/format/` | The original toolkit: the report outline, the data format, the page renderer and the checker. |
 
 ## Install
 
-Pick one. Installing it twice gives Claude two copies of the same skill.
+Pick one. Installing twice gives Claude two copies of the same skills. If you uploaded `market-deep-dive` by itself before, remove that copy first.
 
 - **Claude Code, as a plugin:** run these two commands inside Claude Code.
 
@@ -29,11 +37,11 @@ Pick one. Installing it twice gives Claude two copies of the same skill.
   /plugin marketplace add qweerty21/market-analysis
   /plugin install market-analysis@market-analysis
   ```
-- **Claude Code, by hand:** copy `skills/market-deep-dive` into `~/.claude/skills/`.
-- **Claude app:** zip the whole `market-deep-dive` folder inside `skills/` and upload it where you manage your skills. `SKILL.md` alone is not enough.
+- **Claude Code, by hand:** copy the four folders inside `skills/` into `~/.claude/skills/`.
+- **Claude app:** open Customize, then Plugins, choose Add, then Add marketplace, and enter `qweerty21/market-analysis`. All four skills come at once. To upload files instead, zip each folder inside `skills/` separately. `SKILL.md` alone is not enough.
 
 ## Use
 
-Ask for a "deep dive on gold" or "analyze BBCA".
+Ask as in the table at the top. Claude picks the skill.
 
 Reports are a reading of public information, not investment advice. The examples use data up to 22 or 23 December 2026.

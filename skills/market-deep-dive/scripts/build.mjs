@@ -15,7 +15,7 @@ for(const k of ['title','search'])if(!meta[k])stop(`R.${k} is missing`);
 let extra='';
 if(poolFile){
   const pool=JSON.parse(fs.readFileSync(poolFile,'utf8')),own=new Set(meta.facts),ownS=new Set(meta.sources),facts={},sources={};
-  const named=id=>new RegExp(`\\{\\{${id}\\b|F\\.${id}\\b|(['"\`])${id}(\\[[^\\]]*\\])?\\1`).test(data);
+  const named=id=>new RegExp(`\\{\\{${id}\\b|F\\.${id}\\b|(['"\`])${id}(\\[[^\\]]*\\])?(\\|\\w+)?\\1`).test(data);
   for(const [id,f] of Object.entries(pool.facts||{})){if(!named(id))continue;if(own.has(id))stop(`"${id}" is in both data.js and ${poolFile}; keep the pool's and remove yours`);const {q,odd,...rest}=f;facts[id]=rest}
   const want=new Set(Object.values(facts).flatMap(f=>f.s||[]));
   for(const [id,s] of Object.entries(pool.sources||{}))if(!ownS.has(id)&&(want.has(id)||named(id)||data.includes(`[[${id}]]`)))sources[id]=s;

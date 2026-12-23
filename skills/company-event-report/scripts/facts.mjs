@@ -16,15 +16,16 @@ const mant=x=>{x=Math.abs(x);return x?x/10**Math.floor(Math.log10(x)+1e-12):0};
 function numbers(q){const out=[];for(const t of String(q).match(/\d[\d.,\u00a0' ]*\d|\d/g)||[])for(const p of [t,...t.split(/\s+/)]){const c=p.replace(/[\s\u00a0']/g,'');out.push(+c.replace(/[.,]/g,''));const m=/^(.*)[.,](\d+)$/.exec(c);if(m)out.push(+(m[1].replace(/[.,]/g,'')+'.'+m[2]))}return out.filter(isFinite)}
 function inQuote(v,q){if(v===0)return /\b0|nil|none|nihil|zero|[-–—]/i.test(q);const s=String(Math.abs(v)).replace(/^0\.0*|\./g,'').length,tol=Math.max(.51*10**(1-s),1e-9),m=mant(v);return numbers(q).some(n=>{const k=mant(n);return Math.abs(k-m)<=tol||Math.abs(k-m*10)<=tol*10||Math.abs(k*10-m)<=tol})}
 
-function check(d,name){const P=[],bad=(w,m)=>P.push(`${name} ${w}: ${m}`),S=d.sources||{},used=new Set;
+// known: sources of files merged earlier, which a later file may cite by id.
+function check(d,name,known={}){const P=[],bad=(w,m)=>P.push(`${name} ${w}: ${m}`),S=d.sources||{},used=new Set;
   for(const [k,s] of Object.entries(S)){const [t,p,u,dt,pr]=Array.isArray(s)?s:[];let U=null;try{U=new URL(u)}catch{}
     if(!t||!p)bad('sources.'+k,'needs a title and a publisher');
     if(U?.protocol!=='https:')bad('sources.'+k,'needs a full https address');else{if(U.pathname==='/'&&!U.search)bad('sources.'+k,'links to a home page; link the document');if(pr===true&&AGG?.test(U.hostname))bad('sources.'+k,`${U.hostname} republishes data, so it is not primary`)}
     if(!isDate(dt))bad('sources.'+k,'date must be YYYY-MM-DD');if(typeof pr!=='boolean')bad('sources.'+k,'fifth value must be true (primary) or false')}
-  const src=(w,s)=>{const a=[].concat(s||[]);if(!a.length)bad(w,'has no source (s)');a.forEach(x=>{used.add(x);if(!S[x])bad(w,`source "${x}" is not in sources`)});return a};
+  const src=(w,s)=>{const a=[].concat(s||[]);if(!a.length)bad(w,'has no source (s)');a.forEach(x=>{used.add(x);if(!S[x]&&!known[x])bad(w,`source "${x}" is not in sources`)});return a};
   for(const [k,f] of Object.entries(d.facts||{})){const w='facts.'+k;if(!/^[a-z]\w*$/i.test(k))bad(w,'id must be letters, digits and _');
     if(!f.n)bad(w,'needs a name (n)');if(typeof f.u!=='string'||!f.u.includes('|'))bad(w,"needs a unit (u) as before|after, such as 'Rp|tn'");if(!GRADE.includes(f.g))bad(w,'g must be '+GRADE.join(', '));
-    const a=src(w,f.s);if(f.g==='reported'&&a.some(x=>S[x]&&S[x][4]!==true))bad(w,'is graded reported, but a source is not primary');
+    const a=src(w,f.s);if(f.g==='reported'&&a.some(x=>{const z=S[x]||known[x];return z&&z[4]!==true}))bad(w,'is graded reported, but a source is not primary');
     const series=Array.isArray(f.x);if(series?!Array.isArray(f.v)||f.v.length!==f.x.length:typeof f.v!=='number')bad(w,series?'x and v differ in length':'v must be a number');if(!series&&!f.p)bad(w,'needs a period (p)');
     const q=[].concat(f.q||[]).join(' \n ');if(!q.trim())bad(w,'has no quote (q)');else if(!f.odd){const miss=[].concat(f.v).filter(v=>typeof v==='number'&&!inQuote(v,q));if(miss.length)bad(w,`${miss.join(', ')} is not in the quote; correct it, or say why in "odd"`)}}
   (d.items||[]).forEach((i,n)=>{const w='items.'+(i.id||n);if(!i.id||!KIND.includes(i.kind)||!i.text)bad(w,'needs id, text and kind ('+KIND.join(', ')+')');src(w,i.s);if(!i.q)bad(w,'has no quote (q)');if(i.kind==='event'&&!/^\d{4}(-\d\d){0,2}$/.test(i.date||''))bad(w,'an event needs a date')});
@@ -33,12 +34,12 @@ function check(d,name){const P=[],bad=(w,m)=>P.push(`${name} ${w}: ${m}`),S=d.so
 
 const num=v=>typeof v==='number'?v.toLocaleString('en-US',{maximumFractionDigits:4}):'–';
 const val=f=>{const [a,b]=f.u.split('|'),z=v=>a+num(v)+b;return Array.isArray(f.x)?f.x.map((x,i)=>`${x}: ${z(f.v[i])}`).join(', '):`${z(f.v)} (${f.p})`};
-const line=(id,f,S)=>`${id}  ${f.n}  ${val(f)}  [${f.g}, ${[].concat(f.s).map(s=>S[s]?.[1]||s).join('; ')}]${f.note?'  '+f.note:''}${f.odd?'  ODD: '+f.odd:''}`;
+const line=(id,f,S)=>`${id}  ${f.n}  ${val(f)}  [${f.g}, ${[].concat(f.s).map(s=>S[s]?.[1]||s).join('; ')}]${f.note?'  '+(f.note.length>90?f.note.slice(0,90)+'…':f.note):''}${f.odd?'  ODD: '+f.odd:''}`;
 
 if(cmd==='check'){if(!file)stop('usage: node facts.mjs check facts.json');const d=read(file),P=check(d,path.basename(file));console.log(P.length?P.join('\n')+`\n${P.length} to fix`:`OK: ${Object.keys(d.facts||{}).length} facts, ${(d.items||[]).length} items, ${Object.keys(d.sources||{}).length} sources`);process.exitCode=P.length?1:0}
 else if(cmd==='merge'){if(!file||!rest.length)stop('usage: node facts.mjs merge pool.json a.json b.json');
   const out={sources:{},facts:{},items:[]},P=[],C=[],byUrl={},seen={},same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-  for(const f of rest){if(path.resolve(f)===path.resolve(file))continue;const d=read(f),n=path.basename(f),map={};P.push(...check(d,n));
+  for(const f of rest){if(path.resolve(f)===path.resolve(file))continue;const d=read(f),n=path.basename(f),map={};P.push(...check(d,n,out.sources));
     for(const [k,s] of Object.entries(d.sources||{})){if(!Array.isArray(s))continue;const u=s[2];if(byUrl[u]){map[k]=byUrl[u];const o=out.sources[byUrl[u]];if(o[4]!==s[4]){C.push(`source ${u}: called primary in one file and not in another; taken as not primary`);o[4]=false}}else{let id=k,i=2;while(out.sources[id])id=k+'_'+i++;map[k]=byUrl[u]=id;out.sources[id]=[...s]}}
     const re=s=>Array.isArray(s)?[...new Set(s.map(x=>map[x]||x))]:map[s]||s;
     for(const [k,v] of Object.entries(d.facts||{})){const g={...v,s:re(v.s)},key=[v.n,v.p||[].concat(v.x||[]).join(),v.u].join('|').toLowerCase();if(out.facts[k]){if(!same(out.facts[k].v,g.v))C.push(`id ${k} is used twice with different values, in ${n} and an earlier file; the first is kept`);continue}if(seen[key]&&!same(out.facts[seen[key]].v,g.v))C.push(`${seen[key]} and ${k}: "${v.n}" ${v.p||''} is ${num([].concat(out.facts[seen[key]].v)[0])} in one and ${num([].concat(g.v)[0])} in the other`);seen[key]??=k;out.facts[k]=g}

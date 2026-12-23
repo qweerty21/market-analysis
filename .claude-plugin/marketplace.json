@@ -1,12 +1,12 @@
 {
   "name": "market-analysis",
   "owner": { "name": "qweerty21" },
-  "metadata": { "description": "Market research skill for Claude" },
+  "metadata": { "description": "Market research skills for Claude" },
   "plugins": [
     {
       "name": "market-analysis",
       "source": "./",
-      "description": "Deep dive reports on any stock, bond, currency, commodity, crypto asset, index or fund."
+      "description": "Reports on companies, their results and extraordinary events, and deep dives on bonds, currencies, commodities, crypto assets, indexes and funds."
     }
   ]
 }

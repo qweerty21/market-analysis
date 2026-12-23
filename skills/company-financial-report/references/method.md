@@ -15,6 +15,7 @@ Opening web pages is usually the slowest part, and often limited per hour, with 
 ## Explaining a number
 
 - **Split it with arithmetic that sums.** Growth into volume, price, currency and one-offs. Margin into yield and cost. Share price into earnings and multiple. Total return into income, price and currency. Keep "everything else" visible, and choose another split if it is bigger than the piece you talk about. When the named causes are smaller than the move, print the unexplained part and call it that. Holding a price down can't explain a rise in cost. If one cost line jumps while another drops, check whether costs were moved between them.
+- **Start with the largest piece of your own split**, and name it in the section title if the title names causes. The build refuses a bridge whose largest step the section never mentions.
 - **Tie the largest pieces to events, with dates**, from the body that published them: the policy move, the price index, the tariff, the competitor's cut. For example, a bank's margin thins because the central bank cut and loans reprice before deposits do.
 - **Test the obvious story.** Did the cause come first, by a plausible lag? Did peers with the same exposure move too? The usual explanation often starts after the move it is meant to explain. When it fails, say so, because that is often the best paragraph on the page.
 - **Say how sure you are**, and what evidence would prove you wrong. Management's explanation is a claim, so attribute it. Never state a cause the company didn't give as if it had.
@@ -52,6 +53,10 @@ These come from errors found when twelve finished reports were checked. Every on
 - **Soft inputs:** print the result for a low and a high value of the softest input. If a tenth more or less breaks the headline, soften the headline.
 - **One-offs:** look for releases, write-downs and index weighting before praising a multiple or a growth rate.
 - **News of the day:** search the date of a sudden move before blaming mood or positioning.
+- **Sources that disagree:** print both and say who says what. Never build a range from the low end of one and the high end of another.
+- **"Unusual" or "easy":** look at the same quarter and the last eight before calling a needed growth rate either.
+- **"Not read" or "not disclosed":** first look for the line in the documents you already cite.
+- **Derived against printed:** if the source prints the average, the volume or the yield, use it, or show both. Say beside the chart when a split mixes bases.
 - **Leftovers:** categories such as "other" or over-the-counter demand are guesses. Don't rest the argument on them.
 - **The page against itself:** a chart, table or risk box further down must not contradict the prose.
 
