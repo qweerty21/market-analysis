@@ -58,7 +58,7 @@ One unit per chart and six series at most. To compare a cause with its effect, p
 ## Before handing over
 
 1. Run the build until it prints PASS. It names every problem, such as an unknown fact, a bridge that doesn't sum, a typed number or a broken source entry. It also refuses a page where under 65% of the sourced facts are primary (`market` prices aren't counted), or where the hero rests on a press figure (closing prices graded `market` are fine there). The cure is to find the original. Only when it can't be had, set `R.weak` to a sentence saying which figures lack one and why. The page prints it. Never relabel a source to get past the check. PASS can't tell whether a link opens, a fact is true or an explanation is sound.
-2. Reopen the sources for the ten figures the argument rests on, and compare them again.
+2. Compare the ten figures the argument rests on with the rows in `notes.md` or the quotes in `pool.json`. Reopen the source for the headline figures, for any you didn't save as an exact row, and for any that look odd.
 3. Try to break your own headline, using the list under "Getting it right".
 4. Look at the page if you can take a picture of it, wide and at phone width.
 5. Read only the headline, section titles and short answers. They should tell the whole story.

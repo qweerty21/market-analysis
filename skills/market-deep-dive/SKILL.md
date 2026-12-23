@@ -13,7 +13,7 @@ Keep this folder whole: `scripts/` and `assets/` make the page, and `references/
 
 ## Work in this order
 
-First read `references/method.md`: how to explain a number, size a risk, avoid the usual errors and write.
+First read `references/method.md`: how to spend page opens, explain a number, size a risk, avoid the usual errors and write.
 
 1. **Find the puzzle.** Get the latest results or data and look for two numbers that don't seem to fit together: sales up and profit down, record profit and a falling share price, a rate cut and a rising yield. That tension becomes the headline, and everything on the page serves it.
 2. **Collect facts from primary sources** (filings, the exchange, the central bank, the statistics office, the issuer). Use connected market data tools if there are any, and open the documents themselves. Search snippets are not sources.

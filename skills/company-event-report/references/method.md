@@ -2,6 +2,16 @@
 
 Read this before collecting facts, and again before writing.
 
+## Opening pages
+
+Opening web pages is usually the slowest part, and often limited per hour, with the limit shared by everyone working at the same time. A finished report cites 25 to 35 pages, so plan for about 40 opens, or 60 for a full company report, and keep 8 of them for the final recheck. With helpers, divide the rest between them.
+
+- **Take what doesn't count first:** connected data tools, and files the shell can download. A price history is one data call or one file, never a page per date. Some sites refuse downloads, among them IDX and Bank Indonesia. Don't try to get around that: open the page with the web tool, or ask the user to attach the PDF.
+- **Choose from the search results** before opening. Go to the filing or the data table, not to three articles about it.
+- **Long documents may be cut.** A page reader can stop at a fixed length (120,000 characters when tested in December 2026), which in a bilingual filing is before the notes on segments, costs and debt. Its offset doesn't get past that. Look for a presentation or a shorter filing that has the rows, or ask the user to attach the PDF.
+- **Open once and ask for everything:** every row you may need from that document, copied exactly, with its period, unit and basis. Save the rows with the address and date in `notes.md`, and work from there.
+- **When refused, don't wait and don't retry in a loop.** Go on with searches, arithmetic, charts and prose, and try again once at the end. If it is still refused, finish the report and name on the page the figures that were read only once.
+
 ## Explaining a number
 
 - **Split it with arithmetic that sums.** Growth into volume, price, currency and one-offs. Margin into yield and cost. Share price into earnings and multiple. Total return into income, price and currency. Keep "everything else" visible, and choose another split if it is bigger than the piece you talk about. When the named causes are smaller than the move, print the unexplained part and call it that. Holding a price down can't explain a rise in cost. If one cost line jumps while another drops, check whether costs were moved between them.
