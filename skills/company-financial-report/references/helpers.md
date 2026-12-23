@@ -8,10 +8,11 @@ For the lead: the Claude in the main chat, which does all analysis, writing and 
 2. **Make a working folder** and put the basis in `basis.md`.
 3. **Start the helpers together, in one go**, with whatever tool this session has for subagents. Use a Sonnet model at medium effort (Sonnet 5.6 when this was written) if the tool lets you choose, and otherwise its default. Give each one this, filled in:
 
-   > You collect facts for one report. Read `<skill>/references/collector.md` first and follow it. Basis: [paste basis.md]. Your part: [name]. Answer these questions: [list]. Start with these sources: [links or sites]. Leave these to others: [the other parts]. Id prefix: [own_]. Write `<folder>/[part].json` and `<folder>/[part].md`. Stop after about [25] page reads.
+   > You collect facts for one report. Read `<skill>/references/collector.md` first and follow it. Basis: [paste basis.md]. Your part: [name]. Answer these questions: [list]. Start with these sources: [links or sites]. Leave these to others: [the other parts]. Id prefix: [own_]. Write `<folder>/[part].json` and `<folder>/[part].md`. Open at most [15] pages; these are already read: [links].
 
    Ask questions, not topics. "Which three costs grew faster than sales in 9M 2026, in rupiah?" gets facts, while "look at costs" gets a summary.
-4. **Work while they run.** Read the filing's notes and management's discussion, and draft the puzzle. Don't repeat a helper's search.
+4. **Share out page reading.** Opening pages can have an hourly limit for the whole session (about 100 was seen in December 2026), and running into it costs half an hour. Give every helper a number and keep the total under 80, your own checks included: four helpers get about 15 each, two get about 20. Tell each one which documents you or another helper already read, so nobody opens the same one twice.
+5. **Work while they run.** Read the filing's notes and management's discussion, and draft the puzzle. Don't repeat a helper's search.
 
 ## Take over the facts
 

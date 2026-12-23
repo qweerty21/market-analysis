@@ -19,8 +19,9 @@ First read `references/method.md`: how to explain a number, size a risk, avoid t
 2. **Collect facts from primary sources** (filings, the exchange, the central bank, the statistics office, the issuer). Use connected market data tools if there are any, and open the documents themselves. Search snippets are not sources.
 3. **Split the big moves** into pieces that add up.
 4. **Find dated evidence** for the largest pieces, then test the obvious story.
-5. **Write the report's data file** for the page template, choosing charts as you go. Write the prose last.
-6. **Check, look, fix.** `references/page.md` has the data format, the charts, the build command and the checks before handing over.
+5. **Attack your own answers before writing**, with the four tests in `references/method.md`, while the answers can still change.
+6. **Write the report's data file** for the page template, choosing charts as you go. Write the prose last.
+7. **Check, look, fix.** `references/page.md` has the data format, the charts, the build command and the checks before handing over.
 
 If data are missing, say so on the page. A gap that is named is fine, and an invented number ruins the rest.
 

@@ -1,6 +1,6 @@
 {
   "name": "market-analysis",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Researches one market instrument and builds an interactive, chart-heavy report that explains why its numbers moved and sizes the risks ahead.",
   "author": { "name": "qweerty21" },
   "keywords": ["markets", "stocks", "research", "reports", "charts"]

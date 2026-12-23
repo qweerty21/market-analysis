@@ -18,7 +18,8 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 3. **Brief the helpers**, and read the main document yourself from start to end: the disclosure, circular, prospectus, court paper or ruling.
 4. **Build the before and after.** Start from the last accounts before the event and change only what the event changes.
 5. **Take over the facts** and test the official reason. Look for what the announcement leaves out: price against value, conditions, side agreements, who votes, who gains.
-6. **Write the page** by `references/page.md`, the prose last. Then check, look and fix. Search once more for news from the last days before handing over, because events move.
+6. **Attack your own answers** with the four tests in `references/method.md`, while they can still change.
+7. **Write the page** by `references/page.md` with `kind:'event'`, the prose last. Then check, look and fix. Search once more for news from the last days before handing over, because events move.
 
 ## Helpers
 
@@ -35,11 +36,11 @@ Merge or rename freely. Each section title states what you found.
 
 1. **Hero:** what happened and what it does to the company, in one sentence. A short lead with the stage it has reached, one chart, five to eight key figures, dates and basis.
 2. **What happened:** a timeline with `dates`, each step with its source, and the terms in plain words.
-3. **What it does to the finances:** before and after for sales, profit, cash, debt, equity and profit per share, with a bridge. Split one-time effects from lasting ones and cash from book entries. Print the assumptions and a low and a high value for the softest.
-4. **What it does to the structure:** owners and control before and after (an `owners` block), board and management, what the company still consists of, rights of small holders, dependence on a buyer, lender or parent.
+3. **What it does to the finances** (`is:'impact'`): before and after for sales, profit, cash, debt, equity and profit per share, with a bridge. Split one-time effects from lasting ones and cash from book entries. Print the assumptions and a low and a high value for the softest.
+4. **What it does to the structure** (`is:'control'`): owners and control before and after (an `owners` block), board and management, what the company still consists of, rights of small holders, dependence on a buyer, lender or parent.
 5. **The questions people ask:** three to six, each with a short answer, the reasoning and how sure we are. One of them tests the official reason.
 6. **What the market did:** the share against its index around the key dates, after taking out dividends or adjusting for new shares, and what the move implies. A small move can mean that it was expected.
-7. **How it could go:** best, middle and worst case in one table with what must happen, the effect on the main lines, and the first sign of it. Give odds only as words, and say what they rest on. Past cases belong here.
+7. **How it could go** (`is:'cases'`): best, middle and worst case in one table with what must happen, the effect on the main lines, and the first sign of it. Give odds only as words, and say what they rest on. Past cases belong here.
 8. **What to watch:** dates, approvals and deadlines still ahead, and how sure we are.
 
 Aim for 8 to 15 charts and 1,500 to 3,000 words. An event with few numbers needs fewer charts. Don't pad.

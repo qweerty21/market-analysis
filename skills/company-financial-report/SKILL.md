@@ -18,7 +18,8 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 3. **Brief the helpers**, and read the notes to the accounts yourself.
 4. **Find the puzzle:** the two numbers that don't fit together. It becomes the headline.
 5. **Take over the facts, split the changes** into pieces that add up, and test the reasons given.
-6. **Write the page** by `references/page.md`, the prose last. Then check, look and fix.
+6. **Attack your own answers** with the four tests in `references/method.md`, while they can still change.
+7. **Write the page** by `references/page.md` with `kind:'results'`, the prose last. Then check, look and fix.
 
 ## Helpers
 
@@ -34,11 +35,11 @@ Data collection is split among two helpers, and the main chat does the thinking.
 Merge or rename freely. Each section title states what you found.
 
 1. **Hero:** the finding in one sentence, a short lead, one chart that shows the tension, six to ten key figures with their change, and the basis.
-2. **What changed**, against last year and last quarter, in one table: sales, gross profit, operating profit, net profit, cash from operations, capital spending, net debt. Mark the one-offs.
+2. **What changed**, against last year and last quarter, in one table: sales, gross profit, operating profit, net profit, cash from operations, capital spending, net debt. Mark the one-offs (`is:'change'`).
 3. **Why it changed.** Three to six questions, each with a short answer, the reasoning and a chart. A bridge for sales and one for profit. State the leftover that nobody explains.
-4. **Is the profit real?** Profit against operating cash over several years, receivables and inventory days against sales, one-offs, capitalised costs, changes in accounting policy, tax rate, dealings with related parties.
-5. **Can it pay its debts?** Net debt, interest cover, maturities by year against cash and free cash flow, currency and floating share, covenants if disclosed. For a bank or insurer use bad loans, coverage, funding and capital or solvency instead.
-6. **Red flags and good signs**, each with the number, where it stands in the accounts and how serious it is. If a usual check came out clean, say so: "none found" is useful when the reader sees what was checked.
+4. **Is the profit real?** (`is:'cash'`) Profit against operating cash over several years, receivables and inventory days against sales, one-offs, capitalised costs, changes in accounting policy, tax rate, dealings with related parties.
+5. **Can it pay its debts?** (`is:'debt'`) Net debt, interest cover, maturities by year against cash and free cash flow, currency and floating share, covenants if disclosed. For a bank or insurer use bad loans, coverage, funding and capital or solvency instead.
+6. **Red flags and good signs** (`is:'flags'`), each with the number, where it stands in the accounts and how serious it is. If a usual check came out clean, say so: "none found" is useful when the reader sees what was checked.
 7. **What to watch in the next report:** two to four risks with a size, the dates, what the rest of the year must bring to meet guidance, and how sure we are.
 8. **Tables** for the periods, closed with `fold`, and a short glossary.
 

@@ -18,7 +18,8 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 3. **Find the puzzle** while they collect: two things that don't seem to fit, such as sales up and profit down, or a strong business and a cheap share. It becomes the headline.
 4. **Take over the facts**, settle conflicts and reopen the key sources.
 5. **Split the big moves**, find dated evidence, and test the obvious story.
-6. **Write the page** by `references/page.md`, the prose last. Then check, look and fix.
+6. **Attack your own answers** with the four tests in `references/method.md`, while they can still change.
+7. **Write the page** by `references/page.md` with `kind:'full'`, the prose last. Then check, look and fix.
 
 ## Helpers
 
@@ -40,11 +41,11 @@ From the outside in, but the conclusion comes first. Merge or rename freely: eac
 1. **Hero:** the most surprising true thing in one sentence, three to five sentences of lead, one chart that shows it, six to ten key figures, dates and basis.
 2. **What it is and how it earns money**, with a picture of the parts and three to six dated turning points.
 3. **The economy around it.** Only the forces that move this company. Each is tied to a line of its accounts, with a size: "a rupiah 5% weaker adds about … to cost". If you can't tie it to a line, leave it out.
-4. **The industry and its rivals.** Size, growth, who has the power to set prices, and where this company stands. A table of five to eight similar companies: direct competitors first, then listed peers at home, then in the region, each with a short reason why it is comparable and the same measures, period and currency. Say which rival is the better business and why.
-5. **Who runs it and who owns it**, as in `references/ownership.md`.
+4. **The industry and its rivals.** Size, growth, who has the power to set prices, and where this company stands. A table of five to eight similar companies: direct competitors first, then listed peers at home, then in the region, each with a short reason why it is comparable and the same measures, period and currency (`is:'peers'`). Say which rival is the better business and why.
+5. **Who runs it and who owns it** (`owners` block, `is:'board'`, `is:'holders'`), as in `references/ownership.md`.
 6. **The questions behind the numbers.** The core: five to eight questions a sharp reader would ask, each with a short answer, the reasoning and a chart. At least one has a bridge. Use `references/company-types.md`.
 7. **What the price already assumes:** valuation against its own history, its peers and the local government bond, and what must be true for today's price to be fair. For a private company, say that there is no price, and stop at what similar companies are worth.
-8. **How it could go, risks, dates to watch, and how sure we are.** A heatmap or scenario table with its assumptions printed.
+8. **How it could go, risks, dates to watch, and how sure we are.** A heatmap or scenario table with its assumptions printed (`is:'cases'`).
 9. **Year-by-year tables and a glossary**, closed with `fold`. Sources and the list of every number are automatic.
 
 Aim for 18 to 30 charts of at least six types and 3,000 to 5,000 words. Fewer good ones beat padding. Long lists (small holders, profiles, old events) go behind `fold`, so the main line can be read in ten minutes.

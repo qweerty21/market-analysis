@@ -9,6 +9,15 @@ Read this before collecting facts, and again before writing.
 - **Test the obvious story.** Did the cause come first, by a plausible lag? Did peers with the same exposure move too? The usual explanation often starts after the move it is meant to explain. When it fails, say so, because that is often the best paragraph on the page.
 - **Say how sure you are**, and what evidence would prove you wrong. Management's explanation is a claim, so attribute it. Never state a cause the company didn't give as if it had.
 
+## Attack your own answers before writing
+
+List the headline and each answer you plan to give. For each, look for the best evidence against it: in its own sources, in the newest data, and in one search for the opposite claim ("copper shortage" if you say surplus). Work out how much of the move your causes explain. Then change the answer, lower its grade, or keep it and print the objection in `against`. Run the four tests in `R.tests` now, while the answers can still change:
+
+- `basis`: do the figures you compare share a period, a tax treatment and annualising? A sale price after tax over nine months of profit can't be set beside a full-year multiple.
+- `rest`: where a part-year figure meets a full-year forecast, what must the remaining months bring, and is that believable?
+- `second`: does the headline survive another measure, contract, peer or start date? A fall from a peak often shrinks on a second contract.
+- `omitted`: what is the strongest figure in your own sources that disagrees with the page and isn't on it?
+
 ## Risks
 
 Look forward. Each risk has a path (event, what changes, which line or price moves), a size (what one point or a tenth does to profit or price) and a sign the reader could see for themselves, dated if possible. Give four to seven, ranked by damage times odds, and none that could be pasted into another report. Include one risk to your own main conclusion.
@@ -27,12 +36,10 @@ These come from errors found when twelve finished reports were checked. Every on
 - **Newest quarter:** check it alone against a year earlier before writing "recovering" or "growing". A nine-month gain can hide a third quarter that has already turned.
 - **More than two dates:** compare at least five before saying two things moved together. For a statistical link use 24 points or more, and test whether it leads or only coincides.
 - **Income:** for anything that pays dividends, distributions or coupons, collect every payment in the period with its ex date. Show the price change and the total return together, and take payments out before splitting a fall into the market's part and its own.
-- **Contrary evidence:** before calling a claim firm or putting it in a section title, reread its own sources for the strongest fact against it, such as a record or an earlier rise, and print it. "Stopped" or "gone" needs a quantity, not only a price.
+- **Strong words:** "stopped", "gone", "all" and "only" need a quantity, not only a price. If a source says "record", so must you.
 - **Both sides:** if a sold business or a one-off comes out of this year, take it out of last year too. The same goes for any adjusted figure.
-- **Part year and full year:** when a running total stands beside a full-year forecast, work out what the remaining months must bring and say whether that is believable.
 - **Order of a split:** price times volume gives different pieces depending on the order. Average both orders, as the template's sample does.
 - **Soft inputs:** print the result for a low and a high value of the softest input. If a tenth more or less breaks the headline, soften the headline.
-- **Second method:** build the headline figure another way. If the two disagree, the answer is "open".
 - **One-offs:** look for releases, write-downs and index weighting before praising a multiple or a growth rate.
 - **News of the day:** search the date of a sudden move before blaming mood or positioning.
 - **Leftovers:** categories such as "other" or over-the-counter demand are guesses. Don't rest the argument on them.
