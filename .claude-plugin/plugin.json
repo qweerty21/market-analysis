@@ -1,7 +1,7 @@
 {
   "name": "market-analysis",
-  "version": "1.2.1",
-  "description": "Researches one market instrument and builds an interactive, chart-heavy report that explains why its numbers moved and sizes the risks ahead.",
+  "version": "2.0.0",
+  "description": "Four research skills that build interactive reports: a full company report, a company's financial results, an extraordinary event and its impact, and a deep dive on gold, currencies, bonds, crypto or indexes.",
   "author": { "name": "qweerty21" },
   "keywords": ["markets", "stocks", "research", "reports", "charts"]
 }

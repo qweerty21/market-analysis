@@ -1,31 +1,33 @@
-# How to update the skill
+# How to update the skills
 
-The skill uses only the files in `skills/market-deep-dive/`: `SKILL.md`, `assets/template.html` and `scripts/build.mjs`. Changing anything in `development/` does not change the skill.
+Each skill uses only the files in its own folder under `skills/`. Files that several skills share have their master in `shared/`. Edit the master, then run `node shared/sync.mjs` to copy it into the skills. `node shared/sync.mjs --check` says whether a copy differs. Changing anything in `development/` does not change a skill.
 
 ## Where to make a change
 
-| You want to change | Section of `SKILL.md`, or file |
+| You want to change | File |
 |---|---|
-| When the skill starts by itself | `description` at the top |
-| The order of work | Work in this order |
-| What the page holds, how long it is, how many charts | The page |
-| How it explains a move | Explaining a number |
-| How it treats risks | Risks |
-| Accuracy rules | Getting it right |
-| Tone and wording | Writing |
-| Rules for banks, bonds, crypto and so on | By kind of instrument |
-| Colors, layout, chart drawing and the page's own checks | `assets/template.html` |
-| How the page is put together | `scripts/build.mjs` |
+| When a skill starts by itself | `description` at the top of its `SKILL.md` |
+| The order of work, the sections of a report, which helpers it uses | its `SKILL.md` |
+| How the data file and page blocks work | `shared/references/page.md` |
+| How it explains a move, treats risks, checks accuracy, opens pages and writes | `shared/references/method.md` |
+| How the main chat briefs helpers and takes over their facts | `shared/references/helpers.md` |
+| What a helper does and hands back | `shared/references/collector.md` |
+| Rules for banks, insurers, REITs and other companies | `shared/references/company-types.md` |
+| Rules for bonds, currencies, crypto and so on | `skills/market-deep-dive/SKILL.md` |
+| How owners, UBO and insiders are traced | `shared/references/ownership.md` |
+| Colors, layout, chart drawing and the page's own checks, with the parts each kind of report must have | `shared/assets/template.html` |
+| How the page is put together | `shared/scripts/build.mjs` |
+| How collected facts are checked and merged | `shared/scripts/facts.mjs` |
 
 ## A good way to improve it
 
-1. Run the skill on a new subject.
+1. Run a skill on a new subject.
 2. Have a second, independent agent check the report against its sources. `briefs/reviewer-brief.md` shows how that was done.
-3. Ask what rule would have prevented each error. Add it to "Getting it right" only if it would help other subjects too.
+3. Ask what rule would have prevented each error. Add it to "Getting it right" in `method.md` only if it would help other subjects too.
 4. Prefer rewording a rule to adding another. A long skill gets followed less closely.
 5. Write down what changed and why in the table below.
 
-You can also give Claude this folder and say, for example: "Read `development/FIX-LOG.md` and the reviews, then improve the skill's section on banks."
+You can also give Claude this folder and say, for example: "Read `development/FIX-LOG.md` and the reviews, then improve the rules for banks."
 
 ## Test a change
 
@@ -51,7 +53,7 @@ All ten reports pass this check, both before and after the review. So a PASS mea
 
 ## Put the change to use
 
-The skill saved in Claude and the one in this repository are separate copies. After a change, replace both.
+The skills saved in Claude and the ones in this repository can be separate copies. If you uploaded them by hand, upload the changed ones again.
 
 If you installed the plugin, also raise `version` in `.claude-plugin/plugin.json`, then run `claude plugin marketplace update market-analysis` and `claude plugin update market-analysis@market-analysis` in a terminal and restart Claude Code.
 
@@ -63,3 +65,4 @@ If you installed the plugin, also raise `version` in `.claude-plugin/plugin.json
 | 24 December 2026 | 1.1.0. Template moved out of `SKILL.md`, with a build script. The check now refuses broken or mislabelled sources, under 65% primary sourcing without a stated reason, and data typed inside formulas. Four rules added after two test runs (`test-runs/2026-12-23.md`): income payments, contrary evidence, part year against full year, unexplained remainders |
 | 24 December 2026 | 1.2.0. Each question must print the best evidence against its answer (`against`), a page must show price change with total return (`hero.returns`), and four tests must be filled in (`R.tests`). The first two were in the second round of test runs (`test-runs/2026-12-24.md`); the four tests came out of it and have not been run |
 | 24 December 2026 | 1.2.1. A section on opening pages: a budget of about 40, one full read per document, notes to work from, and no waiting when refused. Not yet tried in a run |
+| 24 December 2026 | 2.0.0. Split into four skills. Three are for companies, with helper agents that hand over facts as checked files. `market-deep-dive` keeps everything that isn't a company. Shared files moved to `shared/`. Tests in `test-runs/2026-12-24-company-skills.md` |
