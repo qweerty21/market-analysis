@@ -1,0 +1,4330 @@
+{
+ "meta": {
+  "title": "Nvidia: record profits, and a market that doubts who pays",
+  "instrument": "Nvidia",
+  "ticker": "NVDA",
+  "module": "operating_company",
+  "sector": "Semiconductors",
+  "country": "United States",
+  "currency": "USD",
+  "as_of": "2026-12-23",
+  "search": "Nvidia doubled its sales in the quarter to October 2026, yet its shares fell. This report splits the growth, the margin and the fall in the share price. It looks at how customers pay, what Nvidia has promised suppliers, and what export rules could cost.",
+  "allow": [
+   "1,000 squares",
+   "4.00% and 4.25%",
+   "16% to 18%",
+   "Plus or minus 3%",
+   "USD 50bn",
+   "17% tax",
+   "52 weeks",
+   "100 million shares"
+  ]
+ },
+ "sources": {
+  "rel": {
+   "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+   "date": "2026-11-17",
+   "primary": true,
+   "short": "Nvidia Q3 release"
+  },
+  "cfo": {
+   "title": "Q3 FY27 CFO Commentary",
+   "publisher": "NVIDIA",
+   "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf",
+   "date": "2026-11-17",
+   "primary": true,
+   "short": "CFO commentary Q3"
+  },
+  "cfo2": {
+   "title": "Q2 FY27 CFO Commentary",
+   "publisher": "NVIDIA",
+   "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf",
+   "date": "2026-08-26",
+   "primary": true,
+   "short": "CFO commentary Q2"
+  },
+  "cfo1": {
+   "title": "Q1 FY27 CFO Commentary",
+   "publisher": "NVIDIA",
+   "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q127/Q1FY27-CFO-Commentary.pdf",
+   "date": "2026-05-20",
+   "primary": true,
+   "short": "CFO commentary Q1"
+  },
+  "cfo4": {
+   "title": "Q4 FY26 CFO Commentary",
+   "publisher": "NVIDIA",
+   "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q426/Q4FY26-CFO-Commentary.pdf",
+   "date": "2026-02-25",
+   "primary": true,
+   "short": "CFO commentary Q4 FY26"
+  },
+  "tenq": {
+   "title": "Form 10-Q for the quarter ended 25 October 2026",
+   "publisher": "NVIDIA, filed with the SEC",
+   "url": "https://s201.q4cdn.com/141608511/files/content_files/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf",
+   "date": "2026-12-09",
+   "primary": true,
+   "short": "10-Q"
+  },
+  "call3": {
+   "title": "Q3 FY27 earnings call transcript",
+   "publisher": "NVIDIA",
+   "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
+   "date": "2026-11-17",
+   "primary": true,
+   "short": "Q3 call"
+  },
+  "call2": {
+   "title": "Q2 FY27 earnings call transcript",
+   "publisher": "NVIDIA",
+   "url": "https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf",
+   "date": "2026-08-26",
+   "primary": true,
+   "short": "Q2 call"
+  },
+  "board": {
+   "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+   "publisher": "NVIDIA",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+   "date": "2026-11-23",
+   "primary": true,
+   "short": "Nvidia board statement"
+  },
+  "goog": {
+   "title": "Alphabet Announces Third Quarter 2026 Results",
+   "publisher": "Alphabet",
+   "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf",
+   "date": "2026-10-28",
+   "primary": true
+  },
+  "cfo3p": {
+   "title": "Q3 FY26 CFO Commentary",
+   "publisher": "NVIDIA",
+   "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q326/Q3FY26-CFO-Commentary.pdf",
+   "date": "2025-11-19",
+   "primary": true,
+   "short": "CFO commentary Q3 FY26"
+  },
+  "rel4": {
+   "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+   "date": "2026-02-25",
+   "primary": true,
+   "short": "Nvidia Q4 FY26 release"
+  },
+  "meta": {
+   "title": "Form 10-Q for the quarter ended 30 September 2026",
+   "publisher": "Meta Platforms, filed with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066773/meta-20260930.htm",
+   "date": "2026-10",
+   "primary": true,
+   "short": "Meta 10-Q"
+  },
+  "nq": {
+   "title": "Nvidia files 10-Q, no restatement required but prior ICFR and auditor reports are no longer reliable",
+   "publisher": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/nvidia-nvda-files-10-q-no-restatement-required-but-prior-icfr-and-auditor-reports-are-no-longer-reliable",
+   "date": "2026-12-09",
+   "primary": false
+  },
+  "npr": {
+   "title": "Nvidia board says it does not intend to reinstate Jensen Huang as CEO",
+   "publisher": "NPR",
+   "url": "https://www.kuow.org/npr-news/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo",
+   "date": "2026-11-17",
+   "primary": false
+  },
+  "ikm": {
+   "title": "Inside Nvidia's delayed Q3 fiscal 2027 10-Q",
+   "publisher": "IKM Holdings",
+   "url": "https://ikmholdings.com/articles/nvidia-q3-fiscal-2027-10q-deep-dive/",
+   "date": "2026-12",
+   "primary": false
+  },
+  "sa": {
+   "title": "NVIDIA quote and key statistics",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/nvda/",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "sah": {
+   "title": "NVIDIA daily closing prices",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/nvda/history/",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "sar": {
+   "title": "NVIDIA valuation ratios by quarter",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/nvda/financials/ratios/?p=quarterly",
+   "date": "2026-12-21",
+   "primary": false
+  },
+  "smh": {
+   "title": "VanEck Semiconductor ETF daily closing prices",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/etf/smh/history/",
+   "date": "2026-12-21",
+   "primary": false
+  },
+  "smq": {
+   "title": "VanEck Semiconductor ETF holdings",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/etf/smh/",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "secapi": {
+   "title": "NVIDIA Q3 FY2027 SEC filing analysis",
+   "publisher": "sec-api.io",
+   "url": "https://sec-api.io/insights/nvidia-nvda-q3-fy2027-earnings-revenue-115-8bn-data-center-107-6bn-q4-outlook-130-0bn-sec-filing-analysis",
+   "date": "2026-11-18",
+   "primary": false
+  },
+  "fed9": {
+   "title": "Federal Reserve issues FOMC statement, 16 September 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+   "date": "2026-09-16",
+   "primary": true
+  },
+  "avh": {
+   "title": "Broadcom daily closing prices",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/avgo/history/",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "av": {
+   "title": "Broadcom quote and key statistics",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/avgo/",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "amd": {
+   "title": "AMD quote and key statistics",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/amd/",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "tsm": {
+   "title": "TSMC quote and key statistics",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/tsm/",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "fool": {
+   "title": "Nvidia Stock Is Down 41%",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/22/nvidia-stock-down-41-should-buy-dip-run-for-the-hills/",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "amc": {
+   "title": "Hyperscaler Free Cash Flow and AI Capex",
+   "publisher": "AM Compute",
+   "url": "https://www.amcompute.com/insights/hyperscaler-free-cash-flow-and-ai-capex",
+   "date": "2026-12",
+   "primary": false
+  },
+  "hsc": {
+   "title": "Hyperscaler Capex by Company, Quarter and Filing",
+   "publisher": "hyperscalerscapex.com",
+   "url": "https://hyperscalerscapex.com/",
+   "date": "2026-12",
+   "primary": false
+  },
+  "amzn": {
+   "title": "Amazon.com Announces Third Quarter Results",
+   "publisher": "Amazon",
+   "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+   "date": "2026-10-29",
+   "primary": true
+  },
+  "tf2": {
+   "title": "Conventional DRAM contract prices, 2Q26 forecast",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20260331-12995.html",
+   "date": "2026-03-31",
+   "primary": true,
+   "short": "TrendForce"
+  },
+  "tf3": {
+   "title": "DRAM and NAND contract prices, 3Q26 forecast",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20260703-13134.html",
+   "date": "2026-07-03",
+   "primary": true,
+   "short": "TrendForce"
+  },
+  "tf4": {
+   "title": "AI Server Demand Sustains Memory Contract Price Increases in 4Q26",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "date": "2026-09-30",
+   "primary": true,
+   "short": "TrendForce"
+  },
+  "tfh": {
+   "title": "HBM supply and price outlook for 2027",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20260929-13255.html",
+   "date": "2026-09-29",
+   "primary": true,
+   "short": "TrendForce"
+  },
+  "gd": {
+   "title": "BIS Expands Advanced Computing Controls",
+   "publisher": "Gibson Dunn",
+   "url": "https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/",
+   "date": "2026-11",
+   "primary": false
+  },
+  "bill": {
+   "title": "House unanimously passes export control legislation",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html",
+   "date": "2026-12-21",
+   "primary": false
+  },
+  "sp": {
+   "title": "S&P cuts Nvidia's credit rating",
+   "publisher": "The National",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-sp-credit-rating-report-aa-/",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "fed": {
+   "title": "Federal Reserve issues FOMC statement",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "primary": true
+  },
+  "mkt": {
+   "title": "Markets wrap, 22 December 2026",
+   "publisher": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-22",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "n20": {
+   "title": "Markets News, 20 November 2026",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-plunge-131303598.html",
+   "date": "2026-11-20",
+   "primary": false
+  },
+  "d17": {
+   "title": "Stock Market Today, 17 December",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+   "date": "2026-12-17",
+   "primary": false
+  }
+ },
+ "facts": {
+  "rev3": {
+   "name": "Revenue",
+   "v": 115.844,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "ni3": {
+   "name": "Net income",
+   "v": 65.287,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "rev3p": {
+   "name": "Revenue",
+   "v": 57.006,
+   "unit": "USD bn",
+   "period": "Q3 FY26",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "ni3p": {
+   "name": "Net income",
+   "v": 31.91,
+   "unit": "USD bn",
+   "period": "Q3 FY26",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "rev9": {
+   "name": "Revenue",
+   "v": 293.681,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "ni9": {
+   "name": "Net income",
+   "v": 183.297,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "rev_g": {
+   "name": "Revenue growth on a year earlier",
+   "f": "pct(rev3, rev3p)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 FY27"
+  },
+  "ni_g": {
+   "name": "Net income growth on a year earlier",
+   "f": "pct(ni3, ni3p)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 FY27"
+  },
+  "hyp3": {
+   "name": "Hyperscale revenue",
+   "v": 60.1,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "cfo",
+   "grade": "reported",
+   "note": "Company's own label for the largest cloud and internet companies"
+  },
+  "ace3": {
+   "name": "AI clouds, industry and enterprise revenue",
+   "v": 47.5,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "cfo",
+   "grade": "reported"
+  },
+  "edg3": {
+   "name": "Edge computing revenue",
+   "v": 8.2,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "cfo",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Gaming PCs, workstations, cars, robots and telecoms"
+  },
+  "dc3": {
+   "name": "Data-centre revenue",
+   "v": 107.6,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "cfo",
+   "grade": "reported"
+  },
+  "dc_sh": {
+   "name": "Data centres' share of revenue",
+   "f": "share(dc3, rev3)",
+   "unit": "%",
+   "dec": 0
+  },
+  "s_hyp": {
+   "name": "Largest cloud companies",
+   "x": [
+    "Q2 FY26",
+    "Q3 FY26",
+    "Q1 FY27",
+    "Q2 FY27",
+    "Q3 FY27"
+   ],
+   "v": [
+    24.168,
+    35.1,
+    43.05,
+    48.71,
+    60.1
+   ],
+   "unit": "USD bn",
+   "src": [
+    "cfo",
+    "cfo2"
+   ],
+   "grade": "reported",
+   "dec": 1,
+   "note": "Company's current customer groups. The last quarter of fiscal 2026 is missing because it was only published on an older grouping."
+  },
+  "s_ace": {
+   "name": "AI clouds, industry, enterprise",
+   "x": [
+    "Q2 FY26",
+    "Q3 FY26",
+    "Q1 FY27",
+    "Q2 FY27",
+    "Q3 FY27"
+   ],
+   "v": [
+    16.928,
+    16.1,
+    32.196,
+    40.313,
+    47.5
+   ],
+   "unit": "USD bn",
+   "src": [
+    "cfo",
+    "cfo2"
+   ],
+   "grade": "reported",
+   "dec": 1,
+   "note": "Company's current customer groups. The last quarter of fiscal 2026 is missing because it was only published on an older grouping."
+  },
+  "s_edg": {
+   "name": "Edge computing",
+   "x": [
+    "Q2 FY26",
+    "Q3 FY26",
+    "Q1 FY27",
+    "Q2 FY27",
+    "Q3 FY27"
+   ],
+   "v": [
+    5.647,
+    5.8,
+    6.369,
+    7.198,
+    8.2
+   ],
+   "unit": "USD bn",
+   "src": [
+    "cfo",
+    "cfo2"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "s_rev": {
+   "name": "Revenue",
+   "f": "s_hyp + s_ace + s_edg",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "b_hyp": {
+   "name": "Largest cloud companies",
+   "f": "s_hyp[last] - s_hyp[Q3 FY26]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "b_ace": {
+   "name": "AI clouds, industry, enterprise",
+   "f": "s_ace[last] - s_ace[Q3 FY26]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "b_edg": {
+   "name": "Edge computing",
+   "f": "s_edg[last] - s_edg[Q3 FY26]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "b_rnd": {
+   "name": "Rounding",
+   "f": "rev3 - rev3p - b_hyp - b_ace - b_edg",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "ace_sh": {
+   "name": "AI clouds and enterprise share of the growth",
+   "f": "share(b_ace, rev3 - rev3p)",
+   "unit": "%",
+   "dec": 0
+  },
+  "ace_g": {
+   "name": "AI clouds and enterprise growth",
+   "f": "pct(ace3, s_ace[Q3 FY26])",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 FY27"
+  },
+  "hyp_g": {
+   "name": "Hyperscale growth",
+   "f": "pct(hyp3, s_hyp[Q3 FY26])",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 FY27"
+  },
+  "net3": {
+   "name": "Networking revenue",
+   "v": 21,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "call3",
+   "grade": "reported",
+   "dec": 0,
+   "note": "The finance chief said it exceeded this figure, so treat it as a floor"
+  },
+  "net3p": {
+   "name": "Networking revenue",
+   "v": 8.2,
+   "unit": "USD bn",
+   "period": "Q3 FY26",
+   "src": "cfo3p",
+   "grade": "reported"
+  },
+  "cmp3p": {
+   "name": "Data-centre compute revenue",
+   "v": 43.0,
+   "unit": "USD bn",
+   "period": "Q3 FY26",
+   "src": "cfo3p",
+   "grade": "reported"
+  },
+  "cmp3": {
+   "name": "Data-centre compute revenue",
+   "f": "dc3 - net3",
+   "unit": "USD bn",
+   "dec": 0,
+   "note": "Data-centre revenue less the stated networking floor, so slightly too high"
+  },
+  "net_g": {
+   "name": "Networking growth",
+   "f": "pct(net3, net3p)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 FY27"
+  },
+  "cmp_g": {
+   "name": "Compute growth",
+   "f": "pct(cmp3, cmp3p)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 FY27"
+  },
+  "rubin": {
+   "name": "Vera Rubin revenue",
+   "v": 20,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "call3",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Described as nearly this amount in its first quarter of shipments"
+  },
+  "rub_sh": {
+   "name": "Vera Rubin share of data-centre revenue",
+   "f": "share(rubin, dc3)",
+   "unit": "%",
+   "dec": 0
+  },
+  "gd4": {
+   "name": "Revenue guidance",
+   "v": 130.0,
+   "unit": "USD bn",
+   "period": "Q4 FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Plus or minus 3%. The quarter has fourteen weeks"
+  },
+  "gd3": {
+   "name": "Revenue guidance for the third quarter",
+   "v": 108.0,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "secapi",
+   "grade": "press",
+   "dec": 0
+  },
+  "wk": {
+   "name": "Weeks in the guided quarter",
+   "v": 14,
+   "unit": "weeks",
+   "period": "Q4 FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 0
+  },
+  "chn": {
+   "name": "Licensed Hopper data-centre sales to China",
+   "v": 2.4,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "cfo",
+   "grade": "reported",
+   "dec": 1
+  },
+  "wk1": {
+   "name": "The extra week",
+   "f": "gd4 / wk",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "und": {
+   "name": "Underlying growth",
+   "f": "gd4 - rev3 + chn - wk1",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "chm": {
+   "name": "China sales drop out",
+   "f": "0 - chn",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "und_g": {
+   "name": "Guided growth for equal weeks",
+   "f": "pct(gd4 - wk1, rev3)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q4 FY27"
+  },
+  "undx_g": {
+   "name": "Guided growth for equal weeks, without China",
+   "f": "pct(gd4 - wk1, rev3 - chn)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q4 FY27"
+  },
+  "rev2": {
+   "name": "Revenue",
+   "v": 96.2,
+   "unit": "USD bn",
+   "period": "Q2 FY27",
+   "src": "rel",
+   "grade": "reported"
+  },
+  "qoq": {
+   "name": "Growth on the quarter before",
+   "f": "pct(rev3, rev2)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 FY27"
+  },
+  "fy27": {
+   "name": "Fiscal 2027 revenue if guidance is met",
+   "f": "rev9 + gd4",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "FY27",
+   "note": "Nine months reported plus the middle of fourth-quarter guidance"
+  },
+  "g28": {
+   "name": "Company's growth outlook for fiscal 2028",
+   "v": 75,
+   "unit": "%",
+   "period": "FY28",
+   "src": "call3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "g28o": {
+   "name": "Previous growth outlook for fiscal 2028",
+   "v": 70,
+   "unit": "%",
+   "period": "FY28",
+   "src": "call2",
+   "grade": "reported",
+   "dec": 0
+  },
+  "fy28": {
+   "name": "Fiscal 2028 revenue on the company's outlook",
+   "f": "fy27 * (1 + g28 / 100)",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "FY28"
+  },
+  "wk28": {
+   "name": "Average weekly revenue needed in fiscal 2028",
+   "f": "fy28 / 52",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "FY28"
+  },
+  "wk4": {
+   "name": "Average weekly revenue in the guided quarter",
+   "f": "gd4 / wk",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "wk_up": {
+   "name": "Step up in weekly revenue",
+   "f": "pct(wk28, wk4)",
+   "unit": "%",
+   "dec": 0,
+   "period": "FY28 against Q4 FY27"
+  },
+  "gm": {
+   "name": "Gross margin",
+   "x": [
+    "Q3 FY26",
+    "Q4 FY26",
+    "Q1 FY27",
+    "Q2 FY27",
+    "Q3 FY27",
+    "Q4 FY27"
+   ],
+   "v": [
+    73.4,
+    75.0,
+    74.9,
+    75.0,
+    74.8,
+    71.5
+   ],
+   "unit": "%",
+   "src": [
+    "rel",
+    "cfo",
+    "cfo1"
+   ],
+   "grade": "reported",
+   "est_from": "Q4 FY27",
+   "note": "US GAAP. The last point is the middle of the company's guidance range"
+  },
+  "gm28lo": {
+   "name": "Fiscal 2028 gross margin, low end",
+   "v": 72,
+   "unit": "%",
+   "period": "FY28",
+   "src": "call3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "gm28hi": {
+   "name": "Fiscal 2028 gross margin, high end",
+   "v": 73,
+   "unit": "%",
+   "period": "FY28",
+   "src": "call3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "gm28": {
+   "name": "Fiscal 2028 gross margin, middle",
+   "f": "(gm28lo + gm28hi)/2",
+   "unit": "%"
+  },
+  "gm_c": {
+   "name": "Gross profit the margin fall removes",
+   "f": "gd4 * (gm[prev] - gm[last]) / 100",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "Q4 FY27"
+  },
+  "hbm": {
+   "name": "Rise in average HBM price forecast for 2027",
+   "v": 121,
+   "unit": "%",
+   "period": "2027",
+   "src": "tfh",
+   "grade": "reported",
+   "dec": 0
+  },
+  "d2l": {
+   "name": "2Q26 low",
+   "v": 58,
+   "unit": "%",
+   "period": "Q2 2026",
+   "src": "tf2",
+   "grade": "reported",
+   "dec": 0
+  },
+  "d2h": {
+   "name": "2Q26 high",
+   "v": 63,
+   "unit": "%",
+   "period": "Q2 2026",
+   "src": "tf2",
+   "grade": "reported",
+   "dec": 0
+  },
+  "d3l": {
+   "name": "3Q26 low",
+   "v": 13,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "tf3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "d3h": {
+   "name": "3Q26 high",
+   "v": 18,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "tf3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "d4l": {
+   "name": "4Q26 low",
+   "v": 10,
+   "unit": "%",
+   "period": "Q4 2026",
+   "src": "tf4",
+   "grade": "reported",
+   "dec": 0
+  },
+  "d4h": {
+   "name": "4Q26 high",
+   "v": 15,
+   "unit": "%",
+   "period": "Q4 2026",
+   "src": "tf4",
+   "grade": "reported",
+   "dec": 0
+  },
+  "com": {
+   "name": "Supply and capacity commitments",
+   "x": [
+    "Q3 FY26",
+    "Q4 FY26",
+    "Q1 FY27",
+    "Q2 FY27",
+    "Q3 FY27"
+   ],
+   "v": [
+    50.3,
+    95.2,
+    119.0,
+    279,
+    390
+   ],
+   "unit": "USD bn",
+   "src": [
+    "cfo3p",
+    "cfo4",
+    "cfo1",
+    "cfo2",
+    "cfo"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "inv": {
+   "name": "Inventory",
+   "x": [
+    "Q3 FY26",
+    "Q4 FY26",
+    "Q1 FY27",
+    "Q2 FY27",
+    "Q3 FY27"
+   ],
+   "v": [
+    19.8,
+    21.4,
+    25.8,
+    31.6,
+    39.7
+   ],
+   "unit": "USD bn",
+   "src": [
+    "cfo3p",
+    "cfo4",
+    "cfo1",
+    "cfo2",
+    "cfo"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "com_x": {
+   "name": "Rise in commitments since January",
+   "f": "com[last] / com[Q4 FY26]",
+   "unit": "x"
+  },
+  "sch": {
+   "name": "Payments due",
+   "x": [
+    "FY27 rest",
+    "FY28",
+    "FY29",
+    "FY30",
+    "FY31",
+    "Later"
+   ],
+   "v": [
+    69,
+    203,
+    92,
+    10,
+    8,
+    8
+   ],
+   "unit": "USD bn",
+   "src": "cfo",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cg28": {
+   "name": "Fiscal 2028 cost of revenue on the company's plan",
+   "f": "fy28 * (1 - gm28/100)",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "FY28",
+   "note": "Company growth outlook and the middle of its margin range"
+  },
+  "ex40": {
+   "name": "Commitments above need if revenue grows two-fifths",
+   "f": "sch[FY28] - fy27*1.4*(1-gm28/100)",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "FY28"
+  },
+  "ex0": {
+   "name": "Commitments above need if revenue is flat",
+   "f": "sch[FY28] - fy27*(1-gm28/100)",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "FY28"
+  },
+  "prov9": {
+   "name": "Provisions for inventory and excess purchases",
+   "v": 2.9,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 1
+  },
+  "oc0": {
+   "name": "Alphabet operating cash flow",
+   "v": 127.149,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "goog",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cx0": {
+   "name": "Alphabet capital spending",
+   "v": 131.953,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "goog",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Cash spending on property and equipment"
+  },
+  "oc1": {
+   "name": "Amazon operating cash flow",
+   "v": 113.841,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "amzn",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cx1": {
+   "name": "Amazon capital spending",
+   "v": 175.67,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "amzn",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Cash spending on property and equipment"
+  },
+  "oc2": {
+   "name": "Meta operating cash flow",
+   "v": 96.873,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "meta",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cx2": {
+   "name": "Meta capital spending",
+   "v": 83.055,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "meta",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Cash spending on property and equipment"
+  },
+  "oc3": {
+   "name": "Microsoft operating cash flow",
+   "v": 160.1,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "amc",
+   "grade": "press",
+   "dec": 0
+  },
+  "cx3": {
+   "name": "Microsoft capital spending",
+   "v": 106.0,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "amc",
+   "grade": "press",
+   "dec": 0,
+   "note": "Cash spending on property and equipment"
+  },
+  "oc4": {
+   "name": "Oracle operating cash flow",
+   "v": 44.9,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "amc",
+   "grade": "press",
+   "dec": 0
+  },
+  "cx4": {
+   "name": "Oracle capital spending",
+   "v": 63.6,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "amc",
+   "grade": "press",
+   "dec": 0,
+   "note": "Oracle's nine months run to August"
+  },
+  "oct": {
+   "name": "Operating cash flow, five companies",
+   "f": "oc0+oc1+oc2+oc3+oc4",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "cxt": {
+   "name": "Capital spending, five companies",
+   "f": "cx0+cx1+cx2+cx3+cx4",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "gap5": {
+   "name": "Spending beyond the cash generated",
+   "f": "cxt - oct",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "gap5p": {
+   "name": "Cash left after capital spending a year earlier",
+   "v": 141.1,
+   "unit": "USD bn",
+   "period": "9M 2025",
+   "src": "amc",
+   "grade": "press",
+   "dec": 0
+  },
+  "bond": {
+   "name": "Bonds sold by the five",
+   "v": 217.4,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "amc",
+   "grade": "press",
+   "dec": 0
+  },
+  "gogd": {
+   "name": "Alphabet debt raised",
+   "v": 85.222,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "goog",
+   "grade": "reported",
+   "dec": 0
+  },
+  "amzd": {
+   "name": "Amazon long-term debt raised",
+   "v": 115.1,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "src": "amzn",
+   "grade": "reported",
+   "dec": 0
+  },
+  "pt": {
+   "name": "Extra interest from one point on that debt",
+   "f": "bond / 100",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "pts": {
+   "name": "That extra interest against capital spending",
+   "f": "share(pt, cxt)",
+   "unit": "%"
+  },
+  "k_am": {
+   "name": "Amazon",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    25,
+    32.2,
+    35.1,
+    39.5,
+    44.2,
+    54.2,
+    77.3
+   ],
+   "unit": "USD bn",
+   "src": "hsc",
+   "grade": "press",
+   "dec": 0,
+   "note": "Each company's headline definition. Microsoft and Meta include finance leases; Oracle's quarters are shifted to the nearest calendar quarter"
+  },
+  "k_go": {
+   "name": "Alphabet",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    17.2,
+    22.4,
+    24,
+    27.9,
+    35.7,
+    44.9,
+    51.4
+   ],
+   "unit": "USD bn",
+   "src": "hsc",
+   "grade": "press",
+   "dec": 0,
+   "note": "Each company's headline definition. Microsoft and Meta include finance leases; Oracle's quarters are shifted to the nearest calendar quarter"
+  },
+  "k_ms": {
+   "name": "Microsoft",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    21.4,
+    24.2,
+    34.9,
+    37.5,
+    31.9,
+    41,
+    45.2
+   ],
+   "unit": "USD bn",
+   "src": "hsc",
+   "grade": "press",
+   "dec": 0,
+   "note": "Each company's headline definition. Microsoft and Meta include finance leases; Oracle's quarters are shifted to the nearest calendar quarter"
+  },
+  "k_me": {
+   "name": "Meta",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    13.7,
+    17,
+    19.4,
+    22.1,
+    19.8,
+    31.1,
+    34.9
+   ],
+   "unit": "USD bn",
+   "src": "hsc",
+   "grade": "press",
+   "dec": 0,
+   "note": "Each company's headline definition. Microsoft and Meta include finance leases; Oracle's quarters are shifted to the nearest calendar quarter"
+  },
+  "k_or": {
+   "name": "Oracle",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    5.9,
+    9.1,
+    8.5,
+    12,
+    18.6,
+    16.5,
+    28.5
+   ],
+   "unit": "USD bn",
+   "src": "hsc",
+   "grade": "press",
+   "dec": 0,
+   "note": "Each company's headline definition. Microsoft and Meta include finance leases; Oracle's quarters are shifted to the nearest calendar quarter"
+  },
+  "k_t": {
+   "name": "Capital spending, five companies",
+   "f": "k_am+k_go+k_ms+k_me+k_or",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "k_g": {
+   "name": "Growth on a year earlier",
+   "f": "pct(k_t[last], k_t[Q3 2025])",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 2026"
+  },
+  "cap26": {
+   "name": "Company's estimate of top-five spending",
+   "v": 800,
+   "unit": "USD bn",
+   "period": "2026",
+   "src": "call2",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Said to be nearly this amount"
+  },
+  "cap27": {
+   "name": "Company's estimate of top-five spending",
+   "v": 1.3,
+   "unit": "USD tn",
+   "period": "2027",
+   "src": "call2",
+   "grade": "reported",
+   "dec": 1
+  },
+  "p_les": {
+   "name": "Data-centre leases not yet started",
+   "v": 74,
+   "unit": "USD bn",
+   "period": "2026-10-25",
+   "src": "cfo",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p_cld": {
+   "name": "Cloud capacity it will rent",
+   "v": 28,
+   "unit": "USD bn",
+   "period": "2026-10-25",
+   "src": "cfo",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p_neo": {
+   "name": "Neocloud agreements",
+   "v": 32,
+   "unit": "USD bn",
+   "period": "2026-10-25",
+   "src": [
+    "tenq",
+    "call3"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "p_eq": {
+   "name": "Investments promised",
+   "v": 20,
+   "unit": "USD bn",
+   "period": "2026-10-25",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p_gua": {
+   "name": "Guarantees for others' debts and leases",
+   "v": 118.0,
+   "unit": "USD bn",
+   "period": "End of Q3 FY27",
+   "src": "cfo",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Maximum gross exposure"
+  },
+  "gu_sb": {
+   "name": "SB Energy campus leased to OpenAI",
+   "v": 105.0,
+   "unit": "USD bn",
+   "period": "2026-10-25",
+   "src": "cfo",
+   "grade": "reported",
+   "dec": 0
+  },
+  "gu_ps": {
+   "name": "Power and systems",
+   "v": 9.5,
+   "unit": "USD bn",
+   "period": "2026-10-25",
+   "src": "cfo",
+   "grade": "reported"
+  },
+  "gu_lp": {
+   "name": "Land, power and shells for neoclouds",
+   "v": 3.5,
+   "unit": "USD bn",
+   "period": "2026-10-25",
+   "src": "cfo",
+   "grade": "reported"
+  },
+  "eqbuy": {
+   "name": "Purchases of equity securities",
+   "v": 58.1,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported"
+  },
+  "eq_sh": {
+   "name": "Equity purchases against revenue",
+   "f": "share(eqbuy, rev9)",
+   "unit": "%",
+   "dec": 0
+  },
+  "labs": {
+   "name": "Invested in frontier AI labs",
+   "v": 50,
+   "unit": "USD bn",
+   "period": "2026-08-26",
+   "src": "call2",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Described as nearly this amount"
+  },
+  "dso": {
+   "name": "Days to collect payment",
+   "x": [
+    "Q3 FY26",
+    "Q4 FY26",
+    "Q1 FY27",
+    "Q2 FY27",
+    "Q3 FY27"
+   ],
+   "v": [
+    53,
+    51,
+    45,
+    60,
+    64
+   ],
+   "unit": "days",
+   "src": [
+    "cfo3p",
+    "cfo4",
+    "cfo1",
+    "cfo2",
+    "cfo"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "ca0": {
+   "name": "Largest direct customer",
+   "v": 22,
+   "unit": "%",
+   "period": "Q3 FY26",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb0": {
+   "name": "Largest direct customer",
+   "v": 14,
+   "unit": "%",
+   "period": "Q3 FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ca1": {
+   "name": "Second direct customer",
+   "v": 15,
+   "unit": "%",
+   "period": "Q3 FY26",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb1": {
+   "name": "Second direct customer",
+   "v": 11,
+   "unit": "%",
+   "period": "Q3 FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ca2": {
+   "name": "Third direct customer",
+   "v": 13,
+   "unit": "%",
+   "period": "Q3 FY26",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb2": {
+   "name": "Third direct customer",
+   "v": 11,
+   "unit": "%",
+   "period": "Q3 FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ca3": {
+   "name": "Fourth direct customer",
+   "v": 11,
+   "unit": "%",
+   "period": "Q3 FY26",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cta": {
+   "name": "Customers above a tenth of revenue, together",
+   "f": "ca0+ca1+ca2+ca3",
+   "unit": "%",
+   "dec": 0
+  },
+  "ctb": {
+   "name": "Customers above a tenth of revenue, together",
+   "f": "cb0+cb1+cb2",
+   "unit": "%",
+   "dec": 0
+  },
+  "ar1": {
+   "name": "Largest share of unpaid bills",
+   "v": 18,
+   "unit": "%",
+   "period": "2026-10-25",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ar2": {
+   "name": "Second share of unpaid bills",
+   "v": 17,
+   "unit": "%",
+   "period": "2026-10-25",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ar12": {
+   "name": "Two customers' share of unpaid bills",
+   "f": "ar1+ar2",
+   "unit": "%",
+   "dec": 0
+  },
+  "ga_us": {
+   "name": "United States",
+   "v": 39.177,
+   "unit": "USD bn",
+   "period": "Q3 FY26",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 1,
+   "note": "By headquarters of the direct customer"
+  },
+  "gb_us": {
+   "name": "United States",
+   "v": 72.899,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 1,
+   "note": "By headquarters of the direct customer"
+  },
+  "ga_tw": {
+   "name": "Taiwan",
+   "v": 13.751,
+   "unit": "USD bn",
+   "period": "Q3 FY26",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 1,
+   "note": "By headquarters of the direct customer"
+  },
+  "gb_tw": {
+   "name": "Taiwan",
+   "v": 30.295,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 1,
+   "note": "By headquarters of the direct customer"
+  },
+  "ga_cn": {
+   "name": "China and Hong Kong",
+   "v": 2.973,
+   "unit": "USD bn",
+   "period": "Q3 FY26",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 1,
+   "note": "By headquarters of the direct customer"
+  },
+  "gb_cn": {
+   "name": "China and Hong Kong",
+   "v": 11.05,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 1,
+   "note": "By headquarters of the direct customer"
+  },
+  "ga_ot": {
+   "name": "Elsewhere",
+   "v": 1.105,
+   "unit": "USD bn",
+   "period": "Q3 FY26",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 1,
+   "note": "By headquarters of the direct customer"
+  },
+  "gb_ot": {
+   "name": "Elsewhere",
+   "v": 1.6,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 1,
+   "note": "By headquarters of the direct customer"
+  },
+  "cnx": {
+   "name": "Chinese-owned buyers, beyond licensed sales into China",
+   "f": "gb_cn - chn",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "cnx_s": {
+   "name": "That amount as a share of revenue",
+   "f": "share(cnx, rev3)",
+   "unit": "%"
+  },
+  "cn_x": {
+   "name": "Rise in sales to Chinese-owned buyers",
+   "f": "gb_cn / ga_cn",
+   "unit": "x"
+  },
+  "cn_half": {
+   "name": "Half of that amount as a share of revenue",
+   "f": "cnx_s / 2",
+   "unit": "%"
+  },
+  "w_gain": {
+   "name": "Gains on shares it owns",
+   "v": -25.474,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "w_ar": {
+   "name": "Bills not yet collected",
+   "v": -42.642,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "w_inv": {
+   "name": "Bigger inventory",
+   "v": -18.352,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "fcf9": {
+   "name": "Free cash flow",
+   "v": 113.672,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Operating cash flow less capital spending and related payments"
+  },
+  "w_cx": {
+   "name": "Spending on buildings and equipment",
+   "v": -8.856,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "w_pay": {
+   "name": "Suppliers not yet paid",
+   "v": 8.55,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "w_oth": {
+   "name": "Everything else",
+   "f": "fcf9 - ni9 - w_gain - w_ar - w_inv - w_cx - w_pay",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "conv": {
+   "name": "Free cash flow against net income",
+   "f": "share(fcf9, ni9)",
+   "unit": "%",
+   "dec": 0
+  },
+  "fcf9p": {
+   "name": "Free cash flow",
+   "v": 61.675,
+   "unit": "USD bn",
+   "period": "9M FY26",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "ni9p": {
+   "name": "Net income",
+   "v": 77.107,
+   "unit": "USD bn",
+   "period": "9M FY26",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "convp": {
+   "name": "Free cash flow against net income a year earlier",
+   "f": "share(fcf9p, ni9p)",
+   "unit": "%",
+   "dec": 0
+  },
+  "bb9": {
+   "name": "Cash spent on share buybacks",
+   "v": 61.166,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "oi9": {
+   "name": "Operating profit",
+   "v": 194.791,
+   "unit": "USD bn",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "oi4": {
+   "name": "Operating profit",
+   "v": 44.299,
+   "unit": "USD bn",
+   "period": "Q4 FY26",
+   "src": "rel4",
+   "grade": "reported",
+   "dec": 1
+  },
+  "oi26": {
+   "name": "Operating profit",
+   "v": 130.387,
+   "unit": "USD bn",
+   "period": "FY26",
+   "src": "rel4",
+   "grade": "reported",
+   "dec": 1
+  },
+  "epsn": {
+   "name": "Diluted earnings per share",
+   "v": 4.9,
+   "unit": "USD",
+   "period": "FY26",
+   "src": "rel4",
+   "grade": "reported",
+   "dec": 2
+  },
+  "rev26": {
+   "name": "Revenue",
+   "v": 215.938,
+   "unit": "USD bn",
+   "period": "FY26",
+   "src": "rel4",
+   "grade": "reported",
+   "dec": 1
+  },
+  "fcf26": {
+   "name": "Free cash flow",
+   "v": 96.575,
+   "unit": "USD bn",
+   "period": "FY26",
+   "src": "cfo4",
+   "grade": "reported",
+   "dec": 1
+  },
+  "fcfq4": {
+   "name": "Free cash flow",
+   "v": 34.902,
+   "unit": "USD bn",
+   "period": "Q4 FY26",
+   "src": "rel4",
+   "grade": "reported",
+   "dec": 1
+  },
+  "g_oi": {
+   "name": "Operating profit",
+   "f": "pct(oi9 + oi4, oi26)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Four quarters to October 2026 against fiscal 2026"
+  },
+  "g_eps": {
+   "name": "Earnings per share",
+   "f": "pct(eps, epsn)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Four quarters to October 2026 against fiscal 2026"
+  },
+  "g_fcf": {
+   "name": "Free cash flow",
+   "f": "pct(fcf9 + fcfq4, fcf26)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Four quarters to October 2026 against fiscal 2026"
+  },
+  "g_rev": {
+   "name": "Revenue",
+   "f": "pct(rev9 + rev4q, rev26)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Four quarters to October 2026 against fiscal 2026"
+  },
+  "rev4q": {
+   "name": "Revenue",
+   "v": 68.127,
+   "unit": "USD bn",
+   "period": "Q4 FY26",
+   "src": "rel4",
+   "grade": "reported",
+   "dec": 1
+  },
+  "ca9": {
+   "name": "Four direct customers above a tenth of revenue, together",
+   "v": 48,
+   "unit": "%",
+   "period": "9M FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0,
+   "note": "13%, 12%, 12% and 11%"
+  },
+  "debt_new": {
+   "name": "Bonds Nvidia sold in June 2026",
+   "v": 25.0,
+   "unit": "USD bn",
+   "period": "2026-06",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 0
+  },
+  "bb_px_a": {
+   "name": "Spent on buybacks",
+   "v": 22.2,
+   "unit": "USD bn",
+   "period": "Q3 FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "note": "About 100 million shares"
+  },
+  "bb_sh": {
+   "name": "Shares bought back",
+   "v": 0.1,
+   "unit": "bn",
+   "period": "Q3 FY27",
+   "src": "tenq",
+   "grade": "reported",
+   "dec": 3
+  },
+  "bb_px": {
+   "name": "Average price paid",
+   "f": "bb_px_a / bb_sh",
+   "unit": "USD",
+   "dec": 0,
+   "period": "Q3 FY27",
+   "note": "From rounded figures"
+  },
+  "fcft": {
+   "name": "Free cash flow, last four quarters",
+   "f": "fcf9 + fcf26 - fcf9p",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "Four quarters to October 2026"
+  },
+  "px": {
+   "name": "Share price",
+   "v": 134.93,
+   "unit": "USD",
+   "period": "2026-12-22",
+   "src": "sa",
+   "grade": "press",
+   "dec": 2
+  },
+  "shs": {
+   "name": "Shares outstanding",
+   "v": 24.06,
+   "unit": "bn",
+   "period": "2026-12-22",
+   "src": "sa",
+   "grade": "press",
+   "dec": 2
+  },
+  "mcap": {
+   "name": "Market value",
+   "f": "px * shs",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "eps9": {
+   "name": "Diluted earnings per share",
+   "v": 7.55,
+   "unit": "USD",
+   "period": "9M FY27",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 2
+  },
+  "eps4": {
+   "name": "Diluted earnings per share",
+   "v": 1.76,
+   "unit": "USD",
+   "period": "Q4 FY26",
+   "src": "rel4",
+   "grade": "reported",
+   "dec": 2
+  },
+  "eps": {
+   "name": "Earnings per share, last four quarters",
+   "f": "eps9 + eps4",
+   "unit": "USD",
+   "dec": 2,
+   "period": "Four quarters to October 2026"
+  },
+  "epsadj": {
+   "name": "Adjusted earnings per share, last four quarters",
+   "v": 8.36,
+   "unit": "USD",
+   "period": "Four quarters to October 2026",
+   "src": "fool",
+   "grade": "press",
+   "dec": 2
+  },
+  "fpe": {
+   "name": "Forward price to earnings",
+   "v": 9.36,
+   "unit": "x",
+   "period": "2026-12-22",
+   "src": "sa",
+   "grade": "press"
+  },
+  "pe": {
+   "name": "Price to earnings",
+   "f": "px / eps",
+   "unit": "x"
+  },
+  "peak": {
+   "name": "Record closing price",
+   "v": 239,
+   "unit": "USD",
+   "period": "2026-10",
+   "src": "fool",
+   "grade": "press",
+   "dec": 0
+  },
+  "dd": {
+   "name": "Fall from the October record",
+   "f": "pct(px, peak)",
+   "unit": "%",
+   "dec": 0
+  },
+  "fpe_h": {
+   "name": "Forward price to earnings",
+   "x": [
+    "2022-01-30",
+    "2022-05-01",
+    "2022-07-31",
+    "2022-10-30",
+    "2023-01-29",
+    "2023-04-30",
+    "2023-07-30",
+    "2023-10-29",
+    "2024-01-28",
+    "2024-04-28",
+    "2024-07-28",
+    "2024-10-27",
+    "2025-01-26",
+    "2025-04-27",
+    "2025-07-27",
+    "2025-10-26",
+    "2026-01-25",
+    "2026-04-26",
+    "2026-07-26",
+    "2026-10-25",
+    "2026-12-22"
+   ],
+   "v": [
+    45.52,
+    32.82,
+    33.7,
+    40.13,
+    52.57,
+    61.17,
+    50.26,
+    26.95,
+    31.19,
+    35.1,
+    38.52,
+    41.66,
+    36.24,
+    26.83,
+    35.4,
+    32.7,
+    26.73,
+    24.97,
+    20.82,
+    17.44,
+    9.36
+   ],
+   "unit": "x",
+   "src": [
+    "sar",
+    "sa"
+   ],
+   "grade": "press"
+  },
+  "pxq": {
+   "name": "Share price at quarter end",
+   "x": [
+    "2025-01-26",
+    "2025-04-27",
+    "2025-07-27",
+    "2025-10-26",
+    "2026-01-25",
+    "2026-04-26",
+    "2026-07-26",
+    "2026-10-25",
+    "2026-12-22"
+   ],
+   "v": [
+    142.02,
+    110.55,
+    172.8,
+    185.52,
+    186.93,
+    207.46,
+    206.28,
+    210.62,
+    134.93
+   ],
+   "unit": "USD",
+   "src": [
+    "sar",
+    "sa"
+   ],
+   "grade": "press",
+   "dec": 2,
+   "note": "Adjusted for dividends"
+  },
+  "peq": {
+   "name": "Price to earnings at quarter end",
+   "x": [
+    "2025-01-26",
+    "2025-04-27",
+    "2025-07-27",
+    "2025-10-26",
+    "2026-01-25",
+    "2026-04-26",
+    "2026-07-26",
+    "2026-10-25",
+    "2026-12-22"
+   ],
+   "v": [
+    47.93,
+    35.28,
+    48.89,
+    45.63,
+    37.98,
+    31.7,
+    25.97,
+    22.52,
+    14.49
+   ],
+   "unit": "x",
+   "src": [
+    "sar",
+    "sa"
+   ],
+   "grade": "press"
+  },
+  "epsq": {
+   "name": "Earnings per share, last four quarters",
+   "f": "pxq / peq",
+   "unit": "USD",
+   "dec": 2,
+   "note": "Worked back from the price and the price to earnings ratio"
+  },
+  "px_i": {
+   "name": "Share price",
+   "f": "index(pxq  )",
+   "unit": ""
+  },
+  "eps_i": {
+   "name": "Earnings per share",
+   "f": "index(epsq  )",
+   "unit": ""
+  },
+  "p0": {
+   "name": "Price at 25 January 2026",
+   "f": "pxq[2026-01-25] + 0",
+   "unit": "USD",
+   "dec": 2,
+   "period": "2026-01-25"
+  },
+  "p_e": {
+   "name": "Higher earnings at the old multiple",
+   "f": "(epsq[last]-epsq[2026-01-25])*peq[2026-01-25]",
+   "unit": "USD",
+   "dec": 0,
+   "period": "January to December 2026"
+  },
+  "p_m": {
+   "name": "Lower multiple on today's earnings",
+   "f": "(peq[last]-peq[2026-01-25])*epsq[last]",
+   "unit": "USD",
+   "dec": 0,
+   "period": "January to December 2026"
+  },
+  "px_y": {
+   "name": "Share price change since January",
+   "f": "pct(pxq[last], pxq[2026-01-25])",
+   "unit": "%",
+   "dec": 0,
+   "period": "25 January to 22 December 2026"
+  },
+  "eps_y": {
+   "name": "Rise in earnings per share since January",
+   "f": "pct(eps, epsn)",
+   "unit": "%",
+   "dec": 0,
+   "period": "25 January to 22 December 2026"
+  },
+  "dn": {
+   "name": "Nvidia",
+   "x": [
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "v": [
+    228.52,
+    221.3,
+    217.23,
+    214.13,
+    217.09,
+    216.47,
+    221.97,
+    212.21,
+    210.96,
+    216.0,
+    217.94,
+    215.38,
+    213.66,
+    204.64,
+    202.06,
+    206.69,
+    200.13,
+    181.6,
+    186.64,
+    178.67,
+    168.89,
+    173.73,
+    166.19,
+    162.85,
+    156.14,
+    155.46,
+    150.96,
+    145.98,
+    125.53,
+    165.05,
+    155.38,
+    149.3,
+    150.49,
+    152.55,
+    156.67,
+    151.72,
+    150.57,
+    138.81,
+    130.87,
+    129.86,
+    132.82,
+    125.57,
+    127.53,
+    123.62,
+    119.22,
+    123.28,
+    137.77,
+    141.22,
+    141.44,
+    134.93
+   ],
+   "unit": "USD",
+   "src": "sah",
+   "grade": "press",
+   "dec": 2
+  },
+  "ds": {
+   "name": "Chip-share fund",
+   "x": [
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "v": [
+    588.12,
+    564.74,
+    558.84,
+    539.79,
+    548.46,
+    546.36,
+    556.7,
+    523.35,
+    527.2,
+    541.62,
+    557.98,
+    567.67,
+    561.67,
+    522.49,
+    508.31,
+    518.52,
+    504.27,
+    447.73,
+    463.96,
+    487.41,
+    483.63,
+    506.96,
+    501.73,
+    486.75,
+    461.9,
+    460.1,
+    459.54,
+    447.48,
+    400.06,
+    460.18,
+    426.75,
+    422.46,
+    440.06,
+    449.22,
+    467.13,
+    455.42,
+    469.17,
+    440.79,
+    423.32,
+    422.91,
+    435.76,
+    413.49,
+    427.03,
+    414.88,
+    409.58,
+    432.29,
+    468.28,
+    470.61,
+    465.93,
+    null
+   ],
+   "unit": "USD",
+   "src": "smh",
+   "grade": "press",
+   "dec": 2,
+   "note": "VanEck Semiconductor ETF, which itself holds Nvidia"
+  },
+  "da": {
+   "name": "Broadcom",
+   "x": [
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "v": [
+    357.31,
+    346.25,
+    344.33,
+    328.75,
+    334.59,
+    334.37,
+    337.8,
+    323.24,
+    321.68,
+    329.17,
+    342.33,
+    351.81,
+    345.0,
+    326.08,
+    322.23,
+    332.13,
+    325.48,
+    291.53,
+    293.69,
+    319.48,
+    331.98,
+    345.22,
+    364.36,
+    347.01,
+    333.4,
+    341.6,
+    354.05,
+    346.65,
+    304.41,
+    313.55,
+    301.08,
+    300.86,
+    312.34,
+    324.3,
+    341.86,
+    340.36,
+    344.08,
+    317.18,
+    310.22,
+    312.04,
+    316.37,
+    322.66,
+    350.8,
+    348.12,
+    349.95,
+    360.68,
+    389.05,
+    391.05,
+    null,
+    null
+   ],
+   "unit": "USD",
+   "src": "avh",
+   "grade": "press",
+   "dec": 2
+  },
+  "dni": {
+   "name": "Nvidia",
+   "f": "index(dn)",
+   "unit": ""
+  },
+  "dsi": {
+   "name": "Chip-share fund",
+   "f": "index(ds)",
+   "unit": ""
+  },
+  "dai": {
+   "name": "Broadcom",
+   "f": "index(da)",
+   "unit": ""
+  },
+  "fall_n": {
+   "name": "Nvidia, 13 October to 21 December",
+   "f": "pct(dn[2026-12-21], dn[2026-10-13])",
+   "unit": "%",
+   "dec": 0,
+   "period": "13 October to 21 December 2026"
+  },
+  "fall_s": {
+   "name": "Chip-share fund, 13 October to 21 December",
+   "f": "pct(ds[2026-12-21], ds[2026-10-13])",
+   "unit": "%",
+   "dec": 0,
+   "period": "13 October to 21 December 2026"
+  },
+  "fall_a": {
+   "name": "Broadcom, 13 October to 18 December",
+   "f": "pct(da[2026-12-18], da[2026-10-13])",
+   "unit": "%",
+   "dec": 0,
+   "period": "13 October to 18 December 2026"
+  },
+  "dnm0": {
+   "name": "Nvidia daily move",
+   "f": "pct(dn[2026-11-05], dn[2026-11-04])",
+   "unit": "%",
+   "period": "2026-11-05"
+  },
+  "dsm0": {
+   "name": "Chip-share fund daily move",
+   "f": "pct(ds[2026-11-05], ds[2026-11-04])",
+   "unit": "%",
+   "period": "2026-11-05"
+  },
+  "dnm1": {
+   "name": "Nvidia daily move",
+   "f": "pct(dn[2026-11-09], dn[2026-11-06])",
+   "unit": "%",
+   "period": "2026-11-09"
+  },
+  "dsm1": {
+   "name": "Chip-share fund daily move",
+   "f": "pct(ds[2026-11-09], ds[2026-11-06])",
+   "unit": "%",
+   "period": "2026-11-09"
+  },
+  "dnm2": {
+   "name": "Nvidia daily move",
+   "f": "pct(dn[2026-11-20], dn[2026-11-19])",
+   "unit": "%",
+   "period": "2026-11-20"
+  },
+  "dsm2": {
+   "name": "Chip-share fund daily move",
+   "f": "pct(ds[2026-11-20], ds[2026-11-19])",
+   "unit": "%",
+   "period": "2026-11-20"
+  },
+  "dnm3": {
+   "name": "Nvidia daily move",
+   "f": "pct(dn[2026-11-23], dn[2026-11-20])",
+   "unit": "%",
+   "period": "2026-11-23"
+  },
+  "dsm3": {
+   "name": "Chip-share fund daily move",
+   "f": "pct(ds[2026-11-23], ds[2026-11-20])",
+   "unit": "%",
+   "period": "2026-11-23"
+  },
+  "dnm4": {
+   "name": "Nvidia daily move",
+   "f": "pct(dn[2026-12-04], dn[2026-12-03])",
+   "unit": "%",
+   "period": "2026-12-04"
+  },
+  "dsm4": {
+   "name": "Chip-share fund daily move",
+   "f": "pct(ds[2026-12-04], ds[2026-12-03])",
+   "unit": "%",
+   "period": "2026-12-04"
+  },
+  "dnm5": {
+   "name": "Nvidia daily move",
+   "f": "pct(dn[2026-12-17], dn[2026-12-16])",
+   "unit": "%",
+   "period": "2026-12-17"
+  },
+  "dsm5": {
+   "name": "Chip-share fund daily move",
+   "f": "pct(ds[2026-12-17], ds[2026-12-16])",
+   "unit": "%",
+   "period": "2026-12-17"
+  },
+  "smh_w": {
+   "name": "Nvidia's weight in the chip-share fund",
+   "v": 15.19,
+   "unit": "%",
+   "period": "2026-12-18",
+   "src": "smq",
+   "grade": "press",
+   "dec": 0
+  },
+  "t10": {
+   "name": "US 10-year government bond yield",
+   "v": 5.02,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "mkt",
+   "grade": "press",
+   "dec": 2
+  },
+  "ey": {
+   "name": "Earnings yield",
+   "f": "100 * eps / px",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "fey": {
+   "name": "Forward earnings yield",
+   "f": "100 / fpe",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "fcfy": {
+   "name": "Free cash flow yield",
+   "f": "100 * fcft / mcap",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "con28": {
+   "name": "Analysts' average earnings per share",
+   "v": 16.62,
+   "unit": "USD",
+   "period": "FY28",
+   "src": "fool",
+   "grade": "press",
+   "dec": 2
+  },
+  "rg_prev": {
+   "name": "Revenue, fourth quarter of fiscal 2025",
+   "v": 39.331,
+   "unit": "USD bn",
+   "period": "Q4 FY25",
+   "src": "rel4",
+   "grade": "reported",
+   "dec": 1
+  },
+  "rev9p": {
+   "name": "Revenue",
+   "v": 147.811,
+   "unit": "USD bn",
+   "period": "9M FY26",
+   "src": "rel",
+   "grade": "reported",
+   "dec": 1
+  },
+  "rev4": {
+   "name": "Revenue",
+   "v": 68.127,
+   "unit": "USD bn",
+   "period": "Q4 FY26",
+   "src": "rel4",
+   "grade": "reported",
+   "dec": 1
+  },
+  "rg_nv": {
+   "name": "Revenue growth, last four quarters",
+   "f": "pct(rev9 + rev4, rev9p + rg_prev)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Four quarters to October 2026"
+  },
+  "pe_av": {
+   "name": "Broadcom price to earnings",
+   "v": 42.0,
+   "unit": "x",
+   "period": "2026-12-18",
+   "src": "av",
+   "grade": "press"
+  },
+  "fp_av": {
+   "name": "Broadcom forward price to earnings",
+   "v": 19.8,
+   "unit": "x",
+   "period": "2026-12-18",
+   "src": "av",
+   "grade": "press"
+  },
+  "rg_av": {
+   "name": "Broadcom revenue growth, last four quarters",
+   "v": 66.7,
+   "unit": "%",
+   "period": "2026-12-18",
+   "src": "av",
+   "grade": "press",
+   "dec": 0
+  },
+  "pe_am": {
+   "name": "AMD price to earnings",
+   "v": 111.16,
+   "unit": "x",
+   "period": "2026-12-18",
+   "src": "amd",
+   "grade": "press"
+  },
+  "fp_am": {
+   "name": "AMD forward price to earnings",
+   "v": 34.04,
+   "unit": "x",
+   "period": "2026-12-18",
+   "src": "amd",
+   "grade": "press"
+  },
+  "rg_am": {
+   "name": "AMD revenue growth, last four quarters",
+   "v": 41.9,
+   "unit": "%",
+   "period": "2026-12-18",
+   "src": "amd",
+   "grade": "press",
+   "dec": 0
+  },
+  "pe_ts": {
+   "name": "TSMC price to earnings",
+   "v": 24.13,
+   "unit": "x",
+   "period": "2026-12-18",
+   "src": "tsm",
+   "grade": "press"
+  },
+  "fp_ts": {
+   "name": "TSMC forward price to earnings",
+   "v": 17.14,
+   "unit": "x",
+   "period": "2026-12-18",
+   "src": "tsm",
+   "grade": "press"
+  },
+  "rg_ts": {
+   "name": "TSMC revenue growth, last four quarters",
+   "v": 36.2,
+   "unit": "%",
+   "period": "2026-12-18",
+   "src": "tsm",
+   "grade": "press",
+   "dec": 0
+  },
+  "rr": {
+   "name": "Return an owner might ask for",
+   "v": 9,
+   "unit": "%",
+   "period": "2026-12-22",
+   "grade": "estimate",
+   "note": "Our assumption: four points above the 10-year Treasury yield",
+   "dec": 0
+  },
+  "need": {
+   "name": "Earnings per share that justify the price with no growth",
+   "f": "px * rr / 100",
+   "unit": "USD",
+   "dec": 2,
+   "period": "2026-12-22"
+  },
+  "need_s": {
+   "name": "Those earnings against analysts' fiscal 2028 figure",
+   "f": "share(need, con28)",
+   "unit": "%",
+   "dec": 0
+  },
+  "need_u": {
+   "name": "Those earnings above the last four quarters",
+   "f": "pct(need, eps)",
+   "unit": "%",
+   "dec": 0
+  },
+  "ox": {
+   "name": "Running costs",
+   "v": 50,
+   "unit": "USD bn",
+   "period": "FY28",
+   "grade": "estimate",
+   "note": "Fourth-quarter guidance scaled to 52 weeks, then raised by about a quarter",
+   "dec": 0
+  },
+  "tx": {
+   "name": "Tax rate",
+   "v": 17,
+   "unit": "%",
+   "period": "FY28",
+   "grade": "estimate",
+   "note": "Middle of the company's 16% to 18% range for fiscal 2027",
+   "dec": 0
+  },
+  "sg0": {
+   "name": "Revenue growth",
+   "v": 0,
+   "unit": "%",
+   "period": "FY28",
+   "grade": "estimate",
+   "note": "Our assumption for this case",
+   "dec": 0
+  },
+  "sm0": {
+   "name": "Gross margin",
+   "v": 62,
+   "unit": "%",
+   "period": "FY28",
+   "grade": "estimate",
+   "note": "Our assumption for this case"
+  },
+  "sr0": {
+   "name": "Revenue",
+   "f": "fy27*(1+sg0/100)",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "FY28"
+  },
+  "se0": {
+   "name": "Earnings per share",
+   "f": "(sr0*sm0/100-ox)*(1-tx/100)/shs",
+   "unit": "USD",
+   "dec": 2,
+   "period": "FY28"
+  },
+  "sp0": {
+   "name": "Price to earnings at today's price",
+   "f": "px/se0",
+   "unit": "x",
+   "period": "FY28"
+  },
+  "sg1": {
+   "name": "Revenue growth",
+   "v": 35,
+   "unit": "%",
+   "period": "FY28",
+   "grade": "estimate",
+   "note": "Our assumption for this case",
+   "dec": 0
+  },
+  "sm1": {
+   "name": "Gross margin",
+   "v": 70,
+   "unit": "%",
+   "period": "FY28",
+   "grade": "estimate",
+   "note": "Our assumption for this case"
+  },
+  "sr1": {
+   "name": "Revenue",
+   "f": "fy27*(1+sg1/100)",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "FY28"
+  },
+  "se1": {
+   "name": "Earnings per share",
+   "f": "(sr1*sm1/100-ox)*(1-tx/100)/shs",
+   "unit": "USD",
+   "dec": 2,
+   "period": "FY28"
+  },
+  "sp1": {
+   "name": "Price to earnings at today's price",
+   "f": "px/se1",
+   "unit": "x",
+   "period": "FY28"
+  },
+  "sg2": {
+   "name": "Revenue growth",
+   "v": 75,
+   "unit": "%",
+   "period": "FY28",
+   "grade": "estimate",
+   "note": "Company outlook",
+   "dec": 0
+  },
+  "sm2": {
+   "name": "Gross margin",
+   "v": 72.5,
+   "unit": "%",
+   "period": "FY28",
+   "grade": "estimate",
+   "note": "Middle of the company's range"
+  },
+  "sr2": {
+   "name": "Revenue",
+   "f": "fy27*(1+sg2/100)",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "FY28"
+  },
+  "se2": {
+   "name": "Earnings per share",
+   "f": "(sr2*sm2/100-ox)*(1-tx/100)/shs",
+   "unit": "USD",
+   "dec": 2,
+   "period": "FY28"
+  },
+  "sp2": {
+   "name": "Price to earnings at today's price",
+   "f": "px/se2",
+   "unit": "x",
+   "period": "FY28"
+  },
+  "pt_e": {
+   "name": "Earnings per share from ten points of growth",
+   "f": "fy27*0.10*gm28/100*(1-tx/100)/shs",
+   "unit": "USD",
+   "dec": 2,
+   "period": "FY28"
+  },
+  "gm_e": {
+   "name": "Earnings per share from one point of margin",
+   "f": "fy28*0.01*(1-tx/100)/shs",
+   "unit": "USD",
+   "dec": 2,
+   "period": "FY28"
+  },
+  "gu_f": {
+   "name": "SB Energy guarantee against a year of free cash flow",
+   "f": "share(gu_sb, fcft)",
+   "unit": "%",
+   "dec": 0
+  },
+  "qtr": {
+   "name": "A quarter of planned fiscal 2028 revenue",
+   "f": "fy28/4",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "FY28"
+  }
+ },
+ "hero": {
+  "kicker": "Nvidia, Nasdaq: NVDA. Results for the quarter to 25 October 2026",
+  "headline": "Earnings per share rose {{eps_y|0}} since January and the shares fell {{px_y|abs0}}",
+  "lead": [
+   "Nvidia sells the chips that run artificial intelligence, and it sold {{rev3}} of them and their networking in one quarter, twice as much as a year before. In late January buyers of the shares paid {{peq[2026-01-25]|bare0}} years of earnings. On 22 December they paid {{pe|bare0}}. Paper gains on investments flatter those earnings a little, but operating profit, which leaves them out, is up {{g_oi}} [[rel,rel4]].",
+   "Part of that drop belongs to the whole chip industry and part to a hard two months for Nvidia's board. We think the rest is a doubt about the customers. The five biggest builders of data centres now spend all the cash their businesses bring in, and Nvidia has begun lending its own balance sheet to buyers who cannot pay alone."
+  ],
+  "basis": "US GAAP, in dollars. Nvidia's fiscal 2027 ends in January 2027, so its third quarter (Q3 FY27) ran from late July to 25 October 2026. Share prices are closes on 22 December 2026 unless a date is given.",
+  "chart": {
+   "type": "line",
+   "title": "Earnings kept climbing while the share price turned",
+   "series": [
+    {
+     "ref": "px_i",
+     "name": "Share price"
+    },
+    {
+     "ref": "eps_i",
+     "name": "Earnings per share"
+    }
+   ],
+   "sub": "26 January 2025 = 100. Earnings are the last four quarters"
+  },
+  "figures": [
+   {
+    "label": "Share price",
+    "ref": "px",
+    "sub": "{{dd|0}} from the October record"
+   },
+   {
+    "label": "Market value",
+    "ref": "mcap"
+   },
+   {
+    "label": "Price to earnings",
+    "ref": "pe",
+    "sub": "{{peq[2026-01-25]}} in January"
+   },
+   {
+    "label": "Revenue, one quarter",
+    "ref": "rev3",
+    "sub": "{{rev_g|+}} on a year earlier"
+   },
+   {
+    "label": "Net income, one quarter",
+    "ref": "ni3",
+    "sub": "{{ni_g|+}} on a year earlier"
+   },
+   {
+    "label": "Gross margin",
+    "ref": "gm[Q3 FY27]",
+    "sub": "{{gm[last]}} guided for the next quarter"
+   },
+   {
+    "label": "Orders promised to suppliers",
+    "ref": "com[last]",
+    "sub": "{{com[Q4 FY26]}} in January",
+    "spark": "com"
+   },
+   {
+    "label": "Guarantees for others",
+    "ref": "p_gua",
+    "sub": "{{gu_sb}} for one campus"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "business",
+   "nav": "Business",
+   "title": "Nvidia is now a data-centre supplier with a gaming business attached",
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "split",
+      "title": "Where one quarter's revenue came from",
+      "parts": [
+       {
+        "label": "Largest cloud companies",
+        "ref": "hyp3"
+       },
+       {
+        "label": "AI clouds, industry, enterprise",
+        "ref": "ace3"
+       },
+       {
+        "label": "Edge: PCs, cars, robots",
+        "ref": "edg3"
+       }
+      ],
+      "sub": "Q3 FY27, {{rev3}}"
+     }
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Nvidia designs chips and whole racks of computers, and pays others to make them. Its costs are therefore mostly bought-in parts: wafers, memory and assembly. Out of each dollar of sales in the quarter it kept about three quarters after paying for those parts. That share is the gross margin.",
+      "Data centres bring in {{dc_sh}} of revenue. Nvidia splits them into two groups. The first is the biggest cloud and internet companies. The second is everyone else: smaller AI clouds (called neoclouds), governments, factories and ordinary companies [[cfo]]."
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "A year that went well in the accounts and badly outside them",
+     "items": [
+      {
+       "date": "2026-08-26",
+       "title": "Backs one campus with a guarantee",
+       "text": "Nvidia discloses up to {{gu_sb}} of support for a site in Ohio that OpenAI will lease [[cfo2]].",
+       "big": true
+      },
+      {
+       "date": "2026-11-08",
+       "title": "Board opens an inquiry",
+       "text": "Independent directors begin to examine chief executive Jensen Huang's relationship with a former executive of Megaspeed, and whether any law, export rule or company policy was broken. Three days later it accepts Huang's resignation, citing a lack of candour [[tenq]]."
+      },
+      {
+       "date": "2026-11-17",
+       "title": "Record quarter reported",
+       "text": "The chair says the board does not intend to bring Huang back [[npr]]. Revenue of {{rev3}} and guidance of {{gd4}} for the next quarter [[rel]]."
+      },
+      {
+       "date": "2026-11-22",
+       "title": "Huang reinstated",
+       "text": "Five days after ruling it out, the board says it is satisfied with his candour. The inquiry continues [[board]].",
+       "big": true
+      },
+      {
+       "date": "2026-12-09",
+       "title": "Quarterly filing arrives late",
+       "text": "It reports material weaknesses in internal controls and says no accounts need correcting. It also says last year's report on those controls, and the auditor's, should no longer be relied on [[nq,ikm]]."
+      },
+      {
+       "date": "2026-12-22",
+       "title": "Credit rating cut",
+       "text": "S&P moves Nvidia one notch down to AA-, with a negative outlook, a day after Congress passes a chip export bill [[sp]] [[bill]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "nav": "Growth",
+   "title": "Buyers beyond the cloud giants now add most of the growth",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Who bought the extra {{rev_g|0}}?",
+     "short": "AI clouds, governments and ordinary companies supplied {{ace_sh}} of the increase, more than the giants did.",
+     "sure": "firm",
+     "text": [
+      "Sales to the biggest cloud companies grew {{hyp_g}}. Sales to everyone else in data centres grew {{ace_g}}, from a base less than half the size [[cfo]]. This matters because the two groups pay in different ways. The giants have large businesses of their own. Many of the others depend on lenders and investors.",
+      "The change has a caveat. Nvidia regrouped its customers this year, so only five recent quarters can be compared, and a cloud company can move between groups if Nvidia redraws the line again."
+     ],
+     "chart": {
+      "type": "bridge",
+      "title": "AI clouds and enterprise added the biggest block",
+      "start": {
+       "label": "Q3 FY26",
+       "ref": "rev3p"
+      },
+      "steps": [
+       {
+        "label": "Largest clouds",
+        "ref": "b_hyp"
+       },
+       {
+        "label": "AI clouds, enterprise",
+        "ref": "b_ace"
+       },
+       {
+        "label": "Edge",
+        "ref": "b_edg"
+       },
+       {
+        "label": "Rounding",
+        "ref": "b_rnd"
+       }
+      ],
+      "end": {
+       "label": "Q3 FY27",
+       "ref": "rev3"
+      },
+      "sub": "Q3 FY26 to Q3 FY27, USD bn"
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "stacked",
+       "title": "Both data-centre groups are still climbing",
+       "series": [
+        {
+         "ref": "s_hyp",
+         "slot": 1
+        },
+        {
+         "ref": "s_ace",
+         "slot": 2
+        },
+        {
+         "ref": "s_edg",
+         "slot": 3
+        }
+       ],
+       "total": "s_rev",
+       "sub": "USD bn. Q4 FY26 was not published on this grouping"
+      },
+      {
+       "type": "grouped",
+       "title": "Networking grew faster than the chips it connects",
+       "keys": [
+        "Q3 FY26",
+        "Q3 FY27"
+       ],
+       "rows": [
+        {
+         "label": "Compute",
+         "v": [
+          "cmp3p",
+          "cmp3"
+         ]
+        },
+        {
+         "label": "Networking",
+         "v": [
+          "net3p",
+          "net3"
+         ]
+        }
+       ],
+       "sub": "USD bn. Networking in Q3 FY27 is a floor"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Networking, the cables and switches that make thousands of chips act as one computer, grew at least {{net_g}}, against roughly {{cmp_g}} for the chips. The newest system, Vera Rubin, brought in nearly {{rubin}} in its first quarter, about {{rub_sh}} of data-centre sales [[call3]]."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Why is guidance of {{gd4}} weaker than it looks?",
+     "short": "The next quarter has an extra week. For equal weeks the guided growth is {{und_g}}, after {{qoq}} in the quarter just reported.",
+     "sure": "likely",
+     "text": [
+      "Nvidia's fiscal year has an extra week this time, and it falls in the fourth quarter. An average week in that quarter is worth {{wk1}}, so the calendar supplies about two thirds of the guided increase. Licensed sales to China of {{chn}} also drop to zero. Adjusting for both, the underlying step is {{undx_g}}.",
+      "Nvidia may be guiding low: the quarter just reported beat its own forecast of {{gd3}}. But the plan for the following year is steep. Growth of {{g28}} means an average week of {{wk28}}, which is {{wk_up}} above the guided quarter. If February's result comes in near the middle of the range, that climb gets harder to believe."
+     ],
+     "chart": {
+      "type": "bridge",
+      "title": "The calendar does most of the work",
+      "start": {
+       "label": "Q3 FY27",
+       "ref": "rev3"
+      },
+      "steps": [
+       {
+        "label": "China sales end",
+        "ref": "chm"
+       },
+       {
+        "label": "Extra week",
+        "ref": "wk1",
+        "note": "Guidance divided by its weeks"
+       },
+       {
+        "label": "Underlying growth",
+        "ref": "und"
+       }
+      ],
+      "end": {
+       "label": "Q4 guided",
+       "ref": "gd4"
+      },
+      "sub": "Q3 FY27 to Q4 FY27 guidance, USD bn"
+     }
+    }
+   ]
+  },
+  {
+   "id": "margin",
+   "nav": "Costs",
+   "title": "Memory chips are taking back part of Nvidia's margin",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why will the gross margin fall by about three points?",
+     "short": "Memory got far dearer, and Nvidia's price rises only start in the next fiscal year.",
+     "sure": "likely",
+     "text": [
+      "Nvidia told investors in August that memory was in “extreme pricing conditions”, had risen more than it expected, and would rise further [[call2]]. It expects the fourth quarter to be the low point, at {{gm[last]}}, before a recovery to between {{gm28lo}} and {{gm28hi}}. Part of the squeeze is a choice: it honoured orders already placed at older prices [[call3]]. On guided sales the lost margin is worth {{gm_c}} of gross profit in one quarter.",
+      "The timing supports the explanation. TrendForce, which tracks memory prices, forecast rises of {{d2l}} to {{d2h}} for ordinary memory in the second quarter of 2026 alone [[tf2]], and further rises since. Parts bought then probably reach Nvidia's cost line a quarter or two later. A second cause is mixed in: the first batches of any new system cost more to build, and Nvidia blamed that for the small dip in the third quarter [[cfo]].",
+      "If margins do not recover by mid-2027 with prices raised, the problem would be competition or bargaining power, and memory would be the wrong explanation."
+     ],
+     "charts": [
+      {
+       "type": "column",
+       "title": "A plateau, then a step down",
+       "series": [
+        {
+         "ref": "gm"
+        }
+       ],
+       "highlight": [
+        "Q4 FY27"
+       ],
+       "sub": "Gross margin, %. The last bar is guidance"
+      },
+      {
+       "type": "range",
+       "title": "Memory prices kept rising, more slowly",
+       "names": {
+        "lo": "Low",
+        "hi": "High"
+       },
+       "rows": [
+        {
+         "label": "Q2 2026",
+         "lo": "d2l",
+         "hi": "d2h"
+        },
+        {
+         "label": "Q3 2026",
+         "lo": "d3l",
+         "hi": "d3h"
+        },
+        {
+         "label": "Q4 2026",
+         "lo": "d4l",
+         "hi": "d4h"
+        }
+       ],
+       "note": "Forecasts made just before or at the start of each quarter, excluding the stacked memory used beside AI chips.",
+       "sub": "Forecast change in ordinary DRAM contract prices, quarter on quarter"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The recovery is not assured. TrendForce expects the average price of HBM, the stacked memory beside AI chips, to rise {{hbm}} in 2027 [[tfh]]. Nvidia does not publish how much of its cost is memory, so we cannot say how large a price rise would be needed to cover that.",
+      "Nvidia is not powerless, though. The memory shortage exists largely because of its own customers' building spree, by its own account [[call2]]. That is also why it has rushed to lock in supply, which creates the next question."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Why has Nvidia promised suppliers {{com[last]}}?",
+     "short": "It is buying the parts for next year's plan in advance, and has already promised about as much as that plan would use.",
+     "sure": "likely",
+     "text": [
+      "These promises were {{com[Q4 FY26]}} in January and are {{com_x}} that size now. Nvidia says the rise is mainly for memory over several years [[cfo]]. Fixing supply early protects it from shortages, and it moves the risk of a wrong forecast from the memory makers to Nvidia.",
+      "Here is a test nobody needs inside information to run. Take the company's own growth outlook and margin range for fiscal 2028, and its cost of sales would be about {{cg28}}. The promises falling due that year come to {{sch[FY28]}}. The two are about the same size, before counting {{inv[last]}} of stock already held. If revenue grew two fifths, Nvidia would have ordered about {{ex40}} more than it needs.",
+      "Our comparison is rough. Some of these payments buy capacity or stock for later years, and some costs are never in the commitments. Suppliers may also agree to delay. Nvidia set aside {{prov9}} for unsold stock and surplus orders in nine months [[tenq]], small so far."
+     ],
+     "charts": [
+      {
+       "type": "grouped",
+       "title": "Promises to suppliers have outrun the stock on the shelf",
+       "series": [
+        {
+         "ref": "com",
+         "name": "Promised to suppliers"
+        },
+        {
+         "ref": "inv",
+         "name": "Inventory"
+        }
+       ],
+       "sub": "USD bn"
+      },
+      {
+       "type": "column",
+       "title": "Over half falls due in one year, fiscal 2028",
+       "series": [
+        {
+         "ref": "sch"
+        }
+       ],
+       "highlight": [
+        "FY28"
+       ],
+       "sub": "Supply and capacity commitments by year due, USD bn"
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "How much Nvidia would have over-ordered for fiscal 2028",
+      "rows": {
+       "name": "Revenue growth",
+       "values": [
+        0,
+        20,
+        40,
+        60,
+        75
+       ],
+       "unit": "%"
+      },
+      "cols": {
+       "name": "Gross margin",
+       "values": [
+        68,
+        70,
+        72.5,
+        74
+       ],
+       "unit": "%"
+      },
+      "f": "max(0, sch[FY28] - fy27*(1+row/100)*(1-col/100))",
+      "unit": "USD bn",
+      "dec": 0,
+      "low_is_good": true,
+      "base": [
+       4,
+       2
+      ],
+      "note": "Our model. Growth and margin values are assumptions; the outlined cell is close to the company's outlook. It ignores stock already held, which would make the surplus larger, and delays agreed with suppliers, which would make it smaller.",
+      "sub": "Commitments due less cost of sales, USD bn"
+     },
+     "text": [
+      "At the company's plan, the surplus is nil. At zero growth it is about {{ex0}}, before counting stock already in warehouses. That is why the growth rate matters twice: once for sales, and again for the bill."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buyers",
+   "nav": "Buyers",
+   "title": "Customers are spending all their cash, and some are spending Nvidia's",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Can the biggest customers keep paying, with yields at five per cent?",
+     "short": "Their spending now takes all the cash they generate. Interest cost is a small part of the problem; the appetite of lenders is the larger one.",
+     "sure": "likely",
+     "text": [
+      "In the first nine months of 2026 the five biggest builders brought in {{oct}} from their businesses and spent {{cxt}} on property and equipment, warehouses and offices included. That {{gap5}} shortfall is within the error of adding up five sets of accounts, but it leaves out equipment taken on finance leases, which would widen it. A year earlier they had {{gap5p}} left over [[amc]]. Amazon alone raised {{amzd}} of long-term debt in that time [[amzn]], and Alphabet raised {{gogd}} [[goog]].",
+      "The obvious story is that dearer money will stop them. The arithmetic does not support it on its own. One extra percentage point on the {{bond}} of bonds they sold costs about {{pt}} a year, or {{pts}} of their capital spending. The evidence is incomplete, though. The Federal Reserve only began raising its rate in mid-September [[fed9]], and has since taken it to between 4.00% and 4.25% [[fed]]. These borrowing figures stop before that could bite.",
+      "What would stop them is a change of mind, by their shareholders or by bond buyers, about whether AI earns its keep. Microsoft and Meta still have cash to spare. Amazon and Oracle do not. A cut in any of the 2027 budgets, due from late January, would be strong evidence against Nvidia's growth plan."
+     ],
+     "chart": {
+      "type": "grouped",
+      "title": "Three of the five spend more than they bring in",
+      "keys": [
+       "Cash from operations",
+       "Capital spending"
+      ],
+      "rows": [
+       {
+        "label": "Amazon",
+        "v": [
+         "oc1",
+         "cx1"
+        ]
+       },
+       {
+        "label": "Alphabet",
+        "v": [
+         "oc0",
+         "cx0"
+        ]
+       },
+       {
+        "label": "Microsoft",
+        "v": [
+         "oc3",
+         "cx3"
+        ]
+       },
+       {
+        "label": "Meta",
+        "v": [
+         "oc2",
+         "cx2"
+        ]
+       },
+       {
+        "label": "Oracle",
+        "v": [
+         "oc4",
+         "cx4"
+        ]
+       }
+      ],
+      "sub": "Nine months to September 2026, USD bn. Oracle to August"
+     }
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "stacked",
+      "title": "Five companies' building budgets, quarter by quarter",
+      "series": [
+       {
+        "ref": "k_am"
+       },
+       {
+        "ref": "k_go"
+       },
+       {
+        "ref": "k_ms"
+       },
+       {
+        "ref": "k_me"
+       },
+       {
+        "ref": "k_or"
+       }
+      ],
+      "total": "k_t",
+      "sub": "Capital spending, USD bn, each company's own definition"
+     },
+     "text": [
+      "Spending rose {{k_g}} in a year. In August Nvidia said the top five were expected to spend nearly {{cap26}} in 2026 and {{cap27}} in 2027 [[call2]]. Those are a seller's estimates of its buyers' plans."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "How much of the demand is Nvidia helping to fund?",
+     "short": "Enough that Nvidia itself expects its balance sheet to support about a quarter of next year's business.",
+     "sure": "likely",
+     "text": [
+      "In August the finance chief said the AI labs are growing faster than their credit can support, and that Nvidia would use its balance sheet to help with roughly a quarter of its business next year. It had already put nearly {{labs}} into the leading labs [[call2]]. In November it said only that some support would continue [[call3]]. On the company's outlook, a quarter of fiscal 2028 revenue would be {{qtr}}.",
+      "The help comes in several forms. Nvidia bought {{eqbuy}} of shares in other companies in nine months, equal to {{eq_sh}} of revenue, though not all of them are customers [[rel]]. It rents computing back from clouds that bought its chips. It gives some large customers with good credit longer to pay. That, along with the timing of shipments, has stretched the wait for payment from {{dso[Q1 FY27]}} to {{dso[last]}} [[cfo]]. And it guarantees other companies' leases.",
+      "None of this makes the sales false. The chips are delivered and used. It does mean that a bad year for AI companies would hit Nvidia several times over: in orders, in the value of its stakes, and possibly in guarantees."
+     ],
+     "charts": [
+      {
+       "type": "bar",
+       "title": "What Nvidia has promised beyond its suppliers",
+       "rows": [
+        {
+         "label": "Guarantees for others",
+         "v": "p_gua",
+         "highlight": true
+        },
+        {
+         "label": "Data-centre leases to come",
+         "v": "p_les"
+        },
+        {
+         "label": "Neocloud agreements",
+         "v": "p_neo"
+        },
+        {
+         "label": "Cloud capacity to rent",
+         "v": "p_cld"
+        },
+        {
+         "label": "Investments promised",
+         "v": "p_eq"
+        }
+       ],
+       "sort": true,
+       "note": "Different kinds of promise, so they should not be added up. Guarantees cost nothing unless someone else fails to pay.",
+       "sub": "USD bn, at 25 October 2026"
+      },
+      {
+       "type": "waffle",
+       "title": "One campus accounts for most of the guarantees",
+       "whole": "p_gua",
+       "parts": [
+        {
+         "label": "Ohio campus for OpenAI",
+         "ref": "gu_sb"
+        },
+        {
+         "label": "Power and systems",
+         "ref": "gu_ps"
+        },
+        {
+         "label": "Neocloud sites",
+         "ref": "gu_lp"
+        }
+       ],
+       "unit_name": "squares",
+       "sub": "Each of the 1,000 squares is one thousandth of {{p_gua}}"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The Ohio guarantee takes effect building by building, starting in fiscal 2029, and Nvidia has paid nothing on any guarantee so far [[cfo]]. The {{gu_sb}} is the most it could owe, and equals {{gu_f}} of the free cash flow of the last four quarters."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Is Nvidia less dependent on a few customers than it was?",
+     "short": "On paper, yes. The disclosure counts who receives the invoice, so it cannot tell us who uses the chips.",
+     "sure": "open",
+     "text": [
+      "A year ago four direct customers each made up more than a tenth of revenue, {{cta}} together [[tenq]]. Now there are three, with {{ctb}} [[tenq]]. That looks like progress. But direct customers include the assemblers who build servers for others, and the filing says some indirect customers also exceed a tenth without naming them or giving a figure. Over the full nine months there were still four above a tenth, with {{ca9}} between them.",
+      "The unpaid bills are a second check. Two customers owe {{ar12}} of the total. We cannot say whether end demand has spread out, and only a disclosure by final user would settle it."
+     ],
+     "chart": {
+      "type": "stacked",
+      "title": "Fewer giant invoices than a year ago",
+      "keys": [
+       "Largest",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "rows": [
+       {
+        "label": "Q3 FY26",
+        "v": [
+         "ca0",
+         "ca1",
+         "ca2",
+         "ca3"
+        ]
+       },
+       {
+        "label": "Q3 FY27",
+        "v": [
+         "cb0",
+         "cb1",
+         "cb2",
+         null
+        ]
+       }
+      ],
+      "sub": "Direct customers above a tenth of revenue, % of revenue"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "nav": "Cash",
+   "title": "Profit reached the accounts faster than it reached the bank",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did only {{conv}} of profit turn into free cash?",
+     "short": "Customers owe much more, stock has grown, and part of the profit was a paper gain on shares.",
+     "sure": "firm",
+     "text": [
+      "Free cash flow is what is left after running costs and equipment. In nine months it was {{fcf9}} against net income of {{ni9}}. A year earlier the ratio was {{convp}} [[rel]]. The largest single gap is {{w_ar|abs}} of bills not yet collected. A fast-growing company always has more bills outstanding, but the longer waiting time shows that growth is only part of it.",
+      "The {{w_gain|abs}} of gains on investments is profit nobody has been paid. Leave it out and Nvidia's core business still earns enormous sums. It also spent {{bb9}} on its own shares, and sold {{debt_new}} of bonds in June [[tenq]]. In the third quarter it paid about {{bb_px}} a share, well above today's price."
+     ],
+     "chart": {
+      "type": "bridge",
+      "title": "From net income to free cash flow",
+      "start": {
+       "label": "Net income",
+       "ref": "ni9"
+      },
+      "steps": [
+       {
+        "label": "Paper gains on shares",
+        "ref": "w_gain"
+       },
+       {
+        "label": "Uncollected bills",
+        "ref": "w_ar"
+       },
+       {
+        "label": "More inventory",
+        "ref": "w_inv"
+       },
+       {
+        "label": "Equipment",
+        "ref": "w_cx"
+       },
+       {
+        "label": "Unpaid suppliers",
+        "ref": "w_pay"
+       },
+       {
+        "label": "Everything else",
+        "ref": "w_oth",
+        "note": "Includes staff paid in shares, deferred tax and prepayments"
+       }
+      ],
+      "end": {
+       "label": "Free cash flow",
+       "ref": "fcf9"
+      },
+      "sub": "Nine months to 25 October 2026, USD bn"
+     }
+    },
+    {
+     "type": "chart",
+     "flip": true,
+     "chart": {
+      "type": "bar",
+      "title": "Cash has grown more slowly than profit",
+      "rows": [
+       {
+        "label": "Earnings per share",
+        "v": "g_eps"
+       },
+       {
+        "label": "Operating profit",
+        "v": "g_oi"
+       },
+       {
+        "label": "Revenue",
+        "v": "g_rev"
+       },
+       {
+        "label": "Free cash flow",
+        "v": "g_fcf",
+        "highlight": true
+       }
+      ],
+      "note": "Earnings per share includes gains on investments and benefits from fewer shares. Operating profit has neither.",
+      "sub": "Change, four quarters to October 2026 against fiscal 2026"
+     },
+     "text": [
+      "The rise in earnings since January is real on any measure of profit. Operating profit, before gains on investments, rose {{g_oi}} against {{g_eps}} for earnings per share [[rel,rel4]].",
+      "Free cash flow rose {{g_fcf}}, less than revenue did. A buyer who judges Nvidia by cash in the bank has seen a smaller improvement than the headlines suggest, which may be part of why the shares did not follow earnings."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "nav": "Export rules",
+   "title": "China is out of the forecast, but Chinese-owned buyers are not",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "If China sales are ending, why does the filing show {{gb_cn}} from Chinese customers?",
+     "short": "Nvidia counts customers by where their head office is. Most of that money was not licensed data-centre sales into China.",
+     "sure": "open",
+     "text": [
+      "Licensed data-centre sales to China were {{chn}} in the quarter and have stopped [[call3]]. Yet companies based in China or Hong Kong bought {{gb_cn}} in all, {{cn_x}} the amount of a year earlier. The remaining {{cnx}} is {{cnx_s}} of revenue. It includes a large computer maker and distributors, and gaming and car chips [[tenq]]. Nvidia does not say how much is for AI data centres outside China.",
+      "That unknown matters because of a rule in force since 19 November. American chips now need a licence for data centres anywhere that provide large amounts of computing to Chinese-owned companies, and for shipments to Singapore, Malaysia, Thailand, Brazil and Indonesia unless the buyer is American [[gd]]. Nvidia says it is still studying the effect and kept its growth outlook [[call3]].",
+      "Congress then passed a bill on 21 December that adds oversight of sales to China and requires safeguards to detect diverted chips. It awaits the president [[bill]]. Nvidia is also reviewing past deliveries to one customer in Taiwan and says fines are reasonably possible and could be material [[tenq]]."
+     ],
+     "chart": {
+      "type": "dumbbell",
+      "title": "Sales to Chinese-owned customers grew fastest",
+      "a_name": "Q3 FY26",
+      "b_name": "Q3 FY27",
+      "rows": [
+       {
+        "label": "United States",
+        "a": "ga_us",
+        "b": "gb_us"
+       },
+       {
+        "label": "Taiwan",
+        "a": "ga_tw",
+        "b": "gb_tw"
+       },
+       {
+        "label": "China and Hong Kong",
+        "a": "ga_cn",
+        "b": "gb_cn"
+       },
+       {
+        "label": "Elsewhere",
+        "a": "ga_ot",
+        "b": "gb_ot"
+       }
+      ],
+      "sub": "Quarterly revenue by customer's head office, USD bn"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "nav": "The fall",
+   "title": "Nearly half of the autumn fall was Nvidia's own",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Was it the chip sector or was it Nvidia?",
+     "short": "From mid-October to 21 December Nvidia lost {{fall_n|abs}} and a chip-share fund lost {{fall_s|abs}}.",
+     "sure": "likely",
+     "text": [
+      "The fund is a fair measure of the sector, though about {{smh_w}} of it is Nvidia itself, so it understates the difference. Broadcom, which sells rival AI chips to the same buyers, also fell hard in early November. By 18 December it was {{fall_a|abs}} above its mid-October price. Fear of an AI spending collapse should have kept both down.",
+      "Single days separate the two stories. On 5 November the whole sector fell and Nvidia fell slightly less. On 9 November, the first trading day after the board opened its inquiry, Nvidia dropped while the fund rose. The rout of 20 November hit both [[n20]]. On Huang's return Nvidia rose twice as much as the fund, and it led again on 17 December, when talk of new Anthropic financing and softer export policy lifted chips [[d17]].",
+      "We read this as a real price put on leadership and export conduct, separate from demand. If the inquiry closes cleanly and the gap to the fund stays, we are wrong."
+     ],
+     "charts": [
+      {
+       "type": "line",
+       "title": "Nvidia, its sector and a rival",
+       "series": [
+        {
+         "ref": "dni"
+        },
+        {
+         "ref": "dsi",
+         "muted": true
+        },
+        {
+         "ref": "dai"
+        }
+       ],
+       "events": [
+        {
+         "x": "2026-11-09",
+         "label": "Board inquiry"
+        },
+        {
+         "x": "2026-11-23",
+         "label": "Huang back"
+        },
+        {
+         "x": "2026-12-09",
+         "label": "Late filing"
+        }
+       ],
+       "sub": "Daily closes, 13 October 2026 = 100"
+      },
+      {
+       "type": "bar",
+       "title": "Six days that show which news was whose",
+       "keys": [
+        "Nvidia",
+        "Chip-share fund"
+       ],
+       "rows": [
+        {
+         "label": "5 Nov, chip selloff",
+         "v": [
+          "dnm0",
+          "dsm0"
+         ]
+        },
+        {
+         "label": "9 Nov, board inquiry",
+         "v": [
+          "dnm1",
+          "dsm1"
+         ]
+        },
+        {
+         "label": "20 Nov, AI rout",
+         "v": [
+          "dnm2",
+          "dsm2"
+         ]
+        },
+        {
+         "label": "23 Nov, Huang returns",
+         "v": [
+          "dnm3",
+          "dsm3"
+         ]
+        },
+        {
+         "label": "4 Dec, late filing",
+         "v": [
+          "dnm4",
+          "dsm4"
+         ]
+        },
+        {
+         "label": "17 Dec, rebound",
+         "v": [
+          "dnm5",
+          "dsm5"
+         ]
+        }
+       ],
+       "sub": "Change on the day"
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "bridge",
+      "title": "Earnings pushed the price up, the multiple pulled it down harder",
+      "start": {
+       "label": "25 Jan",
+       "ref": "p0"
+      },
+      "steps": [
+       {
+        "label": "Higher earnings",
+        "ref": "p_e",
+        "note": "At January's price to earnings ratio"
+       },
+       {
+        "label": "Lower multiple",
+        "ref": "p_m",
+        "note": "On today's earnings"
+       }
+      ],
+      "end": {
+       "label": "22 Dec",
+       "ref": "px"
+      },
+      "sub": "Share price, USD, January to 22 December 2026"
+     },
+     "text": [
+      "At January's multiple, today's earnings would be worth {{p_e}} more a share than January's price. Investors instead cut what they pay for each dollar earned by well over half. The multiple had been sliding all year, long before November, which suggests that worry about how long the boom lasts came first."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "nav": "Price",
+   "title": "Today's price needs earnings to rise {{need_u}} and then hold",
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "The cheapest Nvidia has been in this record",
+      "series": [
+       {
+        "ref": "fpe_h"
+       }
+      ],
+      "sub": "Price to expected earnings for the next year"
+     }
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Nvidia trades at {{fpe}} expected earnings, against {{fpe_h[2026-01-25]}} in January. A low multiple can mean a bargain or a forecast nobody believes. Analysts expect earnings of {{con28}} a share in fiscal 2028 [[fool]], close to what the company's plan implies.",
+      "Suppose an owner wants {{rr}} a year, four points above a US government bond. With no growth at all, today's price needs {{need}} a share of earnings every year. That is {{need_u}} above the last four quarters, and {{need_s}} of what analysts expect for fiscal 2028. So the price does not need the plan to come true. It needs profits to settle moderately above today's level and stay there."
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "bar",
+       "title": "What a dollar in Nvidia earns beside a government bond",
+       "rows": [
+        {
+         "label": "Expected earnings",
+         "v": "fey"
+        },
+        {
+         "label": "Last four quarters' earnings",
+         "v": "ey"
+        },
+        {
+         "label": "10-year Treasury",
+         "v": "t10",
+         "highlight": true
+        },
+        {
+         "label": "Free cash flow",
+         "v": "fcfy"
+        }
+       ],
+       "sort": true,
+       "sub": "% of price, 22 December 2026"
+      },
+      {
+       "type": "scatter",
+       "title": "Faster growth, lower price tag",
+       "x_name": "Revenue growth, last four quarters",
+       "y_name": "Price to expected earnings",
+       "points": [
+        {
+         "label": "Nvidia",
+         "x": "rg_nv",
+         "y": "fpe",
+         "highlight": true
+        },
+        {
+         "label": "Broadcom",
+         "x": "rg_av",
+         "y": "fp_av"
+        },
+        {
+         "label": "AMD",
+         "x": "rg_am",
+         "y": "fp_am"
+        },
+        {
+         "label": "TSMC",
+         "x": "rg_ts",
+         "y": "fp_ts"
+        }
+       ],
+       "sub": "Peers at 18 December, Nvidia at 22 December"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The bond comparison cuts both ways. Nvidia's earnings yield beats the Treasury's {{t10}}, but its free cash flow yield of {{fcfy}} does not. A bond's payments are also fixed, and a chip maker's are not."
+     ]
+    },
+    {
+     "type": "compare",
+     "title": "Nvidia beside three companies on the same supply chain",
+     "entities": [
+      "Nvidia",
+      "Broadcom",
+      "AMD",
+      "TSMC"
+     ],
+     "focus": "Nvidia",
+     "rows": [
+      {
+       "label": "Price to earnings",
+       "basis": "last four quarters",
+       "v": [
+        "pe",
+        "pe_av",
+        "pe_am",
+        "pe_ts"
+       ],
+       "best": "low"
+      },
+      {
+       "label": "Price to expected earnings",
+       "basis": "next year",
+       "v": [
+        "fpe",
+        "fp_av",
+        "fp_am",
+        "fp_ts"
+       ],
+       "best": "low"
+      },
+      {
+       "label": "Revenue growth",
+       "basis": "last four quarters",
+       "v": [
+        "rg_nv",
+        "rg_av",
+        "rg_am",
+        "rg_ts"
+       ],
+       "best": "high"
+      }
+     ],
+     "note": "Peers at the 18 December close. Their fiscal years differ, and Nvidia's earnings include gains on investments."
+    }
+   ]
+  },
+  {
+   "id": "paths",
+   "nav": "Next year",
+   "title": "Next year's earnings hang on growth first and margin second",
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "Earnings per share in fiscal 2028",
+      "rows": {
+       "name": "Revenue growth",
+       "values": [
+        0,
+        20,
+        40,
+        60,
+        75
+       ],
+       "unit": "%"
+      },
+      "cols": {
+       "name": "Gross margin",
+       "values": [
+        62,
+        66,
+        70,
+        72.5,
+        74
+       ],
+       "unit": "%"
+      },
+      "f": "(fy27*(1+row/100)*col/100 - ox)*(1-tx/100)/shs",
+      "unit": "USD",
+      "dec": 1,
+      "base": [
+       4,
+       3
+      ],
+      "note": "Assumes running costs of USD 50bn, a 17% tax rate, no buybacks and no investment gains or losses. Growth and margin values are assumptions.",
+      "sub": "Our model, USD. The plan is outlined"
+     },
+     "text": [
+      "Ten points of growth are worth about {{pt_e}} a share. One point of margin is worth about {{gm_e}}, but margin is likely to vary by a few points while growth could vary by dozens. For comparison, the last four quarters earned {{eps}}, helped by investment gains, or {{epsadj}} adjusted."
+     ]
+    },
+    {
+     "type": "scenario",
+     "title": "Three versions of fiscal 2028",
+     "cols": [
+      "Buyers pause",
+      "Growth slows",
+      "Company plan"
+     ],
+     "base": "Company plan",
+     "rows": [
+      {
+       "label": "Revenue growth",
+       "v": [
+        "sg0",
+        "sg1",
+        "sg2"
+       ]
+      },
+      {
+       "label": "Gross margin",
+       "v": [
+        "sm0",
+        "sm1",
+        "sm2"
+       ]
+      },
+      {
+       "label": "Revenue",
+       "v": [
+        "sr0",
+        "sr1",
+        "sr2"
+       ]
+      },
+      {
+       "label": "Earnings per share",
+       "v": [
+        "se0",
+        "se1",
+        "se2"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Price to earnings at {{px}}",
+       "v": [
+        "sp0",
+        "sp1",
+        "sp2"
+       ]
+      }
+     ],
+     "assumptions": [
+      "Running costs of {{ox}}, a tax rate of {{tx}} and {{shs}} shares in every case.",
+      "The first two cases are ours. They are illustrations, and we attach no odds to them.",
+      "No write-offs of surplus orders or stakes in AI companies are included, so the first case is flattering."
+     ],
+     "note": "Fiscal 2028, our model."
+    }
+   ],
+   "lead": [
+    "Fiscal 2028 runs from February 2027 to January 2028. The company raised its growth outlook for that year from {{g28o}} to {{g28}} in November [[call3]]."
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks",
+   "title": "The danger is one shock arriving by several doors",
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "Cloud companies trim their 2027 budgets",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Shareholders or lenders lose patience, the giants slow building, and orders for Nvidia racks are pushed back.",
+       "size": "Every ten points off growth takes about {{pt_e}} from fiscal 2028 earnings per share.",
+       "trigger": "Amazon, Alphabet, Microsoft or Meta guides 2027 spending below what Nvidia expects.",
+       "date": "2027-01"
+      },
+      {
+       "title": "Nvidia is left holding parts it ordered",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Growth misses the plan, but memory and factory payments still fall due, so stock is written down and margins sink.",
+       "size": "About {{ex40}} of surplus if revenue grows two fifths rather than the planned {{g28}}.",
+       "trigger": "Inventory rises faster than sales for two quarters, or provisions jump."
+      },
+      {
+       "title": "An AI lab cannot pay",
+       "odds": "low",
+       "impact": "high",
+       "path": "OpenAI or a neocloud misses payments, Nvidia's guarantee is called, its stake loses value and a buyer disappears together.",
+       "size": "Up to {{gu_sb}} on the Ohio campus, equal to {{gu_f}} of a year's free cash flow, though spread over many years and starting in fiscal 2029.",
+       "trigger": "A funding round that fails or is cut in price."
+      },
+      {
+       "title": "Export rules reach Chinese-owned buyers abroad",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "Licences for data centres outside China are refused or slow, and sales counted under Asian customers fall.",
+       "size": "Losing half of the {{cnx}} not explained by licensed China sales would cost {{cn_half}} of revenue. The true exposure is not published.",
+       "trigger": "The president signs the bill, or Nvidia changes its outlook in February.",
+       "date": "2027-02"
+      },
+      {
+       "title": "The inquiries find wrongdoing",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "Penalties, tighter licensing or another change at the top follow from the board's and the government's investigations.",
+       "size": "Nvidia says it cannot estimate a loss. The shares moved {{dnm3|+0}} on the day Huang returned, which shows how much the market ties to one person.",
+       "trigger": "A settlement, a charge, or the board committee's report."
+      },
+      {
+       "title": "We are reading too much into the financing",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "AI services earn enough, customers fund themselves again, and Nvidia's plan is simply met.",
+       "size": "Earnings would be near {{se2}} a share and the current price about {{sp2}} that.",
+       "trigger": "The five big builders' cash flow covers their spending again."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "watch",
+   "nav": "Dates",
+   "title": "What would change our mind, and when",
+   "blocks": [
+    {
+     "type": "watch",
+     "title": "Dates that will settle some of this",
+     "items": [
+      {
+       "when": "By early January 2027",
+       "title": "Decision on the export bill",
+       "text": "The bill passed the House without a vote against, so a veto could be overridden [[bill]]."
+      },
+      {
+       "when": "Late January 2027",
+       "title": "Cloud companies set 2027 budgets",
+       "text": "Compare the total with the {{cap27}} Nvidia expects."
+      },
+      {
+       "when": "Mid-February 2027",
+       "title": "Licence window closes",
+       "text": "Data centres already serving Chinese-owned companies have about ninety days from 19 November to obtain a licence [[gd]]."
+      },
+      {
+       "when": "Late February 2027",
+       "title": "Nvidia's fourth quarter",
+       "text": "Read revenue per week, inventory, and whether the margin low is still {{gm[last]}}."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "Revenue, margins, cash flow, commitments and guarantees come from Nvidia's own release, commentary and filing.",
+        "Nvidia says its control failures caused no error in the accounts. The filing reports weak controls, so later corrections cannot be ruled out."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "The surplus-order test and the earnings grid are our models.",
+        "The split of the share-price fall into sector and company parts rests on one fund and one rival.",
+        "Cash flow and spending for Microsoft and Oracle come from a compiler of filings. Its figures for Amazon, Alphabet and Meta matched those companies' own documents."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "For the latest quarter we found only a floor for networking sales, so the compute figure is slightly too high.",
+        "We could not find how much Chinese-owned customers spend on data centres outside China.",
+        "No odds are given for any scenario, because we have no sound basis for them."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Tables",
+   "title": "Five quarters and nine months in one place",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Quarter by quarter",
+     "sub": "USD bn unless marked",
+     "cols": [
+      "Q3 FY26",
+      "Q4 FY26",
+      "Q1 FY27",
+      "Q2 FY27",
+      "Q3 FY27"
+     ],
+     "rows": [
+      {
+       "label": "Revenue",
+       "ref": "s_rev",
+       "bold": true
+      },
+      {
+       "label": "Largest cloud companies",
+       "ref": "s_hyp"
+      },
+      {
+       "label": "AI clouds, industry, enterprise",
+       "ref": "s_ace"
+      },
+      {
+       "label": "Edge computing",
+       "ref": "s_edg"
+      },
+      {
+       "label": "Gross margin",
+       "ref": "gm"
+      },
+      {
+       "label": "Inventory",
+       "ref": "inv"
+      },
+      {
+       "label": "Supply commitments",
+       "ref": "com"
+      },
+      {
+       "label": "Days to collect payment",
+       "ref": "dso"
+      }
+     ],
+     "note": "Blank cells were not published on the same basis or were not found. Fourth-quarter fiscal 2026 revenue was {{rev4}}."
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "Gross margin",
+       "text": "The share of each dollar of sales left after paying for the parts and assembly."
+      },
+      {
+       "term": "Price to earnings",
+       "text": "The share price divided by a year's earnings per share. Also called the multiple."
+      },
+      {
+       "term": "Forward",
+       "text": "Based on what analysts expect over the next year."
+      },
+      {
+       "term": "Free cash flow",
+       "text": "Cash from the business after buying equipment."
+      },
+      {
+       "term": "Neocloud",
+       "text": "A young company that rents out AI computing, usually built with borrowed money."
+      },
+      {
+       "term": "Hyperscale",
+       "text": "Nvidia's word for the largest cloud and internet companies."
+      },
+      {
+       "term": "Supply commitments",
+       "text": "Orders and capacity Nvidia has promised to pay for but not yet received."
+      },
+      {
+       "term": "Guarantee",
+       "text": "A promise to pay if someone else does not."
+      },
+      {
+       "term": "Fiscal 2028",
+       "text": "Nvidia's year from February 2027 to January 2028."
+      },
+      {
+       "term": "DRAM",
+       "text": "Working memory. AI chips use a stacked and dearer kind called HBM."
+      },
+      {
+       "term": "Frontier lab",
+       "text": "A company that trains the largest AI models, such as OpenAI or Anthropic."
+      },
+      {
+       "term": "Yield",
+       "text": "Yearly income as a share of the price paid."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

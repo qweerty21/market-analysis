@@ -1,0 +1,5226 @@
+{
+ "meta": {
+  "title": "Gold: a third off its record while its big buyers kept buying",
+  "instrument": "Gold, spot, US dollars per troy ounce",
+  "ticker": "XAU/USD",
+  "module": "commodity",
+  "sector": "Precious metals",
+  "country": "Global",
+  "currency": "USD",
+  "as_of": "2026-12-23",
+  "search": "Gold has lost more than a third of its price since the January 2026 record, although central banks and gold funds bought more than they sold. This report tests the interest-rate explanation, balances the market in tonnes and shows what buyers would have to spend to hold the price.",
+  "allow": [
+   "Kilometre 0"
+  ]
+ },
+ "sources": {
+  "q3": {
+   "title": "Gold Demand Trends Q3 2026",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/sites/default/files/downloads/2026-11/Gold-Demand-Trends-Q3-2026.pdf",
+   "date": "2026-11-03",
+   "primary": true,
+   "short": "WGC Q3 2026"
+  },
+  "q3cb": {
+   "title": "Gold Demand Trends Q3 2026: Central banks",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks",
+   "date": "2026-11-03",
+   "primary": true,
+   "short": "WGC central banks"
+  },
+  "q3inv": {
+   "title": "Gold Demand Trends Q3 2026: Investment",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/investment",
+   "date": "2026-11-03",
+   "primary": true,
+   "short": "WGC investment"
+  },
+  "q2cb": {
+   "title": "Gold Demand Trends Q2 2026: Central banks",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q2-2026/central-banks",
+   "date": "2026-07-30",
+   "primary": true,
+   "short": "WGC Q2 central banks"
+  },
+  "q1": {
+   "title": "Gold Demand Trends Q1 2026",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q1-2026",
+   "date": "2026-04-29",
+   "primary": true,
+   "short": "WGC Q1 2026"
+  },
+  "fy25": {
+   "title": "Gold Demand Trends: Q4 and Full Year 2025",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025",
+   "date": "2026-01-29",
+   "primary": true,
+   "short": "WGC full year 2025"
+  },
+  "fy23": {
+   "title": "Gold Demand Trends Full Year 2023",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2023",
+   "date": "2024-01-31",
+   "primary": true,
+   "short": "WGC full year 2023"
+  },
+  "out27": {
+   "title": "Gold Outlook 2027: Navigating the bends",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+   "date": "2026-12",
+   "primary": true,
+   "short": "WGC Outlook 2027"
+  },
+  "out26": {
+   "title": "Gold Outlook 2026: Push ahead or pull back",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-outlook-2026",
+   "date": "2025-12-04",
+   "primary": true,
+   "short": "WGC Outlook 2026"
+  },
+  "wmm": {
+   "title": "Weekly Markets Monitor, 21 December 2026",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
+   "date": "2026-12-21",
+   "primary": true,
+   "short": "WGC weekly monitor"
+  },
+  "etf12": {
+   "title": "Gold ETFs: November outflows end buying streak",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+   "date": "2026-12",
+   "primary": true,
+   "short": "WGC ETF flows"
+  },
+  "etfs": {
+   "title": "Gold ETFs: holdings and flows, monthly reports for January to October 2026",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
+   "date": "2026-11",
+   "primary": true,
+   "short": "WGC ETF flows"
+  },
+  "cboct": {
+   "title": "Central bank gold buying marches on in October",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+   "date": "2026-12",
+   "primary": true,
+   "short": "WGC October reserves"
+  },
+  "aisc": {
+   "title": "Gold miners remain resilient despite tighter margins in Q2 2026",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/gold-focus/2026/11/gold-miners-remain-resilient-despite-tighter-margins-q226",
+   "date": "2026-11-10",
+   "primary": true,
+   "short": "WGC mine costs"
+  },
+  "stock": {
+   "title": "Above-ground gold stocks",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/data/above-ground-stocks",
+   "date": "2026-11",
+   "primary": true,
+   "short": "WGC stocks"
+  },
+  "india": {
+   "title": "India gold market update: Import tightening",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/gold-focus/2026/05/india-gold-market-update-import-tightening",
+   "date": "2026-05-22",
+   "primary": true,
+   "short": "WGC India"
+  },
+  "jan": {
+   "title": "Gold market commentary, January 2026",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-market-commentary-january-2026",
+   "date": "2026-02",
+   "primary": true,
+   "short": "WGC January"
+  },
+  "lbma1": {
+   "title": "LBMA Precious Metals Market Report Q1 2026",
+   "publisher": "London Bullion Market Association",
+   "url": "https://www.lbma.org.uk/articles/lbma-precious-metals-market-report-q1-2026",
+   "date": "2026-04",
+   "primary": true,
+   "short": "LBMA"
+  },
+  "lbmaf": {
+   "title": "2026 Precious Metals Forecast Survey",
+   "publisher": "London Bullion Market Association",
+   "url": "https://www.lbma.org.uk/forecast-survey-2026/at-a-glance",
+   "date": "2026-01",
+   "primary": true,
+   "short": "LBMA survey"
+  },
+  "usgs": {
+   "title": "Mineral Commodity Summaries 2026: Gold",
+   "publisher": "US Geological Survey",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf",
+   "date": "2026-02",
+   "primary": true,
+   "short": "USGS"
+  },
+  "wb": {
+   "title": "Commodity Price Data (Pink Sheet), October 2026",
+   "publisher": "World Bank",
+   "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-October-2026.pdf",
+   "date": "2026-10-02",
+   "primary": true,
+   "short": "World Bank"
+  },
+  "dh": {
+   "title": "Monthly gold prices since 1833 (copy of the World Bank series)",
+   "publisher": "DataHub",
+   "url": "https://raw.githubusercontent.com/datasets/gold-prices/main/data/monthly.csv",
+   "date": "2026-12",
+   "primary": false,
+   "short": "World Bank via DataHub"
+  },
+  "tips": {
+   "title": "10-year Treasury inflation-indexed yield, monthly (FII10)",
+   "publisher": "Federal Reserve, via FRED",
+   "url": "https://fred.stlouisfed.org/data/FII10",
+   "date": "2026-12-01",
+   "primary": true,
+   "short": "Federal Reserve"
+  },
+  "tipsd": {
+   "title": "10-year Treasury inflation-indexed yield, daily (DFII10)",
+   "publisher": "Federal Reserve, via FRED",
+   "url": "https://fred.stlouisfed.org/data/DFII10",
+   "date": "2026-04",
+   "primary": true,
+   "short": "Federal Reserve"
+  },
+  "usd": {
+   "title": "Nominal broad US dollar index, monthly (TWEXBGSMTH)",
+   "publisher": "Federal Reserve, via FRED",
+   "url": "https://fred.stlouisfed.org/data/TWEXBGSMTH",
+   "date": "2026-12-01",
+   "primary": true,
+   "short": "Federal Reserve"
+  },
+  "cpi": {
+   "title": "US consumer price index, not seasonally adjusted (CPIAUCNS)",
+   "publisher": "Bureau of Labor Statistics, via FRED",
+   "url": "https://fred.stlouisfed.org/data/CPIAUCNS",
+   "date": "2026-12-10",
+   "primary": true,
+   "short": "BLS"
+  },
+  "h15": {
+   "title": "H.15 Selected Interest Rates, 22 December 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/releases/h15/",
+   "date": "2026-12-22",
+   "primary": true,
+   "short": "Fed H.15"
+  },
+  "fsep": {
+   "title": "FOMC statement, 16 September 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+   "date": "2026-09-16",
+   "primary": true,
+   "short": "Fed"
+  },
+  "foct": {
+   "title": "FOMC statement, 28 October 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+   "date": "2026-10-28",
+   "primary": true,
+   "short": "Fed"
+  },
+  "fdec": {
+   "title": "FOMC statement, 9 December 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "primary": true,
+   "short": "Fed"
+  },
+  "spot": {
+   "title": "Daily precious metals market report, 22 December 2026",
+   "publisher": "USAGOLD",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-22-2026/",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "low": {
+   "title": "Gold rebounds toward $3,600 after a 15-month low",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/gold-rebounds-toward-3-600-after-a-15-month-low-near-3-427-202611261305",
+   "date": "2026-11-26",
+   "primary": false
+  },
+  "crash": {
+   "title": "Gold price in 2026: the record, the January crash and the August rally",
+   "publisher": "Bullion Trading LLC",
+   "url": "https://bulliontradingllc.com/blog/gold-rally-august-2026/",
+   "date": "2026-08",
+   "primary": false
+  },
+  "kit": {
+   "title": "Dissecting what really happened during gold’s Iran war selloff",
+   "publisher": "Kitco News, quoting the World Gold Council",
+   "url": "https://www.kitco.com/news/article/2026-04-08/dissecting-what-really-happened-and-what-didnt-during-golds-iran-war",
+   "date": "2026-04-08",
+   "primary": false,
+   "short": "Kitco"
+  },
+  "gs": {
+   "title": "Goldman’s second gold forecast downgrade in a month",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/commodities/goldman-s-second-gold-forecast-downgrade-in-a-month-turns-its-bear-case-into-the-base-case/",
+   "date": "2026-11",
+   "primary": false
+  },
+  "fut": {
+   "title": "COMEX gold futures settlements, 18 December 2026",
+   "publisher": "GoldSilver.ai",
+   "url": "https://goldsilver.ai/metal-prices/gold-futures",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "cal": {
+   "title": "Gold and silver calendar for Q1 2027",
+   "publisher": "GoldSilver",
+   "url": "https://goldsilver.com/industry-news/article/gold-silver-q1-2027-calendar/",
+   "date": "2026-12-14",
+   "primary": false
+  },
+  "nem": {
+   "title": "Newmont third quarter 2026 results",
+   "publisher": "Newmont, via SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+   "date": "2026-10-22",
+   "primary": true,
+   "short": "Newmont"
+  },
+  "aem": {
+   "title": "Agnico Eagle third quarter 2026 results",
+   "publisher": "Agnico Eagle, via SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2809/000110465926121185/tm2628539d1_ex99-1.htm",
+   "date": "2026-10-28",
+   "primary": true,
+   "short": "Agnico Eagle"
+  },
+  "kgc": {
+   "title": "Kinross third quarter 2026 report",
+   "publisher": "Kinross Gold, via SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000701818/000117184326006917/exh_991.htm",
+   "date": "2026-10-28",
+   "primary": true,
+   "short": "Kinross"
+  },
+  "gfi": {
+   "title": "Gold Fields operational results, Q3 2026",
+   "publisher": "Gold Fields, via SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1172724/000162828026070691/q32026operationalresults.htm",
+   "date": "2026-11-05",
+   "primary": true,
+   "short": "Gold Fields"
+  },
+  "au": {
+   "title": "AngloGold Ashanti Q3 2026 earnings release",
+   "publisher": "AngloGold Ashanti",
+   "url": "https://investingnews.com/anglogold-ashanti-q3-30-september-2026-earnings-release-and-dividend-declaration/",
+   "date": "2026-11-05",
+   "primary": true,
+   "short": "AngloGold Ashanti"
+  },
+  "abx": {
+   "title": "Barrick third quarter 2026 results",
+   "publisher": "Barrick",
+   "url": "https://investingnews.com/barrick-reports-third-quarter-2026-results/",
+   "date": "2026-11-09",
+   "primary": true,
+   "short": "Barrick"
+  },
+  "q3s": {
+   "title": "Gold Demand Trends Q3 2026: Supply",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/supply",
+   "date": "2026-11-03",
+   "primary": true,
+   "short": "WGC supply"
+  },
+  "fy21": {
+   "title": "Gold Demand Trends Full Year 2021",
+   "publisher": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2021",
+   "date": "2022-01-28",
+   "primary": true,
+   "short": "WGC full year 2021"
+  }
+ },
+ "facts": {
+  "spot_now": {
+   "name": "Gold, spot",
+   "v": 3607.56,
+   "unit": "USD /oz",
+   "period": "2026-12-22",
+   "src": "spot",
+   "grade": "press",
+   "dec": 0
+  },
+  "rec": {
+   "name": "Record price, during the day",
+   "v": 5595,
+   "unit": "USD /oz",
+   "period": "2026-01-29",
+   "src": "wmm",
+   "grade": "reported",
+   "note": "Year-to-date high shown by the World Gold Council. Some dealers show a few dollars more."
+  },
+  "lowp": {
+   "name": "2026 low, during the day",
+   "v": 3427,
+   "unit": "USD /oz",
+   "period": "2026-11-25",
+   "src": "wmm",
+   "grade": "reported"
+  },
+  "ytd": {
+   "name": "Gold in dollars, 2026 so far",
+   "v": -16.93,
+   "unit": "%",
+   "period": "2026-12-18",
+   "src": "wmm",
+   "grade": "reported",
+   "note": "Friday close against the end of 2025"
+  },
+  "drop": {
+   "name": "Fall from the January record",
+   "f": "pct(spot_now,rec)",
+   "unit": "%",
+   "period": "29 Jan to 22 Dec 2026"
+  },
+  "offlow": {
+   "name": "Rise from the November low",
+   "f": "pct(spot_now,lowp)",
+   "unit": "%",
+   "period": "25 Nov to 22 Dec 2026"
+  },
+  "gpm": {
+   "name": "Gold price, monthly average",
+   "x": [
+    "2015-01",
+    "2015-02",
+    "2015-03",
+    "2015-04",
+    "2015-05",
+    "2015-06",
+    "2015-07",
+    "2015-08",
+    "2015-09",
+    "2015-10",
+    "2015-11",
+    "2015-12",
+    "2016-01",
+    "2016-02",
+    "2016-03",
+    "2016-04",
+    "2016-05",
+    "2016-06",
+    "2016-07",
+    "2016-08",
+    "2016-09",
+    "2016-10",
+    "2016-11",
+    "2016-12",
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-06",
+    "2019-07",
+    "2019-08",
+    "2019-09",
+    "2019-10",
+    "2019-11",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    1251.0,
+    1227.0,
+    1179.0,
+    1199.0,
+    1199.0,
+    1182.0,
+    1128.0,
+    1118.0,
+    1125.0,
+    1159.0,
+    1086.0,
+    1076.0,
+    1098.0,
+    1200.0,
+    1245.0,
+    1242.0,
+    1261.0,
+    1276.0,
+    1337.0,
+    1340.0,
+    1327.0,
+    1267.0,
+    1238.0,
+    1157.0,
+    1192.0,
+    1234.0,
+    1231.0,
+    1267.0,
+    1246.0,
+    1260.0,
+    1237.0,
+    1283.0,
+    1314.0,
+    1280.0,
+    1282.0,
+    1264.0,
+    1331.0,
+    1331.0,
+    1325.0,
+    1335.0,
+    1303.0,
+    1282.0,
+    1238.0,
+    1202.0,
+    1198.0,
+    1215.0,
+    1221.0,
+    1250.0,
+    1292.0,
+    1320.0,
+    1301.0,
+    1286.0,
+    1284.0,
+    1359.0,
+    1413.0,
+    1500.0,
+    1511.0,
+    1495.0,
+    1471.0,
+    1479.0,
+    1561.0,
+    1597.0,
+    1592.0,
+    1683.0,
+    1716.0,
+    1732.0,
+    1847.0,
+    1969.0,
+    1922.0,
+    1900.0,
+    1866.0,
+    1858.0,
+    1867.0,
+    1808.0,
+    1718.0,
+    1760.0,
+    1850.0,
+    1835.0,
+    1808.0,
+    1785.0,
+    1775.0,
+    1777.0,
+    1822.0,
+    1790.0,
+    1816.0,
+    1856.0,
+    1948.0,
+    1937.0,
+    1849.0,
+    1837.0,
+    1733.0,
+    1765.0,
+    1681.0,
+    1664.0,
+    1725.0,
+    1798.0,
+    1898.0,
+    1855.0,
+    1913.0,
+    2000.0,
+    1992.0,
+    1943.0,
+    1951.0,
+    1919.0,
+    1916.0,
+    1916.0,
+    1984.0,
+    2026.0,
+    2034.0,
+    2023.0,
+    2158.0,
+    2331.0,
+    2351.0,
+    2326.0,
+    2398.0,
+    2470.0,
+    2571.0,
+    2690.0,
+    2651.0,
+    2648.0,
+    2710.0,
+    2895.0,
+    2983.0,
+    3218.0,
+    3309.0,
+    3353.0,
+    3340.0,
+    3368.0,
+    3668.0,
+    4058.0,
+    4087.0,
+    4309.0,
+    4753.0,
+    5020.0,
+    4856.0,
+    4721.0,
+    4587.0,
+    4228.0,
+    4073.0,
+    4411.0,
+    4319.0,
+    4105.0,
+    3821.0
+   ],
+   "unit": "USD /oz",
+   "src": [
+    "wb",
+    "dh"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "gp2": {
+   "name": "Gold price",
+   "x": [
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    2648.0,
+    2710.0,
+    2895.0,
+    2983.0,
+    3218.0,
+    3309.0,
+    3353.0,
+    3340.0,
+    3368.0,
+    3668.0,
+    4058.0,
+    4087.0,
+    4309.0,
+    4753.0,
+    5020.0,
+    4856.0,
+    4721.0,
+    4587.0,
+    4228.0,
+    4073.0,
+    4411.0,
+    4319.0,
+    4105.0,
+    3821.0
+   ],
+   "unit": "USD /oz",
+   "src": [
+    "wb",
+    "dh"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "rym": {
+   "name": "10-year real yield",
+   "x": [
+    "2015-01",
+    "2015-02",
+    "2015-03",
+    "2015-04",
+    "2015-05",
+    "2015-06",
+    "2015-07",
+    "2015-08",
+    "2015-09",
+    "2015-10",
+    "2015-11",
+    "2015-12",
+    "2016-01",
+    "2016-02",
+    "2016-03",
+    "2016-04",
+    "2016-05",
+    "2016-06",
+    "2016-07",
+    "2016-08",
+    "2016-09",
+    "2016-10",
+    "2016-11",
+    "2016-12",
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-06",
+    "2019-07",
+    "2019-08",
+    "2019-09",
+    "2019-10",
+    "2019-11",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    0.27,
+    0.26,
+    0.28,
+    0.08,
+    0.33,
+    0.5,
+    0.5,
+    0.56,
+    0.65,
+    0.57,
+    0.69,
+    0.73,
+    0.67,
+    0.47,
+    0.34,
+    0.19,
+    0.21,
+    0.17,
+    0.04,
+    0.09,
+    0.12,
+    0.1,
+    0.32,
+    0.56,
+    0.42,
+    0.4,
+    0.49,
+    0.39,
+    0.47,
+    0.46,
+    0.55,
+    0.43,
+    0.37,
+    0.5,
+    0.5,
+    0.5,
+    0.54,
+    0.76,
+    0.75,
+    0.74,
+    0.84,
+    0.79,
+    0.77,
+    0.79,
+    0.88,
+    1.04,
+    1.11,
+    1.02,
+    0.92,
+    0.8,
+    0.66,
+    0.6,
+    0.57,
+    0.37,
+    0.31,
+    0.04,
+    0.11,
+    0.15,
+    0.17,
+    0.14,
+    0.04,
+    -0.11,
+    -0.12,
+    -0.45,
+    -0.44,
+    -0.54,
+    -0.83,
+    -1.01,
+    -0.98,
+    -0.92,
+    -0.84,
+    -0.98,
+    -1.0,
+    -0.92,
+    -0.66,
+    -0.71,
+    -0.85,
+    -0.82,
+    -1.01,
+    -1.07,
+    -0.97,
+    -0.95,
+    -1.06,
+    -0.99,
+    -0.69,
+    -0.52,
+    -0.72,
+    -0.14,
+    0.21,
+    0.53,
+    0.53,
+    0.39,
+    1.14,
+    1.59,
+    1.52,
+    1.36,
+    1.29,
+    1.41,
+    1.36,
+    1.19,
+    1.36,
+    1.55,
+    1.6,
+    1.83,
+    2.04,
+    2.41,
+    2.2,
+    1.84,
+    1.79,
+    1.93,
+    1.9,
+    2.15,
+    2.15,
+    2.05,
+    1.97,
+    1.76,
+    1.62,
+    1.81,
+    2.03,
+    2.09,
+    2.23,
+    2.03,
+    1.95,
+    2.04,
+    2.11,
+    2.09,
+    2.01,
+    1.88,
+    1.75,
+    1.76,
+    1.83,
+    1.9,
+    1.91,
+    1.82,
+    1.91,
+    1.94,
+    2.04,
+    2.18,
+    2.35,
+    2.4,
+    2.64,
+    2.78,
+    2.77
+   ],
+   "unit": "%",
+   "src": "tips",
+   "grade": "reported",
+   "dec": 2
+  },
+  "ry2": {
+   "name": "10-year real yield",
+   "x": [
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    2.09,
+    2.23,
+    2.03,
+    1.95,
+    2.04,
+    2.11,
+    2.09,
+    2.01,
+    1.88,
+    1.75,
+    1.76,
+    1.83,
+    1.9,
+    1.91,
+    1.82,
+    1.91,
+    1.94,
+    2.04,
+    2.18,
+    2.35,
+    2.4,
+    2.64,
+    2.78,
+    2.77
+   ],
+   "unit": "%",
+   "src": "tips",
+   "grade": "reported",
+   "dec": 2
+  },
+  "dx2": {
+   "name": "US dollar, broad index",
+   "x": [
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    127.6,
+    128.8,
+    127.9,
+    126.2,
+    124.1,
+    122.3,
+    120.6,
+    120.1,
+    120.6,
+    120.0,
+    120.8,
+    121.4,
+    120.2,
+    119.2,
+    117.9,
+    119.9,
+    119.0,
+    118.8,
+    120.1,
+    120.6,
+    118.9,
+    119.2,
+    121.5,
+    122.8
+   ],
+   "unit": "",
+   "src": "usd",
+   "grade": "reported",
+   "dec": 1
+  },
+  "gpfall": {
+   "name": "Fall in the monthly average, February to November",
+   "f": "pct(gpm[2026-11],gpm[2026-02])",
+   "unit": "%",
+   "period": "Feb to Nov 2026"
+  },
+  "ry_jan": {
+   "name": "10-year real yield on the record day",
+   "v": 1.89,
+   "unit": "%",
+   "period": "2026-01-29",
+   "src": "tipsd",
+   "grade": "reported",
+   "dec": 2
+  },
+  "ry_feb": {
+   "name": "10-year real yield at its low",
+   "v": 1.72,
+   "unit": "%",
+   "period": "2026-02-27",
+   "src": "tipsd",
+   "grade": "reported",
+   "dec": 2
+  },
+  "ry_now": {
+   "name": "10-year real yield",
+   "v": 2.87,
+   "unit": "%",
+   "period": "2026-12-21",
+   "src": "h15",
+   "grade": "reported",
+   "dec": 2
+  },
+  "y10": {
+   "name": "10-year Treasury yield",
+   "v": 5.02,
+   "unit": "%",
+   "period": "2026-12-21",
+   "src": "h15",
+   "grade": "reported",
+   "dec": 2
+  },
+  "dxy": {
+   "name": "US dollar, change in 2026",
+   "v": 8.11,
+   "unit": "%",
+   "period": "2026-12-18",
+   "src": "wmm",
+   "grade": "reported",
+   "note": "DXY index against six major currencies"
+  },
+  "etff": {
+   "name": "Net purchases by gold funds",
+   "x": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    120,
+    26,
+    -84,
+    45,
+    -16,
+    -74,
+    23,
+    121,
+    67,
+    19,
+    -21
+   ],
+   "unit": "t",
+   "src": [
+    "etfs",
+    "etf12",
+    "kit"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "May is the change between two month-end holdings; March is quoted by Kitco from the World Gold Council"
+  },
+  "etfi": {
+   "name": "Metal held by gold funds",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    4029,
+    4145,
+    4171,
+    4092,
+    4137,
+    4121,
+    4047,
+    4068,
+    4189,
+    4256,
+    4275,
+    4254
+   ],
+   "unit": "t",
+   "src": [
+    "etfs",
+    "etf12"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "Month end. December is worked back from the year-to-date change and March from the April report"
+  },
+  "hero_e": {
+   "name": "Metal held by gold funds",
+   "f": "index(etfi,100)",
+   "unit": "",
+   "dec": 1
+  },
+  "gph": {
+   "name": "Gold price",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    4309.0,
+    4753.0,
+    5020.0,
+    4856.0,
+    4721.0,
+    4587.0,
+    4228.0,
+    4073.0,
+    4411.0,
+    4319.0,
+    4105.0,
+    3821.0
+   ],
+   "unit": "USD /oz",
+   "src": [
+    "wb",
+    "dh"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "hero_g": {
+   "name": "Gold price",
+   "f": "index(gph,100)",
+   "unit": "",
+   "dec": 1
+  },
+  "etf_ytd": {
+   "name": "Metal added by gold funds, January to November",
+   "v": 225,
+   "unit": "t",
+   "period": "Jan to Nov 2026",
+   "src": "etf12",
+   "grade": "reported"
+  },
+  "comex_jan": {
+   "name": "Net bets on a higher price in New York futures, January",
+   "v": 642,
+   "unit": "t",
+   "period": "2026-01",
+   "src": "etfs",
+   "grade": "reported"
+  },
+  "comex_nov": {
+   "name": "Net bets on a higher price in New York futures, November",
+   "v": 471,
+   "unit": "t",
+   "period": "2026-11-24",
+   "src": "etf12",
+   "grade": "reported"
+  },
+  "mineq": {
+   "name": "Mine output",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    1040.7,
+    999.8,
+    907.7,
+    951.3,
+    1070.9
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "hedgeq": {
+   "name": "Miners’ hedging",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -0.2,
+    -20.2,
+    -21.8,
+    -18.6,
+    -16.8
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "recyq": {
+   "name": "Recycled gold",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    342.7,
+    365.4,
+    372.5,
+    321.8,
+    314.5
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "supq": {
+   "name": "Total supply",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    1383.2,
+    1345.0,
+    1258.4,
+    1254.5,
+    1368.6
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "jwq": {
+   "name": "Jewellery makers",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    420.0,
+    438.9,
+    331.8,
+    311.0,
+    340.1
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "jcq": {
+   "name": "Jewellery bought by consumers",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    376.4,
+    435.6,
+    295.2,
+    280.5,
+    312.9
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "techq": {
+   "name": "Technology",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    82.0,
+    82.5,
+    82.2,
+    80.9,
+    84.8
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "bcq": {
+   "name": "Bars and coins",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    328.6,
+    428.3,
+    476.9,
+    308.6,
+    267.8
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "efq": {
+   "name": "Gold funds",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    225.7,
+    175.7,
+    62.4,
+    -47.3,
+    211.2
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cbq": {
+   "name": "Central banks",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    226.3,
+    209.9,
+    57.7,
+    296.3,
+    321.2
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "otcq": {
+   "name": "Over the counter and unexplained",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    100.6,
+    9.7,
+    247.4,
+    305.0,
+    143.5
+   ],
+   "unit": "t",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "pxq": {
+   "name": "London price, quarterly average",
+   "x": [
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    3456.5,
+    4135.2,
+    4872.9,
+    4506.3,
+    4262.2
+   ],
+   "unit": "USD /oz",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "jwy": {
+   "name": "Jewellery makers",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    2195.4,
+    2168.0,
+    2026.6,
+    1638.0
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "jcy": {
+   "name": "Jewellery bought by consumers",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    2088.9,
+    2092.6,
+    1886.9,
+    1542.3
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "techy": {
+   "name": "Technology",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    308.7,
+    297.8,
+    326.2,
+    322.8
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "bcy": {
+   "name": "Bars and coins",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    1222.6,
+    1189.5,
+    1188.3,
+    1374.1
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "efy": {
+   "name": "Gold funds",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    -109.5,
+    -244.4,
+    -2.9,
+    801.2
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "cby": {
+   "name": "Central banks",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    1081.9,
+    1037.4,
+    1092.4,
+    863.3
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "otcy": {
+   "name": "Over the counter and unexplained",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    52.8,
+    450.4,
+    331.3,
+    2.9
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "miney": {
+   "name": "Mine output",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    3624.8,
+    3644.4,
+    3650.4,
+    3671.6
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "hedgey": {
+   "name": "Miners’ hedging",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    -13.1,
+    17.0,
+    -53.8,
+    -73.6
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "recyy": {
+   "name": "Recycled gold",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    1140.1,
+    1237.3,
+    1365.3,
+    1404.3
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "supy": {
+   "name": "Total supply",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    4751.9,
+    4898.8,
+    4961.9,
+    5002.3
+   ],
+   "unit": "t",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "pxy": {
+   "name": "London price, annual average",
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    1800.09,
+    1940.54,
+    2386.2,
+    3431.5
+   ],
+   "unit": "USD /oz",
+   "src": [
+    "fy23",
+    "fy25"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "jw4": {
+   "name": "Jewellery makers, latest four quarters",
+   "f": "jwq[Q4 2025]+jwq[Q1 2026]+jwq[Q2 2026]+jwq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "jc4": {
+   "name": "Jewellery bought by consumers, latest four quarters",
+   "f": "jcq[Q4 2025]+jcq[Q1 2026]+jcq[Q2 2026]+jcq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "tech4": {
+   "name": "Technology, latest four quarters",
+   "f": "techq[Q4 2025]+techq[Q1 2026]+techq[Q2 2026]+techq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "bc4": {
+   "name": "Bars and coins, latest four quarters",
+   "f": "bcq[Q4 2025]+bcq[Q1 2026]+bcq[Q2 2026]+bcq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "ef4": {
+   "name": "Gold funds, latest four quarters",
+   "f": "efq[Q4 2025]+efq[Q1 2026]+efq[Q2 2026]+efq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "cb4": {
+   "name": "Central banks, latest four quarters",
+   "f": "cbq[Q4 2025]+cbq[Q1 2026]+cbq[Q2 2026]+cbq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "otc4": {
+   "name": "Over the counter and unexplained, latest four quarters",
+   "f": "otcq[Q4 2025]+otcq[Q1 2026]+otcq[Q2 2026]+otcq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "sup4": {
+   "name": "Total supply, latest four quarters",
+   "f": "supq[Q4 2025]+supq[Q1 2026]+supq[Q2 2026]+supq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "d_jw": {
+   "name": "Jewellery makers, change in an average quarter",
+   "f": "(jwq[Q1 2026]+jwq[Q2 2026]+jwq[Q3 2026])/3-jwy[2025]/4",
+   "unit": "t",
+   "dec": 0,
+   "period": "2025 to Q1-Q3 2026"
+  },
+  "d_tech": {
+   "name": "Technology, change in an average quarter",
+   "f": "(techq[Q1 2026]+techq[Q2 2026]+techq[Q3 2026])/3-techy[2025]/4",
+   "unit": "t",
+   "dec": 0,
+   "period": "2025 to Q1-Q3 2026"
+  },
+  "d_bc": {
+   "name": "Bars and coins, change in an average quarter",
+   "f": "(bcq[Q1 2026]+bcq[Q2 2026]+bcq[Q3 2026])/3-bcy[2025]/4",
+   "unit": "t",
+   "dec": 0,
+   "period": "2025 to Q1-Q3 2026"
+  },
+  "d_ef": {
+   "name": "Gold funds, change in an average quarter",
+   "f": "(efq[Q1 2026]+efq[Q2 2026]+efq[Q3 2026])/3-efy[2025]/4",
+   "unit": "t",
+   "dec": 0,
+   "period": "2025 to Q1-Q3 2026"
+  },
+  "d_cb": {
+   "name": "Central banks, change in an average quarter",
+   "f": "(cbq[Q1 2026]+cbq[Q2 2026]+cbq[Q3 2026])/3-cby[2025]/4",
+   "unit": "t",
+   "dec": 0,
+   "period": "2025 to Q1-Q3 2026"
+  },
+  "d_otc": {
+   "name": "Over the counter and unexplained, change in an average quarter",
+   "f": "(otcq[Q1 2026]+otcq[Q2 2026]+otcq[Q3 2026])/3-otcy[2025]/4",
+   "unit": "t",
+   "dec": 0,
+   "period": "2025 to Q1-Q3 2026"
+  },
+  "a25": {
+   "name": "Average quarter, 2025",
+   "f": "supy[2025]/4",
+   "unit": "t",
+   "dec": 0,
+   "period": "2025"
+  },
+  "a26": {
+   "name": "Average quarter, 2026",
+   "f": "(supq[Q1 2026]+supq[Q2 2026]+supq[Q3 2026])/3",
+   "unit": "t",
+   "dec": 0,
+   "period": "Q1-Q3 2026"
+  },
+  "otc9": {
+   "name": "Over the counter and unexplained, first nine months",
+   "f": "otcq[Q1 2026]+otcq[Q2 2026]+otcq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "Q1-Q3 2026"
+  },
+  "ef9": {
+   "name": "Gold funds, first nine months",
+   "f": "efq[Q1 2026]+efq[Q2 2026]+efq[Q3 2026]",
+   "unit": "t",
+   "dec": 0,
+   "period": "Q1-Q3 2026"
+  },
+  "ot_sh": {
+   "name": "Share of all demand that is over the counter or unexplained",
+   "f": "share(otc9,a26*3)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q1-Q3 2026"
+  },
+  "y_mine": {
+   "name": "Mine output, change on a year earlier",
+   "f": "mineq[Q3 2026]-mineq[Q3 2025]",
+   "unit": "t",
+   "dec": 0,
+   "period": "Q3 2025 to Q3 2026"
+  },
+  "y_hedge": {
+   "name": "Miners’ hedging, change on a year earlier",
+   "f": "hedgeq[Q3 2026]-hedgeq[Q3 2025]",
+   "unit": "t",
+   "dec": 0,
+   "period": "Q3 2025 to Q3 2026"
+  },
+  "y_recy": {
+   "name": "Recycled gold, change on a year earlier",
+   "f": "recyq[Q3 2026]-recyq[Q3 2025]",
+   "unit": "t",
+   "dec": 0,
+   "period": "Q3 2025 to Q3 2026"
+  },
+  "pxg": {
+   "name": "London price, Q3 on a year earlier",
+   "f": "pct(pxq[Q3 2026],pxq[Q3 2025])",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 2025 to Q3 2026"
+  },
+  "recg": {
+   "name": "Recycled gold, Q3 on a year earlier",
+   "f": "pct(recyq[Q3 2026],recyq[Q3 2025])",
+   "unit": "%",
+   "dec": 0,
+   "period": "Q3 2025 to Q3 2026"
+  },
+  "cb9": {
+   "name": "Central banks, net purchases in nine months",
+   "v": 675,
+   "unit": "t",
+   "period": "9M 2026",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "cb9g": {
+   "name": "Central banks, nine months on a year earlier",
+   "v": 6,
+   "unit": "%",
+   "period": "9M 2026",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cbq_g": {
+   "name": "Central banks, Q3 on a year earlier",
+   "v": 42,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cbrep": {
+   "name": "Reported purchases",
+   "v": 120,
+   "unit": "t",
+   "period": "Q3 2026",
+   "src": "q3cb",
+   "grade": "reported"
+  },
+  "cbunsh": {
+   "name": "Share of Q3 buying that nobody reported",
+   "v": 63,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "q3cb",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p1_cb": {
+   "name": "Central banks, Q1 as first published",
+   "v": 243.7,
+   "unit": "t",
+   "period": "Q1 2026",
+   "src": "q1",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p1_otc": {
+   "name": "Over the counter and unexplained, Q1 as first published",
+   "v": 35.1,
+   "unit": "t",
+   "period": "Q1 2026",
+   "src": "q1",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p1_bc": {
+   "name": "Bars and coins, Q1 as first published",
+   "v": 473.6,
+   "unit": "t",
+   "period": "Q1 2026",
+   "src": "q1",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p1_jw": {
+   "name": "Jewellery makers, Q1 as first published",
+   "v": 335.0,
+   "unit": "t",
+   "period": "Q1 2026",
+   "src": "q1",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p1_ef": {
+   "name": "Gold funds, Q1 as first published",
+   "v": 62.0,
+   "unit": "t",
+   "period": "Q1 2026",
+   "src": "q1",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb_pl": {
+   "name": "Poland, net purchases",
+   "v": 140,
+   "unit": "t",
+   "period": "Jan to Oct 2026",
+   "src": "cboct",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb_cn": {
+   "name": "China, net purchases",
+   "v": 129,
+   "unit": "t",
+   "period": "Jan to Oct 2026",
+   "src": "cboct",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb_uz": {
+   "name": "Uzbekistan, net purchases",
+   "v": 63,
+   "unit": "t",
+   "period": "Jan to Oct 2026",
+   "src": "cboct",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb_kz": {
+   "name": "Kazakhstan, net purchases",
+   "v": 35,
+   "unit": "t",
+   "period": "Jan to Oct 2026",
+   "src": "cboct",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb_cz": {
+   "name": "Czech Republic, net purchases",
+   "v": 18,
+   "unit": "t",
+   "period": "Jan to Oct 2026",
+   "src": "cboct",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb_ru": {
+   "name": "Russia, net purchases",
+   "v": -72,
+   "unit": "t",
+   "period": "Jan to Oct 2026",
+   "src": "cboct",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cb_tr": {
+   "name": "Turkey, net purchases",
+   "v": -83,
+   "unit": "t",
+   "period": "Jan to Oct 2026",
+   "src": "cboct",
+   "grade": "reported",
+   "dec": 0
+  },
+  "cn_sh": {
+   "name": "Gold as a share of China’s reserves",
+   "v": 8,
+   "unit": "%",
+   "period": "2026-10",
+   "src": "cboct",
+   "grade": "reported",
+   "dec": 0
+  },
+  "avg10": {
+   "name": "Central banks, ten-year average a year",
+   "v": 700,
+   "unit": "t",
+   "period": "ten years to 2025",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0,
+   "note": "The source says about 700"
+  },
+  "st_all": {
+   "name": "All gold above ground",
+   "v": 224200,
+   "unit": "t",
+   "period": "2026-09-30",
+   "src": "stock",
+   "grade": "reported"
+  },
+  "st_jw": {
+   "name": "Jewellery, stock",
+   "v": 98700,
+   "unit": "t",
+   "period": "2026-09-30",
+   "src": "stock",
+   "grade": "reported"
+  },
+  "st_bc": {
+   "name": "Bars and coins, stock",
+   "v": 48100,
+   "unit": "t",
+   "period": "2026-09-30",
+   "src": "stock",
+   "grade": "reported"
+  },
+  "st_cb": {
+   "name": "Central banks, stock",
+   "v": 39300,
+   "unit": "t",
+   "period": "2026-09-30",
+   "src": "stock",
+   "grade": "reported"
+  },
+  "st_otc": {
+   "name": "Over the counter, stock",
+   "v": 10000,
+   "unit": "t",
+   "period": "2026-09-30",
+   "src": "stock",
+   "grade": "reported"
+  },
+  "st_ef": {
+   "name": "Gold funds, stock",
+   "v": 4300,
+   "unit": "t",
+   "period": "2026-09-30",
+   "src": "stock",
+   "grade": "reported"
+  },
+  "newsh": {
+   "name": "A year of mining as a share of the stock",
+   "f": "share(miney[2025],st_all)",
+   "unit": "%",
+   "period": "2025"
+  },
+  "st_val": {
+   "name": "Value of all gold above ground",
+   "v": 30,
+   "unit": "USD tn",
+   "period": "2026-09-30",
+   "src": "stock",
+   "grade": "reported",
+   "dec": 0
+  },
+  "m_cn": {
+   "name": "China, mine output",
+   "v": 380,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_ru": {
+   "name": "Russia, mine output",
+   "v": 310,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_au": {
+   "name": "Australia, mine output",
+   "v": 280,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_ca": {
+   "name": "Canada, mine output",
+   "v": 200,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_us": {
+   "name": "United States, mine output",
+   "v": 160,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_gh": {
+   "name": "Ghana, mine output",
+   "v": 150,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_mx": {
+   "name": "Mexico, mine output",
+   "v": 140,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_uz": {
+   "name": "Uzbekistan, mine output",
+   "v": 130,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_kz": {
+   "name": "Kazakhstan, mine output",
+   "v": 130,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_id": {
+   "name": "Indonesia, mine output",
+   "v": 90,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_w": {
+   "name": "World mine output, US Geological Survey",
+   "v": 3300,
+   "unit": "t",
+   "period": "2025",
+   "src": "usgs",
+   "grade": "reported",
+   "note": "USGS estimate"
+  },
+  "m_top": {
+   "name": "China’s share of world mine output",
+   "f": "share(m_cn,m_w)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2025"
+  },
+  "r2a": {
+   "name": "2015 to 2021",
+   "v": 44.5,
+   "unit": "%",
+   "period": "Feb 2015 to Dec 2021",
+   "src": [
+    "wb",
+    "dh",
+    "tips"
+   ],
+   "grade": "estimate",
+   "dec": 0,
+   "note": "Our regression on monthly averages: percentage change in gold against the change in the 10-year real yield (83 months)"
+  },
+  "r2b": {
+   "name": "2022 to 2025",
+   "v": 22.3,
+   "unit": "%",
+   "period": "Jan 2022 to Dec 2025",
+   "src": [
+    "wb",
+    "dh",
+    "tips"
+   ],
+   "grade": "estimate",
+   "dec": 0,
+   "note": "Our regression on monthly averages: percentage change in gold against the change in the 10-year real yield (48 months)"
+  },
+  "r2d": {
+   "name": "2022 to November 2026",
+   "v": 17.1,
+   "unit": "%",
+   "period": "Jan 2022 to Nov 2026",
+   "src": [
+    "wb",
+    "dh",
+    "tips"
+   ],
+   "grade": "estimate",
+   "dec": 0,
+   "note": "Our regression on monthly averages: percentage change in gold against the change in the 10-year real yield (59 months)"
+  },
+  "ba": {
+   "name": "Gold’s move per point of real yield, 2015 to 2021",
+   "v": -17.0,
+   "unit": "%",
+   "period": "Feb 2015 to Dec 2021",
+   "src": [
+    "wb",
+    "dh",
+    "tips"
+   ],
+   "grade": "estimate",
+   "dec": 0,
+   "note": "Our regression on monthly averages: percentage change in gold against the change in the 10-year real yield"
+  },
+  "bb": {
+   "name": "Gold’s move per point of real yield, 2022 to 2025",
+   "v": -3.96,
+   "unit": "%",
+   "period": "Jan 2022 to Dec 2025",
+   "src": [
+    "wb",
+    "dh",
+    "tips",
+    "usd"
+   ],
+   "grade": "estimate",
+   "dec": 0,
+   "note": "Same regression with the broad dollar added. The real-yield effect is not statistically distinguishable from zero"
+  },
+  "bd": {
+   "name": "Gold’s move for each 1% on the dollar, 2022 to 2025",
+   "v": -1.08,
+   "unit": "%",
+   "period": "Jan 2022 to Dec 2025",
+   "src": [
+    "wb",
+    "dh",
+    "tips",
+    "usd"
+   ],
+   "grade": "estimate",
+   "dec": 1,
+   "note": "Same regression with the broad dollar added"
+  },
+  "old": {
+   "name": "Gold price the 2015 to 2021 pattern would give at November’s real yield",
+   "v": 724,
+   "unit": "USD /oz",
+   "period": "2026-11",
+   "src": [
+    "wb",
+    "dh",
+    "tips"
+   ],
+   "grade": "estimate",
+   "note": "Line fitted through the logarithm of price and the level of the real yield, 2015 to 2021"
+  },
+  "dry": {
+   "name": "Rise in the real yield, February to November averages",
+   "f": "rym[2026-11]-rym[2026-02]",
+   "unit": "pp",
+   "dec": 2,
+   "period": "Feb to Nov 2026"
+  },
+  "ddx": {
+   "name": "Rise in the broad dollar, February to November",
+   "f": "pct(dx2[2026-11],dx2[2026-02])",
+   "unit": "%",
+   "period": "Feb to Nov 2026"
+  },
+  "ery": {
+   "name": "Fall explained by real yields",
+   "f": "bb*dry",
+   "unit": "%",
+   "period": "Feb to Nov 2026"
+  },
+  "edx": {
+   "name": "Fall explained by the dollar",
+   "f": "bd*ddx",
+   "unit": "%",
+   "period": "Feb to Nov 2026"
+  },
+  "eall": {
+   "name": "Fall explained by real yields and the dollar together",
+   "f": "ery+edx",
+   "unit": "%",
+   "period": "Feb to Nov 2026"
+  },
+  "eshare": {
+   "name": "Share of the fall explained by both",
+   "f": "share(eall,gpfall)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Feb to Nov 2026"
+  },
+  "gr_mo": {
+   "name": "Momentum",
+   "v": 26,
+   "unit": "%",
+   "period": "2026",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "gr_ri": {
+   "name": "Risk and uncertainty",
+   "v": 16,
+   "unit": "%",
+   "period": "2026",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "gr_fx": {
+   "name": "The dollar",
+   "v": 15,
+   "unit": "%",
+   "period": "2026",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "gr_ec": {
+   "name": "Economic growth",
+   "v": 9,
+   "unit": "%",
+   "period": "2026",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "gr_ra": {
+   "name": "Interest rates",
+   "v": 4,
+   "unit": "%",
+   "period": "2026",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "pk80": {
+   "name": "After January 1980",
+   "x": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M25",
+    "M26",
+    "M27",
+    "M28",
+    "M29",
+    "M30"
+   ],
+   "v": [
+    675.0,
+    665.0,
+    554.0,
+    517.0,
+    514.0,
+    601.0,
+    643.0,
+    627.0,
+    674.0,
+    661.0,
+    625.0,
+    538.0,
+    557.0,
+    500.0,
+    499.0,
+    496.0,
+    480.0,
+    461.0,
+    409.0,
+    410.0,
+    444.0,
+    438.0,
+    413.0,
+    410.0,
+    384.0,
+    374.0,
+    330.0,
+    350.0,
+    334.0,
+    315.0,
+    339.0
+   ],
+   "unit": "USD /oz",
+   "src": [
+    "dh"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "Monthly averages; M0 is the peak month"
+  },
+  "pk80i": {
+   "name": "After January 1980",
+   "f": "index(pk80,100)",
+   "unit": "",
+   "dec": 0
+  },
+  "pk11": {
+   "name": "After September 2011",
+   "x": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M25",
+    "M26",
+    "M27",
+    "M28",
+    "M29",
+    "M30"
+   ],
+   "v": [
+    1772.0,
+    1666.0,
+    1739.0,
+    1640.0,
+    1654.0,
+    1745.0,
+    1676.0,
+    1649.0,
+    1589.0,
+    1599.0,
+    1594.0,
+    1630.0,
+    1745.0,
+    1747.0,
+    1722.0,
+    1685.0,
+    1672.0,
+    1628.0,
+    1593.0,
+    1488.0,
+    1414.0,
+    1343.0,
+    1286.0,
+    1352.0,
+    1349.0,
+    1317.0,
+    1276.0,
+    1222.0,
+    1244.0,
+    1300.0,
+    1336.0
+   ],
+   "unit": "USD /oz",
+   "src": [
+    "dh"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "Monthly averages; M0 is the peak month"
+  },
+  "pk11i": {
+   "name": "After September 2011",
+   "f": "index(pk11,100)",
+   "unit": "",
+   "dec": 0
+  },
+  "pk26": {
+   "name": "After February 2026",
+   "x": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+   ],
+   "v": [
+    5020.0,
+    4856.0,
+    4721.0,
+    4587.0,
+    4228.0,
+    4073.0,
+    4411.0,
+    4319.0,
+    4105.0,
+    3821.0
+   ],
+   "unit": "USD /oz",
+   "src": [
+    "dh"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "Monthly averages; M0 is the peak month"
+  },
+  "pk26i": {
+   "name": "After February 2026",
+   "f": "index(pk26,100)",
+   "unit": "",
+   "dec": 0
+  },
+  "g2015": {
+   "name": "Gold, December 2015 average",
+   "v": 1076,
+   "unit": "USD /oz",
+   "period": "2015-12",
+   "src": "dh",
+   "grade": "reported"
+  },
+  "d11": {
+   "name": "Fall from September 2011 to December 2015",
+   "f": "pct(g2015,pk11[M0])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2011 to 2015"
+  },
+  "jv": {
+   "name": "Money spent on gold jewellery",
+   "f": "jcy*pxy*32150.7/1000000000",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "jv4": {
+   "name": "Money spent on gold jewellery, latest four quarters",
+   "f": "(jcq[Q4 2025]*pxq[Q4 2025]+jcq[Q1 2026]*pxq[Q1 2026]+jcq[Q2 2026]*pxq[Q2 2026]+jcq[Q3 2026]*pxq[Q3 2026])*32150.7/1000000000",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "jt_i": {
+   "name": "Tonnes",
+   "f": "jcy/jcy[2022]*100",
+   "unit": "",
+   "dec": 0
+  },
+  "jv_i": {
+   "name": "Dollars",
+   "f": "jv/jv[2022]*100",
+   "unit": "",
+   "dec": 0
+  },
+  "jtg": {
+   "name": "Jewellery tonnes since 2022",
+   "f": "pct(jc4,jcy[2022])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2022 to Q3 2026"
+  },
+  "jvg": {
+   "name": "Jewellery dollars since 2022",
+   "f": "pct(jv4,jv[2022])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2022 to Q3 2026"
+  },
+  "duty0": {
+   "name": "India’s gold import duty before May",
+   "v": 6,
+   "unit": "%",
+   "period": "2026-04",
+   "src": "india",
+   "grade": "reported",
+   "dec": 0
+  },
+  "duty1": {
+   "name": "India’s gold import duty since May",
+   "v": 15,
+   "unit": "%",
+   "period": "2026-05",
+   "src": "india",
+   "grade": "reported",
+   "dec": 0
+  },
+  "indlo": {
+   "name": "Indian demand lost to the duty, low estimate",
+   "v": 50,
+   "unit": "t",
+   "period": "2026",
+   "src": "india",
+   "grade": "reported"
+  },
+  "indhi": {
+   "name": "Indian demand lost to the duty, high estimate",
+   "v": 60,
+   "unit": "t",
+   "period": "2026",
+   "src": "india",
+   "grade": "reported"
+  },
+  "cnbc": {
+   "name": "China, bars and coins in Q3 on a year earlier",
+   "v": 7,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "q3inv",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ai_avg": {
+   "name": "Industry average cost",
+   "v": 1930,
+   "unit": "USD /oz",
+   "period": "Q2 2026",
+   "src": "aisc",
+   "grade": "reported"
+  },
+  "ai_g": {
+   "name": "Industry cost on a year earlier",
+   "v": 22,
+   "unit": "%",
+   "period": "Q2 2026",
+   "src": "aisc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ai_m": {
+   "name": "Industry margin",
+   "v": 2582,
+   "unit": "USD /oz",
+   "period": "Q2 2026",
+   "src": "aisc",
+   "grade": "reported"
+  },
+  "ai_nemb": {
+   "name": "Newmont, after copper and silver credits",
+   "v": 1454,
+   "unit": "USD /oz",
+   "period": "Q3 2026",
+   "src": "nem",
+   "grade": "reported"
+  },
+  "ai_aem": {
+   "name": "Agnico Eagle",
+   "v": 1648,
+   "unit": "USD /oz",
+   "period": "Q3 2026",
+   "src": "aem",
+   "grade": "reported"
+  },
+  "ai_abx": {
+   "name": "Barrick",
+   "v": 1911,
+   "unit": "USD /oz",
+   "period": "Q3 2026",
+   "src": "abx",
+   "grade": "reported"
+  },
+  "ai_kgc": {
+   "name": "Kinross",
+   "v": 1947,
+   "unit": "USD /oz",
+   "period": "Q3 2026",
+   "src": "kgc",
+   "grade": "reported"
+  },
+  "ai_nemc": {
+   "name": "Newmont, costs shared by metal",
+   "v": 1963,
+   "unit": "USD /oz",
+   "period": "Q3 2026",
+   "src": "nem",
+   "grade": "reported"
+  },
+  "ai_gfi": {
+   "name": "Gold Fields",
+   "v": 1965,
+   "unit": "USD /oz",
+   "period": "Q3 2026",
+   "src": "gfi",
+   "grade": "reported"
+  },
+  "ai_au": {
+   "name": "AngloGold Ashanti",
+   "v": 2170,
+   "unit": "USD /oz",
+   "period": "Q3 2026",
+   "src": "au",
+   "grade": "reported"
+  },
+  "ai_fall": {
+   "name": "Fall needed to reach the average cost",
+   "f": "pct(ai_avg,spot_now)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "ai_top": {
+   "name": "Fall needed to reach the dearest of these six miners",
+   "f": "pct(ai_au,spot_now)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "fc": {
+   "name": "COMEX futures",
+   "x": [
+    "Feb-27",
+    "Apr-27",
+    "Jun-27",
+    "Aug-27",
+    "Oct-27",
+    "Dec-27",
+    "Feb-28",
+    "Apr-28",
+    "Jun-28",
+    "Aug-28",
+    "Oct-28",
+    "Dec-28"
+   ],
+   "v": [
+    3677.9,
+    3707.5,
+    3739.8,
+    3772.9,
+    3804.7,
+    3837.3,
+    3869.4,
+    3901.0,
+    3930.7,
+    3961.3,
+    3991.4,
+    4021.5
+   ],
+   "unit": "USD /oz",
+   "src": "fut",
+   "grade": "press",
+   "dec": 0,
+   "note": "Settlements on 18 December 2026"
+  },
+  "carry": {
+   "name": "Extra price for delivery a year later",
+   "f": "pct(fc[Feb-28],fc[Feb-27])",
+   "unit": "%",
+   "period": "2026-12-18"
+  },
+  "fedlo": {
+   "name": "Federal funds range, bottom",
+   "v": 4.0,
+   "unit": "%",
+   "period": "2026-12-09",
+   "src": "fdec",
+   "grade": "reported",
+   "dec": 2
+  },
+  "fedhi": {
+   "name": "Federal funds range, top",
+   "v": 4.25,
+   "unit": "%",
+   "period": "2026-12-09",
+   "src": "fdec",
+   "grade": "reported",
+   "dec": 2
+  },
+  "y2": {
+   "name": "2-year Treasury yield",
+   "v": 4.86,
+   "unit": "%",
+   "period": "2026-12-21",
+   "src": "h15",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cp80": {
+   "name": "US consumer prices, January 1980",
+   "v": 77.8,
+   "unit": "",
+   "period": "1980-01",
+   "src": "cpi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "cp11": {
+   "name": "US consumer prices, September 2011",
+   "v": 226.889,
+   "unit": "",
+   "period": "2011-09",
+   "src": "cpi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "cp26": {
+   "name": "US consumer prices, February 2026",
+   "v": 326.785,
+   "unit": "",
+   "period": "2026-02",
+   "src": "cpi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "cpn": {
+   "name": "US consumer prices, November 2026",
+   "v": 336.04,
+   "unit": "",
+   "period": "2026-11",
+   "src": "cpi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "re80": {
+   "name": "January 1980 peak",
+   "f": "pk80[M0]*cpn/cp80",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "in November 2026 dollars"
+  },
+  "re11": {
+   "name": "September 2011 peak",
+   "f": "pk11[M0]*cpn/cp11",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "in November 2026 dollars"
+  },
+  "re26": {
+   "name": "February 2026 peak",
+   "f": "pk26[M0]*cpn/cp26",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "in November 2026 dollars"
+  },
+  "over80": {
+   "name": "Today against the 1980 peak after inflation",
+   "f": "pct(spot_now,re80)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "ib": {
+   "name": "Investors’ bill",
+   "f": "(bcy+efy+otcy)*pxy*32150.7/1000000000",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "ib4": {
+   "name": "Investors’ bill, latest four quarters",
+   "f": "((bcq[Q4 2025]+efq[Q4 2025]+otcq[Q4 2025])*pxq[Q4 2025]+(bcq[Q1 2026]+efq[Q1 2026]+otcq[Q1 2026])*pxq[Q1 2026]+(bcq[Q2 2026]+efq[Q2 2026]+otcq[Q2 2026])*pxq[Q2 2026]+(bcq[Q3 2026]+efq[Q3 2026]+otcq[Q3 2026])*pxq[Q3 2026])*32150.7/1000000000",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "it4": {
+   "name": "Tonnes left for investors, latest four quarters",
+   "f": "bc4+ef4+otc4",
+   "unit": "t",
+   "dec": 0,
+   "period": "four quarters to Q3 2026"
+  },
+  "it24": {
+   "name": "Tonnes left for investors, 2024",
+   "f": "bcy[2024]+efy[2024]+otcy[2024]",
+   "unit": "t",
+   "dec": 0,
+   "period": "2024"
+  },
+  "ibn": {
+   "name": "Investors’ bill at today’s price",
+   "f": "it4*spot_now*32150.7/1000000000",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "latest tonnes at the 22 December price"
+  },
+  "ibx": {
+   "name": "Investors’ bill now against 2024",
+   "f": "ibn/ib[2024]",
+   "unit": "x",
+   "period": "2024 to now"
+  },
+  "r50": {
+   "name": "Tonnes in the World Gold Council’s demand rule",
+   "v": 50,
+   "unit": "t",
+   "period": "2027",
+   "src": "out27",
+   "grade": "reported"
+  },
+  "r3": {
+   "name": "Price effect of those tonnes",
+   "v": 3,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ruy": {
+   "name": "Price effect of half a point on the 10-year yield",
+   "v": 10,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "rud": {
+   "name": "Price effect of 2% on the dollar",
+   "v": 3,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "hp": {
+   "name": "Yield change in the rule",
+   "v": 0.5,
+   "unit": "pp",
+   "period": "2027",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 1
+  },
+  "two": {
+   "name": "Dollar change in the rule",
+   "v": 2,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "tdx": {
+   "name": "Fall the rule implies from the dollar in 2026",
+   "f": "-rud*dxy/two",
+   "unit": "%",
+   "period": "2026 to 18 Dec"
+  },
+  "sv_lo": {
+   "name": "Survey, lowest",
+   "v": 3450,
+   "unit": "USD",
+   "period": "2026",
+   "src": "lbmaf",
+   "grade": "estimate"
+  },
+  "sv_hi": {
+   "name": "Survey, highest",
+   "v": 7150,
+   "unit": "USD",
+   "period": "2026",
+   "src": "lbmaf",
+   "grade": "estimate"
+  },
+  "sv_av": {
+   "name": "Survey, average forecast",
+   "v": 4741.97,
+   "unit": "USD",
+   "period": "2026",
+   "src": "lbmaf",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "av26": {
+   "name": "Actual average price, January to November",
+   "f": "avg(gpm[2026-01],gpm[2026-02],gpm[2026-03],gpm[2026-04],gpm[2026-05],gpm[2026-06],gpm[2026-07],gpm[2026-08],gpm[2026-09],gpm[2026-10],gpm[2026-11])",
+   "unit": "USD",
+   "dec": 0,
+   "period": "Jan to Nov 2026"
+  },
+  "avmiss": {
+   "name": "Actual average against the survey",
+   "f": "pct(av26,sv_av)",
+   "unit": "%",
+   "dec": 0,
+   "period": "Jan to Nov 2026"
+  },
+  "o_lo": {
+   "name": "Lowest scenario move for 2026",
+   "v": -20,
+   "unit": "%",
+   "period": "2026",
+   "src": "out26",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "o_blo": {
+   "name": "Mildest move in that scenario",
+   "v": -5,
+   "unit": "%",
+   "period": "2026",
+   "src": "out26",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "o_hi": {
+   "name": "Highest scenario move for 2026",
+   "v": 30,
+   "unit": "%",
+   "period": "2026",
+   "src": "out26",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "os_lo": {
+   "name": "Lowest scenario",
+   "f": "gpm[2025-11]*(1+o_lo/100)",
+   "unit": "USD",
+   "dec": 0,
+   "period": "2026"
+  },
+  "os_hi": {
+   "name": "Highest scenario",
+   "f": "gpm[2025-11]*(1+o_hi/100)",
+   "unit": "USD",
+   "dec": 0,
+   "period": "2026"
+  },
+  "os_act": {
+   "name": "Price now against the November 2025 average",
+   "f": "pct(spot_now,gpm[2025-11])",
+   "unit": "%",
+   "dec": 0,
+   "period": "Nov 2025 to 22 Dec 2026"
+  },
+  "s_a": {
+   "name": "Lower case, deep end",
+   "v": -15,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "sp_a": {
+   "name": "Lower case, deep end, price",
+   "f": "spot_now*(1+s_a/100)",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "2027"
+  },
+  "s_b": {
+   "name": "Lower case, shallow end",
+   "v": -10,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "sp_b": {
+   "name": "Lower case, shallow end, price",
+   "f": "spot_now*(1+s_b/100)",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "2027"
+  },
+  "s_c": {
+   "name": "Middle case, low end",
+   "v": -5,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "sp_c": {
+   "name": "Middle case, low end, price",
+   "f": "spot_now*(1+s_c/100)",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "2027"
+  },
+  "s_d": {
+   "name": "Middle case, high end",
+   "v": 5,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "sp_d": {
+   "name": "Middle case, high end, price",
+   "f": "spot_now*(1+s_d/100)",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "2027"
+  },
+  "s_e": {
+   "name": "Higher case, shallow end",
+   "v": 10,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "sp_e": {
+   "name": "Higher case, shallow end, price",
+   "f": "spot_now*(1+s_e/100)",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "2027"
+  },
+  "s_f": {
+   "name": "Higher case, strong end",
+   "v": 20,
+   "unit": "%",
+   "period": "2027",
+   "src": "out27",
+   "grade": "estimate",
+   "dec": 0
+  },
+  "sp_f": {
+   "name": "Higher case, strong end, price",
+   "f": "spot_now*(1+s_f/100)",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "2027"
+  },
+  "gs27": {
+   "name": "Goldman Sachs, end of 2027",
+   "v": 4650,
+   "unit": "USD /oz",
+   "period": "2027-12-31",
+   "src": "gs",
+   "grade": "estimate"
+  },
+  "gsup": {
+   "name": "Goldman’s target against today",
+   "f": "pct(gs27,spot_now)",
+   "unit": "%",
+   "dec": 0,
+   "period": "22 Dec 2026 to end 2027"
+  },
+  "gscb": {
+   "name": "Central-bank buying Goldman assumes, a month",
+   "v": 60,
+   "unit": "t",
+   "period": "2027",
+   "src": "gs",
+   "grade": "estimate"
+  },
+  "ffcon": {
+   "name": "Expected Fed rate at the end of 2027, low end",
+   "v": 4.5,
+   "unit": "%",
+   "period": "2027-12-31",
+   "src": "out27",
+   "grade": "estimate",
+   "dec": 2
+  },
+  "ffcon2": {
+   "name": "Expected Fed rate at the end of 2027, high end",
+   "v": 4.75,
+   "unit": "%",
+   "period": "2027-12-31",
+   "src": "out27",
+   "grade": "estimate",
+   "dec": 2
+  },
+  "lose200": {
+   "name": "Price effect of central banks buying 200 tonnes less",
+   "f": "-r3*200/r50",
+   "unit": "%",
+   "dec": 0,
+   "period": "2027",
+   "note": "World Gold Council rule of about 3% for each 50 tonnes, stretched to 200 tonnes"
+  },
+  "etfsell": {
+   "name": "Price effect of funds giving back the tonnes they added in Q3",
+   "f": "-r3*efq[Q3 2026]/r50",
+   "unit": "%",
+   "dec": 0,
+   "period": "2027",
+   "note": "World Gold Council rule for central-bank tonnes, applied to funds"
+  },
+  "up50": {
+   "name": "Price after another half point on the 10-year yield",
+   "f": "spot_now*(1-ruy/100)",
+   "unit": "USD /oz",
+   "dec": 0,
+   "period": "2027"
+  },
+  "lr_usd": {
+   "name": "US dollar",
+   "v": -16.4,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "out27",
+   "grade": "reported"
+  },
+  "lr_eur": {
+   "name": "Euro",
+   "v": -9.6,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "out27",
+   "grade": "reported"
+  },
+  "lr_jpy": {
+   "name": "Japanese yen",
+   "v": -14.6,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "out27",
+   "grade": "reported"
+  },
+  "lr_gbp": {
+   "name": "British pound",
+   "v": -13.5,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "out27",
+   "grade": "reported"
+  },
+  "lr_inr": {
+   "name": "Indian rupee",
+   "v": -6.0,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "out27",
+   "grade": "reported"
+  },
+  "lr_cny": {
+   "name": "Chinese yuan",
+   "v": -19.5,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "out27",
+   "grade": "reported"
+  },
+  "lr_try": {
+   "name": "Turkish lira",
+   "v": -1.0,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "out27",
+   "grade": "reported"
+  },
+  "lr_aud": {
+   "name": "Australian dollar",
+   "v": -15.2,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "out27",
+   "grade": "reported"
+  },
+  "lt200": {
+   "name": "A cut in central-bank buying",
+   "v": 200,
+   "unit": "t",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption, chosen as roughly a quarter of recent buying"
+  },
+  "obs": {
+   "name": "Months in the regression",
+   "v": 48,
+   "unit": "",
+   "period": "Jan 2022 to Dec 2025",
+   "src": [
+    "wb",
+    "dh",
+    "tips"
+   ],
+   "grade": "estimate",
+   "note": "January 2022 to December 2025"
+  },
+  "os_mid": {
+   "name": "Starting point, November 2025 average",
+   "f": "gpm[2025-11]*1",
+   "unit": "USD",
+   "dec": 0,
+   "period": "2025-11"
+  },
+  "os_now": {
+   "name": "Gold, spot",
+   "f": "spot_now*1",
+   "unit": "USD",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "cbjul": {
+   "name": "Central banks, Q1 as revised in July",
+   "v": 57,
+   "unit": "t",
+   "period": "Q1 2026",
+   "src": "q2cb",
+   "grade": "reported"
+  },
+  "gr_ot": {
+   "name": "Not explained by the model",
+   "v": 30,
+   "unit": "%",
+   "period": "2026",
+   "src": "out27",
+   "grade": "reported",
+   "dec": 0
+  },
+  "am": {
+   "name": "London morning auction, record",
+   "v": 5501.7,
+   "unit": "USD /oz",
+   "period": "2026-01-29",
+   "src": "lbma1",
+   "grade": "reported",
+   "dec": 0,
+   "note": "The report gives both 28 and 29 January as the date"
+  },
+  "cb21": {
+   "name": "Central banks, net purchases in 2021",
+   "v": 463,
+   "unit": "t",
+   "period": "2021",
+   "src": "fy21",
+   "grade": "reported"
+  }
+ },
+ "hero": {
+  "kicker": "Gold, spot, US dollars per troy ounce",
+  "headline": "Gold is {{drop|abs}} below its January record, although central banks and gold funds kept adding metal",
+  "lead": [
+   "On 29 January gold touched {{rec}}. On 22 December it traded near {{spot_now}}. In between, central banks and gold funds bought more metal than they sold, and the funds still hold {{etfi[last]}}, close to the most ever [[etf12]].",
+   "The usual explanation is that American interest rates rose. That helps for the autumn. It does not fit January, when the price broke while real interest rates were still drifting down [[tipsd]].",
+   "Our reading is that gold is priced by buyers who are hard to see: traders following the trend and private buyers who store bars in vaults. At today’s price they need to find about {{ibn}} a year, {{ibx}} what they spent in 2024."
+  ],
+  "basis": "Spot price on 22 December 2026. Tonnes from the World Gold Council to 30 September 2026, fund holdings to 30 November.",
+  "chart": {
+   "type": "line",
+   "title": "Funds hold more gold than a year ago, and it is worth less",
+   "sub": "December 2025 = 100. Fund tonnes at month end, price as a monthly average",
+   "series": [
+    {
+     "ref": "hero_e",
+     "slot": 2,
+     "name": "Tonnes held by gold funds"
+    },
+    {
+     "ref": "hero_g",
+     "slot": 1,
+     "name": "Gold price"
+    }
+   ],
+   "events": [
+    {
+     "x": "2026-01-29",
+     "label": "Record"
+    },
+    {
+     "x": "2026-09-16",
+     "label": "Fed raises rates"
+    }
+   ]
+  },
+  "figures": [
+   {
+    "label": "Gold price",
+    "ref": "spot_now",
+    "sub": "22 December, New York time",
+    "spark": "gpm"
+   },
+   {
+    "label": "Below the record",
+    "ref": "drop",
+    "sub": "Record {{rec}} on 29 January"
+   },
+   {
+    "label": "2026 so far",
+    "ref": "ytd",
+    "sub": "To 18 December"
+   },
+   {
+    "label": "10-year real yield",
+    "ref": "ry_now",
+    "sub": "{{ry_feb}} on 27 February",
+    "spark": "rym"
+   },
+   {
+    "label": "Dollar in 2026",
+    "ref": "dxy",
+    "sign": true,
+    "sub": "Against six currencies, to 18 December"
+   },
+   {
+    "label": "Central banks, nine months",
+    "ref": "cb9",
+    "sub": "{{cb9g|+0}} on a year earlier"
+   },
+   {
+    "label": "Gold funds, to November",
+    "ref": "etf_ytd",
+    "sign": true,
+    "sub": "Holding {{etfi[last]}}"
+   },
+   {
+    "label": "Average cost to mine an ounce",
+    "ref": "ai_avg",
+    "sub": "Second quarter, a record"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "what",
+   "nav": "The metal",
+   "title": "Nearly all the gold ever dug up still exists, so its holders set the price",
+   "lead": [
+    "Gold is not used up the way oil or wheat is. About {{st_all}} sits above ground, worth roughly {{st_val}} at the end of September [[stock]]. A year of mining adds {{newsh}} to that pile. The price therefore depends far more on whether owners want to keep holding than on how much comes out of the ground.",
+    "It pays no interest and no dividend. An owner makes money only if the next buyer pays more, and gives up whatever a safe bond would have paid meanwhile."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "waffle",
+       "title": "Jewellery is the biggest pile, funds the smallest",
+       "sub": "Each square is one thousandth of all gold above ground, September 2026",
+       "whole": "st_all",
+       "parts": [
+        {
+         "label": "Jewellery",
+         "ref": "st_jw"
+        },
+        {
+         "label": "Bars and coins",
+         "ref": "st_bc"
+        },
+        {
+         "label": "Central banks",
+         "ref": "st_cb"
+        },
+        {
+         "label": "Over the counter",
+         "ref": "st_otc"
+        },
+        {
+         "label": "Gold funds",
+         "ref": "st_ef"
+        }
+       ],
+       "rest": "Industry and other",
+       "unit_name": "squares"
+      },
+      {
+       "type": "bar",
+       "title": "No country mines enough to steer the price",
+       "sub": "Mine output in 2025, tonnes",
+       "rows": [
+        {
+         "label": "China",
+         "v": "m_cn",
+         "highlight": true
+        },
+        {
+         "label": "Russia",
+         "v": "m_ru"
+        },
+        {
+         "label": "Australia",
+         "v": "m_au"
+        },
+        {
+         "label": "Canada",
+         "v": "m_ca"
+        },
+        {
+         "label": "United States",
+         "v": "m_us"
+        },
+        {
+         "label": "Ghana",
+         "v": "m_gh"
+        },
+        {
+         "label": "Mexico",
+         "v": "m_mx"
+        },
+        {
+         "label": "Uzbekistan",
+         "v": "m_uz"
+        },
+        {
+         "label": "Kazakhstan",
+         "v": "m_kz"
+        },
+        {
+         "label": "Indonesia",
+         "v": "m_id"
+        }
+       ],
+       "note": "The Survey’s world total is {{m_w}}. The World Gold Council counts {{miney[2025]}}, so the two differ on what they include."
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "China, the largest producer, digs up only {{m_top}} of the world total [[usgs]]. There is no cartel and no spare capacity to switch on. Gold held by funds is a sliver of the stock, but it moves quickly, which is why traders watch it so closely."
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "From a central-bank boom to the worst year since 2013",
+     "items": [
+      {
+       "date": "2022",
+       "title": "Central banks double down",
+       "text": "They buy {{cby[2022]}} in the year Russia’s foreign reserves were frozen."
+      },
+      {
+       "date": "2025",
+       "title": "Funds take over",
+       "text": "Gold funds add {{efy[2025]}} and the average price rises to {{pxy[2025]}}."
+      },
+      {
+       "date": "2026-01-29",
+       "title": "The record, then the break",
+       "text": "Gold touches {{rec}} and ends the next day more than a tenth lower [[crash]].",
+       "big": true
+      },
+      {
+       "date": "2026-03-16",
+       "title": "The first big wave of selling",
+       "text": "The price falls through its 50-day average and trend-following funds sell [[kit]]."
+      },
+      {
+       "date": "2026-09-16",
+       "title": "The Fed raises rates",
+       "text": "The first rise since 2023, repeated on 9 December [[fsep]] [[fdec]]."
+      },
+      {
+       "date": "2026-11-25",
+       "title": "The low so far",
+       "text": "Gold trades at {{lowp}}. It has since recovered {{offlow}} [[low]].",
+       "big": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "nav": "The turn",
+   "title": "Gold broke in January, a month before real yields began to climb",
+   "lead": [
+    "A real yield is what a government bond pays after inflation. It is the usual yardstick for gold, because it measures what owners give up. The order of events matters here."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "When did gold turn, and what turned it?",
+     "short": "On 29 January, and the first push came from crowded bets, not interest rates.",
+     "text": [
+      "Gold touched {{rec}} during trading and {{am}} in London’s morning auction [[wmm]] [[lbma1]]. That day the 10-year real yield was {{ry_jan}}. It kept falling, to {{ry_feb}} on 27 February [[tipsd]]. If rates had caused the break, they should have moved first. What had moved was the crowd: the World Gold Council attributes about half of January’s gain to a jump in the price of options, a sign of traders chasing the rally [[jan]].",
+      "The second leg came in March, during the war with Iran. Gold fell even though war is supposed to help it. The Council traced most of the drop to trend-following funds, forced selling to raise cash, and {{etff[2026-03]|abs}} leaving gold funds, with rising yields adding to it [[kit]].",
+      "Only the third leg, from September, lines up neatly with the Federal Reserve’s rate rises and a stronger dollar. Evidence of a large official seller in late January would change this account. We found none."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "line",
+      "title": "Three legs down, and real yields join late",
+      "sub": "Gold in dollars per ounce, monthly average. Lower panel: 10-year real yield, monthly average",
+      "series": [
+       {
+        "ref": "gp2",
+        "slot": 1,
+        "name": "Gold price"
+       }
+      ],
+      "events": [
+       {
+        "x": "2026-01-29",
+        "label": "Record"
+       },
+       {
+        "x": "2026-03-16",
+        "label": "Trend funds sell"
+       },
+       {
+        "x": "2026-09-16",
+        "label": "First Fed rise"
+       }
+      ],
+      "panel2": {
+       "title": "10-year real yield",
+       "series": [
+        {
+         "ref": "ry2",
+         "slot": 3,
+         "name": "10-year real yield"
+        }
+       ],
+       "kind": "line"
+      },
+      "h": 420
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "column",
+       "title": "Fund money left twice, briefly",
+       "sub": "Net purchases by gold funds in 2026, tonnes a month",
+       "series": [
+        {
+         "ref": "etff"
+        }
+       ],
+       "highlight": [
+        "2026-03",
+        "2026-06"
+       ]
+      },
+      {
+       "type": "line",
+       "title": "Nine months on, a steeper fall than after 1980 or 2011",
+       "sub": "Monthly average price, peak month = 100. M9 is nine months after the peak",
+       "series": [
+        {
+         "ref": "pk26i",
+         "slot": 1,
+         "name": "After February 2026"
+        },
+        {
+         "ref": "pk11i",
+         "muted": true,
+         "name": "After September 2011"
+        },
+        {
+         "ref": "pk80i",
+         "slot": 3,
+         "name": "After January 1980"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "August is the useful exception. Real yields rose slightly that month, yet gold rallied, because the dollar slipped and funds bought {{etff[2026-08]}}. The 2011 peak is a warning about patience: that decline took until December 2015 and reached {{d11|abs}} on monthly averages. The one since February is {{gpfall|abs}} so far on the same measure, in nine months."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "nav": "Real yields",
+   "title": "The old link to real yields has broken in level and weakened in motion",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Do real yields still explain gold?",
+     "short": "They still nudge it, but they no longer tell you where it should be.",
+     "text": [
+      "From 2015 to 2021 gold and real yields moved like two ends of a seesaw. A line fitted through those years would put gold at about {{old}} at November’s real yield. The actual average was {{gpm[2026-11]}}. Something else has been paying for the difference since 2022, and the timing points to central banks, which went from {{cb21}} in 2021 to {{cby[2022]}} [[fy21]] [[fy23]].",
+      "The month-to-month link has faded as well. Up to 2021, changes in real yields matched {{r2a}} of gold’s monthly movement, and one extra point of yield went with a price about {{ba|abs}} lower. Since 2022 they have matched only {{r2d}}.",
+      "We applied the 2022 to 2025 pattern to this year’s fall. The rise in real yields accounts for {{ery|abs}} and the dollar for {{edx|abs}}, out of a fall of {{gpfall|abs}} between the February and November averages. That leaves about two thirds unexplained. A year in which real yields dropped sharply and gold did not respond would settle the matter."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "scatter",
+       "title": "Two different markets",
+       "sub": "Each dot is a December average; 2026 is November",
+       "x_name": "10-year real yield",
+       "y_name": "Gold, dollars per ounce",
+       "points": [
+        {
+         "label": "2015",
+         "x": "rym[2015-12]",
+         "y": "gpm[2015-12]",
+         "group": "2015 to 2021"
+        },
+        {
+         "label": "2016",
+         "x": "rym[2016-12]",
+         "y": "gpm[2016-12]",
+         "group": "2015 to 2021"
+        },
+        {
+         "label": "2017",
+         "x": "rym[2017-12]",
+         "y": "gpm[2017-12]",
+         "group": "2015 to 2021"
+        },
+        {
+         "label": "2018",
+         "x": "rym[2018-12]",
+         "y": "gpm[2018-12]",
+         "group": "2015 to 2021"
+        },
+        {
+         "label": "2019",
+         "x": "rym[2019-12]",
+         "y": "gpm[2019-12]",
+         "group": "2015 to 2021"
+        },
+        {
+         "label": "2020",
+         "x": "rym[2020-12]",
+         "y": "gpm[2020-12]",
+         "group": "2015 to 2021"
+        },
+        {
+         "label": "2021",
+         "x": "rym[2021-12]",
+         "y": "gpm[2021-12]",
+         "group": "2015 to 2021"
+        },
+        {
+         "label": "2022",
+         "x": "rym[2022-12]",
+         "y": "gpm[2022-12]",
+         "group": "2022 onwards"
+        },
+        {
+         "label": "2023",
+         "x": "rym[2023-12]",
+         "y": "gpm[2023-12]",
+         "group": "2022 onwards"
+        },
+        {
+         "label": "2024",
+         "x": "rym[2024-12]",
+         "y": "gpm[2024-12]",
+         "group": "2022 onwards"
+        },
+        {
+         "label": "2025",
+         "x": "rym[2025-12]",
+         "y": "gpm[2025-12]",
+         "group": "2022 onwards"
+        },
+        {
+         "label": "2026",
+         "x": "rym[2026-11]",
+         "y": "gpm[2026-11]",
+         "group": "2022 onwards",
+         "highlight": true
+        }
+       ]
+      },
+      {
+       "type": "bar",
+       "title": "Real yields explain less than they did",
+       "sub": "Share of gold’s monthly moves matched by changes in the real yield",
+       "rows": [
+        {
+         "label": "2015 to 2021",
+         "v": "r2a"
+        },
+        {
+         "label": "2022 to 2025",
+         "v": "r2b"
+        },
+        {
+         "label": "2022 to Nov 2026",
+         "v": "r2d",
+         "highlight": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "split",
+      "title": "In the World Gold Council’s own model, rates come last",
+      "sub": "Share of gold’s month-to-month variation in 2026",
+      "parts": [
+       {
+        "label": "Momentum",
+        "ref": "gr_mo"
+       },
+       {
+        "label": "Risk",
+        "ref": "gr_ri"
+       },
+       {
+        "label": "Dollar",
+        "ref": "gr_fx"
+       },
+       {
+        "label": "Growth",
+        "ref": "gr_ec"
+       },
+       {
+        "label": "Interest rates",
+        "ref": "gr_ra"
+       },
+       {
+        "label": "Not explained",
+        "ref": "gr_ot"
+       }
+      ]
+     },
+     "text": [
+      "The industry’s model reaches a similar verdict. It gives interest rates {{gr_ra}} of this year’s variation and momentum, meaning buying because the price is rising and selling because it is falling, {{gr_mo}} [[out27]].",
+      "These are shares of movement in either direction, so they do not say how much of the loss each one caused."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "nav": "Balance in tonnes",
+   "title": "The market balanced this year because buyers nobody can name filled the gap",
+   "lead": [
+    "Every ounce mined or recycled ends up with someone, so supply and demand always match. What changes is who takes it, and at what price."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "If funds and central banks were buying, who let the price fall?",
+     "short": "Funds bought about {{d_ef|abs0}} less a quarter than in 2025, and the replacement came from a category that is partly a guess.",
+     "text": [
+      "In 2025 gold funds were the marginal buyer, the one whose bid sets the price. Their buying went from almost nothing to {{efy[2025]}}. In the first nine months of 2026 it was {{ef9}}. Still positive, but the push had gone. Prices respond when buying slows, even if it stays above zero.",
+      "The gap was filled by “over the counter and other”: {{otc9}} in nine months, against {{otcy[2025]}} in all of 2025. The World Gold Council describes it as less visible investment plus whatever does not add up in its data [[q3inv]]. That is {{ot_sh}} of this year’s demand.",
+      "So a buyer appeared, but at falling prices. We think that means bargain hunting by wealthy investors and Asian stockists, though the data cannot show it. If later revisions move these tonnes to a named group, this answer changes."
+     ],
+     "sure": "open",
+     "chart": {
+      "type": "bridge",
+      "title": "An average quarter in 2025 against one in 2026",
+      "sub": "Tonnes a quarter. 2026 covers the first three quarters",
+      "start": {
+       "label": "2025",
+       "ref": "a25"
+      },
+      "steps": [
+       {
+        "label": "Jewellery makers",
+        "ref": "d_jw"
+       },
+       {
+        "label": "Gold funds",
+        "ref": "d_ef"
+       },
+       {
+        "label": "Technology",
+        "ref": "d_tech"
+       },
+       {
+        "label": "Bars and coins",
+        "ref": "d_bc"
+       },
+       {
+        "label": "Central banks",
+        "ref": "d_cb"
+       },
+       {
+        "label": "Over the counter, unexplained",
+        "ref": "d_otc"
+       }
+      ],
+      "end": {
+       "label": "2026",
+       "ref": "a26"
+      },
+      "note": "2025 figures are as published in January 2026. The fourth quarter is usually strong for jewellery, which slightly overstates its fall."
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "stacked",
+       "title": "Buyers take turns",
+       "sub": "Demand by quarter, tonnes",
+       "series": [
+        {
+         "ref": "jwq",
+         "slot": 1
+        },
+        {
+         "ref": "bcq",
+         "slot": 2
+        },
+        {
+         "ref": "efq",
+         "slot": 3
+        },
+        {
+         "ref": "cbq",
+         "slot": 4
+        },
+        {
+         "ref": "techq",
+         "slot": 5
+        },
+        {
+         "ref": "otcq",
+         "slot": 6
+        }
+       ],
+       "total": "supq"
+      },
+      {
+       "type": "stacked",
+       "title": "Since 2022, jewellery has shrunk and investors have grown",
+       "sub": "Demand by year, tonnes. The last column is the four quarters to September 2026",
+       "keys": [
+        "Jewellery makers",
+        "Bars and coins",
+        "Gold funds",
+        "Central banks",
+        "Technology",
+        "Over the counter and unexplained"
+       ],
+       "rows": [
+        {
+         "label": "2022",
+         "v": [
+          "jwy[2022]",
+          "bcy[2022]",
+          "efy[2022]",
+          "cby[2022]",
+          "techy[2022]",
+          "otcy[2022]"
+         ]
+        },
+        {
+         "label": "2023",
+         "v": [
+          "jwy[2023]",
+          "bcy[2023]",
+          "efy[2023]",
+          "cby[2023]",
+          "techy[2023]",
+          "otcy[2023]"
+         ]
+        },
+        {
+         "label": "2024",
+         "v": [
+          "jwy[2024]",
+          "bcy[2024]",
+          "efy[2024]",
+          "cby[2024]",
+          "techy[2024]",
+          "otcy[2024]"
+         ]
+        },
+        {
+         "label": "2025",
+         "v": [
+          "jwy[2025]",
+          "bcy[2025]",
+          "efy[2025]",
+          "cby[2025]",
+          "techy[2025]",
+          "otcy[2025]"
+         ]
+        },
+        {
+         "label": "Latest",
+         "v": [
+          "jw4",
+          "bc4",
+          "ef4",
+          "cb4",
+          "tech4",
+          "otc4"
+         ]
+        }
+       ],
+       "total": [
+        "supy[2022]",
+        "supy[2023]",
+        "supy[2024]",
+        "supy[2025]",
+        "sup4"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Did central banks really buy {{cbq_g|0}} more in the third quarter?",
+     "short": "Probably a lot more, but the precise figure deserves caution.",
+     "text": [
+      "The estimate for the quarter is {{cbq[Q3 2026]}}, the strongest of the year. Only {{cbrep}} of it was reported by the banks themselves. The remaining {{cbunsh}} is the Council’s estimate of purchases that were disclosed late or not at all [[q3cb]].",
+      "Such estimates can move a long way. In April the Council said central banks had bought {{p1_cb}} in the first quarter. By July the number was {{cbjul}}, and the whole difference had been moved to the over-the-counter line [[q1]] [[q2cb]]. Anyone who explained the winter rally with central banks was relying on tonnes that were later taken away.",
+      "The reported part is sturdier. Poland and China led through October. Turkey and Russia sold, and Turkey also pledged gold to raise cash in March [[cboct]] [[kit]]."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "dumbbell",
+       "title": "Most of the first quarter’s official buying was moved elsewhere",
+       "sub": "First quarter of 2026, tonnes, as published in April and in November",
+       "a_name": "First published",
+       "b_name": "Latest",
+       "rows": [
+        {
+         "label": "Central banks",
+         "a": "p1_cb",
+         "b": "cbq[Q1 2026]"
+        },
+        {
+         "label": "Over the counter and unexplained",
+         "a": "p1_otc",
+         "b": "otcq[Q1 2026]"
+        },
+        {
+         "label": "Bars and coins",
+         "a": "p1_bc",
+         "b": "bcq[Q1 2026]"
+        },
+        {
+         "label": "Jewellery makers",
+         "a": "p1_jw",
+         "b": "jwq[Q1 2026]"
+        },
+        {
+         "label": "Gold funds",
+         "a": "p1_ef",
+         "b": "efq[Q1 2026]"
+        }
+       ]
+      },
+      {
+       "type": "bar",
+       "title": "Poland and China bought, Turkey and Russia sold",
+       "sub": "Reported net purchases, January to October 2026, tonnes",
+       "rows": [
+        {
+         "label": "Poland",
+         "v": "cb_pl"
+        },
+        {
+         "label": "China",
+         "v": "cb_cn"
+        },
+        {
+         "label": "Uzbekistan",
+         "v": "cb_uz"
+        },
+        {
+         "label": "Kazakhstan",
+         "v": "cb_kz"
+        },
+        {
+         "label": "Czech Republic",
+         "v": "cb_cz"
+        },
+        {
+         "label": "Russia",
+         "v": "cb_ru"
+        },
+        {
+         "label": "Turkey",
+         "v": "cb_tr"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Has high-priced jewellery demand collapsed?",
+     "short": "In grams, yes. In dollars, it has never been higher.",
+     "text": [
+      "Consumers bought {{jtg|abs}} fewer tonnes of jewellery in the latest four quarters than in 2022, and spent {{jvg}} more. Shoppers seem to work with a budget in money, so a higher price buys a thinner chain.",
+      "That makes jewellery a cushion. If the price falls, the same budgets take more grams. It is a slow cushion, though: tonnes kept falling this year even after the price turned down. In India the government raised the import duty from {{duty0}} to {{duty1}} in May, and the World Gold Council expected that to cost {{indlo|bare}} to {{indhi}} of demand this year [[india]].",
+      "A quarter in which the price falls and jewellery tonnes still shrink from a year earlier would suggest that habits, not budgets, have changed. The third quarter does not test that, because its price was {{pxg}} higher than a year before."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "line",
+      "title": "Fewer grams, more money",
+      "sub": "2022 = 100, consumer jewellery purchases",
+      "series": [
+       {
+        "ref": "jv_i",
+        "slot": 2,
+        "name": "Dollars spent"
+       },
+       {
+        "ref": "jt_i",
+        "slot": 1,
+        "name": "Tonnes bought"
+       }
+      ],
+      "note": "Dollars are tonnes multiplied by the average London price, before shop margins."
+     }
+    }
+   ]
+  },
+  {
+   "id": "supply",
+   "nav": "Supply and cost",
+   "title": "Miners would stay open at half this price, so cost offers no nearby floor",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "How far could gold fall before mines stopped digging?",
+     "short": "A very long way: {{ai_fall|abs}} just to reach the average cost.",
+     "text": [
+      "Miners report an “all-in sustaining cost”, which covers digging, processing, royalties and keeping the mine going. The industry average was {{ai_avg}} in the second quarter, up {{ai_g}} in a year [[aisc]]. Diesel, labour, royalties and heavier spending on the mines all pushed it up.",
+      "Even AngloGold Ashanti, the dearest of six large producers we checked, spent {{ai_au}}. The average producer kept {{ai_m}} an ounce in that quarter. Gold would have to drop {{ai_top|abs}} from here to erase AngloGold’s margin. Smaller and older mines cost more, but we found no current public figure for the most expensive tenth.",
+      "Compare costs with care. Newmont reports {{ai_nemb}} after subtracting what it earns from copper and silver, and {{ai_nemc}} when costs are shared among the metals [[nem]]. Royalties also shrink as gold falls, so the floor would sink along with the price."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bar",
+      "title": "Every large producer earns well over a thousand dollars an ounce",
+      "sub": "All-in sustaining cost, dollars per ounce, third quarter 2026 (industry average: second quarter)",
+      "rows": [
+       {
+        "label": "Newmont, by-product",
+        "v": "ai_nemb"
+       },
+       {
+        "label": "Agnico Eagle",
+        "v": "ai_aem"
+       },
+       {
+        "label": "Barrick",
+        "v": "ai_abx"
+       },
+       {
+        "label": "Industry average",
+        "v": "ai_avg",
+        "highlight": true
+       },
+       {
+        "label": "Kinross",
+        "v": "ai_kgc"
+       },
+       {
+        "label": "Newmont, co-product",
+        "v": "ai_nemc"
+       },
+       {
+        "label": "Gold Fields",
+        "v": "ai_gfi"
+       },
+       {
+        "label": "AngloGold Ashanti",
+        "v": "ai_au"
+       }
+      ],
+      "refs": [
+       {
+        "ref": "spot_now",
+        "label": "Gold, 22 December"
+       }
+      ]
+     }
+    },
+    {
+     "type": "question",
+     "q": "Why are people not selling their old gold?",
+     "short": "Recycling fell {{recg|abs}} although the price was {{pxg}} higher than a year before.",
+     "text": [
+      "You would expect a high price to empty jewellery boxes. Recycled supply was {{recyq[Q3 2026]}} in the third quarter, down from {{recyq[Q3 2025]}}. Mines did the opposite and set a third-quarter record of {{mineq[Q3 2026]}} [[q3]].",
+      "Recycling seems to follow what the price did last month, not last year, and in the third quarter it was slipping. Local reasons added to it [[q3s]]. Indians pledged jewellery for loans or swapped old pieces for new. A Chinese sales tax on jewellery encouraged swaps as well. In the Middle East, owners expecting their currencies to weaken held on. In Europe and the United States recycling rose.",
+      "It matters because old gold is the one supply that can jump within weeks. If owners lost faith together, it would arrive just as investors were leaving. A rise in recycling while the price falls would be the sign."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bridge",
+      "title": "Less scrap and closed-out hedges outweighed the extra mining",
+      "sub": "Total supply, tonnes, third quarter 2025 to third quarter 2026",
+      "start": {
+       "label": "Q3 2025",
+       "ref": "supq[Q3 2025]"
+      },
+      "steps": [
+       {
+        "label": "Mine output",
+        "ref": "y_mine"
+       },
+       {
+        "label": "Miners’ hedging",
+        "ref": "y_hedge"
+       },
+       {
+        "label": "Recycled gold",
+        "ref": "y_recy"
+       }
+      ],
+      "end": {
+       "label": "Q3 2026",
+       "ref": "supq[Q3 2026]"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "outside",
+   "nav": "Dollar and Fed",
+   "title": "From September the dollar and the Fed finally pulled in the same direction",
+   "lead": [
+    "The Federal Reserve raised its rate in September, paused in October with two members voting for more, and raised it again on 9 December to a range of {{fedlo|bare}} to {{fedhi}} [[fsep]] [[foct]] [[fdec]]. By 21 December the 10-year Treasury paid {{y10}}, or {{ry_now}} after expected inflation [[h15]]."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "multiples",
+      "title": "Gold, the dollar and real yields since December 2024",
+      "sub": "Monthly averages, each on its own scale",
+      "panels": [
+       {
+        "title": "Gold, dollars per ounce",
+        "ref": "gp2",
+        "highlight": true
+       },
+       {
+        "title": "Broad dollar index",
+        "ref": "dx2"
+       },
+       {
+        "title": "10-year real yield",
+        "ref": "ry2"
+       }
+      ],
+      "own_scale": true,
+      "kind": "line"
+     },
+     "text": [
+      "The dollar did most of its climbing after August, just as gold gave back its summer rally. In our regression it is the more dependable of the two: each percentage point of dollar strength has gone with a fall of about {{bd|abs}} in gold since 2022, while the real-yield effect is too noisy to measure once the dollar is included."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "bar",
+      "title": "A strong dollar made the loss look worse",
+      "sub": "Change in the price of gold by currency, January to November 2026",
+      "rows": [
+       {
+        "label": "Turkish lira",
+        "v": "lr_try"
+       },
+       {
+        "label": "Indian rupee",
+        "v": "lr_inr"
+       },
+       {
+        "label": "Euro",
+        "v": "lr_eur"
+       },
+       {
+        "label": "British pound",
+        "v": "lr_gbp"
+       },
+       {
+        "label": "Japanese yen",
+        "v": "lr_jpy"
+       },
+       {
+        "label": "Australian dollar",
+        "v": "lr_aud"
+       },
+       {
+        "label": "US dollar",
+        "v": "lr_usd",
+        "highlight": true
+       },
+       {
+        "label": "Chinese yuan",
+        "v": "lr_cny"
+       }
+      ]
+     },
+     "text": [
+      "Part of gold’s fall in dollars is simply the dollar rising. A holder in India lost {{lr_inr|abs}} by the end of November and one in the euro area {{lr_eur|abs}}, against {{lr_usd|abs}} in dollars [[out27]].",
+      "China is the exception. The yuan rose, so Chinese owners lost more than Americans did, and they still bought {{cnbc|0}} more bars and coins in the third quarter than a year before [[q3inv]]."
+     ],
+     "flip": true
+    },
+    {
+     "type": "channels",
+     "title": "Four ways the outside world reaches the gold price",
+     "items": [
+      {
+       "effect": "hurts",
+       "title": "Bonds pay again",
+       "text": "A two-year Treasury yields {{y2}}. Gold yields nothing."
+      },
+      {
+       "effect": "hurts",
+       "title": "The dollar climbs",
+       "text": "Gold is priced in dollars, so buyers elsewhere pay more for the same ounce."
+      },
+      {
+       "effect": "mixed",
+       "title": "War and oil",
+       "text": "Fear brings buyers. Dearer oil brings inflation and higher rates, and this year that second effect won."
+      },
+      {
+       "effect": "helps",
+       "title": "Reserve managers diversify",
+       "text": "Gold is only {{cn_sh}} of China’s reserves, which leaves room to add for years."
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Futures cost more than gold today. Is that a forecast?",
+     "short": "No. The gap is roughly the interest bill.",
+     "text": [
+      "Gold for delivery in February 2028 cost {{carry}} more than for February 2027 on 18 December. That looks like optimism. It is mostly arithmetic: anyone selling gold for later delivery must buy it now, finance it and store it, and borrowing costs about as much as the {{y2}} on two-year Treasuries.",
+      "For an investor who holds gold through futures, the slope is a cost. If the spot price goes nowhere for a year, the position loses about that much, before counting interest earned on the cash set aside."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "line",
+      "title": "A smooth upward slope",
+      "sub": "COMEX settlement by delivery month, dollars per ounce, 18 December 2026",
+      "series": [
+       {
+        "ref": "fc",
+        "slot": 1,
+        "name": "Futures price"
+       }
+      ],
+      "refs": [
+       {
+        "ref": "spot_now",
+        "label": "Spot, 22 December"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "needs",
+   "nav": "What it needs",
+   "title": "To hold this price, investors must find about three hundred billion dollars a year",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "What does the price need from buyers?",
+     "short": "About {{it4}} a year of investment demand, worth {{ibn}} at the current price.",
+     "text": [
+      "Take the latest four quarters of supply, {{sup4}}. Remove what jewellers, factories and central banks took. That leaves {{it4}} for private investors: bars, coins, funds and the over-the-counter line. In 2024 they absorbed {{it24}} at a lower price, and paid {{ib[2024]}}.",
+      "Over the past four quarters the same group paid {{ib4}}. The bill has already come down with the price, which is one way a market heals. At {{spot_now}} the same tonnes cost {{ibn}}.",
+      "A lower price also brings back jewellery buyers and shrinks the remainder. The grid shows how strongly the answer depends on central banks and jewellers. If both returned to their 2024 volumes, investors would have about a third less metal to absorb."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "column",
+       "title": "Investors’ bill has risen about fivefold since 2022",
+       "sub": "USD billion a year: tonnes of investment and over-the-counter demand at the average price",
+       "rows": [
+        {
+         "label": "2022",
+         "v": "ib[2022]"
+        },
+        {
+         "label": "2023",
+         "v": "ib[2023]"
+        },
+        {
+         "label": "2024",
+         "v": "ib[2024]"
+        },
+        {
+         "label": "2025",
+         "v": "ib[2025]"
+        },
+        {
+         "label": "Latest four quarters",
+         "v": "ib4"
+        },
+        {
+         "label": "At today’s price",
+         "v": "ibn",
+         "highlight": true
+        }
+       ]
+      },
+      {
+       "type": "heatmap",
+       "title": "What investors must spend at today’s price",
+       "sub": "USD billion a year, by tonnes bought by central banks (rows) and jewellers (columns)",
+       "rows": {
+        "name": "Central banks",
+        "values": [
+         500,
+         700,
+         900,
+         1100
+        ],
+        "unit": "t"
+       },
+       "cols": {
+        "name": "Jewellery makers",
+        "values": [
+         1200,
+         1400,
+         1700,
+         2000
+        ],
+        "unit": "t"
+       },
+       "f": "(sup4-tech4-row-col)*32150.7*spot_now/1000000000",
+       "unit": "USD bn",
+       "dec": 0,
+       "base": [
+        2,
+        1
+       ],
+       "low_is_good": true,
+       "note": "Assumes supply and technology use stay at the latest four quarters. The outlined cell is closest to today."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "nav": "Is it dear?",
+   "title": "After inflation, gold is still above every peak before this one",
+   "lead": [
+    "Gold has no profits, so there is no price-to-earnings ratio. Three yardsticks stand in: its own history after inflation, the return on a safe bond, and what forecasters expected."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "bar",
+      "title": "Today’s price would have been a record before 2025",
+      "sub": "Monthly average peaks, in November 2026 dollars per ounce",
+      "rows": [
+       {
+        "label": "January 1980",
+        "v": "re80"
+       },
+       {
+        "label": "September 2011",
+        "v": "re11"
+       },
+       {
+        "label": "February 2026",
+        "v": "re26"
+       },
+       {
+        "label": "22 December 2026",
+        "v": "spot_now",
+        "highlight": true
+       }
+      ],
+      "note": "Adjusted with US consumer prices."
+     },
+     "text": [
+      "Gold costs {{over80}} more than at the 1980 peak once American inflation is taken out. That is a caution about how much is already in the price. It is no more than that, because a single month in 1980 is a thin basis for a fair value."
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The safe alternative is unusually generous. An inflation-protected Treasury pays {{ry_now}} a year above inflation for ten years. For gold to match it, its price must beat inflation by the same margin. That is a real hurdle. In 2021, when the same bond paid less than inflation, there was none."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "range",
+      "title": "Forecasts for 2026 were wide, and gold landed below the middle",
+      "sub": "Dollars per ounce",
+      "names": {
+       "lo": "Lowest",
+       "hi": "Highest",
+       "mid": "Central view",
+       "now": "What happened"
+      },
+      "rows": [
+       {
+        "label": "Analysts’ survey",
+        "lo": "sv_lo",
+        "hi": "sv_hi",
+        "mid": "sv_av",
+        "now": "av26"
+       },
+       {
+        "label": "Council’s scenarios",
+        "lo": "os_lo",
+        "hi": "os_hi",
+        "mid": "os_mid",
+        "now": "os_now"
+       }
+      ],
+      "note": "The survey asks for the year’s average, so its marker is the January to November average. The scenarios start from the November 2025 average, and their marker is the 22 December price."
+     },
+     "text": [
+      "A year ago the World Gold Council sketched a bad case called “reflation return”: the Fed holds or raises rates, yields and the dollar climb, and gold drops {{o_blo|abs}} to {{o_lo|abs}}. Those conditions arrived, and the price is {{os_act|abs}} below that starting point [[out26]]. The scenario got the destination right and missed the January spike on the way."
+     ],
+     "flip": true
+    },
+    {
+     "type": "prose",
+     "text": [
+      "For today’s price to be fair, we think three things have to hold: central banks keep buying near {{cb4}} a year, private investors keep absorbing roughly half of supply, and real yields stop rising. The first looks the safest."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paths",
+   "nav": "How it could go",
+   "title": "By the industry’s own rules, 2027 could range from about three to four thousand dollars",
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "Gold under different yields and dollars",
+      "sub": "Dollars per ounce, starting from the 22 December price",
+      "rows": {
+       "name": "10-year yield, change",
+       "values": [
+        -1,
+        -0.5,
+        0,
+        0.5,
+        1
+       ],
+       "unit": "pp",
+       "sign": true
+      },
+      "cols": {
+       "name": "Dollar, change",
+       "values": [
+        -6,
+        -3,
+        0,
+        3,
+        6
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "f": "spot_now*(1-ruy/100*row/hp)*(1-rud/100*col/two)",
+      "unit": "USD",
+      "dec": 0,
+      "base": [
+       2,
+       2
+      ],
+      "diverging": true,
+      "mid": "spot_now",
+      "note": "World Gold Council rules of thumb: half a point on the 10-year yield moves gold by a tenth, and each point on the dollar by one and a half percent. Only lasting, unexpected changes count."
+     },
+     "text": [
+      "The grid uses the World Gold Council’s rules of thumb [[out27]]. They are steeper than our own estimate, so treat the corners as the outer edge.",
+      "This year tests them. The dollar alone should have cost {{tdx|abs}}, and yields a good deal more on top. Gold fell {{ytd|abs}}. Either the rules overstate the effect or steady buyers softened it."
+     ]
+    },
+    {
+     "type": "scenario",
+     "title": "Three versions of 2027",
+     "sub": "Ranges from the World Gold Council, applied to the 22 December price",
+     "cols": [
+      "Rates keep rising",
+      "Rates settle",
+      "Growth stumbles"
+     ],
+     "base": "Rates settle",
+     "rows": [
+      {
+       "label": "Rates and dollar",
+       "v": [
+        "text:Yields and dollar up",
+        "text:Little changes",
+        "text:Yields and dollar down"
+       ]
+      },
+      {
+       "label": "Move, low end",
+       "v": [
+        "s_a",
+        "s_c",
+        "s_e"
+       ]
+      },
+      {
+       "label": "Move, high end",
+       "v": [
+        "s_b",
+        "s_d",
+        "s_f"
+       ]
+      },
+      {
+       "label": "Price, low end",
+       "v": [
+        "sp_a",
+        "sp_c",
+        "sp_e"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Price, high end",
+       "v": [
+        "sp_b",
+        "sp_d",
+        "sp_f"
+       ],
+       "bold": true
+      }
+     ],
+     "assumptions": [
+      "The middle case has the Fed ending 2027 at {{ffcon|bare}} to {{ffcon2}} and the dollar slightly weaker.",
+      "The Council calls these hypothetical scenarios, not forecasts, and attaches no odds.",
+      "Its ranges start from “current levels” in early December, when gold was slightly higher than on 22 December.",
+      "Central banks are assumed to buy more than their ten-year average of about {{avg10}} a year."
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Banks are more hopeful. In November Goldman Sachs cut its target for the end of 2027 twice, to {{gs27}}, still {{gsup}} above today. It assumes central banks buy {{gscb}} a month and the Fed starts cutting late in 2027 [[gs]]. Forecasts deserve some doubt: the analysts polled in January expected an average of {{sv_av}}, and the January to November average was {{av26}}, {{avmiss|abs}} lower [[lbmaf]]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks and dates",
+   "title": "The largest danger is that the unseen buyers step back",
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "The over-the-counter buyer disappears",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Private vault buyers took {{otc9}} in nine months. If they stop, jewellers and funds must take the metal, and they do so only at a lower price.",
+       "size": "We cannot price this directly. The gap would be about {{d_otc}} a quarter, more than gold funds bought in their best quarter this year.",
+       "trigger": "An over-the-counter line below zero in the full-year report, expected around the end of January."
+      },
+      {
+       "title": "The Fed goes further than markets expect",
+       "odds": "medium",
+       "impact": "high",
+       "date": "2027-01-27",
+       "path": "Inflation stays up, oil adds to it, and yields rise again. Safe bonds then pay even more against a metal that pays nothing.",
+       "size": "Another lasting half point on the 10-year yield would take gold to about {{up50}}, by the World Gold Council’s rule. Our own estimate is much smaller.",
+       "trigger": "The 10-year real yield closing above the three percent mark."
+      },
+      {
+       "title": "Fund holders give up",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "Funds hold {{etfi[last]}}, and what they added up to October cost more than today’s price. A break below November’s {{lowp}} could turn patient holders into sellers.",
+       "size": "Selling what they added in the third quarter would cost about {{etfsell|abs0}}, if the Council’s rule for central banks also fits funds.",
+       "trigger": "Two months in a row of outflows larger than November’s {{etff[2026-11]|abs}}."
+      },
+      {
+       "title": "Central banks slow down",
+       "odds": "low",
+       "impact": "high",
+       "path": "Poland has reportedly reached its target, and Turkey showed that a bank under pressure sells or pledges gold.",
+       "size": "Buying {{lt200}} less a year would lower the price by about {{lose200|abs}} on the Council’s rule.",
+       "trigger": "China or Poland reporting no purchase for two months running."
+      },
+      {
+       "title": "We are wrong, and rates explain it after all",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "Yields may act with a delay or through momentum, so a monthly regression would understate them. Rate rises would then bite harder than we say, and cuts would help more.",
+       "size": "The Council’s rule is several times steeper than our estimate of {{bb|abs}} for a full point.",
+       "trigger": "Gold and the real yield moving in opposite directions in most months of early 2027."
+      }
+     ]
+    },
+    {
+     "type": "columns",
+     "cols": [
+      {
+       "title": "What supports the price",
+       "items": [
+        "Central banks have bought at least {{cby[2025]}} in each of the past four years.",
+        "Jewellery budgets keep growing in dollars, so lower prices bring back grams.",
+        "Mines are at record output for the season and still added only {{y_mine}} on the year."
+       ]
+      },
+      {
+       "title": "What weighs on it",
+       "items": [
+        "An inflation-protected Treasury pays {{ry_now}} above inflation.",
+        "New York futures bets on a rise have shrunk from {{comex_jan}} in January to {{comex_nov}} in November, so fewer traders are committed.",
+        "About {{ot_sh}} of this year’s demand cannot be traced to a known buyer."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "Dates that will settle some of this",
+     "items": [
+      {
+       "date": "2027-01-13",
+       "title": "US inflation for December",
+       "text": "The number the Fed will be looking at two weeks later."
+      },
+      {
+       "date": "2027-01-27",
+       "title": "Fed decision",
+       "text": "A third rise in five months would test November’s low [[cal]]."
+      },
+      {
+       "when": "Around the end of January",
+       "title": "Gold Demand Trends, full year 2026",
+       "text": "Read the over-the-counter line first, then any revision to central banks. Last year’s edition came out on 29 January."
+      },
+      {
+       "when": "Early each month",
+       "title": "Gold fund flows",
+       "text": "November’s sale of {{etff[2026-11]|abs}} ended four months of buying."
+      },
+      {
+       "date": "2027-03-17",
+       "title": "Fed projections",
+       "text": "Shows whether officials still see higher rates at the end of 2027."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "Prices, real yields, the dollar and miners’ costs come from official series or company filings.",
+        "The price turned in January and real yields bottomed in late February.",
+        "Jewellery buyers spend more money for fewer grams."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "Real yields and the dollar explain about {{eshare}} of the fall since February. This is our regression on {{obs}} months, and other methods will give other shares.",
+        "Central banks bought more in the third quarter than a year earlier. The exact tonnes may be revised."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "Who sits behind the over-the-counter tonnes.",
+        "What the most expensive mines cost today. We found no free, current figure.",
+        "No December fund or futures totals were available for the full month."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Tables",
+   "title": "The figures behind the charts, and the words used",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Supply and demand by quarter",
+     "sub": "Tonnes, as published in November 2026",
+     "cols": [
+      "Q3 2025",
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+     ],
+     "rows": [
+      {
+       "label": "Supply"
+      },
+      {
+       "label": "Mine output",
+       "ref": "mineq"
+      },
+      {
+       "label": "Miners’ hedging",
+       "ref": "hedgeq"
+      },
+      {
+       "label": "Recycled gold",
+       "ref": "recyq"
+      },
+      {
+       "label": "Total supply",
+       "ref": "supq",
+       "bold": true
+      },
+      {
+       "label": "Demand"
+      },
+      {
+       "label": "Jewellery makers",
+       "ref": "jwq"
+      },
+      {
+       "label": "Technology",
+       "ref": "techq"
+      },
+      {
+       "label": "Bars and coins",
+       "ref": "bcq"
+      },
+      {
+       "label": "Gold funds",
+       "ref": "efq"
+      },
+      {
+       "label": "Central banks",
+       "ref": "cbq"
+      },
+      {
+       "label": "Over the counter and other",
+       "ref": "otcq"
+      },
+      {
+       "label": "London price, dollars per ounce",
+       "ref": "pxq"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Supply and demand by year",
+     "sub": "Tonnes. 2022 and 2023 as published in January 2024, 2024 and 2025 as published in January 2026",
+     "cols": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "rows": [
+      {
+       "label": "Mine output",
+       "ref": "miney"
+      },
+      {
+       "label": "Miners’ hedging",
+       "ref": "hedgey"
+      },
+      {
+       "label": "Recycled gold",
+       "ref": "recyy"
+      },
+      {
+       "label": "Total supply",
+       "ref": "supy",
+       "bold": true
+      },
+      {
+       "label": "Jewellery makers",
+       "ref": "jwy"
+      },
+      {
+       "label": "Technology",
+       "ref": "techy"
+      },
+      {
+       "label": "Bars and coins",
+       "ref": "bcy"
+      },
+      {
+       "label": "Gold funds",
+       "ref": "efy"
+      },
+      {
+       "label": "Central banks",
+       "ref": "cby"
+      },
+      {
+       "label": "Over the counter and other",
+       "ref": "otcy"
+      },
+      {
+       "label": "London price, dollars per ounce",
+       "ref": "pxy"
+      }
+     ]
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "Real yield",
+       "text": "What a bond pays after inflation. Here, the yield on 10-year US Treasury bonds whose value is adjusted for consumer prices."
+      },
+      {
+       "term": "Gold fund (ETF)",
+       "text": "A fund traded like a share that stores gold bars for its owners."
+      },
+      {
+       "term": "Over the counter",
+       "text": "Private deals between banks, vaults and wealthy buyers, outside any exchange. In these tables it also holds whatever does not add up."
+      },
+      {
+       "term": "All-in sustaining cost",
+       "text": "What a miner spends to produce an ounce and keep the mine running. It leaves out building new mines, interest and most taxes."
+      },
+      {
+       "term": "By-product and co-product cost",
+       "text": "Two ways to treat copper or silver found with gold. By-product subtracts their sales from gold’s cost. Co-product shares the costs."
+      },
+      {
+       "term": "Net producer hedging",
+       "text": "Miners selling future output at a fixed price. When they unwind those deals they buy gold back, which reduces supply."
+      },
+      {
+       "term": "Momentum",
+       "text": "Buying because the price has been rising, or selling because it has been falling."
+      },
+      {
+       "term": "Tonne",
+       "text": "A thousand kilograms, or roughly thirty-two thousand troy ounces."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

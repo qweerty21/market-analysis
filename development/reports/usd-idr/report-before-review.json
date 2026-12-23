@@ -1,0 +1,6221 @@
+{
+ "meta": {
+  "title": "The rupiah is the one falling",
+  "instrument": "US dollar against the Indonesian rupiah",
+  "ticker": "USD/IDR",
+  "module": "currency_pair",
+  "sector": "Foreign exchange",
+  "country": "Indonesia",
+  "currency": "IDR",
+  "as_of": "2026-12-23",
+  "search": "Why the US dollar costs about a record number of rupiah in December 2026. The report separates the dollar's strength from Indonesia's own weakness using trade-weighted rates and Asian peers. It then follows the money through the balance of payments, reserves and export rules, and sets out what 2027 prices assume.",
+  "allow": [
+   "G.5",
+   "H.10"
+  ]
+ },
+ "sources": {
+  "neer": {
+   "title": "Broad Effective Exchange Rate for Indonesia (NBIDBIS), BIS data",
+   "publisher": "Bank for International Settlements, via FRED",
+   "url": "https://fred.stlouisfed.org/data/NBIDBIS",
+   "date": "2026-12",
+   "primary": true,
+   "short": "BIS via FRED"
+  },
+  "reer": {
+   "title": "Real Broad Effective Exchange Rate for Indonesia (RBIDBIS), BIS data",
+   "publisher": "Bank for International Settlements, via FRED",
+   "url": "https://fred.stlouisfed.org/data/RBIDBIS",
+   "date": "2026-12",
+   "primary": true,
+   "short": "BIS via FRED"
+  },
+  "oecd": {
+   "title": "US dollar exchange rate, average of daily rates, Indonesia (CCUSMA02IDM618N)",
+   "publisher": "OECD, via FRED",
+   "url": "https://fred.stlouisfed.org/data/CCUSMA02IDM618N",
+   "date": "2026-12",
+   "primary": true,
+   "short": "OECD via FRED"
+  },
+  "h10a": {
+   "title": "Foreign exchange rates, H.10 release of 5 January 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/h10/20260105/",
+   "date": "2026-01-05",
+   "primary": true,
+   "short": "Fed H.10"
+  },
+  "h10b": {
+   "title": "Foreign exchange rates, H.10 release of 21 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/h10/current/",
+   "date": "2026-12-21",
+   "primary": true,
+   "short": "Fed H.10"
+  },
+  "g5": {
+   "title": "Foreign exchange rates, G.5 monthly averages, 8 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/g5/current/",
+   "date": "2026-12-08",
+   "primary": true,
+   "short": "Fed G.5"
+  },
+  "eme": {
+   "title": "Nominal Emerging Market Economies US Dollar Index (TWEXEMEGSMTH)",
+   "publisher": "Federal Reserve Board, via FRED",
+   "url": "https://fred.stlouisfed.org/data/TWEXEMEGSMTH",
+   "date": "2026-11",
+   "primary": true,
+   "short": "Fed via FRED"
+  },
+  "broad": {
+   "title": "Nominal Broad US Dollar Index (TWEXBGSMTH)",
+   "publisher": "Federal Reserve Board, via FRED",
+   "url": "https://fred.stlouisfed.org/data/TWEXBGSMTH",
+   "date": "2026-12",
+   "primary": true,
+   "short": "Fed via FRED"
+  },
+  "fxm": {
+   "title": "Won, ringgit, rupee and baht to US dollar, monthly averages (EXKOUS, EXMAUS, EXINUS, EXTHUS)",
+   "publisher": "Federal Reserve Board, via FRED",
+   "url": "https://fred.stlouisfed.org/data/EXKOUS",
+   "date": "2026-12",
+   "primary": true,
+   "short": "Fed via FRED",
+   "note": "Same address pattern for the other three series; November baht from the G.5 release"
+  },
+  "jis": {
+   "title": "JISDOR reference rate table",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx",
+   "date": "2026-12-22",
+   "primary": true,
+   "lang": "id"
+  },
+  "ind": {
+   "title": "Perkembangan Indikator Stabilitas Nilai Rupiah (2 Januari 2026)",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_280126.aspx",
+   "date": "2026-01-02",
+   "primary": true,
+   "lang": "id"
+  },
+  "dec": {
+   "title": "BI-Rate Raised 25 bps to 6.25%: Strengthening Stability, Supporting Economic Growth",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+   "date": "2026-12-16",
+   "primary": true
+  },
+  "nov": {
+   "title": "Monetary Policy Review, November 2026",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/en/publikasi/laporan/Documents/MPR-November-2026.pdf",
+   "date": "2026-11",
+   "primary": true
+  },
+  "lkm": {
+   "title": "Laporan Kebijakan Moneter Triwulan III 2026",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/laporan/Documents/Laporan-Kebijakan-Moneter-Triwulan-III-2026.pdf",
+   "date": "2026-10",
+   "primary": true,
+   "lang": "id"
+  },
+  "aug": {
+   "title": "Monetary Policy Review, August 2026",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/en/publikasi/laporan/Documents/Monetary-Policy-Review-August-2026.pdf",
+   "date": "2026-08",
+   "primary": true
+  },
+  "jun": {
+   "title": "Monetary Policy Review, June 2026",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/en/publikasi/laporan/Pages/TKM-Juni-2026.aspx",
+   "date": "2026-06",
+   "primary": true
+  },
+  "feb": {
+   "title": "Monetary Policy Review, February 2026",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/en/publikasi/laporan/Pages/TKM-Februari-2026.aspx",
+   "date": "2026-02",
+   "primary": true
+  },
+  "npi": {
+   "title": "Laporan Neraca Pembayaran Indonesia, Triwulan III 2026 (Table 1 and text)",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/laporan/Documents/NPI_Tw-III_2026.pdf",
+   "date": "2026-11",
+   "primary": true,
+   "lang": "id",
+   "short": "BI balance of payments"
+  },
+  "q2": {
+   "title": "Neraca Pembayaran Indonesia Triwulan II 2026",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2816526.aspx",
+   "date": "2026-08-21",
+   "primary": true,
+   "lang": "id"
+  },
+  "cadev": {
+   "title": "Cadangan Devisa November 2026 (press release)",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826426.aspx",
+   "date": "2026-12-07",
+   "primary": true,
+   "lang": "id"
+  },
+  "cadinf": {
+   "title": "Infografis Cadangan Devisa November 2026",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/edukasi/Documents/Infografis-Cadangan-Devisa-November-2026.pdf",
+   "date": "2026-12-07",
+   "primary": true,
+   "lang": "id"
+  },
+  "uln": {
+   "title": "Statistik Utang Luar Negeri Indonesia, Oktober 2026",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827026.aspx",
+   "date": "2026-12",
+   "primary": true,
+   "lang": "id"
+  },
+  "dndf": {
+   "title": "DNDF hedging for external funding, 17 December 2026 (auction notice)",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/en/publikasi/lelang/non-operasi-moneter/Pages/DNDF-Hedging-for-External-Funding,-December-17th-2026.aspx",
+   "date": "2026-12-17",
+   "primary": true
+  },
+  "bi18": {
+   "title": "BI 7-Day Reverse Repo Rate raised to 6.00%, November 2018",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_208718.aspx",
+   "date": "2018-11-15",
+   "primary": true
+  },
+  "fitch": {
+   "title": "Fitch affirms Indonesia at BBB, revises outlook to negative (statement)",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_285526.aspx",
+   "date": "2026-03-04",
+   "primary": true
+  },
+  "fdec": {
+   "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "primary": true
+  },
+  "fsep": {
+   "title": "Federal Reserve issues FOMC statement, 16 September 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+   "date": "2026-09-16",
+   "primary": true
+  },
+  "f25": {
+   "title": "Federal Reserve issues FOMC statement, 10 December 2025",
+   "publisher": "Federal Reserve Board",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+   "date": "2025-12-10",
+   "primary": true
+  },
+  "bls": {
+   "title": "Consumer prices up 3.7 percent over the year ended November 2026",
+   "publisher": "US Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm",
+   "date": "2026-12-17",
+   "primary": true
+  },
+  "eia": {
+   "title": "Crude oil prices, Brent Europe, monthly (MCOILBRENTEU)",
+   "publisher": "US Energy Information Administration, via FRED",
+   "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
+   "date": "2026-12",
+   "primary": true,
+   "short": "EIA via FRED"
+  },
+  "msci": {
+   "title": "MSCI launches a consultation on a proposal to reclassify Indonesia from Emerging Market to Standalone Market status",
+   "publisher": "MSCI, press release carried by Finviz",
+   "url": "https://finviz.com/news/403431/msci-launches-a-consultation-on-a-proposal-to-reclassify-indonesia-from-emerging-market-to-standalone-market-status",
+   "date": "2026-10-15",
+   "primary": true,
+   "short": "MSCI"
+  },
+  "ekon": {
+   "title": "Perluas Fleksibilitas DHE SDA dan Siapkan Go-Live Portal DSI",
+   "publisher": "Coordinating Ministry for Economic Affairs",
+   "url": "https://www.ekon.go.id/publikasi/detail/7204/perluas-fleksibilitas-dhe-sda-dan-siapkan-go-live-portal-dsi-pemerintah-pastikan-ekspor-tetap-lancar",
+   "date": "2026-11",
+   "primary": true,
+   "lang": "id",
+   "short": "Coordinating Ministry"
+  },
+  "setkab": {
+   "title": "Gov't Accepts Perry Warjiyo's Resignation, Destry Damayanti to Serve as Acting Bank Indonesia Governor",
+   "publisher": "Cabinet Secretariat",
+   "url": "https://setkab.go.id/en/govt-accepts-perry-warjiyos-resignation-destry-damayanti-to-serve-as-acting-bank-indonesia-governor/",
+   "date": "2026-07-27",
+   "primary": true
+  },
+  "ratehist": {
+   "title": "BI Rate ditahan 5,75% pada Oktober, intip historis lengkapnya sepanjang 2026",
+   "publisher": "Bisnis Indonesia",
+   "url": "https://finansial.bisnis.com/read/20261021/11/2014506/bi-rate-ditahan-575-pada-oktober-intip-historis-lengkapnya-sepanjang-2026",
+   "date": "2026-10-21",
+   "primary": false,
+   "lang": "id"
+  },
+  "jp": {
+   "title": "BI hikes rate again to protect rupiah",
+   "publisher": "The Jakarta Post",
+   "url": "https://www.thejakartapost.com/business/2026/12/16/bi-hikes-rate-again-to-protect-rupiah",
+   "date": "2026-12-16",
+   "primary": false
+  },
+  "trade": {
+   "title": "Surplus neraca perdagangan turun 66%, defisit migas tembus US$27,76 miliar (BPS data)",
+   "publisher": "Investortrust",
+   "url": "https://investortrust.id/macro/124221/surplus-neraca-perdagangan-turun-66-defisit-migas-tembus-us27-76-miliar",
+   "date": "2026-12-01",
+   "primary": false,
+   "lang": "id",
+   "short": "BPS via Investortrust"
+  },
+  "peso": {
+   "title": "Peso marks 35th record low of 2026 at 64.237",
+   "publisher": "Manila Bulletin",
+   "url": "https://mb.com.ph/2026/12/21/peso-marks-35th-record-low-of-2026-at-64237",
+   "date": "2026-12-21",
+   "primary": false
+  },
+  "spin": {
+   "title": "Asia's currency winners and losers of 2026, ranked",
+   "publisher": "Spindepth",
+   "url": "https://spindepth.com/news/asian-currencies-2026-winners-losers-won-baht-ringgit-peso-rupiah-dong-sgd-ytd",
+   "date": "2026-11",
+   "primary": false,
+   "note": "Used only for the peso level at end 2025"
+  },
+  "reut": {
+   "title": "Prabowo's populist policies fuel Indonesia's market doom-loop",
+   "publisher": "Reuters, in Malay Mail",
+   "url": "https://www.malaymail.com/news/money/2026/06/10/prabowos-populist-policies-fuel-indonesias-market-doomloop-as-rupiah-stocks-plunge/223092",
+   "date": "2026-06-10",
+   "primary": false,
+   "short": "Reuters"
+  },
+  "reut2": {
+   "title": "South Korean won at multi-year high, rupiah plunges to record low",
+   "publisher": "Reuters, in Business Recorder",
+   "url": "https://www.brecorder.com/news/40452041/s-korean-won-at-multi-year-high-rupiah-plunges-to-record-low",
+   "date": "2026-12-04",
+   "primary": false,
+   "short": "Reuters"
+  },
+  "gs": {
+   "title": "Indonesia stocks extend loss as Goldman expects $5.6 billion outflows from MSCI removal",
+   "publisher": "Kaohoon International",
+   "url": "https://www.kaohooninternational.com/markets/592806",
+   "date": "2026-10-19",
+   "primary": false
+  },
+  "kon": {
+   "title": "BI beberkan dampak aturan baru DHE SDA terhadap cadangan devisa",
+   "publisher": "Kontan",
+   "url": "https://nasional.kontan.co.id/news/bi-beberkan-dampak-aturan-baru-dhe-sda-terhadap-cadangan-devisa",
+   "date": "2026-11-06",
+   "primary": false,
+   "lang": "id"
+  },
+  "gapki": {
+   "title": "Konversi DHE SDA 100% berlaku 1 Desember 2026",
+   "publisher": "GAPKI, citing Bisnis Indonesia",
+   "url": "https://gapki.id/news/2026/12/02/konversi-dhe-sda-100-persen-1-desember-2026/",
+   "date": "2026-12-02",
+   "primary": false,
+   "lang": "id"
+  },
+  "cnbc": {
+   "title": "BI perketat pembelian dolar, transaksi turun jadi US$9 juta per hari",
+   "publisher": "CNBC Indonesia",
+   "url": "https://www.cnbcindonesia.com/news/20260618160010-4-743809/bi-perketat-pembelian-dolar-transaksi-turun-jadi-us-9-juta-per-hari",
+   "date": "2026-06-18",
+   "primary": false,
+   "lang": "id"
+  },
+  "lps": {
+   "title": "LPS catat rekening simpanan valas melonjak, Oktober 2026",
+   "publisher": "Kontan",
+   "url": "https://keuangan.kontan.co.id/news/lps-catat-rekening-simpanan-valas-melonjak-2118-oktober-2026",
+   "date": "2026-12-01",
+   "primary": false,
+   "lang": "id",
+   "short": "LPS via Kontan"
+  },
+  "sbn": {
+   "title": "BI sudah serap SBN pemerintah Rp135 triliun sepanjang 2026",
+   "publisher": "Bisnis Indonesia",
+   "url": "https://finansial.bisnis.com/read/20261024/11/2015374/bi-sudah-serap-sbn-pemerintah-rp135-triliun-sepanjang-2026",
+   "date": "2026-10-24",
+   "primary": false,
+   "lang": "id"
+  },
+  "mirae": {
+   "title": "Rupiah bisa tembus Rp19.000 pada 2027, faktor MSCI jadi risiko",
+   "publisher": "Bisnis Indonesia",
+   "url": "https://market.bisnis.com/read/20261212/93/2029012/rupiah-bisa-tembus-rp19000-pada-2027-faktor-msci-jadi-risiko",
+   "date": "2026-12-12",
+   "primary": false,
+   "lang": "id"
+  },
+  "indef": {
+   "title": "INDEF projects rupiah exchange rate at IDR 19,100 per US$ in 2027",
+   "publisher": "Databoks, Katadata",
+   "url": "https://databoks.katadata.co.id/en/market/statistics/6b08d361b9ca6/indef-project-rupiah-exchange-rate-at-idr19100-per-us-in-2027",
+   "date": "2026-11-27",
+   "primary": false
+  },
+  "und": {
+   "title": "Gubernur BI: rupiah masih undervalued meski di Rp18.300 per dolar AS",
+   "publisher": "Bisnis Indonesia",
+   "url": "https://finansial.bisnis.com/read/20261208/11/2027727/gubernur-bi-rupiah-masih-undervalue-meski-di-rp18300-per-dolar-as",
+   "date": "2026-12-08",
+   "primary": false,
+   "lang": "id"
+  },
+  "cds": {
+   "title": "CDS Indonesia melebar: premi risiko naik",
+   "publisher": "IDX Channel, in RCTI+",
+   "url": "https://www.rctiplus.com/news/detail/terkini/5532491/cds-indonesia-melebar--premi-risiko-naik--imbal-hasil-sbn-ikut-terkerek",
+   "date": "2026-12-07",
+   "primary": false,
+   "lang": "id"
+  },
+  "budget": {
+   "title": "Defisit dan anggaran, dalam: Kado pahit di penghujung 2026",
+   "publisher": "KabarBaik",
+   "url": "https://kabarbaik.co/kado-pahit-di-penghujung-2026-rupiah-jatuh-lebih-curam-dari-krisis-moneter-1998/",
+   "date": "2026-12-23",
+   "primary": false,
+   "lang": "id"
+  }
+ },
+ "facts": {
+  "idr": {
+   "name": "Rupiah per US dollar, monthly average",
+   "x": [
+    "2015-01",
+    "2015-02",
+    "2015-03",
+    "2015-04",
+    "2015-05",
+    "2015-06",
+    "2015-07",
+    "2015-08",
+    "2015-09",
+    "2015-10",
+    "2015-11",
+    "2015-12",
+    "2016-01",
+    "2016-02",
+    "2016-03",
+    "2016-04",
+    "2016-05",
+    "2016-06",
+    "2016-07",
+    "2016-08",
+    "2016-09",
+    "2016-10",
+    "2016-11",
+    "2016-12",
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-06",
+    "2019-07",
+    "2019-08",
+    "2019-09",
+    "2019-10",
+    "2019-11",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    12572.77,
+    12752.55,
+    13066.82,
+    12950.14,
+    13133.1,
+    13309.45,
+    13366.83,
+    13780.86,
+    14406.41,
+    13785.0,
+    13672.57,
+    13836.22,
+    13884.57,
+    13522.24,
+    13192.78,
+    13179.86,
+    13403.86,
+    13355.05,
+    13128.95,
+    13161.87,
+    13116.91,
+    13017.24,
+    13310.5,
+    13417.59,
+    13362.23,
+    13340.3,
+    13344.13,
+    13304.95,
+    13324.57,
+    13304.0,
+    13342.1,
+    13343.22,
+    13304.14,
+    13526.0,
+    13527.36,
+    13554.76,
+    13387.65,
+    13589.05,
+    13758.18,
+    13802.95,
+    14052.61,
+    13993.76,
+    14414.5,
+    14562.78,
+    14867.05,
+    15178.87,
+    14691.82,
+    14495.33,
+    14176.96,
+    14032.25,
+    14207.1,
+    14137.64,
+    14386.13,
+    14266.15,
+    14043.91,
+    14242.05,
+    14111.1,
+    14117.57,
+    14068.71,
+    14013.86,
+    13739.57,
+    13776.15,
+    15253.27,
+    15884.41,
+    14911.33,
+    14220.36,
+    14585.48,
+    14739.52,
+    14847.95,
+    14749.14,
+    14236.81,
+    14173.09,
+    14063.95,
+    14042.1,
+    14417.39,
+    14558.18,
+    14323.19,
+    14338.23,
+    14511.45,
+    14396.36,
+    14256.95,
+    14193.57,
+    14263.5,
+    14328.91,
+    14335.24,
+    14353.55,
+    14348.7,
+    14370.62,
+    14565.82,
+    14682.0,
+    14984.38,
+    14845.26,
+    14971.77,
+    15417.48,
+    15658.73,
+    15615.0,
+    15286.95,
+    15126.0,
+    15306.91,
+    14846.6,
+    14808.22,
+    14948.18,
+    15038.19,
+    15249.52,
+    15359.43,
+    15741.23,
+    15617.41,
+    15515.24,
+    15602.35,
+    15669.33,
+    15705.52,
+    16047.36,
+    16083.3,
+    16325.05,
+    16261.65,
+    15793.18,
+    15345.05,
+    15541.35,
+    15814.81,
+    16035.82,
+    16259.48,
+    16337.9,
+    16468.71,
+    16768.41,
+    16444.68,
+    16309.14,
+    16276.43,
+    16299.29,
+    16508.18,
+    16607.35,
+    16703.05,
+    16707.13,
+    16827.95,
+    16825.7,
+    16929.36,
+    17134.45,
+    17550.86,
+    17917.09,
+    18007.57,
+    17844.0,
+    17743.05,
+    17983.82,
+    18209.24
+   ],
+   "unit": "IDR",
+   "src": "oecd",
+   "grade": "reported",
+   "dec": 0
+  },
+  "neer": {
+   "name": "Rupiah against trading partners (nominal effective rate)",
+   "x": [
+    "2016-01",
+    "2016-02",
+    "2016-03",
+    "2016-04",
+    "2016-05",
+    "2016-06",
+    "2016-07",
+    "2016-08",
+    "2016-09",
+    "2016-10",
+    "2016-11",
+    "2016-12",
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-06",
+    "2019-07",
+    "2019-08",
+    "2019-09",
+    "2019-10",
+    "2019-11",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    105.92,
+    107.61,
+    108.79,
+    107.21,
+    105.98,
+    106.49,
+    108.35,
+    106.94,
+    107.81,
+    109.75,
+    109.37,
+    111.02,
+    110.88,
+    110.01,
+    109.77,
+    109.36,
+    108.89,
+    108.13,
+    107.34,
+    106.06,
+    105.64,
+    104.91,
+    104.71,
+    103.84,
+    103.17,
+    100.47,
+    99.11,
+    98.98,
+    99.13,
+    100.25,
+    99.4,
+    99.22,
+    97.44,
+    96.14,
+    99.71,
+    100.27,
+    101.53,
+    102.24,
+    101.17,
+    101.87,
+    101.12,
+    101.86,
+    102.97,
+    102.93,
+    104.27,
+    103.8,
+    103.7,
+    103.93,
+    105.45,
+    106.55,
+    97.37,
+    94.74,
+    100.69,
+    104.07,
+    100.94,
+    98.53,
+    97.06,
+    97.05,
+    99.2,
+    98.35,
+    98.46,
+    98.66,
+    97.61,
+    96.75,
+    97.36,
+    97.28,
+    97.54,
+    98.55,
+    99.24,
+    100.23,
+    99.74,
+    99.84,
+    99.45,
+    99.28,
+    100.67,
+    101.7,
+    102.98,
+    102.75,
+    102.35,
+    103.62,
+    105.75,
+    104.86,
+    101.36,
+    98.83,
+    98.72,
+    100.3,
+    100.25,
+    102.65,
+    104.04,
+    104.8,
+    103.77,
+    103.81,
+    104.17,
+    102.31,
+    101.94,
+    101.16,
+    100.87,
+    101.57,
+    101.32,
+    100.02,
+    99.98,
+    98.57,
+    99.07,
+    99.79,
+    101.18,
+    100.63,
+    101.09,
+    100.64,
+    99.94,
+    98.57,
+    97.02,
+    94.21,
+    95.04,
+    95.05,
+    95.05,
+    95.33,
+    93.65,
+    93.88,
+    93.74,
+    93.08,
+    91.76,
+    90.97,
+    91.51,
+    89.83,
+    87.36,
+    86.48,
+    86.28,
+    86.23,
+    86.24,
+    85.35,
+    84.56
+   ],
+   "unit": "",
+   "src": "neer",
+   "grade": "reported",
+   "dec": 1,
+   "note": "BIS broad index, 2020 = 100. Up means a stronger rupiah. The basket includes the US dollar"
+  },
+  "reer": {
+   "name": "Rupiah after inflation (real effective rate)",
+   "x": [
+    "1994-01",
+    "1994-02",
+    "1994-03",
+    "1994-04",
+    "1994-05",
+    "1994-06",
+    "1994-07",
+    "1994-08",
+    "1994-09",
+    "1994-10",
+    "1994-11",
+    "1994-12",
+    "1995-01",
+    "1995-02",
+    "1995-03",
+    "1995-04",
+    "1995-05",
+    "1995-06",
+    "1995-07",
+    "1995-08",
+    "1995-09",
+    "1995-10",
+    "1995-11",
+    "1995-12",
+    "1996-01",
+    "1996-02",
+    "1996-03",
+    "1996-04",
+    "1996-05",
+    "1996-06",
+    "1996-07",
+    "1996-08",
+    "1996-09",
+    "1996-10",
+    "1996-11",
+    "1996-12",
+    "1997-01",
+    "1997-02",
+    "1997-03",
+    "1997-04",
+    "1997-05",
+    "1997-06",
+    "1997-07",
+    "1997-08",
+    "1997-09",
+    "1997-10",
+    "1997-11",
+    "1997-12",
+    "1998-01",
+    "1998-02",
+    "1998-03",
+    "1998-04",
+    "1998-05",
+    "1998-06",
+    "1998-07",
+    "1998-08",
+    "1998-09",
+    "1998-10",
+    "1998-11",
+    "1998-12",
+    "1999-01",
+    "1999-02",
+    "1999-03",
+    "1999-04",
+    "1999-05",
+    "1999-06",
+    "1999-07",
+    "1999-08",
+    "1999-09",
+    "1999-10",
+    "1999-11",
+    "1999-12",
+    "2000-01",
+    "2000-02",
+    "2000-03",
+    "2000-04",
+    "2000-05",
+    "2000-06",
+    "2000-07",
+    "2000-08",
+    "2000-09",
+    "2000-10",
+    "2000-11",
+    "2000-12",
+    "2001-01",
+    "2001-02",
+    "2001-03",
+    "2001-04",
+    "2001-05",
+    "2001-06",
+    "2001-07",
+    "2001-08",
+    "2001-09",
+    "2001-10",
+    "2001-11",
+    "2001-12",
+    "2002-01",
+    "2002-02",
+    "2002-03",
+    "2002-04",
+    "2002-05",
+    "2002-06",
+    "2002-07",
+    "2002-08",
+    "2002-09",
+    "2002-10",
+    "2002-11",
+    "2002-12",
+    "2003-01",
+    "2003-02",
+    "2003-03",
+    "2003-04",
+    "2003-05",
+    "2003-06",
+    "2003-07",
+    "2003-08",
+    "2003-09",
+    "2003-10",
+    "2003-11",
+    "2003-12",
+    "2004-01",
+    "2004-02",
+    "2004-03",
+    "2004-04",
+    "2004-05",
+    "2004-06",
+    "2004-07",
+    "2004-08",
+    "2004-09",
+    "2004-10",
+    "2004-11",
+    "2004-12",
+    "2005-01",
+    "2005-02",
+    "2005-03",
+    "2005-04",
+    "2005-05",
+    "2005-06",
+    "2005-07",
+    "2005-08",
+    "2005-09",
+    "2005-10",
+    "2005-11",
+    "2005-12",
+    "2006-01",
+    "2006-02",
+    "2006-03",
+    "2006-04",
+    "2006-05",
+    "2006-06",
+    "2006-07",
+    "2006-08",
+    "2006-09",
+    "2006-10",
+    "2006-11",
+    "2006-12",
+    "2007-01",
+    "2007-02",
+    "2007-03",
+    "2007-04",
+    "2007-05",
+    "2007-06",
+    "2007-07",
+    "2007-08",
+    "2007-09",
+    "2007-10",
+    "2007-11",
+    "2007-12",
+    "2008-01",
+    "2008-02",
+    "2008-03",
+    "2008-04",
+    "2008-05",
+    "2008-06",
+    "2008-07",
+    "2008-08",
+    "2008-09",
+    "2008-10",
+    "2008-11",
+    "2008-12",
+    "2009-01",
+    "2009-02",
+    "2009-03",
+    "2009-04",
+    "2009-05",
+    "2009-06",
+    "2009-07",
+    "2009-08",
+    "2009-09",
+    "2009-10",
+    "2009-11",
+    "2009-12",
+    "2010-01",
+    "2010-02",
+    "2010-03",
+    "2010-04",
+    "2010-05",
+    "2010-06",
+    "2010-07",
+    "2010-08",
+    "2010-09",
+    "2010-10",
+    "2010-11",
+    "2010-12",
+    "2011-01",
+    "2011-02",
+    "2011-03",
+    "2011-04",
+    "2011-05",
+    "2011-06",
+    "2011-07",
+    "2011-08",
+    "2011-09",
+    "2011-10",
+    "2011-11",
+    "2011-12",
+    "2012-01",
+    "2012-02",
+    "2012-03",
+    "2012-04",
+    "2012-05",
+    "2012-06",
+    "2012-07",
+    "2012-08",
+    "2012-09",
+    "2012-10",
+    "2012-11",
+    "2012-12",
+    "2013-01",
+    "2013-02",
+    "2013-03",
+    "2013-04",
+    "2013-05",
+    "2013-06",
+    "2013-07",
+    "2013-08",
+    "2013-09",
+    "2013-10",
+    "2013-11",
+    "2013-12",
+    "2014-01",
+    "2014-02",
+    "2014-03",
+    "2014-04",
+    "2014-05",
+    "2014-06",
+    "2014-07",
+    "2014-08",
+    "2014-09",
+    "2014-10",
+    "2014-11",
+    "2014-12",
+    "2015-01",
+    "2015-02",
+    "2015-03",
+    "2015-04",
+    "2015-05",
+    "2015-06",
+    "2015-07",
+    "2015-08",
+    "2015-09",
+    "2015-10",
+    "2015-11",
+    "2015-12",
+    "2016-01",
+    "2016-02",
+    "2016-03",
+    "2016-04",
+    "2016-05",
+    "2016-06",
+    "2016-07",
+    "2016-08",
+    "2016-09",
+    "2016-10",
+    "2016-11",
+    "2016-12",
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-06",
+    "2019-07",
+    "2019-08",
+    "2019-09",
+    "2019-10",
+    "2019-11",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    120.02,
+    119.08,
+    117.22,
+    116.19,
+    115.63,
+    114.43,
+    113.55,
+    114.32,
+    113.08,
+    113.26,
+    113.65,
+    114.77,
+    113.64,
+    113.87,
+    110.09,
+    108.0,
+    108.88,
+    108.66,
+    110.11,
+    112.64,
+    113.81,
+    114.04,
+    114.2,
+    115.29,
+    118.69,
+    119.71,
+    117.21,
+    118.16,
+    118.11,
+    118.71,
+    119.24,
+    118.22,
+    119.24,
+    120.69,
+    120.06,
+    120.76,
+    122.93,
+    125.88,
+    124.92,
+    124.94,
+    122.65,
+    121.04,
+    120.28,
+    113.94,
+    104.88,
+    89.71,
+    96.79,
+    73.69,
+    42.02,
+    48.14,
+    47.93,
+    58.95,
+    51.98,
+    40.17,
+    41.43,
+    51.05,
+    56.78,
+    69.34,
+    77.05,
+    77.75,
+    71.55,
+    71.77,
+    71.5,
+    73.14,
+    79.26,
+    85.68,
+    92.16,
+    81.62,
+    71.83,
+    78.26,
+    84.67,
+    84.18,
+    83.77,
+    83.17,
+    82.09,
+    79.4,
+    75.83,
+    72.84,
+    69.75,
+    76.6,
+    75.16,
+    74.18,
+    72.22,
+    72.63,
+    72.65,
+    72.15,
+    69.93,
+    65.01,
+    64.7,
+    66.04,
+    70.63,
+    83.82,
+    80.75,
+    75.61,
+    73.89,
+    77.95,
+    79.32,
+    82.01,
+    83.96,
+    86.87,
+    89.43,
+    92.34,
+    88.64,
+    90.01,
+    90.41,
+    89.74,
+    91.01,
+    93.14,
+    92.42,
+    92.36,
+    91.6,
+    92.92,
+    95.3,
+    97.62,
+    96.95,
+    95.98,
+    95.57,
+    94.22,
+    94.42,
+    94.0,
+    94.34,
+    93.22,
+    92.78,
+    92.93,
+    90.87,
+    86.92,
+    90.3,
+    88.56,
+    88.7,
+    88.86,
+    88.32,
+    86.1,
+    87.82,
+    86.85,
+    86.77,
+    86.05,
+    87.04,
+    87.48,
+    87.15,
+    84.73,
+    83.16,
+    92.67,
+    95.44,
+    96.71,
+    99.78,
+    102.97,
+    103.65,
+    104.83,
+    101.76,
+    99.84,
+    102.62,
+    102.75,
+    102.69,
+    103.65,
+    103.14,
+    103.55,
+    105.64,
+    105.6,
+    103.42,
+    102.89,
+    105.81,
+    104.39,
+    102.33,
+    99.62,
+    100.03,
+    100.99,
+    97.28,
+    97.64,
+    97.14,
+    98.78,
+    97.47,
+    96.81,
+    97.66,
+    99.79,
+    101.55,
+    104.65,
+    105.22,
+    101.74,
+    88.22,
+    90.18,
+    91.84,
+    87.94,
+    89.32,
+    94.34,
+    98.05,
+    98.76,
+    99.75,
+    100.43,
+    101.55,
+    104.17,
+    103.62,
+    104.47,
+    107.21,
+    107.5,
+    108.79,
+    110.07,
+    110.35,
+    112.55,
+    113.36,
+    113.35,
+    112.31,
+    109.59,
+    110.08,
+    110.73,
+    109.98,
+    110.54,
+    110.92,
+    110.42,
+    110.87,
+    111.21,
+    111.38,
+    111.38,
+    110.26,
+    110.02,
+    109.04,
+    109.51,
+    109.52,
+    108.83,
+    107.78,
+    107.44,
+    106.79,
+    107.04,
+    107.38,
+    106.51,
+    104.21,
+    103.41,
+    103.77,
+    103.69,
+    104.88,
+    105.81,
+    106.95,
+    107.06,
+    107.47,
+    107.38,
+    109.18,
+    103.97,
+    97.08,
+    97.81,
+    94.71,
+    91.95,
+    92.6,
+    93.82,
+    97.86,
+    97.16,
+    96.14,
+    93.64,
+    96.11,
+    96.38,
+    96.17,
+    95.64,
+    98.88,
+    100.62,
+    100.75,
+    99.12,
+    98.13,
+    98.53,
+    97.01,
+    97.01,
+    98.2,
+    97.08,
+    93.29,
+    96.83,
+    99.11,
+    98.91,
+    100.45,
+    101.36,
+    102.63,
+    100.54,
+    99.6,
+    100.57,
+    103.07,
+    101.61,
+    102.35,
+    104.15,
+    104.2,
+    106.09,
+    106.7,
+    105.87,
+    105.68,
+    105.22,
+    105.13,
+    105.14,
+    104.59,
+    102.92,
+    102.32,
+    101.48,
+    101.33,
+    101.0,
+    100.84,
+    97.74,
+    96.91,
+    96.83,
+    96.96,
+    98.61,
+    97.92,
+    97.29,
+    95.01,
+    93.84,
+    97.8,
+    99.08,
+    100.76,
+    100.75,
+    99.75,
+    100.64,
+    100.37,
+    101.68,
+    103.04,
+    102.79,
+    103.51,
+    102.65,
+    102.55,
+    102.96,
+    104.56,
+    105.44,
+    97.01,
+    95.15,
+    101.42,
+    104.89,
+    101.23,
+    98.38,
+    96.82,
+    96.88,
+    99.54,
+    98.69,
+    98.75,
+    98.39,
+    97.45,
+    96.75,
+    97.58,
+    97.4,
+    97.44,
+    98.13,
+    98.56,
+    99.1,
+    98.61,
+    99.01,
+    98.95,
+    97.81,
+    99.15,
+    100.66,
+    101.95,
+    101.93,
+    101.7,
+    102.38,
+    105.36,
+    104.06,
+    100.63,
+    98.56,
+    98.31,
+    99.83,
+    99.94,
+    102.6,
+    104.16,
+    104.92,
+    103.74,
+    103.27,
+    103.5,
+    101.77,
+    102.16,
+    101.6,
+    101.4,
+    101.49,
+    102.02,
+    100.89,
+    100.67,
+    99.13,
+    99.04,
+    99.39,
+    100.58,
+    100.12,
+    101.06,
+    100.79,
+    99.23,
+    97.05,
+    97.17,
+    95.47,
+    95.92,
+    95.98,
+    95.99,
+    96.05,
+    94.41,
+    94.74,
+    94.78,
+    94.48,
+    93.16,
+    92.3,
+    93.21,
+    91.26,
+    88.87,
+    88.33,
+    87.91,
+    87.74,
+    87.75,
+    86.85,
+    86.13
+   ],
+   "unit": "",
+   "src": "reer",
+   "grade": "reported",
+   "dec": 1,
+   "note": "BIS broad index adjusted by consumer prices, 2020 = 100"
+  },
+  "reer10": {
+   "name": "Real effective rate, ten years",
+   "x": [
+    "2016-12",
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-06",
+    "2019-07",
+    "2019-08",
+    "2019-09",
+    "2019-10",
+    "2019-11",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    106.09,
+    106.7,
+    105.87,
+    105.68,
+    105.22,
+    105.13,
+    105.14,
+    104.59,
+    102.92,
+    102.32,
+    101.48,
+    101.33,
+    101.0,
+    100.84,
+    97.74,
+    96.91,
+    96.83,
+    96.96,
+    98.61,
+    97.92,
+    97.29,
+    95.01,
+    93.84,
+    97.8,
+    99.08,
+    100.76,
+    100.75,
+    99.75,
+    100.64,
+    100.37,
+    101.68,
+    103.04,
+    102.79,
+    103.51,
+    102.65,
+    102.55,
+    102.96,
+    104.56,
+    105.44,
+    97.01,
+    95.15,
+    101.42,
+    104.89,
+    101.23,
+    98.38,
+    96.82,
+    96.88,
+    99.54,
+    98.69,
+    98.75,
+    98.39,
+    97.45,
+    96.75,
+    97.58,
+    97.4,
+    97.44,
+    98.13,
+    98.56,
+    99.1,
+    98.61,
+    99.01,
+    98.95,
+    97.81,
+    99.15,
+    100.66,
+    101.95,
+    101.93,
+    101.7,
+    102.38,
+    105.36,
+    104.06,
+    100.63,
+    98.56,
+    98.31,
+    99.83,
+    99.94,
+    102.6,
+    104.16,
+    104.92,
+    103.74,
+    103.27,
+    103.5,
+    101.77,
+    102.16,
+    101.6,
+    101.4,
+    101.49,
+    102.02,
+    100.89,
+    100.67,
+    99.13,
+    99.04,
+    99.39,
+    100.58,
+    100.12,
+    101.06,
+    100.79,
+    99.23,
+    97.05,
+    97.17,
+    95.47,
+    95.92,
+    95.98,
+    95.99,
+    96.05,
+    94.41,
+    94.74,
+    94.78,
+    94.48,
+    93.16,
+    92.3,
+    93.21,
+    91.26,
+    88.87,
+    88.33,
+    87.91,
+    87.74,
+    87.75,
+    86.85,
+    86.13
+   ],
+   "unit": "",
+   "src": "reer",
+   "grade": "reported",
+   "dec": 1
+  },
+  "neer10": {
+   "name": "Nominal effective rate, ten years",
+   "x": [
+    "2016-12",
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-06",
+    "2019-07",
+    "2019-08",
+    "2019-09",
+    "2019-10",
+    "2019-11",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    111.02,
+    110.88,
+    110.01,
+    109.77,
+    109.36,
+    108.89,
+    108.13,
+    107.34,
+    106.06,
+    105.64,
+    104.91,
+    104.71,
+    103.84,
+    103.17,
+    100.47,
+    99.11,
+    98.98,
+    99.13,
+    100.25,
+    99.4,
+    99.22,
+    97.44,
+    96.14,
+    99.71,
+    100.27,
+    101.53,
+    102.24,
+    101.17,
+    101.87,
+    101.12,
+    101.86,
+    102.97,
+    102.93,
+    104.27,
+    103.8,
+    103.7,
+    103.93,
+    105.45,
+    106.55,
+    97.37,
+    94.74,
+    100.69,
+    104.07,
+    100.94,
+    98.53,
+    97.06,
+    97.05,
+    99.2,
+    98.35,
+    98.46,
+    98.66,
+    97.61,
+    96.75,
+    97.36,
+    97.28,
+    97.54,
+    98.55,
+    99.24,
+    100.23,
+    99.74,
+    99.84,
+    99.45,
+    99.28,
+    100.67,
+    101.7,
+    102.98,
+    102.75,
+    102.35,
+    103.62,
+    105.75,
+    104.86,
+    101.36,
+    98.83,
+    98.72,
+    100.3,
+    100.25,
+    102.65,
+    104.04,
+    104.8,
+    103.77,
+    103.81,
+    104.17,
+    102.31,
+    101.94,
+    101.16,
+    100.87,
+    101.57,
+    101.32,
+    100.02,
+    99.98,
+    98.57,
+    99.07,
+    99.79,
+    101.18,
+    100.63,
+    101.09,
+    100.64,
+    99.94,
+    98.57,
+    97.02,
+    94.21,
+    95.04,
+    95.05,
+    95.05,
+    95.33,
+    93.65,
+    93.88,
+    93.74,
+    93.08,
+    91.76,
+    90.97,
+    91.51,
+    89.83,
+    87.36,
+    86.48,
+    86.28,
+    86.23,
+    86.24,
+    85.35,
+    84.56
+   ],
+   "unit": "",
+   "src": "neer",
+   "grade": "reported",
+   "dec": 1
+  },
+  "y_idr": {
+   "name": "Rupiah per US dollar",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    16707.13,
+    16827.95,
+    16825.7,
+    16929.36,
+    17134.45,
+    17550.86,
+    17917.09,
+    18007.57,
+    17844.0,
+    17743.05,
+    17983.82,
+    18209.24
+   ],
+   "unit": "IDR",
+   "src": "oecd",
+   "grade": "reported",
+   "dec": 0
+  },
+  "v_idr": {
+   "name": "Rupiah",
+   "f": "index(100/y_idr)",
+   "unit": "",
+   "dec": 1
+  },
+  "y_krw": {
+   "name": "Korean won per US dollar",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    1465.355,
+    1455.496,
+    1447.2858,
+    1490.5177,
+    1483.7977,
+    1488.396,
+    1529.4619,
+    1486.0132,
+    1403.2186,
+    1359.209,
+    1337.3605,
+    1340.8895
+   ],
+   "unit": "KRW",
+   "src": "fxm",
+   "grade": "reported",
+   "dec": 0
+  },
+  "v_krw": {
+   "name": "Korean won",
+   "f": "index(100/y_krw)",
+   "unit": "",
+   "dec": 1
+  },
+  "y_myr": {
+   "name": "Malaysian ringgit per US dollar",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    4.0882,
+    4.0228,
+    3.911,
+    3.9496,
+    3.974,
+    3.9501,
+    4.0635,
+    4.0813,
+    4.0626,
+    4.0692,
+    4.0799,
+    4.0888
+   ],
+   "unit": "MYR",
+   "src": "fxm",
+   "grade": "reported",
+   "dec": 2
+  },
+  "v_myr": {
+   "name": "Malaysian ringgit",
+   "f": "index(100/y_myr)",
+   "unit": "",
+   "dec": 1
+  },
+  "y_inr": {
+   "name": "Indian rupee per US dollar",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    90.035,
+    90.9025,
+    90.7458,
+    92.8182,
+    93.4805,
+    95.5335,
+    94.96,
+    95.8573,
+    95.4443,
+    95.5124,
+    95.5167,
+    93.63
+   ],
+   "unit": "INR",
+   "src": "fxm",
+   "grade": "reported",
+   "dec": 2
+  },
+  "v_inr": {
+   "name": "Indian rupee",
+   "f": "index(100/y_inr)",
+   "unit": "",
+   "dec": 1
+  },
+  "y_thb": {
+   "name": "Thai baht per US dollar",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    31.575,
+    31.275,
+    31.2453,
+    32.2627,
+    32.285,
+    32.493,
+    32.899,
+    33.4927,
+    33.009,
+    33.2329,
+    33.651,
+    33.8005
+   ],
+   "unit": "THB",
+   "src": [
+    "fxm",
+    "g5"
+   ],
+   "grade": "reported",
+   "dec": 2
+  },
+  "v_thb": {
+   "name": "Thai baht",
+   "f": "index(100/y_thb)",
+   "unit": "",
+   "dec": 1
+  },
+  "y_eme": {
+   "name": "Dollar against emerging-market currencies",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    130.9317,
+    129.3619,
+    127.6815,
+    129.8318,
+    128.6356,
+    128.3104,
+    128.9353,
+    129.1848,
+    127.3196,
+    127.4285,
+    129.9673,
+    131.5982
+   ],
+   "unit": "",
+   "src": [
+    "eme",
+    "g5"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "y_broad": {
+   "name": "Dollar against all partners",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    120.1883,
+    119.2298,
+    117.906,
+    119.9199,
+    119.0363,
+    118.7792,
+    120.0835,
+    120.597,
+    118.8512,
+    119.2152,
+    121.4781,
+    122.7964
+   ],
+   "unit": "",
+   "src": "broad",
+   "grade": "reported",
+   "dec": 1
+  },
+  "i_usdidr": {
+   "name": "Dollar against the rupiah",
+   "f": "index(y_idr)",
+   "unit": "",
+   "dec": 1
+  },
+  "i_eme": {
+   "name": "Dollar against emerging-market currencies",
+   "f": "index(y_eme)",
+   "unit": "",
+   "dec": 1
+  },
+  "i_broad": {
+   "name": "Dollar against all partners",
+   "f": "index(y_broad)",
+   "unit": "",
+   "dec": 1
+  },
+  "eu18": {
+   "name": "Rupiah against the dollar",
+   "f": "pct(idr[2017-12],idr[2018-10])",
+   "unit": "%",
+   "period": "2017-12 to 2018-10"
+  },
+  "en18": {
+   "name": "Rupiah against trading partners",
+   "f": "pct(neer[2018-10],neer[2017-12])",
+   "unit": "%",
+   "period": "2017-12 to 2018-10"
+  },
+  "eu20": {
+   "name": "Rupiah against the dollar",
+   "f": "pct(idr[2020-02],idr[2020-04])",
+   "unit": "%",
+   "period": "2020-02 to 2020-04"
+  },
+  "en20": {
+   "name": "Rupiah against trading partners",
+   "f": "pct(neer[2020-04],neer[2020-02])",
+   "unit": "%",
+   "period": "2020-02 to 2020-04"
+  },
+  "eu22": {
+   "name": "Rupiah against the dollar",
+   "f": "pct(idr[2021-12],idr[2022-12])",
+   "unit": "%",
+   "period": "2021-12 to 2022-12"
+  },
+  "en22": {
+   "name": "Rupiah against trading partners",
+   "f": "pct(neer[2022-12],neer[2021-12])",
+   "unit": "%",
+   "period": "2021-12 to 2022-12"
+  },
+  "eu25": {
+   "name": "Rupiah against the dollar",
+   "f": "pct(idr[2024-12],idr[2025-12])",
+   "unit": "%",
+   "period": "2024-12 to 2025-12"
+  },
+  "en25": {
+   "name": "Rupiah against trading partners",
+   "f": "pct(neer[2025-12],neer[2024-12])",
+   "unit": "%",
+   "period": "2024-12 to 2025-12"
+  },
+  "eu26": {
+   "name": "Rupiah against the dollar",
+   "f": "pct(idr[2025-12],idr[2026-11])",
+   "unit": "%",
+   "period": "2025-12 to 2026-11"
+  },
+  "en26": {
+   "name": "Rupiah against trading partners",
+   "f": "pct(neer[2026-11],neer[2025-12])",
+   "unit": "%",
+   "period": "2025-12 to 2026-11"
+  },
+  "en2": {
+   "name": "Rupiah against trading partners over two years",
+   "f": "pct(neer[2026-11],neer[2024-12])",
+   "unit": "%",
+   "period": "2024-12 to 2026-11"
+  },
+  "own": {
+   "name": "The rupiah's own fall",
+   "f": "idr[2025-12]*(neer[2025-12]/neer[2026-11]-1)",
+   "unit": "IDR",
+   "dec": 0,
+   "period": "2025-12 to 2026-11",
+   "note": "What the rate would have moved by if the dollar had stood still against the BIS basket"
+  },
+  "usd_part": {
+   "name": "Dollar's move against the same partners",
+   "f": "idr[2026-11]-idr[2025-12]-own",
+   "unit": "IDR",
+   "dec": 0,
+   "period": "2025-12 to 2026-11"
+  },
+  "leg1": {
+   "name": "Dollar against the rupiah, December 2025 to August 2026",
+   "f": "pct(idr[2026-08],idr[2025-12])",
+   "unit": "%"
+  },
+  "leg1e": {
+   "name": "Dollar against emerging-market currencies, December 2025 to August 2026",
+   "f": "pct(y_eme[2026-08],y_eme[2025-12])",
+   "unit": "%"
+  },
+  "hold": {
+   "name": "Dollar against the rupiah, July to September 2026",
+   "f": "pct(idr[2026-09],idr[2026-07])",
+   "unit": "%"
+  },
+  "s0": {
+   "name": "Rupiah per dollar, end 2025",
+   "v": 16670,
+   "unit": "IDR",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "dec": 0,
+   "src": "ind"
+  },
+  "jis": {
+   "name": "Rupiah per dollar (JISDOR)",
+   "v": 18440,
+   "unit": "IDR",
+   "period": "2026-12-22",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Bank Indonesia reference rate, built from interbank trades",
+   "src": "jis"
+  },
+  "jis18": {
+   "name": "JISDOR on 18 December",
+   "v": 18423,
+   "unit": "IDR",
+   "period": "2026-12-18",
+   "grade": "reported",
+   "dec": 0,
+   "src": "jis"
+  },
+  "jisrec": {
+   "name": "Weakest JISDOR so far",
+   "v": 18448,
+   "unit": "IDR",
+   "period": "2026-12-17",
+   "grade": "reported",
+   "dec": 0,
+   "src": "jis"
+  },
+  "ytd": {
+   "name": "Rupiah against the dollar this year",
+   "f": "pct(s0,jis)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-22",
+   "note": "Loss in what one rupiah buys; the dollar price rose by more"
+  },
+  "a_krw": {
+   "name": "Korean won per dollar",
+   "v": 1444.55,
+   "unit": "KRW",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "dec": 2,
+   "src": "h10a"
+  },
+  "b_krw": {
+   "name": "Korean won per dollar",
+   "v": 1341.06,
+   "unit": "KRW",
+   "period": "2026-12-18",
+   "grade": "reported",
+   "dec": 2,
+   "src": "h10b"
+  },
+  "c_krw": {
+   "name": "Korean won against the dollar",
+   "f": "pct(a_krw,b_krw)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "a_cny": {
+   "name": "Chinese yuan per dollar",
+   "v": 6.9931,
+   "unit": "CNY",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "dec": 4,
+   "src": "h10a"
+  },
+  "b_cny": {
+   "name": "Chinese yuan per dollar",
+   "v": 6.703,
+   "unit": "CNY",
+   "period": "2026-12-18",
+   "grade": "reported",
+   "dec": 4,
+   "src": "h10b"
+  },
+  "c_cny": {
+   "name": "Chinese yuan against the dollar",
+   "f": "pct(a_cny,b_cny)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "a_sgd": {
+   "name": "Singapore dollar per dollar",
+   "v": 1.2859,
+   "unit": "SGD",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "dec": 4,
+   "src": "h10a"
+  },
+  "b_sgd": {
+   "name": "Singapore dollar per dollar",
+   "v": 1.302,
+   "unit": "SGD",
+   "period": "2026-12-18",
+   "grade": "reported",
+   "dec": 4,
+   "src": "h10b"
+  },
+  "c_sgd": {
+   "name": "Singapore dollar against the dollar",
+   "f": "pct(a_sgd,b_sgd)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "a_inr": {
+   "name": "Indian rupee per dollar",
+   "v": 89.84,
+   "unit": "INR",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "dec": 2,
+   "src": "h10a"
+  },
+  "b_inr": {
+   "name": "Indian rupee per dollar",
+   "v": 92.31,
+   "unit": "INR",
+   "period": "2026-12-18",
+   "grade": "reported",
+   "dec": 2,
+   "src": "h10b"
+  },
+  "c_inr": {
+   "name": "Indian rupee against the dollar",
+   "f": "pct(a_inr,b_inr)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "a_myr": {
+   "name": "Malaysian ringgit per dollar",
+   "v": 4.056,
+   "unit": "MYR",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "dec": 4,
+   "src": "h10a"
+  },
+  "b_myr": {
+   "name": "Malaysian ringgit per dollar",
+   "v": 4.182,
+   "unit": "MYR",
+   "period": "2026-12-18",
+   "grade": "reported",
+   "dec": 4,
+   "src": "h10b"
+  },
+  "c_myr": {
+   "name": "Malaysian ringgit against the dollar",
+   "f": "pct(a_myr,b_myr)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "a_twd": {
+   "name": "Taiwan dollar per dollar",
+   "v": 31.37,
+   "unit": "TWD",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "dec": 2,
+   "src": "h10a"
+  },
+  "b_twd": {
+   "name": "Taiwan dollar per dollar",
+   "v": 33.14,
+   "unit": "TWD",
+   "period": "2026-12-18",
+   "grade": "reported",
+   "dec": 2,
+   "src": "h10b"
+  },
+  "c_twd": {
+   "name": "Taiwan dollar against the dollar",
+   "f": "pct(a_twd,b_twd)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "a_thb": {
+   "name": "Thai baht per dollar",
+   "v": 31.49,
+   "unit": "THB",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "dec": 2,
+   "src": "h10a"
+  },
+  "b_thb": {
+   "name": "Thai baht per dollar",
+   "v": 34.22,
+   "unit": "THB",
+   "period": "2026-12-18",
+   "grade": "reported",
+   "dec": 2,
+   "src": "h10b"
+  },
+  "c_thb": {
+   "name": "Thai baht against the dollar",
+   "f": "pct(a_thb,b_thb)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "a_php": {
+   "name": "Philippine peso per dollar",
+   "v": 58.79,
+   "unit": "PHP",
+   "period": "2025-12-31",
+   "grade": "press",
+   "dec": 2,
+   "src": "spin"
+  },
+  "b_php": {
+   "name": "Philippine peso per dollar",
+   "v": 64.185,
+   "unit": "PHP",
+   "period": "2026-12-18",
+   "grade": "press",
+   "dec": 2,
+   "src": "peso"
+  },
+  "c_php": {
+   "name": "Philippine peso against the dollar",
+   "f": "pct(a_php,b_php)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "c_idr": {
+   "name": "Rupiah against the dollar",
+   "f": "pct(s0,jis18)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "c_avg": {
+   "name": "Average of eight Asian peers",
+   "f": "avg(c_krw,c_cny,c_sgd,c_inr,c_myr,c_twd,c_thb,c_php)",
+   "unit": "%",
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "c_share": {
+   "name": "Share of the fall that peers also had",
+   "f": "share(c_avg,c_idr)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2025-12-31 to 2026-12-18"
+  },
+  "bnov": {
+   "name": "Dollar against all partners, average",
+   "v": 122.7964,
+   "unit": "",
+   "period": "2026-11",
+   "grade": "reported",
+   "dec": 1,
+   "src": "g5"
+  },
+  "bd18": {
+   "name": "Dollar against all partners",
+   "v": 125.8799,
+   "unit": "",
+   "period": "2026-12-18",
+   "grade": "reported",
+   "dec": 1,
+   "src": "h10b"
+  },
+  "lateb": {
+   "name": "Broad dollar since November",
+   "f": "pct(bd18,bnov)",
+   "unit": "%",
+   "period": "2026-11 to 2026-12-18"
+  },
+  "usd5": {
+   "name": "Rupiah per dollar added by a five percent stronger dollar",
+   "f": "jis*0.05",
+   "unit": "IDR",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "bi": {
+   "name": "Bank Indonesia policy rate",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    4.75,
+    4.75,
+    4.75,
+    4.75,
+    4.75,
+    5.25,
+    5.75,
+    5.75,
+    5.75,
+    5.75,
+    5.75,
+    6.0,
+    6.25
+   ],
+   "unit": "%",
+   "src": [
+    "dec",
+    "nov",
+    "lkm",
+    "jun",
+    "feb",
+    "ratehist"
+   ],
+   "grade": "reported",
+   "dec": 2,
+   "note": "Month end"
+  },
+  "fed": {
+   "name": "Federal Reserve rate, top of range",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    3.75,
+    3.75,
+    3.75,
+    3.75,
+    3.75,
+    3.75,
+    3.75,
+    3.75,
+    3.75,
+    4.0,
+    4.0,
+    4.0,
+    4.25
+   ],
+   "unit": "%",
+   "src": [
+    "f25",
+    "fsep",
+    "fdec"
+   ],
+   "grade": "reported",
+   "dec": 2,
+   "note": "Month end"
+  },
+  "gap": {
+   "name": "Bank Indonesia rate less Fed rate",
+   "f": "bi-fed",
+   "unit": "pp",
+   "dec": 2
+  },
+  "bihike": {
+   "name": "Bank Indonesia increases since April",
+   "f": "bi[2026-12]-bi[2026-04]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "cred": {
+   "name": "Bank lending growth",
+   "x": [
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-11"
+   ],
+   "v": [
+    11.51,
+    12.67,
+    13.58,
+    13.79
+   ],
+   "unit": "%",
+   "src": [
+    "jun",
+    "aug",
+    "dec"
+   ],
+   "grade": "reported",
+   "dec": 1,
+   "note": "On a year earlier. August to October not collected"
+  },
+  "cpi": {
+   "name": "Indonesian inflation",
+   "v": 3.01,
+   "unit": "%",
+   "period": "2026-11",
+   "grade": "reported",
+   "dec": 1,
+   "src": "dec"
+  },
+  "uscpi": {
+   "name": "US inflation",
+   "v": 3.7,
+   "unit": "%",
+   "period": "2026-11",
+   "grade": "reported",
+   "src": "bls"
+  },
+  "rrid": {
+   "name": "Indonesian policy rate after inflation",
+   "f": "bi[2026-12]-cpi",
+   "unit": "%",
+   "period": "2026-12"
+  },
+  "rrus": {
+   "name": "US policy rate after inflation",
+   "f": "fed[2026-12]-uscpi",
+   "unit": "%",
+   "period": "2026-12"
+  },
+  "rrgap": {
+   "name": "Real rate gap",
+   "f": "rrid-rrus",
+   "unit": "pp",
+   "period": "2026-12"
+  },
+  "sbnbuy": {
+   "name": "Government bonds bought by Bank Indonesia in the market",
+   "v": 135,
+   "unit": "IDR tn",
+   "period": "January to October 2026",
+   "grade": "press",
+   "src": "sbn"
+  },
+  "q_ca": {
+   "name": "Current account",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -2.42,
+    -2.999,
+    -2.023,
+    -1.142,
+    -0.07,
+    -2.892,
+    4.068,
+    -2.358,
+    -3.665,
+    -12.592,
+    -2.022
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_nonoil": {
+   "name": "Non-oil goods",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    15.12,
+    15.194,
+    14.684,
+    17.781,
+    18.839,
+    15.678,
+    20.814,
+    16.517,
+    15.273,
+    12.136,
+    18.191
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_oilgas": {
+   "name": "Oil and gas",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -5.508,
+    -4.636,
+    -4.447,
+    -5.055,
+    -4.685,
+    -4.203,
+    -4.906,
+    -5.744,
+    -5.115,
+    -10.149,
+    -7.441
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_serv": {
+   "name": "Services",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -4.214,
+    -4.978,
+    -4.188,
+    -5.105,
+    -5.402,
+    -5.296,
+    -4.281,
+    -5.225,
+    -4.446,
+    -6.037,
+    -5.04
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_prim": {
+   "name": "Profits and interest paid abroad (net)",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -8.837,
+    -9.459,
+    -8.558,
+    -8.962,
+    -9.291,
+    -9.793,
+    -9.415,
+    -9.122,
+    -9.155,
+    -9.667,
+    -9.51
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_sec": {
+   "name": "Remittances and transfers",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    1.304,
+    1.432,
+    1.521,
+    1.621,
+    1.553,
+    1.68,
+    1.731,
+    1.755,
+    1.753,
+    1.76,
+    1.807
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_othg": {
+   "name": "Other goods",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -0.285,
+    -0.552,
+    -1.035,
+    -1.423,
+    -1.085,
+    -0.96,
+    0.126,
+    -0.539,
+    -1.977,
+    -0.635,
+    -0.028
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_fdi": {
+   "name": "Direct investment (net)",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    4.822,
+    2.354,
+    5.136,
+    3.57,
+    2.767,
+    4.013,
+    4.479,
+    3.609,
+    3.725,
+    3.082,
+    2.259
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_port": {
+   "name": "Portfolio investment (net)",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -2.089,
+    3.08,
+    9.77,
+    -2.525,
+    1.042,
+    -8.039,
+    -6.897,
+    4.717,
+    0.258,
+    9.934,
+    -0.23
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_ovr": {
+   "name": "Overall balance",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -5.97,
+    -0.557,
+    5.867,
+    7.87,
+    -0.787,
+    -6.743,
+    -6.384,
+    6.072,
+    -9.145,
+    -0.882,
+    0.08
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_fina": {
+   "name": "Indonesians' money going abroad",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -9.191,
+    -6.867,
+    -10.467,
+    -0.837,
+    -6.813,
+    -5.553,
+    -9.387,
+    -4.185,
+    -10.506,
+    -13.325,
+    -4.458
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_finl": {
+   "name": "Foreign money coming in",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    6.808,
+    9.437,
+    18.521,
+    10.298,
+    6.44,
+    1.293,
+    0.621,
+    13.403,
+    6.554,
+    25.154,
+    6.483
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_otha": {
+   "name": "Deposits, loans and trade credit placed abroad",
+   "x": [
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -6.518,
+    -3.622,
+    -7.958,
+    1.872,
+    -5.424,
+    -4.746,
+    -6.527,
+    -1.24,
+    -8.053,
+    -10.016,
+    -1.547
+   ],
+   "unit": "USD bn",
+   "src": "npi",
+   "grade": "reported",
+   "dec": 1
+  },
+  "q_inc": {
+   "name": "Services, income and other goods",
+   "f": "q_serv+q_prim+q_sec+q_othg",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "q_rest": {
+   "name": "Other flows and errors",
+   "f": "q_ovr-q_ca-q_fdi-q_port",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "n_ca25": {
+   "name": "Current account",
+   "f": "q_ca[Q1 2025]+q_ca[Q2 2025]+q_ca[Q3 2025]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2025"
+  },
+  "n_ca26": {
+   "name": "Current account",
+   "f": "q_ca[Q1 2026]+q_ca[Q2 2026]+q_ca[Q3 2026]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2026"
+  },
+  "n_fina25": {
+   "name": "Money Indonesians moved abroad",
+   "f": "q_fina[Q1 2025]+q_fina[Q2 2025]+q_fina[Q3 2025]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2025"
+  },
+  "n_fina26": {
+   "name": "Money Indonesians moved abroad",
+   "f": "q_fina[Q1 2026]+q_fina[Q2 2026]+q_fina[Q3 2026]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2026"
+  },
+  "n_finl25": {
+   "name": "Foreign money coming in",
+   "f": "q_finl[Q1 2025]+q_finl[Q2 2025]+q_finl[Q3 2025]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2025"
+  },
+  "n_finl26": {
+   "name": "Foreign money coming in",
+   "f": "q_finl[Q1 2026]+q_finl[Q2 2026]+q_finl[Q3 2026]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2026"
+  },
+  "n_otha26": {
+   "name": "Deposits, loans and trade credit Indonesians placed abroad",
+   "f": "q_otha[Q1 2026]+q_otha[Q2 2026]+q_otha[Q3 2026]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2026"
+  },
+  "r0": {
+   "name": "Foreign reserves",
+   "v": 156.471,
+   "unit": "USD bn",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "r1": {
+   "name": "Foreign reserves",
+   "v": 146.32,
+   "unit": "USD bn",
+   "period": "2026-09-30",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "n_oth": {
+   "name": "Capital account, errors and revaluation",
+   "f": "r1-r0-n_ca26-n_finl26-n_fina26",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2026"
+  },
+  "l_ps": {
+   "name": "Securities of the state and central bank",
+   "v": 17.935,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Sum of three quarters, public-sector portfolio liabilities",
+   "src": "npi"
+  },
+  "l_po": {
+   "name": "Loans and deposits to the state and central bank",
+   "v": 10.254,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Sum of three quarters, public-sector other liabilities",
+   "src": "npi"
+  },
+  "l_fdi": {
+   "name": "Direct investment into Indonesia",
+   "v": 15.658,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Sum of three quarters",
+   "src": "npi"
+  },
+  "l_pp": {
+   "name": "Shares and bonds of private companies",
+   "v": -4.155,
+   "unit": "USD bn",
+   "period": "9M 2026",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Sum of three quarters",
+   "src": "npi"
+  },
+  "l_rest": {
+   "name": "Private loans and derivatives",
+   "f": "n_finl26-l_ps-l_po-l_fdi-l_pp",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2026"
+  },
+  "l_state": {
+   "name": "Share lent to the state and central bank",
+   "f": "(l_ps+l_po)/n_finl26*100",
+   "unit": "%",
+   "dec": 0,
+   "period": "9M 2026"
+  },
+  "d_oilgas": {
+   "name": "Change in oil and gas",
+   "f": "q_oilgas[Q2 2026]-q_oilgas[Q2 2025]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "Q2 2026 on a year earlier"
+  },
+  "d_nonoil": {
+   "name": "Change in non-oil goods",
+   "f": "q_nonoil[Q2 2026]-q_nonoil[Q2 2025]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "Q2 2026 on a year earlier"
+  },
+  "d_serv": {
+   "name": "Change in services",
+   "f": "q_serv[Q2 2026]-q_serv[Q2 2025]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "Q2 2026 on a year earlier"
+  },
+  "d_rest": {
+   "name": "Change in income, transfers and other goods",
+   "f": "q_ca[Q2 2026]-q_ca[Q2 2025]-d_oilgas-d_nonoil-d_serv",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "Q2 2026 on a year earlier"
+  },
+  "cagdp2": {
+   "name": "Current account, share of GDP",
+   "v": -3.4,
+   "unit": "%",
+   "period": "Q2 2026",
+   "grade": "reported",
+   "src": "npi"
+  },
+  "cagdp3": {
+   "name": "Current account, share of GDP",
+   "v": -0.5,
+   "unit": "%",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "npi"
+  },
+  "brent": {
+   "name": "Brent crude, monthly average",
+   "x": [
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    79.27,
+    75.44,
+    72.73,
+    68.13,
+    64.45,
+    71.44,
+    71.04,
+    67.87,
+    67.99,
+    64.54,
+    63.8,
+    62.54,
+    66.6,
+    70.89,
+    103.13,
+    117.29,
+    107.14,
+    85.4,
+    83.76,
+    91.08,
+    114.16,
+    123.93,
+    95.66
+   ],
+   "unit": "USD /bbl",
+   "src": "eia",
+   "grade": "reported",
+   "dec": 0
+  },
+  "t0": {
+   "name": "Trade surplus",
+   "v": 35.92,
+   "unit": "USD bn",
+   "period": "January to October 2025",
+   "grade": "press",
+   "src": "trade"
+  },
+  "t1": {
+   "name": "Trade surplus",
+   "v": 12.26,
+   "unit": "USD bn",
+   "period": "January to October 2026",
+   "grade": "press",
+   "src": "trade"
+  },
+  "t_o": {
+   "name": "Larger oil and gas deficit",
+   "v": -11.95,
+   "unit": "USD bn",
+   "period": "January to October 2026",
+   "grade": "press",
+   "src": "trade"
+  },
+  "t_n": {
+   "name": "Smaller non-oil surplus",
+   "v": -11.71,
+   "unit": "USD bn",
+   "period": "January to October 2026",
+   "grade": "press",
+   "src": "trade"
+  },
+  "imp": {
+   "name": "Growth of imports",
+   "v": 19.71,
+   "unit": "%",
+   "period": "January to October 2026",
+   "grade": "press",
+   "src": "trade"
+  },
+  "expg": {
+   "name": "Growth of exports",
+   "v": 6.56,
+   "unit": "%",
+   "period": "January to October 2026",
+   "grade": "press",
+   "src": "trade"
+  },
+  "toct": {
+   "name": "Trade surplus",
+   "v": 1.65,
+   "unit": "USD bn",
+   "period": "2026-10",
+   "grade": "reported",
+   "dec": 2,
+   "src": "dec"
+  },
+  "res": {
+   "name": "Foreign reserves, month end",
+   "x": [
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    150.1,
+    156.5,
+    154.6,
+    151.9,
+    148.2,
+    146.2,
+    144.9,
+    145.6,
+    145.3,
+    146.5,
+    146.3,
+    146.8,
+    147.9
+   ],
+   "unit": "USD bn",
+   "src": [
+    "cadinf",
+    "npi"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "cover": {
+   "name": "Months of imports and state debt payments covered",
+   "x": [
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Nov 26"
+   ],
+   "v": [
+    6.5,
+    6.5,
+    6.1,
+    6.0,
+    6.2,
+    5.8,
+    5.4,
+    5.2,
+    5.1
+   ],
+   "unit": "months",
+   "src": [
+    "npi",
+    "cadev"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "norm": {
+   "name": "International minimum",
+   "v": 3,
+   "unit": "months",
+   "period": "2026-11",
+   "grade": "reported",
+   "dec": 0,
+   "src": "cadev"
+  },
+  "uln": {
+   "name": "External debt",
+   "v": 461.3,
+   "unit": "USD bn",
+   "period": "2026-10",
+   "grade": "reported",
+   "src": "uln"
+  },
+  "ulong": {
+   "name": "Share of external debt that is long term",
+   "v": 84.1,
+   "unit": "%",
+   "period": "2026-10",
+   "grade": "reported",
+   "src": "uln"
+  },
+  "ugdp": {
+   "name": "External debt, share of GDP",
+   "v": 30.8,
+   "unit": "%",
+   "period": "2026-10",
+   "grade": "reported",
+   "src": "uln"
+  },
+  "ulg": {
+   "name": "Owed by the government",
+   "v": 221.1,
+   "unit": "USD bn",
+   "period": "2026-10",
+   "grade": "reported",
+   "src": "uln"
+  },
+  "ust": {
+   "name": "Short-term external debt",
+   "f": "uln*(100-ulong)/100",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "ucov": {
+   "name": "Reserves over short-term external debt",
+   "f": "res[last]/ust",
+   "unit": "x",
+   "period": "2026-11"
+  },
+  "gdp": {
+   "name": "Yearly GDP implied by the debt ratio",
+   "f": "uln/ugdp*100",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "2026-10"
+  },
+  "ca9g": {
+   "name": "Current account deficit, share of GDP",
+   "f": "abs(n_ca26)/(gdp*0.75)*100",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "hedge": {
+   "name": "Hedging contracts sold since June",
+   "v": 15.67,
+   "unit": "USD bn",
+   "period": "2026-12-15",
+   "grade": "reported",
+   "dec": 1,
+   "src": "dec"
+  },
+  "fallres": {
+   "name": "Fall in reserves to the low point",
+   "f": "res[2026-05]-res[2025-12]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "sf": {
+   "name": "SRBI held by foreigners",
+   "v": 28.5,
+   "unit": "%",
+   "period": "2026-09-30",
+   "grade": "reported",
+   "src": "npi"
+  },
+  "sfu": {
+   "name": "SRBI held by foreigners",
+   "v": 16.4,
+   "unit": "USD bn",
+   "period": "2026-09-30",
+   "grade": "reported",
+   "src": "npi"
+  },
+  "sfj": {
+   "name": "SRBI held by foreigners",
+   "v": 23.32,
+   "unit": "%",
+   "period": "2026-06-15",
+   "grade": "reported",
+   "src": "jun"
+  },
+  "hund": {
+   "name": "All SRBI",
+   "v": 100,
+   "unit": "%",
+   "period": "2026-09-30",
+   "grade": "reported",
+   "dec": 0,
+   "src": "npi"
+  },
+  "i2_srbi": {
+   "name": "SRBI",
+   "v": 8.5,
+   "unit": "USD bn",
+   "period": "Q2 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "i3_srbi": {
+   "name": "SRBI",
+   "v": -0.015,
+   "unit": "USD bn",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "i2_sun": {
+   "name": "Rupiah government bonds",
+   "v": 1.7,
+   "unit": "USD bn",
+   "period": "Q2 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "i3_sun": {
+   "name": "Rupiah government bonds",
+   "v": 1.4,
+   "unit": "USD bn",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "i2_gb": {
+   "name": "Government dollar and other foreign bonds",
+   "v": 3.8,
+   "unit": "USD bn",
+   "period": "Q2 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "i3_gb": {
+   "name": "Government dollar and other foreign bonds",
+   "v": 0.1,
+   "unit": "USD bn",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "i2_eq": {
+   "name": "Shares",
+   "v": -3.1,
+   "unit": "USD bn",
+   "period": "Q2 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "i3_eq": {
+   "name": "Shares",
+   "v": -0.8,
+   "unit": "USD bn",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "npi"
+  },
+  "q4in": {
+   "name": "Net capital inflow",
+   "v": 5.09,
+   "unit": "USD bn",
+   "period": "1 October to 14 December 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "dec"
+  },
+  "q4eq": {
+   "name": "Net outflow from shares",
+   "v": 1.31,
+   "unit": "USD bn",
+   "period": "1 October to 14 December 2026",
+   "grade": "reported",
+   "dec": 1,
+   "src": "dec"
+  },
+  "dhe": {
+   "name": "Change in export dollars converted to rupiah",
+   "v": -37.4,
+   "unit": "%",
+   "period": "June to August 2026",
+   "grade": "press",
+   "src": "kon"
+  },
+  "dhes": {
+   "name": "Change in export dollars kept as dollars",
+   "v": 273.1,
+   "unit": "%",
+   "period": "June to August 2026",
+   "grade": "press",
+   "dec": 0,
+   "src": "kon"
+  },
+  "capo": {
+   "name": "Old cap on converting export dollars",
+   "v": 50,
+   "unit": "%",
+   "period": "June to November 2026",
+   "grade": "reported",
+   "dec": 0,
+   "src": "ekon"
+  },
+  "capn": {
+   "name": "New cap on converting export dollars",
+   "v": 100,
+   "unit": "%",
+   "period": "2026-12-01",
+   "grade": "press",
+   "dec": 0,
+   "src": "gapki"
+  },
+  "lim0": {
+   "name": "Monthly limit on undocumented dollar purchases, before",
+   "v": 100000,
+   "unit": "USD",
+   "period": "early 2026",
+   "grade": "press",
+   "dec": 0,
+   "src": "cnbc"
+  },
+  "lim1": {
+   "name": "Monthly limit on undocumented dollar purchases, now",
+   "v": 10000,
+   "unit": "USD",
+   "period": "from 1 July 2026",
+   "grade": "reported",
+   "dec": 0,
+   "src": "jun"
+  },
+  "cut1": {
+   "name": "Fewer dollars bought per day after the first cut",
+   "v": 16,
+   "unit": "USD m",
+   "period": "2026-06",
+   "grade": "press",
+   "src": "cnbc"
+  },
+  "cut2": {
+   "name": "Fewer dollars bought per day after the second cut",
+   "v": 9,
+   "unit": "USD m",
+   "period": "2026-06",
+   "grade": "press",
+   "note": "Bank Indonesia deputy governor, translated; the wording can also be read as the new daily total",
+   "src": "cnbc"
+  },
+  "outday": {
+   "name": "Dollars Indonesians placed abroad per working day",
+   "f": "abs(n_otha26)*1000/190",
+   "unit": "USD m",
+   "dec": 0,
+   "period": "9M 2026",
+   "note": "190 working days assumed"
+  },
+  "dpk": {
+   "name": "Growth of foreign-currency deposits, in rupiah",
+   "v": 20.6,
+   "unit": "%",
+   "period": "2026-10",
+   "grade": "press",
+   "src": "lps"
+  },
+  "dpkfx": {
+   "name": "Rupiah price of a dollar, change on a year",
+   "f": "pct(idr[2026-10],idr[2025-10])",
+   "unit": "%",
+   "period": "2026-10"
+  },
+  "dpkusd": {
+   "name": "Growth of foreign-currency deposits, in dollars",
+   "f": "((1+dpk/100)/(1+dpkfx/100)-1)*100",
+   "unit": "%",
+   "period": "2026-10",
+   "note": "Uses monthly average rates; treats all deposits as dollars"
+  },
+  "dsi": {
+   "name": "Coal, palm oil and ferroalloys, share of exports",
+   "v": 23.4,
+   "unit": "%",
+   "period": "2025",
+   "grade": "reported",
+   "src": "ekon"
+  },
+  "re98": {
+   "name": "Real rate now against June 1998",
+   "f": "reer[2026-11]/reer[1998-06]",
+   "unit": "x",
+   "period": "2026-11"
+  },
+  "reavg": {
+   "name": "Real rate, average of ten years",
+   "f": "avg(reer10)",
+   "unit": "",
+   "dec": 1,
+   "period": "2016-12 to 2026-11"
+  },
+  "neavg": {
+   "name": "Nominal rate, average of ten years",
+   "f": "avg(neer10)",
+   "unit": "",
+   "dec": 1,
+   "period": "2016-12 to 2026-11"
+  },
+  "reer10_lo": {
+   "name": "Real effective rate, ten years, low",
+   "f": "min(reer10)",
+   "unit": "",
+   "dec": 1,
+   "period": "2016-12 to 2026-11"
+  },
+  "reer10_hi": {
+   "name": "Real effective rate, ten years, high",
+   "f": "max(reer10)",
+   "unit": "",
+   "dec": 1,
+   "period": "2016-12 to 2026-11"
+  },
+  "neer10_lo": {
+   "name": "Nominal effective rate, ten years, low",
+   "f": "min(neer10)",
+   "unit": "",
+   "dec": 1,
+   "period": "2016-12 to 2026-11"
+  },
+  "neer10_hi": {
+   "name": "Nominal effective rate, ten years, high",
+   "f": "max(neer10)",
+   "unit": "",
+   "dec": 1,
+   "period": "2016-12 to 2026-11"
+  },
+  "regap": {
+   "name": "Real rate against its ten-year average",
+   "f": "pct(reer[2026-11],reavg)",
+   "unit": "%",
+   "period": "2026-11"
+  },
+  "u98": {
+   "name": "Rupiah per dollar at the 1998 low",
+   "v": 16800,
+   "unit": "IDR",
+   "period": "1998-06",
+   "grade": "press",
+   "dec": 0,
+   "src": "budget"
+  },
+  "gs": {
+   "name": "Passive outflow if Indonesia leaves the MSCI indexes",
+   "v": 5.6,
+   "unit": "USD bn",
+   "period": "2026-10-19",
+   "grade": "press",
+   "dec": 1,
+   "note": "Goldman Sachs estimate",
+   "src": "gs"
+  },
+  "cad9": {
+   "name": "Current account deficit",
+   "f": "abs(n_ca26)",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2026"
+  },
+  "oa9": {
+   "name": "Deposits, loans and trade credit placed abroad",
+   "f": "abs(n_otha26)",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "9M 2026"
+  },
+  "gsres": {
+   "name": "MSCI outflow as a share of reserves",
+   "f": "share(gs,res[last])",
+   "unit": "%",
+   "period": "2026-11"
+  },
+  "cdsg": {
+   "name": "Indonesia credit insurance cost above peers",
+   "v": 47,
+   "unit": "bp",
+   "period": "2026-12-07",
+   "grade": "press",
+   "src": "cds"
+  },
+  "cdsg0": {
+   "name": "Indonesia credit insurance cost above peers",
+   "v": 19,
+   "unit": "bp",
+   "period": "2025-12-31",
+   "grade": "press",
+   "src": "cds"
+  },
+  "cdsgg": {
+   "name": "Indonesia credit insurance cost above peers",
+   "v": 7,
+   "unit": "bp",
+   "period": "2024-12-31",
+   "grade": "press",
+   "src": "cds"
+  },
+  "defi": {
+   "name": "Budget deficit, share of GDP",
+   "v": 1.8,
+   "unit": "%",
+   "period": "2026-11-30",
+   "grade": "press",
+   "src": "budget"
+  },
+  "fown0": {
+   "name": "Foreign share of rupiah government bonds, before the pandemic",
+   "v": 40,
+   "unit": "%",
+   "period": "2019",
+   "grade": "press",
+   "dec": 0,
+   "note": "Reported as nearly 40%",
+   "src": "reut"
+  },
+  "fown1": {
+   "name": "Foreign share of rupiah government bonds",
+   "v": 12.6,
+   "unit": "%",
+   "period": "2026-06",
+   "grade": "press",
+   "src": "reut"
+  },
+  "p_febl": {
+   "name": "Forecast deficit, low end",
+   "v": 0.1,
+   "unit": "%",
+   "period": "2026-02",
+   "grade": "reported",
+   "src": "feb"
+  },
+  "p_febh": {
+   "name": "Forecast deficit, high end",
+   "v": 0.9,
+   "unit": "%",
+   "period": "2026-02",
+   "grade": "reported",
+   "src": "feb"
+  },
+  "p_febm": {
+   "name": "Forecast deficit, middle",
+   "f": "avg(p_febl,p_febh)",
+   "unit": "%",
+   "period": "2026-02"
+  },
+  "p_junl": {
+   "name": "Forecast deficit, low end",
+   "v": 0.5,
+   "unit": "%",
+   "period": "2026-06",
+   "grade": "reported",
+   "src": "jun"
+  },
+  "p_junh": {
+   "name": "Forecast deficit, high end",
+   "v": 1.3,
+   "unit": "%",
+   "period": "2026-06",
+   "grade": "reported",
+   "src": "jun"
+  },
+  "p_junm": {
+   "name": "Forecast deficit, middle",
+   "f": "avg(p_junl,p_junh)",
+   "unit": "%",
+   "period": "2026-06"
+  },
+  "p_octl": {
+   "name": "Forecast deficit, low end",
+   "v": 1.6,
+   "unit": "%",
+   "period": "2026-10",
+   "grade": "reported",
+   "src": "lkm"
+  },
+  "p_octh": {
+   "name": "Forecast deficit, high end",
+   "v": 2.4,
+   "unit": "%",
+   "period": "2026-10",
+   "grade": "reported",
+   "src": "lkm"
+  },
+  "p_octm": {
+   "name": "Forecast deficit, middle",
+   "f": "avg(p_octl,p_octh)",
+   "unit": "%",
+   "period": "2026-10"
+  },
+  "p_decl": {
+   "name": "Forecast deficit, low end",
+   "v": 1.3,
+   "unit": "%",
+   "period": "2026-12",
+   "grade": "reported",
+   "src": "dec"
+  },
+  "p_dech": {
+   "name": "Forecast deficit, high end",
+   "v": 2.1,
+   "unit": "%",
+   "period": "2026-12",
+   "grade": "reported",
+   "src": "dec"
+  },
+  "p_decm": {
+   "name": "Forecast deficit, middle",
+   "f": "avg(p_decl,p_dech)",
+   "unit": "%",
+   "period": "2026-12"
+  },
+  "prem": {
+   "name": "Twelve-month hedge premium after the discount",
+   "v": 176,
+   "unit": "IDR",
+   "period": "2026-12-17",
+   "grade": "reported",
+   "dec": 0,
+   "note": "The notice gives no unit; we read it as rupiah per dollar",
+   "src": "dndf"
+  },
+  "disc": {
+   "name": "Discount on the twelve-month hedge",
+   "v": 50,
+   "unit": "%",
+   "period": "2026-11",
+   "grade": "reported",
+   "dec": 0,
+   "src": "nov"
+  },
+  "fw": {
+   "name": "Twelve-month hedged rate without the discount",
+   "f": "jisrec+prem/(1-disc/100)",
+   "unit": "IDR",
+   "dec": 0,
+   "period": "2027-12-17",
+   "grade": "estimate",
+   "note": "Our reading of the auction notice: premium in rupiah per dollar, sold at half price"
+  },
+  "fwp": {
+   "name": "Yearly fall the hedge price allows for",
+   "f": "pct(fw,jisrec)",
+   "unit": "%",
+   "period": "2027-12-17"
+  },
+  "par": {
+   "name": "Rate implied by the policy-rate gap",
+   "f": "jis*(1+bi[2026-12]/100)/(1+fed[2026-12]/100)",
+   "unit": "IDR",
+   "dec": 0,
+   "period": "2027-12"
+  },
+  "bud": {
+   "name": "Government budget assumption",
+   "v": 17500,
+   "unit": "IDR",
+   "period": "2027",
+   "grade": "press",
+   "dec": 0,
+   "src": "indef"
+  },
+  "bil": {
+   "name": "Bank Indonesia forecast, strong end",
+   "v": 17300,
+   "unit": "IDR",
+   "period": "2027",
+   "grade": "press",
+   "dec": 0,
+   "src": "indef"
+  },
+  "bih": {
+   "name": "Bank Indonesia forecast, weak end",
+   "v": 17800,
+   "unit": "IDR",
+   "period": "2027",
+   "grade": "press",
+   "dec": 0,
+   "src": "indef"
+  },
+  "bim": {
+   "name": "Bank Indonesia forecast, middle",
+   "f": "avg(bil,bih)",
+   "unit": "IDR",
+   "dec": 0,
+   "period": "2027"
+  },
+  "ind": {
+   "name": "INDEF forecast, average",
+   "v": 19100,
+   "unit": "IDR",
+   "period": "2027",
+   "grade": "estimate",
+   "dec": 0,
+   "src": "indef"
+  },
+  "mir": {
+   "name": "Mirae Asset forecast, year end",
+   "v": 19500,
+   "unit": "IDR",
+   "period": "2027-12",
+   "grade": "estimate",
+   "dec": 0,
+   "src": "mirae"
+  },
+  "x_bud": {
+   "name": "Rupiah against the dollar from here",
+   "f": "pct(jis,bud)",
+   "unit": "%",
+   "period": "2026-12-22 to 2027"
+  },
+  "x_bim": {
+   "name": "Rupiah against the dollar from here",
+   "f": "pct(jis,bim)",
+   "unit": "%",
+   "period": "2026-12-22 to 2027"
+  },
+  "x_fw": {
+   "name": "Rupiah against the dollar from here",
+   "f": "pct(jis,fw)",
+   "unit": "%",
+   "period": "2026-12-22 to 2027"
+  },
+  "x_ind": {
+   "name": "Rupiah against the dollar from here",
+   "f": "pct(jis,ind)",
+   "unit": "%",
+   "period": "2026-12-22 to 2027"
+  },
+  "x_mir": {
+   "name": "Rupiah against the dollar from here",
+   "f": "pct(jis,mir)",
+   "unit": "%",
+   "period": "2026-12-22 to 2027"
+  },
+  "budgap": {
+   "name": "Dollar price above the budget assumption",
+   "f": "pct(jis,bud)",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "oild": {
+   "name": "Oil trade deficit",
+   "v": 7.9,
+   "unit": "USD bn",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "npi"
+  },
+  "oilp": {
+   "name": "Crude export price",
+   "v": 93.4,
+   "unit": "USD /bbl",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "npi"
+  },
+  "oil10": {
+   "name": "Extra yearly deficit per USD 10 on oil",
+   "f": "oild/oilp*10*4",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "a year",
+   "grade": "estimate",
+   "note": "Third-quarter volumes held constant"
+  },
+  "oil10g": {
+   "name": "Same, share of GDP",
+   "f": "oil10/gdp*100",
+   "unit": "%",
+   "dec": 1,
+   "period": "a year",
+   "grade": "estimate"
+  },
+  "ten": {
+   "name": "Oil price step",
+   "v": 10,
+   "unit": "USD /bbl",
+   "period": "a year",
+   "grade": "estimate",
+   "note": "Chosen step",
+   "dec": 0
+  },
+  "srq": {
+   "name": "Foreign-held SRBI as a share of reserves",
+   "f": "share(sfu,r1)",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "carry": {
+   "name": "Rate gap at the start of the year",
+   "f": "gap[2025-12]",
+   "unit": "pp",
+   "dec": 1
+  },
+  "dep18": {
+   "name": "Rupiah against the dollar by 14 November 2018",
+   "v": 8.25,
+   "unit": "%",
+   "period": "2018-11-14",
+   "grade": "reported",
+   "dec": 2,
+   "src": "bi18"
+  },
+  "idr25": {
+   "name": "Rupiah per US dollar, monthly average",
+   "x": [
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    16259.48,
+    16337.9,
+    16468.71,
+    16768.41,
+    16444.68,
+    16309.14,
+    16276.43,
+    16299.29,
+    16508.18,
+    16607.35,
+    16703.05,
+    16707.13,
+    16827.95,
+    16825.7,
+    16929.36,
+    17134.45,
+    17550.86,
+    17917.09,
+    18007.57,
+    17844.0,
+    17743.05,
+    17983.82,
+    18209.24
+   ],
+   "unit": "IDR",
+   "src": "oecd",
+   "grade": "reported",
+   "dec": 0
+  }
+ },
+ "hero": {
+  "kicker": "US dollar against Indonesian rupiah, 22 December 2026",
+  "headline": "This time it is the rupiah: down {{en26|abs}} against its trading partners, {{eu26|abs}} against the dollar",
+  "lead": [
+   "In 2022 the rupiah slid because the dollar was rising against almost everything, and against Indonesia's trading partners it hardly moved. This year is the reverse. It has lost more against the currencies of the countries Indonesia trades with than it has against the dollar [[neer,oecd]].",
+   "Bank Indonesia has raised its rate by {{bihike}} since May, and a dollar still costs {{jis}} [[jis]]. The balance of payments shows why. Foreigners brought money in during the first nine months. An oil-swollen import bill and Indonesians moving their own savings abroad used up more than all of it [[npi]]."
+  ],
+  "basis": "USD/IDR counts rupiah per dollar, so a rising number is a weaker rupiah. We quote falls as the loss in what one rupiah buys. Spot is Bank Indonesia's JISDOR rate for 22 December 2026; trade-weighted rates are monthly averages to November 2026; balance of payments runs to September 2026 and is preliminary.",
+  "chart": {
+   "type": "grouped",
+   "title": "In 2022 the dollar rose; since 2025 the rupiah has fallen",
+   "sub": "Change in the rupiah's value in five slides, monthly averages",
+   "keys": [
+    "Against the dollar",
+    "Against trading partners"
+   ],
+   "rows": [
+    {
+     "label": "2018",
+     "v": [
+      "eu18",
+      "en18"
+     ]
+    },
+    {
+     "label": "2020",
+     "v": [
+      "eu20",
+      "en20"
+     ]
+    },
+    {
+     "label": "2022",
+     "v": [
+      "eu22",
+      "en22"
+     ]
+    },
+    {
+     "label": "2025",
+     "v": [
+      "eu25",
+      "en25"
+     ]
+    },
+    {
+     "label": "2026",
+     "v": [
+      "eu26",
+      "en26"
+     ]
+    }
+   ],
+   "note": "2018 runs to October, 2020 from February to April, 2026 to November; the others are full years. The basket is the BIS broad index, which includes the dollar itself."
+  },
+  "figures": [
+   {
+    "label": "Rupiah per dollar",
+    "ref": "jis",
+    "sub": "JISDOR, 22 December 2026"
+   },
+   {
+    "label": "Rupiah this year",
+    "ref": "ytd",
+    "sub": "against the dollar"
+   },
+   {
+    "label": "Eight Asian peers",
+    "ref": "c_avg",
+    "sub": "average, to 18 December"
+   },
+   {
+    "label": "Real exchange rate",
+    "ref": "reer[last]",
+    "sub": "2020 = 100, lowest since September 2005",
+    "spark": "reer10"
+   },
+   {
+    "label": "Bank Indonesia rate",
+    "ref": "bi[last]",
+    "sub": "from {{bi[2026-04]}} in April",
+    "spark": "bi"
+   },
+   {
+    "label": "Gap over the Fed",
+    "ref": "gap[last]",
+    "sub": "was {{gap[2025-12]}} a year ago"
+   },
+   {
+    "label": "Foreign reserves",
+    "ref": "res[last]",
+    "sub": "end November; low was {{res[2026-05]}}",
+    "spark": "res"
+   },
+   {
+    "label": "Current account",
+    "ref": "n_ca26",
+    "sub": "first nine months; {{n_ca25|+}} a year before"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "what",
+   "nav": "How it works",
+   "title": "A price set by who needs dollars this week",
+   "lead": [
+    "The rupiah floats, so its price is whatever clears the day's demand for dollars. Exporters, foreign investors and the government's foreign borrowing supply them. Importers, companies paying interest and dividends abroad, and savers who want to hold dollars take them away. Bank Indonesia fills gaps from its reserves."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "A long slide that steepened in April",
+      "sub": "Rupiah per US dollar, monthly average; up means a weaker rupiah",
+      "series": [
+       {
+        "ref": "idr",
+        "name": "Rupiah per dollar"
+       }
+      ],
+      "events": [
+       {
+        "x": "2018-10",
+        "label": "2018 low"
+       },
+       {
+        "x": "2020-04",
+        "label": "Pandemic"
+       },
+       {
+        "x": "2026-05",
+        "label": "First rate rise"
+       }
+      ]
+     }
+    },
+    {
+     "type": "timeline",
+     "title": "The year in eight dates",
+     "items": [
+      {
+       "date": "2026-03",
+       "title": "Oil jumps, Fitch turns negative",
+       "text": "Brent averaged {{brent[2026-03]}} in March, up from {{brent[2026-02]}} in February, after the Iran war began [[eia,reut]]. Fitch cut its outlook on 4 March [[fitch]]."
+      },
+      {
+       "date": "2026-05-20",
+       "title": "First increase, half a point",
+       "text": "The policy rate went to {{bi[2026-05]}}, with two more rises on 9 and 18 June [[jun,ratehist]].",
+       "big": true
+      },
+      {
+       "date": "2026-06-01",
+       "title": "Export dollars locked in state banks",
+       "text": "Resource exporters outside oil and gas had to park all proceeds for a year, and could turn only half into rupiah [[ekon]]."
+      },
+      {
+       "date": "2026-07-27",
+       "title": "The governor resigns",
+       "text": "Destry Damayanti stepped in as acting head and was later confirmed [[setkab,jp]]."
+      },
+      {
+       "date": "2026-09-16",
+       "title": "The Fed starts raising",
+       "text": "Its first increase took the range to a top of {{fed[2026-09]}} [[fsep]]."
+      },
+      {
+       "date": "2026-10-15",
+       "title": "MSCI proposes removal",
+       "text": "Indonesia would leave the emerging-market share indexes [[msci]].",
+       "big": true
+      },
+      {
+       "date": "2026-12-01",
+       "title": "The conversion cap is lifted",
+       "text": "Exporters may again sell all their dollars for rupiah [[gapki]]."
+      },
+      {
+       "date": "2026-12-17",
+       "title": "Weakest reference rate so far",
+       "text": "JISDOR reached {{jisrec}}, a day after the fifth rate rise [[jis,dec]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "nav": "Whose fault",
+   "title": "Most of this fall was made in Indonesia",
+   "lead": [
+    "A currency has two sides. The first job is to find out which of them moved."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "How much of the fall is simply a strong dollar?",
+     "short": "Close to none of it up to November, and about a fifth at most if Asian neighbours are the yardstick.",
+     "text": [
+      "The Bank for International Settlements weighs the rupiah against the currencies of Indonesia's trading partners. That measure fell {{en26|abs}} between December 2025 and November 2026. Had the dollar stood still against the same basket, a dollar would have gone up by {{own}}. It went up by less, because the dollar slipped slightly against those partners [[neer,oecd]].",
+      "Neighbours give a second test. Eight Asian currencies lost {{c_avg|abs}} on average from the start of the year to 18 December, against {{c_idr|abs}} for the rupiah [[h10a,h10b]]. That makes {{c_share}} of the fall common to the region. Korea's won and China's yuan rose. The Philippines and Thailand, which also import their oil, fell nearly as far as Indonesia.",
+      "Averages can hide a late change, and there is one here. The broad dollar index gained {{lateb}} between the November average and 18 December, and the rupiah lost less than that [[h10b,g5,jis]]. December's slide therefore owes more to the Fed. If the rupiah stayed weak while the dollar gave that back, our reading would be confirmed."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "bridge",
+       "title": "The dollar took a little off the total",
+       "sub": "Rupiah per dollar, monthly average, December 2025 to November 2026",
+       "start": {
+        "label": "Dec 2025",
+        "ref": "idr[2025-12]"
+       },
+       "steps": [
+        {
+         "label": "Rupiah's own fall",
+         "ref": "own",
+         "note": "Against the BIS basket"
+        },
+        {
+         "label": "Dollar against partners",
+         "ref": "usd_part"
+        }
+       ],
+       "end": {
+        "label": "Nov 2026",
+        "ref": "idr[2026-11]"
+       }
+      },
+      {
+       "type": "bar",
+       "title": "The weakest of nine Asian currencies",
+       "sub": "Change against the dollar, 31 December 2025 to 18 December 2026",
+       "rows": [
+        {
+         "label": "Rupiah",
+         "v": "c_idr",
+         "highlight": true
+        },
+        {
+         "label": "Philippine peso",
+         "v": "c_php",
+         "highlight": false
+        },
+        {
+         "label": "Thai baht",
+         "v": "c_thb",
+         "highlight": false
+        },
+        {
+         "label": "Taiwan dollar",
+         "v": "c_twd",
+         "highlight": false
+        },
+        {
+         "label": "Malaysian ringgit",
+         "v": "c_myr",
+         "highlight": false
+        },
+        {
+         "label": "Indian rupee",
+         "v": "c_inr",
+         "highlight": false
+        },
+        {
+         "label": "Singapore dollar",
+         "v": "c_sgd",
+         "highlight": false
+        },
+        {
+         "label": "Chinese yuan",
+         "v": "c_cny",
+         "highlight": false
+        },
+        {
+         "label": "Korean won",
+         "v": "c_krw",
+         "highlight": false
+        }
+       ],
+       "note": "Peso from press reports; the rest from the Federal Reserve and Bank Indonesia."
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The timing makes the same point. From December to August the dollar fell {{leg1e|abs}} against emerging-market currencies as a group, and over those months it gained {{leg1}} on the rupiah [[eme,oecd]]. The dollar's own rally only began in the autumn. Contrast 2018: by mid-November of that year the rupiah had lost {{dep18}}, and Bank Indonesia could point out that India's rupee had done worse [[bi18]]. This year nobody in the region has."
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "line",
+       "title": "The rupiah fell first, the dollar rose later",
+       "sub": "Value of the dollar, December 2025 = 100, monthly average",
+       "series": [
+        {
+         "ref": "i_usdidr",
+         "slot": 1,
+         "name": "Against the rupiah"
+        },
+        {
+         "ref": "i_eme",
+         "slot": 2,
+         "name": "Against emerging markets"
+        },
+        {
+         "ref": "i_broad",
+         "muted": true,
+         "name": "Against all partners"
+        }
+       ],
+       "events": [
+        {
+         "x": "2026-09",
+         "label": "Fed starts raising"
+        }
+       ]
+      },
+      {
+       "type": "line",
+       "title": "The won turned up while the rupiah kept sinking",
+       "sub": "Value in dollars, December 2025 = 100, monthly average",
+       "series": [
+        {
+         "ref": "v_idr",
+         "slot": 1
+        },
+        {
+         "ref": "v_krw",
+         "slot": 3
+        },
+        {
+         "ref": "v_myr",
+         "slot": 4
+        },
+        {
+         "ref": "v_inr",
+         "muted": true
+        },
+        {
+         "ref": "v_thb",
+         "slot": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Why have {{bihike}} of rate rises not stopped it?",
+     "short": "They did for one summer. Then the Fed began raising too, while cheap credit at home kept imports growing.",
+     "text": [
+      "Higher rates should reward people for holding rupiah. After the third rise in June the slide did stop: from July to September the dollar lost {{hold|abs}} and the trade-weighted rupiah was flat [[oecd,neer]]. The Fed then raised on 16 September and 9 December [[fsep,fdec]]. Bank Indonesia's two later rises only kept the gap at {{gap[last]}}, where it already stood in June.",
+      "Size matters as well. Someone who moved dollars into rupiah last December was paid about {{carry}} more than at home, and lost {{ytd|abs}} on the currency. A gap of two points protects against a fall of roughly two percent, and no more.",
+      "Money at home also stayed loose. Bank Indonesia bought {{sbnbuy}} of government bonds in the market by October [[sbn]], and it rewards banks for lending. Credit growth sped up from {{cred[2026-05]}} in May to {{cred[last]}} in November [[jun,dec]]. A borrower who feels no squeeze keeps importing. This last link is our inference; a drop in non-oil imports early in 2027 would count against it."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "line",
+       "title": "Both central banks are climbing",
+       "sub": "Policy rate at month end",
+       "series": [
+        {
+         "ref": "bi",
+         "step": true,
+         "slot": 1,
+         "name": "Bank Indonesia"
+        },
+        {
+         "ref": "fed",
+         "step": true,
+         "slot": 2,
+         "name": "Fed, top of range"
+        }
+       ],
+       "panel2": {
+        "title": "Rupiah per dollar, monthly average",
+        "series": [
+         {
+          "ref": "y_idr",
+          "name": "Rupiah per dollar"
+         }
+        ]
+       }
+      },
+      {
+       "type": "column",
+       "title": "Lending sped up as rates rose",
+       "sub": "Bank lending growth on a year earlier; months we could confirm",
+       "series": [
+        {
+         "ref": "cred",
+         "name": "Bank lending growth"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "nav": "The money",
+   "title": "Foreigners came back, and Indonesians sent more out",
+   "lead": [
+    "The balance of payments records every dollar crossing the border. It has three big parts: the current account (trade, services, interest and dividends), foreign money arriving, and residents' money leaving."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "If foreign money flowed in, who was selling rupiah?",
+     "short": "Importers and Indonesians themselves. Together they needed {{cad9}} and {{n_fina26|abs}} in nine months.",
+     "text": [
+      "The common story is of foreigners fleeing. They did sell shares, but across all channels {{n_finl26}} came in during the first nine months, compared with {{n_finl25}} a year earlier [[npi]]. It was not enough, and reserves dropped from {{r0}} to {{r1}}.",
+      "Two things used it up. The current account swung from a surplus of {{n_ca25}} to a deficit of {{cad9}}. Residents, meanwhile, moved {{n_fina26|abs}} into assets abroad. The largest slice, {{oa9}}, was deposits, loans and trade credit, the quick kind of money that leaves when owners worry about the currency.",
+      "Part of that slice is ordinary business, such as customers abroad who have not paid yet, so it is not all fear. A fall in this line did come with calmer trading in the third quarter, when it shrank to {{q_otha[Q3 2026]|abs}}."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "How reserves lost ten billion dollars in nine months",
+      "sub": "USD bn, end 2025 to end September 2026",
+      "start": {
+       "label": "End 2025",
+       "ref": "r0"
+      },
+      "steps": [
+       {
+        "label": "Current account",
+        "ref": "n_ca26"
+       },
+       {
+        "label": "Foreign money in",
+        "ref": "n_finl26"
+       },
+       {
+        "label": "Indonesians' money out",
+        "ref": "n_fina26"
+       },
+       {
+        "label": "Everything else",
+        "ref": "n_oth",
+        "note": "Capital account, errors and price changes on reserves"
+       }
+      ],
+      "end": {
+       "label": "Sep 2026",
+       "ref": "r1"
+      },
+      "full_axis": false
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "grouped",
+       "title": "The drain moved from investors to trade",
+       "sub": "USD bn, first nine months",
+       "keys": [
+        "2025",
+        "2026"
+       ],
+       "rows": [
+        {
+         "label": "Current account",
+         "v": [
+          "n_ca25",
+          "n_ca26"
+         ]
+        },
+        {
+         "label": "Foreign money in",
+         "v": [
+          "n_finl25",
+          "n_finl26"
+         ]
+        },
+        {
+         "label": "Indonesians' money out",
+         "v": [
+          "n_fina25",
+          "n_fina26"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "title": "Residents sent the most abroad in the spring",
+       "sub": "Deposits, loans and trade credit placed abroad, USD bn a quarter; negative is money leaving",
+       "series": [
+        {
+         "ref": "q_otha",
+         "name": "Placed abroad"
+        }
+       ],
+       "highlight": [
+        "Q1 2026",
+        "Q2 2026"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The quality of the incoming money deserves a look too. About {{l_state}} of it was lent to the Indonesian state or its central bank. Factories, mines and other direct investment brought {{l_fdi}}, and foreigners were net sellers of private shares and bonds [[npi]]. The pattern has continued: {{q4in}} arrived between October and mid-December, led by government bonds sold abroad, while {{q4eq}} left the share market [[dec]]."
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "bar",
+       "title": "The state did most of the borrowing",
+       "sub": "Foreign money in, USD bn, first nine months of 2026",
+       "rows": [
+        {
+         "label": "State and central bank securities",
+         "v": "l_ps",
+         "highlight": true
+        },
+        {
+         "label": "Loans to state and central bank",
+         "v": "l_po",
+         "highlight": true
+        },
+        {
+         "label": "Direct investment",
+         "v": "l_fdi"
+        },
+        {
+         "label": "Private loans, derivatives",
+         "v": "l_rest"
+        },
+        {
+         "label": "Private shares and bonds",
+         "v": "l_pp"
+        }
+       ]
+      },
+      {
+       "type": "dumbbell",
+       "title": "The spring rush into SRBI did not repeat",
+       "sub": "Net foreign buying by instrument, USD bn",
+       "a_name": "Q2 2026",
+       "b_name": "Q3 2026",
+       "rows": [
+        {
+         "label": "SRBI (central bank bills)",
+         "a": "i2_srbi",
+         "b": "i3_srbi"
+        },
+        {
+         "label": "Government foreign-currency bonds",
+         "a": "i2_gb",
+         "b": "i3_gb"
+        },
+        {
+         "label": "Rupiah government bonds",
+         "a": "i2_sun",
+         "b": "i3_sun"
+        },
+        {
+         "label": "Shares",
+         "a": "i2_eq",
+         "b": "i3_eq"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "What pushed the current account deficit to {{cagdp2|abs}} of GDP in a single quarter?",
+     "short": "Oil explains about six-tenths of the swing. Growing imports of everything else explain most of the rest.",
+     "text": [
+      "In the second quarter the deficit was {{q_ca[Q2 2026]|abs}}, compared with {{q_ca[Q2 2025]|abs}} a year before. The oil and gas gap alone widened by {{d_oilgas|abs}} [[npi]]. Brent had gone from {{brent[2026-02]}} in February to {{brent[2026-04]}} in April [[eia]], and Indonesia buys far more fuel than it sells.",
+      "The rest is home-grown. The surplus on other goods narrowed by {{d_nonoil|abs}} because imports rose with strong domestic demand, which is Bank Indonesia's own explanation [[q2]]. Services and income moved little.",
+      "Both halves show again in the customs data. From January to October exports grew {{expg}} and imports {{imp}} [[trade]]. The third quarter was calmer, with a deficit of {{cagdp3|abs}} of GDP. October was not: oil averaged {{brent[2026-10]}}, and the monthly trade surplus halved to {{toct}} [[dec]]."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "bridge",
+       "title": "Oil first, then other imports",
+       "sub": "Current account, USD bn, second quarter 2025 to second quarter 2026",
+       "start": {
+        "label": "Q2 2025",
+        "ref": "q_ca[Q2 2025]"
+       },
+       "steps": [
+        {
+         "label": "Oil and gas",
+         "ref": "d_oilgas"
+        },
+        {
+         "label": "Other goods trade",
+         "ref": "d_nonoil"
+        },
+        {
+         "label": "Services",
+         "ref": "d_serv"
+        },
+        {
+         "label": "Everything else",
+         "ref": "d_rest"
+        }
+       ],
+       "end": {
+        "label": "Q2 2026",
+        "ref": "q_ca[Q2 2026]"
+       }
+      },
+      {
+       "type": "bridge",
+       "title": "Two nearly equal bites from the trade surplus",
+       "sub": "Customs data, USD bn, January to October",
+       "start": {
+        "label": "2025",
+        "ref": "t0"
+       },
+       "steps": [
+        {
+         "label": "Oil and gas",
+         "ref": "t_o"
+        },
+        {
+         "label": "Other goods",
+         "ref": "t_n"
+        }
+       ],
+       "end": {
+        "label": "2026",
+        "ref": "t1"
+       }
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "stacked",
+      "title": "Goods earn dollars; services, profits and oil spend them",
+      "sub": "Current account by part, USD bn a quarter",
+      "series": [
+       {
+        "ref": "q_nonoil"
+       },
+       {
+        "ref": "q_oilgas"
+       },
+       {
+        "ref": "q_inc"
+       }
+      ],
+      "total": "q_ca"
+     }
+    }
+   ]
+  },
+  {
+   "id": "defence",
+   "nav": "The defence",
+   "title": "Rules that trapped dollars, and reserves partly built on borrowing",
+   "lead": [
+    "Bank Indonesia and the government have used more than interest rates. Some of it helped, and one rule probably made things worse for half a year."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Did locking up export dollars help the rupiah?",
+     "short": "It kept dollars in the country but took them off the market. The part that did so was reversed on 1 December.",
+     "text": [
+      "From June, resource exporters outside oil and gas had to keep all their earnings in special accounts at state banks for a year. They could change at most {{capo}} into rupiah [[ekon]]. A dollar in an account is not a dollar sold. Over June to August the amount these exporters converted fell {{dhe|abs}} on a year earlier, while the amount they held as dollars nearly quadrupled [[kon]].",
+      "Officials then drew the same lesson. The cap went back up to {{capn}} on 1 December [[gapki]]. The governor said the point was that an exporter who receives dollars should change them. The first weeks of December brought no visible turn, but they also brought a Fed rise.",
+      "Limits on households are small by comparison. The monthly allowance for buying dollars without paperwork was cut from {{lim0}} to {{lim1}} per person. The central bank put the effect of the first cut at {{cut1}} a day [[cnbc]]. Residents placed about {{outday}} per working day abroad over the first nine months."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "bar",
+       "title": "Exporters sold fewer dollars and kept more",
+       "sub": "Resource export proceeds, June to August 2026 on a year earlier",
+       "note": "Dollars kept grew from a small base. The press report prints the amounts in millions, which looks too small for these exports, so we use only the percentages.",
+       "rows": [
+        {
+         "label": "Converted to rupiah",
+         "v": "dhe",
+         "highlight": true
+        },
+        {
+         "label": "Kept as foreign currency",
+         "v": "dhes"
+        }
+       ]
+      },
+      {
+       "type": "bar",
+       "title": "The household cap is a small lever",
+       "sub": "USD m a day",
+       "rows": [
+        {
+         "label": "Placed abroad by residents",
+         "v": "outday",
+         "highlight": true
+        },
+        {
+         "label": "Saved by the first cut",
+         "v": "cut1"
+        },
+        {
+         "label": "Saved by the second cut",
+         "v": "cut2"
+        }
+       ],
+       "note": "Placements abroad include trade credit; we assume the working days of nine months."
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Bank accounts tell a similar story, once the exchange rate is taken out. Foreign-currency deposits grew {{dpk}} in rupiah terms in the year to October [[lps]]. Roughly {{dpkfx}} of that is only the higher price of a dollar. The remaining {{dpkusd}} or so is real growth in dollars held, partly forced by the export rule."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Is Bank Indonesia running out of dollars?",
+     "short": "No. But the cushion covers fewer months of imports, and its recovery came from government borrowing.",
+     "text": [
+      "Reserves fell by {{fallres|abs}} between December and May, then climbed back to {{res[last]}} in November. The central bank credits the last rise mainly to the government selling bonds and sukuk abroad, along with tax and service receipts [[cadev]]. That part of the cushion is borrowed and has to be repaid.",
+      "Cover has thinned because imports grew. Reserves now pay for {{cover[last]}} of imports and state debt payments, against a usual minimum of {{norm}} [[cadev]]. They are {{ucov}} the external debt with an original term of a year or less [[uln]]. Neither figure signals a crisis.",
+      "What we cannot see is how much is already promised. In a hedging swap the central bank takes in dollars today and owes them back later, so they count as reserves for now. It reports {{hedge}} of hedging deals since June without saying how many are of that kind [[dec]]. The freely usable amount may be smaller than the headline."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "line",
+       "title": "A fall, then a borrowed recovery",
+       "sub": "Foreign reserves, USD bn, month end",
+       "series": [
+        {
+         "ref": "res",
+         "name": "Foreign reserves"
+        }
+       ],
+       "events": [
+        {
+         "x": "2026-05",
+         "label": "Low point"
+        },
+        {
+         "x": "2026-11",
+         "label": "Bonds sold abroad"
+        }
+       ]
+      },
+      {
+       "type": "line",
+       "title": "Each dollar of reserves covers less",
+       "sub": "Months of imports and government foreign debt payments",
+       "zero": true,
+       "series": [
+        {
+         "ref": "cover",
+         "name": "Months covered"
+        }
+       ],
+       "refs": [
+        {
+         "ref": "norm",
+         "label": "Usual minimum"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "text": [
+      "The most mobile money sits in SRBI, short rupiah bills that Bank Indonesia sells with terms of up to a year. Foreigners held {{sfu}} of them at the end of September, equal to {{srq}} of reserves [[npi]]. Their share was {{sfj}} in mid-June [[jun]]. These bills pulled in dollars when they were needed, and they can leave at each maturity."
+     ],
+     "chart": {
+      "type": "waffle",
+      "title": "Foreigners hold more than a quarter of SRBI",
+      "sub": "Each square is one thousandth of the bills outstanding, 30 September 2026",
+      "whole": "hund",
+      "parts": [
+       {
+        "label": "Foreign holders",
+        "ref": "sf"
+       }
+      ],
+      "rest": "Local banks and funds",
+      "unit_name": "squares"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outside",
+   "nav": "Outside forces",
+   "title": "Oil, the Fed and an index committee pull the same way",
+   "lead": [
+    "None of these is in Jakarta's hands. They differ a good deal in size."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "The oil shock came twice",
+      "sub": "Brent crude, USD a barrel, monthly average",
+      "series": [
+       {
+        "ref": "brent",
+        "slot": 2,
+        "name": "Brent crude"
+       }
+      ],
+      "bands": [
+       {
+        "from": "2026-03",
+        "to": "2026-05",
+        "label": "First spike"
+       },
+       {
+        "from": "2026-09",
+        "to": "2026-11",
+        "label": "Second spike"
+       }
+      ],
+      "panel2": {
+       "title": "Rupiah per dollar, monthly average",
+       "series": [
+        {
+         "ref": "idr25",
+         "slot": 1,
+         "name": "Rupiah per dollar"
+        }
+       ]
+      }
+     },
+     "text": [
+      "Oil fits the first slide well: the price jumped in March and the rupiah's steepest months followed in April to June. The fit breaks in November, when Brent dropped to {{brent[last]}} and the rupiah still set new lows in December [[eia,reut2]]. By then the pull came from US rates and from doubts about Indonesia.",
+      "At third-quarter volumes, {{ten}} more on a barrel costs about {{oil10}} a year, or {{oil10g}} of GDP."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "How much damage would the MSCI decision do?",
+     "short": "Goldman Sachs puts forced selling at {{gs}}. That is real money, but smaller than the flows already moving the rupiah.",
+     "text": [
+      "MSCI proposed in October to take Indonesia out of its emerging-market indexes, citing opaque shareholdings and suspected coordinated trading. Comments close on 30 April 2027 and a decision is due by 30 June. MSCI expects to go ahead unless it sees clear improvement [[msci]].",
+      "Funds that copy the index would have to sell. The estimate of {{gs}} equals {{gsres}} of reserves [[gs,cadev]]. The nine-month current account deficit was about three times as large, and residents' placements abroad larger still. Active funds could add to the total, and the estimate leaves them out.",
+      "The bigger cost may be reputational. The extra price of insuring Indonesian government debt, compared with peers, went from {{cdsgg}} at the end of 2024 to {{cdsg}} in December 2026 [[cds]]. That climb began well before MSCI spoke."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "bar",
+       "title": "The index threat beside flows already under way",
+       "sub": "USD bn",
+       "rows": [
+        {
+         "label": "Residents placing money abroad, 9M 2026",
+         "v": "oa9"
+        },
+        {
+         "label": "Current account deficit, 9M 2026",
+         "v": "cad9"
+        },
+        {
+         "label": "SRBI held by foreigners, Sep 2026",
+         "v": "sfu"
+        },
+        {
+         "label": "MSCI passive selling, estimate",
+         "v": "gs",
+         "highlight": true
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "title": "Lenders ask Indonesia for a growing premium",
+       "sub": "Five-year credit insurance cost above the median of peers, basis points",
+       "rows": [
+        {
+         "label": "End 2024",
+         "v": "cdsgg"
+        },
+        {
+         "label": "End 2025",
+         "v": "cdsg0"
+        },
+        {
+         "label": "Dec 2026",
+         "v": "cdsg",
+         "highlight": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "channels",
+     "title": "Politics reaches the rupiah by four routes",
+     "items": [
+      {
+       "effect": "hurts",
+       "title": "Doubt about the central bank",
+       "text": "A June law gave parliament new powers to direct Bank Indonesia and added growth to its duties. Analysts told Reuters it threatens independence. Foreigners now own {{fown1}} of rupiah government bonds, down from nearly {{fown0}} before the pandemic [[reut]]."
+      },
+      {
+       "effect": "hurts",
+       "title": "Spending promises",
+       "text": "Moody's and Fitch both have a negative outlook, citing weaker policy credibility [[reut,fitch]]."
+      },
+      {
+       "effect": "mixed",
+       "title": "Single gate for exports",
+       "text": "A state company will check all coal, palm oil and ferroalloy contracts, {{dsi}} of exports, from January [[ekon]]."
+      },
+      {
+       "effect": "helps",
+       "title": "The deficit itself",
+       "text": "It stood at {{defi}} of GDP at the end of November, inside the legal limit [[budget]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cheap",
+   "nav": "Is it cheap",
+   "title": "Cheap by its own history, and it has been getting cheaper for two years",
+   "lead": [
+    "The best yardstick for a currency is the real effective exchange rate. It compares prices in Indonesia with those of its trading partners in a common currency."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Does a record low make the rupiah a bargain?",
+     "short": "It is the cheapest in two decades after inflation, but cheapness alone has not turned it.",
+     "text": [
+      "At {{reer[last]}} the real rate is the lowest since September 2005 and {{regap|abs}} under its ten-year average [[reer]]. Bank Indonesia calls the currency undervalued on the same kind of index [[und]].",
+      "Headlines say the rupiah is weaker than in 1998. In plain rupiah per dollar that is true: the low then was about {{u98}} [[budget]]. After inflation it is far from true. The real rate is {{re98}} its level of June 1998, because Indonesian prices have multiplied since. In 1998 the currency collapsed within months. This has been a slow leak, {{en2|abs}} against trading partners in two years.",
+      "A cheap currency corrects itself when exports rise and imports shrink. So far the opposite is happening, with imports growing three times as fast as exports. Until trade responds, a low real rate describes the past and says little about timing."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "line",
+      "title": "Lowest since 2005, yet nowhere near 1998",
+      "sub": "Real effective exchange rate, 2020 = 100, monthly",
+      "series": [
+       {
+        "ref": "reer",
+        "name": "Rupiah after inflation"
+       }
+      ],
+      "events": [
+       {
+        "x": "1998-06",
+        "label": "June 1998"
+       },
+       {
+        "x": "2005-09",
+        "label": "Sep 2005"
+       }
+      ]
+     }
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "range",
+      "title": "Both measures sit at the bottom of a ten-year range",
+      "sub": "BIS indexes, 2020 = 100, December 2016 to November 2026",
+      "names": {
+       "lo": "Low",
+       "hi": "High",
+       "mid": "Average",
+       "now": "November 2026"
+      },
+      "rows": [
+       {
+        "label": "After inflation",
+        "lo": "reer10_lo",
+        "hi": "reer10_hi",
+        "mid": "reavg",
+        "now": "reer10[last]"
+       },
+       {
+        "label": "Before inflation",
+        "lo": "neer10_lo",
+        "hi": "neer10_hi",
+        "mid": "neavg",
+        "now": "neer10[last]"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "nav": "What's priced",
+   "title": "Markets charge about two percent a year; the last year cost far more",
+   "lead": [
+    "Nobody can observe an expected exchange rate directly. We can compare what it costs to lock one in with what official plans and forecasters assume."
+   ],
+   "blocks": [
+    {
+     "type": "prose",
+     "text": [
+      "Bank Indonesia offered one-year protection on 17 December at a premium we read as {{prem}} rupiah per dollar, after a discount of {{disc}} [[dndf,nov]]. Undo the discount and the rate for December 2027 is {{fw}}, a yearly loss of {{fwp|abs}}. The gap between the two policy rates gives almost the same number, {{par}}. That is arithmetic: a forward price reflects interest rates and carries no view of where the rupiah will go.",
+      "The state budget for 2027 assumes {{bud}}. A dollar already costs {{budgap}} more than that. Bank Indonesia's own range centres on {{bim}}, while the two independent forecasts we found expect a weaker rupiah [[indef,mirae]]. For today's price to be fair, the current account must stop widening and residents must stop adding dollars."
+     ]
+    },
+    {
+     "type": "scenario",
+     "title": "Five views of a dollar in 2027",
+     "sub": "Rupiah per dollar",
+     "cols": [
+      "Budget",
+      "Bank Indonesia",
+      "Locked-in rate",
+      "INDEF",
+      "Mirae Asset"
+     ],
+     "base": "Locked-in rate",
+     "rows": [
+      {
+       "label": "Rupiah per dollar",
+       "v": [
+        "bud",
+        "bim",
+        "fw",
+        "ind",
+        "mir"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Rupiah from here",
+       "v": [
+        "x_bud",
+        "x_bim",
+        "x_fw",
+        "x_ind",
+        "x_mir"
+       ]
+      },
+      {
+       "label": "What has to happen",
+       "v": [
+        "text:Dollars come home",
+        "text:Inflows return",
+        "text:Nothing",
+        "text:Global strain lasts",
+        "text:Outflows, a rating cut"
+       ]
+      }
+     ],
+     "assumptions": [
+      "Budget, Bank Indonesia and INDEF figures are averages for 2027; Mirae is a year-end figure.",
+      "Bank Indonesia is shown at the middle of its range, {{bil}} to {{bih}}.",
+      "The locked-in rate is our reading of an auction notice that states no unit."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "The rupiah has to turn; a softer dollar alone is not enough",
+      "sub": "Rupiah per dollar for different moves from the 22 December rate",
+      "rows": {
+       "name": "Rupiah against partners",
+       "values": [
+        -10,
+        -5,
+        0,
+        5,
+        10
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "cols": {
+       "name": "Dollar against the same partners",
+       "values": [
+        -5,
+        0,
+        5
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "f": "jis*(1+col/100)/(1+row/100)",
+      "unit": "IDR",
+      "dec": 0,
+      "diverging": true,
+      "mid": 18440,
+      "low_is_good": true,
+      "base": [
+       2,
+       1
+      ],
+      "note": "Our calculation. The steps are chosen to match the size of moves seen this year; they are not forecasts."
+     },
+     "text": [
+      "Another year like this one on the rupiah's side, with a flat dollar, would take the pair above twenty thousand. A dollar that gives back five percent brings it near the budget figure only if the rupiah holds steady against everyone else."
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "After inflation, rupiah savers do earn more. The policy rate less inflation is {{rrid}} in Indonesia and {{rrus}} in the United States, a gap of {{rrgap}} [[dec,bls]]. In our view that is why there has been a slide and no run."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "nav": "Risks and dates",
+   "title": "What could push it further, and how you would notice",
+   "lead": [
+    "We rank these by likely damage times odds. The last one is a risk to our own argument."
+   ],
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "The import bill keeps outgrowing exports",
+       "odds": "high",
+       "impact": "high",
+       "date": "2027-01",
+       "path": "Credit keeps expanding, imports follow, and the current account needs new borrowing every quarter.",
+       "size": "The nine-month deficit ran at about {{ca9g}} of GDP. Each {{ten}} on oil adds about {{oil10}} a year.",
+       "trigger": "A monthly trade surplus under one billion dollars in the November or December customs data."
+      },
+      {
+       "title": "SRBI holders do not renew",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Foreign holders of short bills take their money home as they mature, and Bank Indonesia pays out in dollars or raises rates again.",
+       "size": "Their holdings of {{sfu}} equal {{srq}} of reserves.",
+       "trigger": "Net SRBI outflows in Bank Indonesia's monthly statement while the policy rate is unchanged."
+      },
+      {
+       "title": "MSCI removes Indonesia",
+       "odds": "high",
+       "impact": "medium",
+       "date": "2027-06-30",
+       "path": "Index funds sell shares, change the proceeds into dollars, and active funds move ahead of them.",
+       "size": "Goldman Sachs estimates {{gs}} of passive selling, or {{gsres}} of reserves.",
+       "trigger": "An MSCI update after comments close on 30 April that reports no improvement."
+      },
+      {
+       "title": "The new export gate jams",
+       "odds": "medium",
+       "impact": "medium",
+       "date": "2027-01-01",
+       "path": "Coal, palm oil and ferroalloy papers must pass a new state portal; delays would hold back shipments and the dollars they earn.",
+       "size": "These goods are {{dsi}} of exports. We cannot size a delay, since the full system has not run yet.",
+       "trigger": "A drop in January exports of coal or palm oil that prices do not explain."
+      },
+      {
+       "title": "A rating cut",
+       "odds": "medium",
+       "impact": "medium",
+       "date": "2027-03",
+       "path": "A lower grade raises the cost of the foreign borrowing that has been refilling reserves.",
+       "size": "We could not size the currency effect. The government owes {{ulg}} abroad, so refinancing costs would rise over years.",
+       "trigger": "Mirae Asset expects Fitch to act around March 2027."
+      },
+      {
+       "title": "We are wrong about the dollar",
+       "odds": "medium",
+       "impact": "medium",
+       "date": "2027-01-27",
+       "path": "The Fed raises further and everything falls together, so the cause shifts from Indonesia to the United States.",
+       "size": "A dollar five percent stronger against partners would add about {{usd5}} per dollar at today's level.",
+       "trigger": "Peer currencies falling as fast as the rupiah for two months running."
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "Dates that will settle some of this",
+     "items": [
+      {
+       "date": "2027-01-01",
+       "title": "Export portal goes live",
+       "text": "All coal, palm oil and ferroalloy exports pass through it [[ekon]]."
+      },
+      {
+       "when": "Early January",
+       "title": "Trade and reserves data",
+       "text": "November trade first, then year-end reserves. A rise in reserves without a new bond sale would be good news."
+      },
+      {
+       "date": "2027-01-27",
+       "title": "Fed decision",
+       "text": "Most traders expected another quarter-point rise when Bank Indonesia last met [[jp]]."
+      },
+      {
+       "date": "2027-02",
+       "title": "Fourth-quarter balance of payments",
+       "text": "Shows whether residents kept sending money out. Bank Indonesia also plans easier dollar purchases for complying exporters this month [[dec]]."
+      },
+      {
+       "date": "2027-04-30",
+       "title": "MSCI comments close",
+       "text": "The decision follows by 30 June [[msci]]."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "title": "How solid each part is",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "The rupiah fell more against trading partners than against the dollar up to November. Both series are published, and Asian peers agree.",
+        "The nine-month balance of payments: we checked that the parts add up in every quarter.",
+        "The real rate is at its lowest since September 2005."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "The export conversion cap reduced dollar sales. The timing and direction fit, but it rests on one set of Bank Indonesia figures, reported by the press with doubtful units.",
+        "Loose credit blunted the rate rises. This is our reading of lending and import growth.",
+        "The one-year hedge price, because the notice gives no unit."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "Bank Indonesia's net forward position. We found no figure.",
+        "How much of the residents' outflow is fear and how much is trade credit.",
+        "Why the governor left in July. The government gave no reason.",
+        "Fourth-quarter flows. Third-quarter figures are labelled very preliminary, and earlier quarters have been revised."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Tables",
+   "title": "The numbers behind the argument in one place",
+   "lead": [
+    "Bank Indonesia raised its own forecast for the 2026 deficit twice before trimming it in December, a compact record of how the year surprised it."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "range",
+      "title": "The central bank's deficit forecast kept moving",
+      "sub": "Forecast current account deficit for 2026, share of GDP",
+      "names": {
+       "lo": "Low end",
+       "hi": "High end",
+       "mid": "Middle"
+      },
+      "rows": [
+       {
+        "label": "February",
+        "lo": "p_febl",
+        "hi": "p_febh",
+        "mid": "p_febm"
+       },
+       {
+        "label": "June",
+        "lo": "p_junl",
+        "hi": "p_junh",
+        "mid": "p_junm"
+       },
+       {
+        "label": "October",
+        "lo": "p_octl",
+        "hi": "p_octh",
+        "mid": "p_octm"
+       },
+       {
+        "label": "December",
+        "lo": "p_decl",
+        "hi": "p_dech",
+        "mid": "p_decm"
+       }
+      ]
+     }
+    },
+    {
+     "type": "table",
+     "title": "Balance of payments by quarter",
+     "sub": "USD billion, positive is money coming in",
+     "cols": [
+      "Q1 2025",
+      "Q2 2025",
+      "Q3 2025",
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+     ],
+     "rows": [
+      {
+       "label": "Current account",
+       "ref": "q_ca",
+       "bold": true
+      },
+      {
+       "label": "Non-oil goods",
+       "ref": "q_nonoil"
+      },
+      {
+       "label": "Oil and gas",
+       "ref": "q_oilgas"
+      },
+      {
+       "label": "Services",
+       "ref": "q_serv"
+      },
+      {
+       "label": "Profits and interest (net)",
+       "ref": "q_prim"
+      },
+      {
+       "label": "Transfers",
+       "ref": "q_sec"
+      },
+      {
+       "label": "Direct investment",
+       "ref": "q_fdi"
+      },
+      {
+       "label": "Portfolio investment",
+       "ref": "q_port"
+      },
+      {
+       "label": "Other flows and errors",
+       "ref": "q_rest"
+      },
+      {
+       "label": "Overall balance",
+       "ref": "q_ovr",
+       "bold": true
+      }
+     ],
+     "note": "Third quarter 2026 is very preliminary."
+    },
+    {
+     "type": "table",
+     "title": "The rupiah and its neighbours",
+     "sub": "Local currency per US dollar",
+     "cols": [
+      "End 2025",
+      "18 December 2026",
+      "Change in value"
+     ],
+     "rows": [
+      {
+       "label": "Rupiah",
+       "v": [
+        "s0",
+        "jis18",
+        "c_idr"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Philippine peso",
+       "v": [
+        "a_php",
+        "b_php",
+        "c_php"
+       ]
+      },
+      {
+       "label": "Thai baht",
+       "v": [
+        "a_thb",
+        "b_thb",
+        "c_thb"
+       ]
+      },
+      {
+       "label": "Taiwan dollar",
+       "v": [
+        "a_twd",
+        "b_twd",
+        "c_twd"
+       ]
+      },
+      {
+       "label": "Malaysian ringgit",
+       "v": [
+        "a_myr",
+        "b_myr",
+        "c_myr"
+       ]
+      },
+      {
+       "label": "Indian rupee",
+       "v": [
+        "a_inr",
+        "b_inr",
+        "c_inr"
+       ]
+      },
+      {
+       "label": "Singapore dollar",
+       "v": [
+        "a_sgd",
+        "b_sgd",
+        "c_sgd"
+       ]
+      },
+      {
+       "label": "Chinese yuan",
+       "v": [
+        "a_cny",
+        "b_cny",
+        "c_cny"
+       ]
+      },
+      {
+       "label": "Korean won",
+       "v": [
+        "a_krw",
+        "b_krw",
+        "c_krw"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "JISDOR",
+       "text": "Bank Indonesia's daily reference rate, built from actual trades between banks."
+      },
+      {
+       "term": "Trade-weighted rate",
+       "text": "A currency's value against all trading partners at once, each counted by how much trade is done with it. Also called the nominal effective exchange rate."
+      },
+      {
+       "term": "Real effective exchange rate",
+       "text": "The trade-weighted rate adjusted for inflation at home and abroad. Lower means Indonesian goods are cheaper to foreigners."
+      },
+      {
+       "term": "Current account",
+       "text": "Trade in goods and services plus interest, dividends and remittances. A deficit has to be paid for with foreign money or reserves."
+      },
+      {
+       "term": "SRBI",
+       "text": "Rupiah bills that Bank Indonesia sells to soak up cash and attract foreign money."
+      },
+      {
+       "term": "DNDF",
+       "text": "A contract to fix a future dollar price, settled in rupiah inside Indonesia. No dollars change hands."
+      },
+      {
+       "term": "Forward",
+       "text": "A price agreed today for an exchange later. It reflects the interest gap between two currencies."
+      },
+      {
+       "term": "Standalone market",
+       "text": "MSCI's label for a market that sits outside its developed, emerging and frontier indexes."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

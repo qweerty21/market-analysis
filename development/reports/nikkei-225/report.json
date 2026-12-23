@@ -1,0 +1,4580 @@
+{
+ "meta": {
+  "title": "Nikkei 225: a fifth higher, with a fifth less paid for each yen of profit",
+  "instrument": "Nikkei 225",
+  "ticker": "NKY",
+  "module": "Equity index or ETF",
+  "sector": "Broad Japanese shares",
+  "country": "Japan",
+  "currency": "JPY",
+  "as_of": "2026-12-23",
+  "search": "An in-depth report on the Nikkei 225 index of Japan as of 22 December 2026. It splits the year into earnings and multiple, shows how four heavy shares drove the climb and the fall, and tests the usual stories about the yen, the Bank of Japan and foreign buyers.",
+  "allow": [
+   "Nikkei 225",
+   "S&P 500",
+   "JPX-Nikkei 400",
+   "Dividend 50",
+   "Demand 50",
+   "Bank Top 10",
+   "Top 10"
+  ]
+ },
+ "sources": {
+  "nk": {
+   "title": "Nikkei 225 daily summary, 22 December 2026",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12222026",
+   "date": "2026-12-22",
+   "primary": true,
+   "short": "Nikkei daily summary"
+  },
+  "nkh": {
+   "title": "Nikkei 225 daily summaries, month and year ends 2018 to 2026",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12302025",
+   "date": "2026-12-22",
+   "primary": true,
+   "short": "Nikkei archive",
+   "note": "Same page, one address per date (MMDDYYYY). The page for 30 September 2026 would not open, so 29 September is used."
+  },
+  "nkm": {
+   "title": "Historical data: monthly",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/en/nkave/archives/data?list=monthly",
+   "date": "2026-12-22",
+   "primary": true,
+   "short": "Nikkei monthly data"
+  },
+  "gb": {
+   "title": "Nikkei Stock Average Index Guidebook",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/en/nkave/archives/file/nikkei_stock_average_guidebook_en.pdf",
+   "date": "2026",
+   "primary": true,
+   "short": "Nikkei guidebook"
+  },
+  "cap": {
+   "title": "Change to the capping ratio of Advantest",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/nkave/archives/news/20260731E_1.pdf",
+   "date": "2026-07-31",
+   "primary": true,
+   "short": "Nikkei notice"
+  },
+  "rev": {
+   "title": "Changes to the Nikkei Stock Average",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/en/nkave/archives/news/20260904E_1.pdf",
+   "date": "2026-09-04",
+   "primary": true,
+   "short": "Nikkei notice"
+  },
+  "az3": {
+   "title": "2026年3月の日経平均 (index report, March 2026)",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/atoz/2026/04/202603.html",
+   "date": "2026-04",
+   "primary": true,
+   "lang": "ja",
+   "short": "Nikkei index report"
+  },
+  "az6": {
+   "title": "2026年6月の日経平均 (index report, June 2026)",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/atoz/2026/07/202606.html",
+   "date": "2026-07-02",
+   "primary": true,
+   "lang": "ja",
+   "short": "Nikkei index report"
+  },
+  "az11": {
+   "title": "2026年11月の日経平均 (index report, November 2026)",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/atoz/2026/12/202611.html",
+   "date": "2026-12-02",
+   "primary": true,
+   "lang": "ja",
+   "short": "Nikkei index report"
+  },
+  "ce": {
+   "title": "TOPIX and Nikkei 225, daily closes",
+   "publisher": "countryeconomy.com",
+   "url": "https://countryeconomy.com/stock-exchange/japan",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "countryeconomy"
+  },
+  "mof2": {
+   "title": "TOPIX monthly series",
+   "publisher": "mofmof-investor.com, from e-Stat and JPX",
+   "url": "https://mofmof-investor.com/chart/topix/",
+   "date": "2026-12-19",
+   "primary": false,
+   "lang": "ja",
+   "short": "TOPIX series"
+  },
+  "camri": {
+   "title": "日経平均株価の価格ウエイト問題 (the price-weight problem)",
+   "publisher": "Capital Markets Research Institute, monthly journal no. 494",
+   "url": "https://www.camri.or.jp/files/libs/2490/202611021226047062.pdf",
+   "date": "2026-10",
+   "primary": false,
+   "lang": "ja",
+   "short": "Capital Markets Research Institute"
+  },
+  "jpxf": {
+   "title": "海外投資家 地域別株券売買状況, October 2026",
+   "publisher": "Japan Exchange Group",
+   "url": "https://www.jpx.co.jp/markets/statistics-equities/monthly/t13vrt000002q5d1-att/11_kaigai2610.pdf",
+   "date": "2026-11",
+   "primary": true,
+   "lang": "ja",
+   "short": "JPX"
+  },
+  "jpxo": {
+   "title": "2025年度株式分布状況調査 (share ownership survey)",
+   "publisher": "Tokyo Stock Exchange and others",
+   "url": "https://www.jpx.co.jp/markets/statistics-equities/examination/t13vrt000001irna-att/j-bunpu2025.pdf",
+   "date": "2026-07-02",
+   "primary": true,
+   "lang": "ja",
+   "short": "JPX ownership survey"
+  },
+  "kg": {
+   "title": "投資主体別売買動向 (net buying by investor type)",
+   "publisher": "KabuGraph, from Tokyo Stock Exchange data",
+   "url": "https://kabugraph.com/markets/jp/investor-trading",
+   "date": "2026-12-17",
+   "primary": false,
+   "lang": "ja",
+   "short": "KabuGraph"
+  },
+  "mk": {
+   "title": "【投資部門別売買動向】海外勢が7週連続で売り越す一方、個人と信託銀は買い越す (12月第2週)",
+   "publisher": "Minkabu",
+   "url": "https://minkabu.jp/news/4687445",
+   "date": "2026-12-17",
+   "primary": false,
+   "lang": "ja",
+   "short": "Minkabu",
+   "note": "Headline only; the page would not open"
+  },
+  "boj": {
+   "title": "金融市場調節方針の変更について, 18 December 2026",
+   "publisher": "Bank of Japan",
+   "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+   "date": "2026-12-18",
+   "primary": true,
+   "lang": "ja",
+   "short": "Bank of Japan"
+  },
+  "etf": {
+   "title": "ETFの売却ペースの見直しに関する決定",
+   "publisher": "Bank of Japan",
+   "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030c.pdf",
+   "date": "2026-10-30",
+   "primary": true,
+   "lang": "ja",
+   "short": "Bank of Japan"
+  },
+  "sched": {
+   "title": "金融政策決定会合の運営 (meeting calendar)",
+   "publisher": "Bank of Japan",
+   "url": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
+   "date": "2026",
+   "primary": true,
+   "lang": "ja",
+   "short": "Bank of Japan"
+  },
+  "bank": {
+   "title": "メガバンク株価の下落理由 (why megabank shares fell)",
+   "publisher": "kabu.tagu-blog.com, yields from the Ministry of Finance",
+   "url": "https://kabu.tagu-blog.com/megabank-stock-fall-boj-rate-hike-1-5-2026-12/",
+   "date": "2026-12",
+   "primary": false,
+   "lang": "ja",
+   "short": "Megabank share note"
+  },
+  "jgb": {
+   "title": "Japan 10-year government bond yield, daily",
+   "publisher": "countryeconomy.com",
+   "url": "https://countryeconomy.com/bonds/japan",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "countryeconomy"
+  },
+  "mof": {
+   "title": "外国為替平衡操作の実施状況, July to September 2026",
+   "publisher": "Ministry of Finance, Japan",
+   "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/quarter/2026_3Q.html",
+   "date": "2026-11-09",
+   "primary": true,
+   "lang": "ja",
+   "short": "Ministry of Finance"
+  },
+  "fxo": {
+   "title": "為替介入、7月30日に過去最大 (intervention record)",
+   "publisher": "OANDA Securities, from Ministry of Finance data",
+   "url": "https://www.oanda.jp/lab-education/market_news/20261109_fx_intervention_record/",
+   "date": "2026-11-09",
+   "primary": false,
+   "lang": "ja",
+   "short": "OANDA"
+  },
+  "n20": {
+   "title": "日経平均が1日で3,008円安 (the fall of 20 November)",
+   "publisher": "OANDA Securities",
+   "url": "https://www.oanda.jp/lab-education/market_news/20261120_nikkei_3000_drop/",
+   "date": "2026-11-20",
+   "primary": false,
+   "lang": "ja",
+   "short": "OANDA"
+  },
+  "n06": {
+   "title": "日経平均が暴落、3,643円安は歴代3位 (the fall of 6 November)",
+   "publisher": "kabu.tagu-blog.com",
+   "url": "https://kabu.tagu-blog.com/nikkei-crash-3643-yen-2026-11-06/",
+   "date": "2026-11-06",
+   "primary": false,
+   "lang": "ja",
+   "short": "Market note, 6 November"
+  },
+  "smbc": {
+   "title": "上場企業、最高益更新へ (listed companies head for record profit)",
+   "publisher": "Kyodo News via OANDA, SMBC Nikko tally",
+   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026111601001462/",
+   "date": "2026-11-16",
+   "primary": false,
+   "lang": "ja",
+   "short": "SMBC Nikko tally"
+  },
+  "nikko": {
+   "title": "企業業績見通し (corporate earnings outlook), 18 December 2026",
+   "publisher": "SMBC Nikko Securities",
+   "url": "https://www.smbcnikko.co.jp/news/release/2026/pdf/261218_01.pdf",
+   "date": "2026-12-18",
+   "primary": false,
+   "lang": "ja",
+   "short": "SMBC Nikko outlook",
+   "note": "Covers the 250 largest listed companies"
+  },
+  "sbi": {
+   "title": "「嵐」のような2026年が終わり (Nikkei 225 outlook)",
+   "publisher": "SBI Securities",
+   "url": "https://go.sbisec.co.jp/media/report/op225/op225_261215.html",
+   "date": "2026-12-15",
+   "primary": false,
+   "lang": "ja",
+   "short": "SBI Securities"
+  },
+  "kio": {
+   "title": "Kioxia share price timeline",
+   "publisher": "SEMI VISTA",
+   "url": "https://tmt-blog.jp/articles/kioxia-stock-price-timeline",
+   "date": "2026-12",
+   "primary": false,
+   "lang": "ja",
+   "short": "SEMI VISTA"
+  },
+  "kioit": {
+   "title": "キオクシア中間決算 (Kioxia half-year results)",
+   "publisher": "ITmedia",
+   "url": "https://www.itmedia.co.jp/business/articles/2610/30/news090.html",
+   "date": "2026-10-30",
+   "primary": false,
+   "lang": "ja",
+   "short": "ITmedia"
+  },
+  "toy": {
+   "title": "FY2027 second-quarter results presentation",
+   "publisher": "Toyota Motor",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_en.pdf",
+   "date": "2026-11-05",
+   "primary": true,
+   "short": "Toyota"
+  },
+  "yen": {
+   "title": "円安と企業決算 (the weak yen and company results)",
+   "publisher": "OANDA Securities, from company filings",
+   "url": "https://www.oanda.jp/lab-education/market_news/20261111_yen_weak_earnings/",
+   "date": "2026-11-11",
+   "primary": false,
+   "lang": "ja",
+   "short": "OANDA"
+  },
+  "tk": {
+   "title": "日銀短観 12月調査の結果 (December Tankan)",
+   "publisher": "OANDA Securities, from Bank of Japan",
+   "url": "https://www.oanda.jp/lab-education/market_news/tankan-dec-2026-review/",
+   "date": "2026-12",
+   "primary": false,
+   "lang": "ja",
+   "short": "Tankan summary"
+  },
+  "fs": {
+   "title": "Earnings Insight, 11 December 2026",
+   "publisher": "FactSet",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
+   "date": "2026-12-11",
+   "primary": false,
+   "short": "FactSet"
+  },
+  "fed": {
+   "title": "FOMC statement, 9 December 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "primary": true,
+   "short": "Federal Reserve"
+  },
+  "mkt": {
+   "title": "Markets wrap, 22 December 2026",
+   "publisher": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-22",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "Markets wrap"
+  },
+  "day": {
+   "title": "日経425円安もTOPIXは上昇 (market summary, 22 December)",
+   "publisher": "TBL Advisory",
+   "url": "https://tbladvisory.com/20261222nk/",
+   "date": "2026-12-22",
+   "primary": false,
+   "lang": "ja",
+   "short": "Market summary, 22 December"
+  },
+  "nka": {
+   "title": "Historical data: annual",
+   "publisher": "Nikkei Inc.",
+   "url": "https://indexes.nikkei.co.jp/en/nkave/archives/data?list=annually",
+   "date": "2026-12-23",
+   "primary": true,
+   "short": "Nikkei annual data"
+  }
+ },
+ "facts": {
+  "ix": {
+   "name": "Nikkei 225 close",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-29",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    50339.48,
+    53322.85,
+    58850.27,
+    51063.72,
+    59284.92,
+    66329.5,
+    72366.34,
+    64362.02,
+    66311.93,
+    65481.27,
+    63290.11,
+    60070.75,
+    61013.6
+   ],
+   "unit": "",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 0
+  },
+  "pe": {
+   "name": "Price to earnings, index-weight basis",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-29",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    23.53,
+    24.46,
+    25.57,
+    22.69,
+    25.2,
+    24.03,
+    26.09,
+    22.26,
+    22.05,
+    21.75,
+    20.58,
+    18.53,
+    18.79
+   ],
+   "unit": "x",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Nikkei publishes two ratios. This one weights companies as the index does. It uses forecast profit for the current fiscal year."
+  },
+  "pem": {
+   "name": "Price to earnings, market-value basis",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-29",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    18.99,
+    19.78,
+    20.92,
+    18.93,
+    20.3,
+    17.93,
+    18.45,
+    17.5,
+    17.42,
+    16.95,
+    16.56,
+    15.32,
+    15.5
+   ],
+   "unit": "x",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1,
+   "note": "The second published ratio: total market value over total forecast profit."
+  },
+  "usd": {
+   "name": "Nikkei 225 in US dollars",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-29",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    322.0,
+    345.67,
+    376.94,
+    320.97,
+    378.32,
+    416.67,
+    447.62,
+    404.22,
+    415.24,
+    415.53,
+    401.88,
+    375.99,
+    377.5
+   ],
+   "unit": "",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1
+  },
+  "wa": {
+   "name": "Advantest, weight",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-29",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    10.43,
+    12.79,
+    12.2,
+    10.65,
+    11.51,
+    9.52,
+    11.97,
+    12.19,
+    12.26,
+    12.5,
+    11.88,
+    10.12,
+    10.21
+   ],
+   "unit": "%",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1
+  },
+  "pa": {
+   "name": "Advantest, points of the index",
+   "f": "wa/100*ix",
+   "unit": "",
+   "dec": 0
+  },
+  "wf": {
+   "name": "Fast Retailing, weight",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-29",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    9.07,
+    8.85,
+    9.41,
+    9.68,
+    9.99,
+    9.99,
+    9.37,
+    9.77,
+    8.79,
+    8.44,
+    9.63,
+    11.43,
+    10.24
+   ],
+   "unit": "%",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1
+  },
+  "pf": {
+   "name": "Fast Retailing, points of the index",
+   "f": "wf/100*ix",
+   "unit": "",
+   "dec": 0
+  },
+  "wt": {
+   "name": "Tokyo Electron, weight",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-29",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    6.84,
+    7.77,
+    7.5,
+    7.31,
+    7.53,
+    7.95,
+    10.47,
+    8.67,
+    8.56,
+    8.83,
+    7.6,
+    7.34,
+    6.85
+   ],
+   "unit": "%",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1
+  },
+  "pt": {
+   "name": "Tokyo Electron, points of the index",
+   "f": "wt/100*ix",
+   "unit": "",
+   "dec": 0
+  },
+  "ws": {
+   "name": "SoftBank Group, weight",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-29",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    7.01,
+    6.4,
+    5.57,
+    5.58,
+    7.08,
+    9.09,
+    7.91,
+    6.58,
+    6.31,
+    7.41,
+    5.73,
+    4.16,
+    5.87
+   ],
+   "unit": "%",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1
+  },
+  "ps": {
+   "name": "SoftBank Group, points of the index",
+   "f": "ws/100*ix",
+   "unit": "",
+   "dec": 0
+  },
+  "d23": {
+   "name": "Nikkei 225, 23 December",
+   "v": 60196.63,
+   "unit": "",
+   "period": "2026-12-23",
+   "src": "nka",
+   "grade": "reported",
+   "dec": 0
+  },
+  "eps": {
+   "name": "Forecast earnings per index unit",
+   "f": "ix/pe",
+   "unit": "",
+   "dec": 0,
+   "note": "Our calculation: index level divided by the published price-to-earnings ratio, index-weight basis."
+  },
+  "epsm": {
+   "name": "Same, market-value basis",
+   "f": "ix/pem",
+   "unit": "",
+   "dec": 0
+  },
+  "ixi": {
+   "name": "Index level",
+   "f": "index(ix)",
+   "unit": "",
+   "dec": 0
+  },
+  "epi": {
+   "name": "Forecast earnings",
+   "f": "index(eps)",
+   "unit": "",
+   "dec": 0
+  },
+  "pei": {
+   "name": "Price to earnings",
+   "f": "index(pe)",
+   "unit": "",
+   "dec": 0
+  },
+  "fx": {
+   "name": "Yen per dollar",
+   "f": "ix/usd",
+   "unit": "JPY",
+   "dec": 1,
+   "note": "Implied by the yen and dollar versions of the index."
+  },
+  "px_y": {
+   "name": "Index since the end of 2025",
+   "f": "pct(ix[2026-12-22],ix[2025-12-30])",
+   "unit": "%",
+   "period": "2026 to 22 Dec"
+  },
+  "eps_y": {
+   "name": "Forecast earnings since the end of 2025",
+   "f": "pct(eps[2026-12-22],eps[2025-12-30])",
+   "unit": "%",
+   "period": "2026 to 22 Dec",
+   "dec": 0
+  },
+  "epsm_y": {
+   "name": "Same, market-value basis",
+   "f": "pct(epsm[2026-12-22],epsm[2025-12-30])",
+   "unit": "%",
+   "period": "2026 to 22 Dec",
+   "dec": 0
+  },
+  "usd_y": {
+   "name": "Index in dollars since the end of 2025",
+   "f": "pct(usd[2026-12-22],usd[2025-12-30])",
+   "unit": "%",
+   "period": "2026 to 22 Dec"
+  },
+  "yen_y": {
+   "name": "Yen against the dollar since the end of 2025",
+   "f": "pct(fx[2025-12-30],fx[2026-12-22])",
+   "unit": "%",
+   "period": "2026 to 22 Dec"
+  },
+  "pk_up": {
+   "name": "Index, end 2025 to the June record",
+   "f": "pct(ix[2026-06-25],ix[2025-12-30])",
+   "unit": "%",
+   "period": "30 Dec to 25 Jun"
+  },
+  "pk_dn": {
+   "name": "Index since the June record",
+   "f": "pct(ix[2026-12-22],ix[2026-06-25])",
+   "unit": "%",
+   "period": "25 Jun to 22 Dec"
+  },
+  "pk_eps": {
+   "name": "Forecast earnings since the June record",
+   "f": "pct(eps[2026-12-22],eps[2026-06-25])",
+   "unit": "%",
+   "period": "25 Jun to 22 Dec"
+  },
+  "pk_pe": {
+   "name": "Multiple since the June record",
+   "f": "pct(pe[2026-12-22],pe[2026-06-25])",
+   "unit": "%",
+   "period": "25 Jun to 22 Dec"
+  },
+  "pkm": {
+   "name": "Forecasts since the June record, market-value basis",
+   "f": "pct(epsm[2026-12-22],epsm[2026-06-25])",
+   "unit": "%",
+   "period": "25 Jun to 22 Dec"
+  },
+  "fedhi": {
+   "name": "Top of the US policy range",
+   "v": 4.25,
+   "unit": "%",
+   "period": "2026-12-09",
+   "src": "fed",
+   "grade": "reported",
+   "dec": 2
+  },
+  "sp_e": {
+   "name": "More forecast earnings",
+   "f": "(eps[2026-12-22]-eps[2025-12-30])*(pe[2025-12-30]+pe[2026-12-22])/2",
+   "unit": "",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Average of the two possible orders: earnings first or multiple first. Taking earnings first gives about 26,100 and -15,400; the other way gives about 20,800 and -10,100."
+  },
+  "sp_m": {
+   "name": "A lower multiple",
+   "f": "(pe[2026-12-22]-pe[2025-12-30])*(eps[2025-12-30]+eps[2026-12-22])/2",
+   "unit": "",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Average of the two possible orders: earnings first or multiple first. Taking earnings first gives about 26,100 and -15,400; the other way gives about 20,800 and -10,100."
+  },
+  "pe_y": {
+   "name": "Price paid per yen of forecast profit, change in 2026",
+   "f": "pct(pe[2026-12-22],pe[2025-12-30])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026 to 22 Dec"
+  },
+  "pem_y": {
+   "name": "Same, market-value basis",
+   "f": "pct(pem[2026-12-22],pem[2025-12-30])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026 to 22 Dec"
+  },
+  "e1": {
+   "name": "January to April",
+   "f": "eps[2026-04-30]-eps[2025-12-30]",
+   "unit": "",
+   "dec": 0,
+   "period": "30 Dec to 30 Apr"
+  },
+  "e2": {
+   "name": "May, when the new fiscal year took over",
+   "f": "eps[2026-05-29]-eps[2026-04-30]",
+   "unit": "",
+   "dec": 0,
+   "period": "May 2026"
+  },
+  "e3": {
+   "name": "June to December",
+   "f": "eps[2026-12-22]-eps[2026-05-29]",
+   "unit": "",
+   "dec": 0,
+   "period": "29 May to 22 Dec"
+  },
+  "e2s": {
+   "name": "May's part of the year's rise",
+   "f": "share(e2,eps[2026-12-22]-eps[2025-12-30])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026"
+  },
+  "at_old": {
+   "name": "Index if the multiple had not moved",
+   "f": "eps[2026-12-22]*pe[2025-12-30]",
+   "unit": "",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "d1": {
+   "name": "Divisor, start of 2026",
+   "v": 29.9171946,
+   "unit": "",
+   "period": "2025-12-30",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 4
+  },
+  "d2": {
+   "name": "Divisor, April to September",
+   "v": 29.83110217,
+   "unit": "",
+   "period": "2026-06-25",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 4
+  },
+  "d3": {
+   "name": "Divisor now",
+   "v": 29.6643584,
+   "unit": "",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 4
+  },
+  "c0": {
+   "name": "Advantest capping ratio, before April",
+   "v": 1,
+   "unit": "",
+   "period": "2026-03",
+   "src": [
+    "cap",
+    "camri"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "c1": {
+   "name": "Advantest capping ratio from April",
+   "v": 0.9,
+   "unit": "",
+   "period": "2026-04-01",
+   "src": "cap",
+   "grade": "reported",
+   "dec": 1
+  },
+  "c2": {
+   "name": "Advantest capping ratio from October",
+   "v": 0.8,
+   "unit": "",
+   "period": "2026-10-01",
+   "src": "cap",
+   "grade": "reported",
+   "dec": 1
+  },
+  "upa": {
+   "name": "Advantest",
+   "f": "pa[2026-03-31]-pa[2025-12-30]+pa[2026-06-25]-pa[2026-03-31]*c1/c0*d1/d2",
+   "unit": "",
+   "dec": 0,
+   "period": "30 Dec to 25 Jun",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "dna": {
+   "name": "Advantest",
+   "f": "pa[2026-09-29]-pa[2026-06-25]+pa[2026-12-22]-pa[2026-09-29]*c2/c1*d2/d3",
+   "unit": "",
+   "dec": 0,
+   "period": "25 Jun to 22 Dec",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "yra": {
+   "name": "Advantest",
+   "f": "upa+dna",
+   "unit": "",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "cha": {
+   "name": "Advantest, share price",
+   "f": "pct(pa[2026-12-22]*d3/c2,pa[2025-12-30]*d1/c0)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Implied by published weight, index level, divisor and price factor; adjusted for the split."
+  },
+  "upf": {
+   "name": "Fast Retailing",
+   "f": "pf[2026-03-31]-pf[2025-12-30]+pf[2026-06-25]-pf[2026-03-31]*d1/d2",
+   "unit": "",
+   "dec": 0,
+   "period": "30 Dec to 25 Jun",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "dnf": {
+   "name": "Fast Retailing",
+   "f": "pf[2026-09-29]-pf[2026-06-25]+pf[2026-12-22]-pf[2026-09-29]*d2/d3",
+   "unit": "",
+   "dec": 0,
+   "period": "25 Jun to 22 Dec",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "yrf": {
+   "name": "Fast Retailing",
+   "f": "upf+dnf",
+   "unit": "",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "chf": {
+   "name": "Fast Retailing, share price",
+   "f": "pct(pf[2026-12-22]*d3/1,pf[2025-12-30]*d1/1)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Implied by published weight, index level, divisor and price factor; adjusted for the split."
+  },
+  "upt": {
+   "name": "Tokyo Electron",
+   "f": "pt[2026-03-31]-pt[2025-12-30]+pt[2026-06-25]-pt[2026-03-31]*d1/d2",
+   "unit": "",
+   "dec": 0,
+   "period": "30 Dec to 25 Jun",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "dnt": {
+   "name": "Tokyo Electron",
+   "f": "pt[2026-09-29]-pt[2026-06-25]+pt[2026-12-22]-pt[2026-09-29]*d2/d3",
+   "unit": "",
+   "dec": 0,
+   "period": "25 Jun to 22 Dec",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "yrt": {
+   "name": "Tokyo Electron",
+   "f": "upt+dnt",
+   "unit": "",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "cht": {
+   "name": "Tokyo Electron, share price",
+   "f": "pct(pt[2026-12-22]*d3,pt[2025-12-30]*d1)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Implied by published weight, index level, divisor and price factor; adjusted for the split."
+  },
+  "ups": {
+   "name": "SoftBank Group",
+   "f": "ps[2026-03-31]-ps[2025-12-30]+ps[2026-06-25]-ps[2026-03-31]*d1/d2",
+   "unit": "",
+   "dec": 0,
+   "period": "30 Dec to 25 Jun",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "dns": {
+   "name": "SoftBank Group",
+   "f": "ps[2026-09-29]-ps[2026-06-25]+ps[2026-12-22]-ps[2026-09-29]*d2/d3",
+   "unit": "",
+   "dec": 0,
+   "period": "25 Jun to 22 Dec",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "yrs": {
+   "name": "SoftBank Group",
+   "f": "ups+dns",
+   "unit": "",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Weights times index level, joined across the April and October changes in divisor and, for Advantest, in its price factor. October's change is applied at 29 September, so up to two days of moves are slightly misplaced."
+  },
+  "chs": {
+   "name": "SoftBank Group, share price",
+   "f": "pct(ps[2026-12-22]*d3/1,ps[2025-12-30]*d1/1)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Implied by published weight, index level, divisor and price factor; adjusted for the split."
+  },
+  "up_t": {
+   "name": "Climb to the June record",
+   "f": "ix[2026-06-25]-ix[2025-12-30]",
+   "unit": "",
+   "dec": 0,
+   "period": "30 Dec to 25 Jun"
+  },
+  "up4": {
+   "name": "The four together",
+   "f": "upa+upf+upt+ups",
+   "unit": "",
+   "dec": 0,
+   "period": "30 Dec to 25 Jun"
+  },
+  "up_o": {
+   "name": "The other companies",
+   "f": "up_t-up4",
+   "unit": "",
+   "dec": 0,
+   "period": "30 Dec to 25 Jun"
+  },
+  "up_p": {
+   "name": "Share from the four",
+   "f": "share(up4,up_t)",
+   "unit": "%",
+   "dec": 0,
+   "period": "30 Dec to 25 Jun"
+  },
+  "dn_t": {
+   "name": "Fall since the June record",
+   "f": "ix[2026-12-22]-ix[2026-06-25]",
+   "unit": "",
+   "dec": 0,
+   "period": "25 Jun to 22 Dec"
+  },
+  "dn4": {
+   "name": "The four together",
+   "f": "dna+dnf+dnt+dns",
+   "unit": "",
+   "dec": 0,
+   "period": "25 Jun to 22 Dec"
+  },
+  "dn_o": {
+   "name": "The other companies",
+   "f": "dn_t-dn4",
+   "unit": "",
+   "dec": 0,
+   "period": "25 Jun to 22 Dec"
+  },
+  "dn_p": {
+   "name": "Share from the four",
+   "f": "share(dn4,dn_t)",
+   "unit": "%",
+   "dec": 0,
+   "period": "25 Jun to 22 Dec"
+  },
+  "yr_t": {
+   "name": "Whole year",
+   "f": "ix[2026-12-22]-ix[2025-12-30]",
+   "unit": "",
+   "dec": 0,
+   "period": "2026 to 22 Dec"
+  },
+  "yr4": {
+   "name": "The four together",
+   "f": "yra+yrf+yrt+yrs",
+   "unit": "",
+   "dec": 0,
+   "period": "2026 to 22 Dec"
+  },
+  "yr_o": {
+   "name": "The other companies",
+   "f": "yr_t-yr4",
+   "unit": "",
+   "dec": 0,
+   "period": "2026 to 22 Dec"
+  },
+  "yr_p": {
+   "name": "Share from the four",
+   "f": "share(yr4,yr_t)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026 to 22 Dec"
+  },
+  "w4": {
+   "name": "Weight of the four heaviest",
+   "f": "wa[2026-12-22]+wf[2026-12-22]+wt[2026-12-22]+ws[2026-12-22]",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "w4j": {
+   "name": "Weight of the four, June record",
+   "f": "wa[2026-06-25]+wf[2026-06-25]+wt[2026-06-25]+ws[2026-06-25]",
+   "unit": "%",
+   "period": "2026-06-25"
+  },
+  "w4a": {
+   "name": "Weight of the four, end 2025",
+   "f": "wa[2025-12-30]+wf[2025-12-30]+wt[2025-12-30]+ws[2025-12-30]",
+   "unit": "%",
+   "period": "2025-12-30"
+  },
+  "rest_y": {
+   "name": "The other companies, as if they were an index",
+   "f": "yr_o/(ix[2025-12-30]*(1-w4a/100))*100",
+   "unit": "%",
+   "period": "2026 to 22 Dec"
+  },
+  "ai3": {
+   "name": "Weight of Advantest, Tokyo Electron and SoftBank",
+   "f": "wa[2026-12-22]+wt[2026-12-22]+ws[2026-12-22]",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "ai10": {
+   "name": "Index points lost if those three fall a tenth",
+   "f": "ai3/100*0.1*ix[2026-12-22]",
+   "unit": "",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "w5": {
+   "name": "Recruit, weight",
+   "v": 2.7,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "w6": {
+   "name": "TDK, weight",
+   "v": 2.13,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "w7": {
+   "name": "KDDI, weight",
+   "v": 1.92,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "w8": {
+   "name": "Konami, weight",
+   "v": 1.8,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "w9": {
+   "name": "Fanuc, weight",
+   "v": 1.7,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "w10": {
+   "name": "Shin-Etsu Chemical, weight",
+   "v": 1.53,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "na": {
+   "name": "Advantest, weight now",
+   "f": "wa[2026-12-22]",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "nf": {
+   "name": "Fast Retailing, weight now",
+   "f": "wf[2026-12-22]",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "nt": {
+   "name": "Nikkei divided by TOPIX",
+   "f": "ixt/tp",
+   "unit": "x",
+   "dec": 1
+  },
+  "ns": {
+   "name": "SoftBank Group, weight now",
+   "f": "ws[2026-12-22]",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "w610": {
+   "name": "Next six companies",
+   "f": "w5+w6+w7+w8+w9+w10",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "wrest": {
+   "name": "Everyone else",
+   "f": "100-w4-w610",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "s1": {
+   "name": "Technology",
+   "v": 38.4,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "s2": {
+   "name": "Consumer goods",
+   "v": 24.82,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "s3": {
+   "name": "Information and communications",
+   "v": 12.23,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "s4": {
+   "name": "Materials",
+   "v": 12.04,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "s5": {
+   "name": "Capital goods and others",
+   "v": 7.85,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "s6": {
+   "name": "Financials",
+   "v": 3.14,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "s7": {
+   "name": "Transport and utilities",
+   "v": 1.54,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "dyld": {
+   "name": "Dividend yield, index-weight basis",
+   "v": 1.71,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "members": {
+   "name": "Companies in the index",
+   "v": 225,
+   "unit": "",
+   "period": "2026",
+   "src": "gb",
+   "grade": "reported"
+  },
+  "capl": {
+   "name": "Weight that triggers a cap",
+   "v": 10,
+   "unit": "%",
+   "period": "2026",
+   "src": "gb",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ixt": {
+   "name": "Nikkei 225",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-06-30",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-30",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    50339.48,
+    53322.85,
+    58850.27,
+    51063.72,
+    59284.92,
+    66329.5,
+    72366.34,
+    70062.32,
+    64362.02,
+    66311.93,
+    66753.72,
+    63290.11,
+    60070.75,
+    61013.6
+   ],
+   "unit": "",
+   "src": [
+    "nkm",
+    "nkh"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "tp": {
+   "name": "TOPIX",
+   "x": [
+    "2025-12-30",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-25",
+    "2026-06-30",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-30",
+    "2026-10-30",
+    "2026-11-30",
+    "2026-12-22"
+   ],
+   "v": [
+    3408.97,
+    3566.32,
+    3938.68,
+    3497.86,
+    3727.21,
+    3957.17,
+    4016.47,
+    3994.76,
+    4003.3,
+    4156.29,
+    4108.65,
+    3965.07,
+    3878.66,
+    3921.51
+   ],
+   "unit": "",
+   "src": [
+    "ce",
+    "mof2"
+   ],
+   "grade": "press",
+   "dec": 0
+  },
+  "ixti": {
+   "name": "Nikkei 225",
+   "f": "index(ixt)",
+   "unit": "",
+   "dec": 0
+  },
+  "tpi": {
+   "name": "TOPIX",
+   "f": "index(tp)",
+   "unit": "",
+   "dec": 0
+  },
+  "tp_y": {
+   "name": "TOPIX since the end of 2025",
+   "f": "pct(tp[2026-12-22],tp[2025-12-30])",
+   "unit": "%",
+   "period": "2026 to 22 Dec"
+  },
+  "tp_pk": {
+   "name": "TOPIX, end 2025 to 25 June",
+   "f": "pct(tp[2026-06-25],tp[2025-12-30])",
+   "unit": "%",
+   "period": "30 Dec to 25 Jun"
+  },
+  "tp_dn": {
+   "name": "TOPIX since 25 June",
+   "f": "pct(tp[2026-12-22],tp[2026-06-25])",
+   "unit": "%",
+   "period": "25 Jun to 22 Dec"
+  },
+  "x06n": {
+   "name": "Nikkei, 6 November",
+   "v": -5.96,
+   "unit": "%",
+   "period": "2026-11-06",
+   "src": "n06",
+   "grade": "press"
+  },
+  "x06t": {
+   "name": "TOPIX, 6 November",
+   "v": -5.9,
+   "unit": "%",
+   "period": "2026-11-06",
+   "src": "n06",
+   "grade": "press"
+  },
+  "x20n": {
+   "name": "Nikkei, 20 November",
+   "v": -5.06,
+   "unit": "%",
+   "period": "2026-11-20",
+   "src": "n20",
+   "grade": "press"
+  },
+  "x20t": {
+   "name": "TOPIX, 20 November",
+   "v": -3.88,
+   "unit": "%",
+   "period": "2026-11-20",
+   "src": "n20",
+   "grade": "press"
+  },
+  "x22n": {
+   "name": "Nikkei, 22 December",
+   "v": -0.69,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "day",
+   "grade": "press"
+  },
+  "x22t": {
+   "name": "TOPIX, 22 December",
+   "v": 0.3,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "day",
+   "grade": "press"
+  },
+  "sbg20": {
+   "name": "SoftBank Group on the day",
+   "v": -14.5,
+   "unit": "%",
+   "period": "2026-11-20",
+   "src": "n20",
+   "grade": "press"
+  },
+  "adv20": {
+   "name": "Advantest on the day",
+   "v": -10.3,
+   "unit": "%",
+   "period": "2026-11-20",
+   "src": "n20",
+   "grade": "press"
+  },
+  "fell": {
+   "name": "Companies that fell, 6 November",
+   "v": 222,
+   "unit": "",
+   "period": "2026-11-06",
+   "src": "n06",
+   "grade": "press"
+  },
+  "dn6top": {
+   "name": "Taken off by the five biggest drags",
+   "v": 1264,
+   "unit": "",
+   "period": "2026-11-06",
+   "src": "n06",
+   "grade": "press"
+  },
+  "dn6": {
+   "name": "Fall on the day",
+   "v": 3643.13,
+   "unit": "",
+   "period": "2026-11-06",
+   "src": "n06",
+   "grade": "press",
+   "dec": 0
+  },
+  "dn6s": {
+   "name": "Share from the five biggest drags",
+   "f": "share(dn6top,dn6)",
+   "unit": "%",
+   "dec": 0
+  },
+  "g_gd": {
+   "name": "Nikkei companies, company guidance",
+   "v": 21.7,
+   "unit": "%",
+   "period": "FY to March 2027",
+   "src": "sbi",
+   "grade": "press"
+  },
+  "g_cs": {
+   "name": "Nikkei companies, analysts",
+   "v": 29.7,
+   "unit": "%",
+   "period": "FY to March 2027",
+   "src": "sbi",
+   "grade": "press"
+  },
+  "g_tse": {
+   "name": "Prime market, March year-ends",
+   "v": 23.6,
+   "unit": "%",
+   "period": "FY to March 2027",
+   "src": "smbc",
+   "grade": "press"
+  },
+  "m_man": {
+   "name": "Manufacturers, ordinary profit",
+   "v": 60.0,
+   "unit": "%",
+   "period": "FY to March 2027",
+   "src": "nikko",
+   "grade": "press",
+   "dec": 0
+  },
+  "m_non": {
+   "name": "Other companies, ordinary profit",
+   "v": -7.5,
+   "unit": "%",
+   "period": "FY to March 2027",
+   "src": "nikko",
+   "grade": "press"
+  },
+  "m_nox": {
+   "name": "Other companies without SoftBank, ordinary profit",
+   "v": 13.8,
+   "unit": "%",
+   "period": "FY to March 2027",
+   "src": "nikko",
+   "grade": "press"
+  },
+  "g_el": {
+   "name": "Electrical equipment makers",
+   "v": 80.2,
+   "unit": "%",
+   "period": "FY to March 2027",
+   "src": "smbc",
+   "grade": "press"
+  },
+  "g_nx": {
+   "name": "Nikkei companies, next year, analysts",
+   "v": 13.2,
+   "unit": "%",
+   "period": "FY to March 2028",
+   "src": "sbi",
+   "grade": "press"
+  },
+  "g_nxx": {
+   "name": "Same, without SoftBank and Kioxia",
+   "v": 9.7,
+   "unit": "%",
+   "period": "FY to March 2028",
+   "src": "sbi",
+   "grade": "press"
+  },
+  "ix20": {
+   "name": "Nikkei 225 close",
+   "v": 56436.65,
+   "unit": "",
+   "period": "2026-11-20",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 0
+  },
+  "pe20": {
+   "name": "Price to earnings, index-weight basis",
+   "v": 17.43,
+   "unit": "x",
+   "period": "2026-11-20",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1
+  },
+  "kp": {
+   "name": "Kioxia share price",
+   "v": 7307,
+   "unit": "JPY",
+   "period": "2026-11-20",
+   "src": "kio",
+   "grade": "press"
+  },
+  "kpe": {
+   "name": "Kioxia price to forecast earnings",
+   "v": 2.0,
+   "unit": "x",
+   "period": "2026-11-20",
+   "src": "kio",
+   "grade": "press",
+   "note": "Lowest point of the day, on analysts' average forecast. Nikkei's index ratio may use a different forecast, so what follows is approximate."
+  },
+  "kf": {
+   "name": "Kioxia price factor",
+   "v": 2.1,
+   "unit": "",
+   "period": "2026-10-01",
+   "src": "rev",
+   "grade": "reported",
+   "dec": 1
+  },
+  "kpt": {
+   "name": "Kioxia, points of the index",
+   "f": "kp*kf/d3",
+   "unit": "",
+   "dec": 0,
+   "period": "2026-11-20"
+  },
+  "kw": {
+   "name": "Kioxia, share of the index",
+   "f": "kpt/ix20*100",
+   "unit": "%",
+   "period": "2026-11-20"
+  },
+  "eps20": {
+   "name": "Forecast earnings per index unit",
+   "f": "ix20/pe20",
+   "unit": "",
+   "dec": 0,
+   "period": "2026-11-20"
+  },
+  "ke": {
+   "name": "Kioxia, forecast earnings in the index",
+   "f": "kpt/kpe",
+   "unit": "",
+   "dec": 0,
+   "period": "2026-11-20",
+   "grade": "estimate"
+  },
+  "kes": {
+   "name": "Kioxia, share of forecast earnings",
+   "f": "ke/eps20*100",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026-11-20",
+   "grade": "estimate"
+  },
+  "pex": {
+   "name": "Multiple without Kioxia",
+   "f": "(ix20-kpt)/(eps20-ke)",
+   "unit": "x",
+   "dec": 1,
+   "period": "2026-11-20",
+   "grade": "estimate"
+  },
+  "gx": {
+   "name": "Index earnings forecast without Kioxia",
+   "f": "pct(eps20-ke,eps[2025-12-30])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026 to 20 Nov",
+   "grade": "estimate"
+  },
+  "kturn": {
+   "name": "Points of the multiple explained by Kioxia",
+   "f": "pex-pe20",
+   "unit": "x",
+   "dec": 1,
+   "period": "2026-11-20",
+   "grade": "estimate"
+  },
+  "kpk": {
+   "name": "Kioxia peak, split-adjusted",
+   "v": 36233,
+   "unit": "JPY",
+   "period": "2026-06-22",
+   "src": "kio",
+   "grade": "press"
+  },
+  "kdrop": {
+   "name": "Kioxia since its peak",
+   "f": "pct(kp,kpk)",
+   "unit": "%",
+   "dec": 0,
+   "period": "22 Jun to 20 Nov"
+  },
+  "knp": {
+   "name": "Kioxia half-year net profit",
+   "v": 2.2356,
+   "unit": "JPY tn",
+   "period": "Apr to Sep 2026",
+   "src": "kioit",
+   "grade": "press",
+   "dec": 1
+  },
+  "ly": {
+   "name": "Nikkei 225 in yen",
+   "x": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    20014.77,
+    23656.62,
+    27444.17,
+    28791.71,
+    26094.5,
+    33464.17,
+    39894.54,
+    50339.48,
+    61013.6
+   ],
+   "unit": "",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Last trading day of the year; 2026 is 22 December."
+  },
+  "lu": {
+   "name": "Nikkei 225 in dollars",
+   "x": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    181.26,
+    217.06,
+    265.82,
+    250.03,
+    197.77,
+    237.37,
+    253.78,
+    322.0,
+    377.5
+   ],
+   "unit": "",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 0
+  },
+  "lpe": {
+   "name": "Price to earnings, index-weight basis",
+   "x": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    14.83,
+    19.15,
+    28.22,
+    17.19,
+    15.17,
+    20.04,
+    21.11,
+    23.53,
+    18.79
+   ],
+   "unit": "x",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1
+  },
+  "lpm": {
+   "name": "Price to earnings, market-value basis",
+   "x": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    11.22,
+    14.36,
+    25.26,
+    13.8,
+    12.15,
+    14.74,
+    16.14,
+    18.99,
+    15.5
+   ],
+   "unit": "x",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1
+  },
+  "leps": {
+   "name": "Forecast earnings per index unit",
+   "f": "ly/lpe",
+   "unit": "",
+   "dec": 0
+  },
+  "lyi": {
+   "name": "In yen",
+   "f": "ly/ly[2021]*100",
+   "unit": "",
+   "dec": 0
+  },
+  "lui": {
+   "name": "In dollars",
+   "f": "lu/lu[2021]*100",
+   "unit": "",
+   "dec": 0
+  },
+  "ly_g": {
+   "name": "Yen index since 2021",
+   "f": "pct(ly[2026],ly[2021])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2021 to 2026"
+  },
+  "lu_g": {
+   "name": "Dollar index since 2021",
+   "f": "pct(lu[2026],lu[2021])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2021 to 2026"
+  },
+  "lfx": {
+   "name": "Yen per dollar, year end",
+   "f": "ly/lu",
+   "unit": "JPY",
+   "dec": 0
+  },
+  "yen5": {
+   "name": "Yen against the dollar since 2021",
+   "f": "pct(lfx[2021],lfx[2026])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2021 to 2026"
+  },
+  "lpe_lo": {
+   "name": "Lowest year end, index-weight basis",
+   "f": "min(lpe)",
+   "unit": "x",
+   "dec": 1,
+   "period": "2018 to 2026"
+  },
+  "lpe_hi": {
+   "name": "Highest year end, index-weight basis",
+   "f": "max(lpe)",
+   "unit": "x",
+   "dec": 1,
+   "period": "2018 to 2026"
+  },
+  "lpe_av": {
+   "name": "Average of nine year ends, index-weight basis",
+   "f": "avg(lpe)",
+   "unit": "x",
+   "dec": 1,
+   "period": "2018 to 2026"
+  },
+  "lpe_nw": {
+   "name": "Now, index-weight basis",
+   "f": "lpe[2026]",
+   "unit": "x",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "lpm_lo": {
+   "name": "Lowest year end, market-value basis",
+   "f": "min(lpm)",
+   "unit": "x",
+   "dec": 1,
+   "period": "2018 to 2026"
+  },
+  "lpm_hi": {
+   "name": "Highest year end, market-value basis",
+   "f": "max(lpm)",
+   "unit": "x",
+   "dec": 1,
+   "period": "2018 to 2026"
+  },
+  "lpm_av": {
+   "name": "Average of nine year ends, market-value basis",
+   "f": "avg(lpm)",
+   "unit": "x",
+   "dec": 1,
+   "period": "2018 to 2026"
+  },
+  "lpm_nw": {
+   "name": "Now, market-value basis",
+   "f": "lpm[2026]",
+   "unit": "x",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "jgb": {
+   "name": "10-year government bond yield",
+   "x": [
+    "2025-12-30",
+    "2026-03-31",
+    "2026-06-30",
+    "2026-09-29",
+    "2026-12-22"
+   ],
+   "v": [
+    2.07,
+    2.36,
+    2.69,
+    3.09,
+    2.71
+   ],
+   "unit": "%",
+   "src": "jgb",
+   "grade": "press",
+   "dec": 2
+  },
+  "pej": {
+   "name": "Price to earnings, dates of the yield chart",
+   "x": [
+    "2025-12-30",
+    "2026-03-31",
+    "2026-06-30",
+    "2026-09-29",
+    "2026-12-22"
+   ],
+   "v": [
+    23.53,
+    22.69,
+    25.26,
+    21.75,
+    18.79
+   ],
+   "unit": "x",
+   "src": "nkh",
+   "grade": "reported",
+   "dec": 1
+  },
+  "ey": {
+   "name": "Earnings yield of the Nikkei",
+   "f": "100/pej",
+   "unit": "%",
+   "dec": 2
+  },
+  "gapy": {
+   "name": "Earnings yield less bond yield",
+   "f": "ey-jgb",
+   "unit": "pp",
+   "dec": 1
+  },
+  "pol": {
+   "name": "Bank of Japan policy rate",
+   "x": [
+    "2025-12-30",
+    "2026-03-31",
+    "2026-06-30",
+    "2026-09-29",
+    "2026-12-22"
+   ],
+   "v": [
+    0.75,
+    0.75,
+    1.0,
+    1.25,
+    1.5
+   ],
+   "unit": "%",
+   "src": [
+    "boj",
+    "bank"
+   ],
+   "grade": "press",
+   "dec": 2
+  },
+  "polnow": {
+   "name": "Bank of Japan policy rate",
+   "v": 1.5,
+   "unit": "%",
+   "period": "2026-12-21",
+   "src": "boj",
+   "grade": "reported",
+   "dec": 1
+  },
+  "y2a": {
+   "name": "2-year yield, 18 September",
+   "v": 1.849,
+   "unit": "%",
+   "period": "2026-09-18",
+   "src": "bank",
+   "grade": "press",
+   "dec": 2
+  },
+  "y2b": {
+   "name": "2-year yield, 17 December",
+   "v": 1.865,
+   "unit": "%",
+   "period": "2026-12-17",
+   "src": "bank",
+   "grade": "press",
+   "dec": 2
+  },
+  "y10a": {
+   "name": "10-year yield, 18 September",
+   "v": 2.981,
+   "unit": "%",
+   "period": "2026-09-18",
+   "src": "bank",
+   "grade": "press",
+   "dec": 2
+  },
+  "y10b": {
+   "name": "10-year yield, 17 December",
+   "v": 2.701,
+   "unit": "%",
+   "period": "2026-12-17",
+   "src": "bank",
+   "grade": "press",
+   "dec": 2
+  },
+  "cva": {
+   "name": "Gap between them, September",
+   "f": "y10a-y2a",
+   "unit": "pp",
+   "dec": 2,
+   "period": "2026-09-18"
+  },
+  "cvb": {
+   "name": "Gap between them, December",
+   "f": "y10b-y2b",
+   "unit": "pp",
+   "dec": 2,
+   "period": "2026-12-17"
+  },
+  "muq": {
+   "name": "Mitsubishi UFJ, since the September rise",
+   "v": -17.2,
+   "unit": "%",
+   "period": "18 Sep to 18 Dec",
+   "src": "bank",
+   "grade": "press"
+  },
+  "muy": {
+   "name": "Mitsubishi UFJ, twelve months",
+   "v": 23.4,
+   "unit": "%",
+   "period": "18 Dec 2025 to 18 Dec 2026",
+   "src": "bank",
+   "grade": "press"
+  },
+  "smq": {
+   "name": "Sumitomo Mitsui, since the September rise",
+   "v": -15.1,
+   "unit": "%",
+   "period": "18 Sep to 18 Dec",
+   "src": "bank",
+   "grade": "press"
+  },
+  "smy": {
+   "name": "Sumitomo Mitsui, twelve months",
+   "v": 18.0,
+   "unit": "%",
+   "period": "18 Dec 2025 to 18 Dec 2026",
+   "src": "bank",
+   "grade": "press"
+  },
+  "mzq": {
+   "name": "Mizuho, since the September rise",
+   "v": -13.4,
+   "unit": "%",
+   "period": "18 Sep to 18 Dec",
+   "src": "bank",
+   "grade": "press"
+  },
+  "mzy": {
+   "name": "Mizuho, twelve months",
+   "v": 31.3,
+   "unit": "%",
+   "period": "18 Dec 2025 to 18 Dec 2026",
+   "src": "bank",
+   "grade": "press"
+  },
+  "niq": {
+   "name": "Nikkei 225, since the September rise",
+   "v": -7.0,
+   "unit": "%",
+   "period": "18 Sep to 18 Dec",
+   "src": "bank",
+   "grade": "press"
+  },
+  "niy": {
+   "name": "Nikkei 225, twelve months",
+   "v": 23.4,
+   "unit": "%",
+   "period": "18 Dec 2025 to 18 Dec 2026",
+   "src": "bank",
+   "grade": "press"
+  },
+  "toq": {
+   "name": "TOPIX, since the September rise",
+   "v": -6.0,
+   "unit": "%",
+   "period": "18 Sep to 18 Dec",
+   "src": "bank",
+   "grade": "press"
+  },
+  "toy": {
+   "name": "TOPIX, twelve months",
+   "v": 14.5,
+   "unit": "%",
+   "period": "18 Dec 2025 to 18 Dec 2026",
+   "src": "bank",
+   "grade": "press"
+  },
+  "v1": {
+   "name": "Nikkei Semiconductor Index",
+   "v": 33.99,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "az11",
+   "grade": "reported",
+   "dec": 1
+  },
+  "v2": {
+   "name": "Nikkei Bank Top 10",
+   "v": 30.64,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "az11",
+   "grade": "reported",
+   "dec": 1
+  },
+  "v3": {
+   "name": "Nikkei 225 High Dividend 50",
+   "v": 24.15,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "az11",
+   "grade": "reported",
+   "dec": 1
+  },
+  "v4": {
+   "name": "Nikkei 225",
+   "v": 19.33,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "az11",
+   "grade": "reported",
+   "dec": 1
+  },
+  "v5": {
+   "name": "Nikkei 225 Overseas Demand 50",
+   "v": 16.78,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "az11",
+   "grade": "reported",
+   "dec": 1
+  },
+  "v6": {
+   "name": "JPX-Nikkei 400",
+   "v": 15.18,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "az11",
+   "grade": "reported",
+   "dec": 1
+  },
+  "v7": {
+   "name": "Nikkei 225 Domestic Demand 50",
+   "v": 10.82,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "az11",
+   "grade": "reported",
+   "dec": 1
+  },
+  "intv": {
+   "name": "Yen bought by the finance ministry",
+   "x": [
+    "30 April",
+    "4 May",
+    "6 May",
+    "30 July",
+    "31 July",
+    "3 August"
+   ],
+   "v": [
+    6.2787,
+    0.7802,
+    4.6759,
+    7.9756,
+    5.5523,
+    1.8714
+   ],
+   "unit": "JPY tn",
+   "src": [
+    "mof",
+    "fxo"
+   ],
+   "grade": "press",
+   "dec": 1
+  },
+  "int_t": {
+   "name": "Yen bought in 2026",
+   "f": "sum(intv)",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026"
+  },
+  "fxnow": {
+   "name": "Dollar in yen, 22 December",
+   "v": 161.67,
+   "unit": "JPY",
+   "period": "2026-12-22",
+   "src": "mkt",
+   "grade": "press",
+   "dec": 1
+  },
+  "fxtk": {
+   "name": "Rate companies plan on",
+   "v": 155.36,
+   "unit": "JPY",
+   "period": "FY to March 2027",
+   "src": "tk",
+   "grade": "press",
+   "dec": 1
+  },
+  "fxt": {
+   "name": "Rate Toyota plans on",
+   "v": 157,
+   "unit": "JPY",
+   "period": "FY to March 2027",
+   "src": "toy",
+   "grade": "reported"
+  },
+  "fxt0": {
+   "name": "Toyota, average last year",
+   "v": 151,
+   "unit": "JPY",
+   "period": "FY to March 2026",
+   "src": "toy",
+   "grade": "reported"
+  },
+  "to0": {
+   "name": "Toyota operating profit, last year",
+   "v": 3766.2,
+   "unit": "JPY bn",
+   "period": "FY to March 2026",
+   "src": "toy",
+   "grade": "reported",
+   "dec": 0
+  },
+  "to1": {
+   "name": "Toyota operating profit, forecast",
+   "v": 3900,
+   "unit": "JPY bn",
+   "period": "FY to March 2027",
+   "src": "toy",
+   "grade": "reported",
+   "dec": 0
+  },
+  "tofx": {
+   "name": "Weaker yen",
+   "v": 735,
+   "unit": "JPY bn",
+   "period": "FY to March 2027",
+   "src": [
+    "toy",
+    "yen"
+   ],
+   "grade": "press",
+   "dec": 0
+  },
+  "toim": {
+   "name": "Sales effort and cost cutting",
+   "v": 1085,
+   "unit": "JPY bn",
+   "period": "FY to March 2027",
+   "src": "toy",
+   "grade": "reported",
+   "dec": 0
+  },
+  "toot": {
+   "name": "Materials, wages and everything else",
+   "f": "to1-to0-tofx-toim",
+   "unit": "JPY bn",
+   "dec": 0,
+   "period": "FY to March 2027"
+  },
+  "tonx": {
+   "name": "Forecast without the currency gain",
+   "f": "to1-tofx",
+   "unit": "JPY bn",
+   "dec": 0,
+   "period": "FY to March 2027"
+  },
+  "tonxg": {
+   "name": "Change on last year without it",
+   "f": "pct(tonx,to0)",
+   "unit": "%",
+   "dec": 0,
+   "period": "FY to March 2027"
+  },
+  "tog": {
+   "name": "Change on last year",
+   "f": "pct(to1,to0)",
+   "unit": "%",
+   "period": "FY to March 2027"
+  },
+  "fxroom": {
+   "name": "Yen rise that would reach the planning rate",
+   "f": "pct(fxnow,fxtk)",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "fl": {
+   "name": "Net buying by foreign investors",
+   "x": [
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+   ],
+   "v": [
+    2.972,
+    -0.389,
+    -0.263,
+    2.357,
+    2.848,
+    -1.577,
+    5.145,
+    1.86,
+    -0.693,
+    0.342,
+    -0.471,
+    -0.598,
+    1.789
+   ],
+   "unit": "JPY tn",
+   "src": "jpxf",
+   "grade": "reported",
+   "dec": 1
+  },
+  "fl10": {
+   "name": "Net buying, January to October",
+   "f": "fl[2026-01]+fl[2026-02]+fl[2026-03]+fl[2026-04]+fl[2026-05]+fl[2026-06]+fl[2026-07]+fl[2026-08]+fl[2026-09]+fl[2026-10]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "Jan to Oct 2026"
+  },
+  "r0": {
+   "name": "Nikkei 225, Jan",
+   "f": "pct(ixt[2026-01-30],ixt[2025-12-30])",
+   "unit": "%",
+   "period": "2026-01"
+  },
+  "q0": {
+   "name": "Foreign net buying, Jan",
+   "f": "fl[2026-01]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-01"
+  },
+  "r1": {
+   "name": "Nikkei 225, Feb",
+   "f": "pct(ixt[2026-02-27],ixt[2026-01-30])",
+   "unit": "%",
+   "period": "2026-02"
+  },
+  "q1": {
+   "name": "Foreign net buying, Feb",
+   "f": "fl[2026-02]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-02"
+  },
+  "r2": {
+   "name": "Nikkei 225, Mar",
+   "f": "pct(ixt[2026-03-31],ixt[2026-02-27])",
+   "unit": "%",
+   "period": "2026-03"
+  },
+  "q2": {
+   "name": "Foreign net buying, Mar",
+   "f": "fl[2026-03]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-03"
+  },
+  "r3": {
+   "name": "Nikkei 225, Apr",
+   "f": "pct(ixt[2026-04-30],ixt[2026-03-31])",
+   "unit": "%",
+   "period": "2026-04"
+  },
+  "q3": {
+   "name": "Foreign net buying, Apr",
+   "f": "fl[2026-04]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-04"
+  },
+  "r4": {
+   "name": "Nikkei 225, May",
+   "f": "pct(ixt[2026-05-29],ixt[2026-04-30])",
+   "unit": "%",
+   "period": "2026-05"
+  },
+  "q4": {
+   "name": "Foreign net buying, May",
+   "f": "fl[2026-05]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-05"
+  },
+  "r5": {
+   "name": "Nikkei 225, Jun",
+   "f": "pct(ixt[2026-06-30],ixt[2026-05-29])",
+   "unit": "%",
+   "period": "2026-06"
+  },
+  "q5": {
+   "name": "Foreign net buying, Jun",
+   "f": "fl[2026-06]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-06"
+  },
+  "r6": {
+   "name": "Nikkei 225, Jul",
+   "f": "pct(ixt[2026-07-31],ixt[2026-06-30])",
+   "unit": "%",
+   "period": "2026-07"
+  },
+  "q6": {
+   "name": "Foreign net buying, Jul",
+   "f": "fl[2026-07]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-07"
+  },
+  "r7": {
+   "name": "Nikkei 225, Aug",
+   "f": "pct(ixt[2026-08-31],ixt[2026-07-31])",
+   "unit": "%",
+   "period": "2026-08"
+  },
+  "q7": {
+   "name": "Foreign net buying, Aug",
+   "f": "fl[2026-08]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-08"
+  },
+  "r8": {
+   "name": "Nikkei 225, Sep",
+   "f": "pct(ixt[2026-09-30],ixt[2026-08-31])",
+   "unit": "%",
+   "period": "2026-09"
+  },
+  "q8": {
+   "name": "Foreign net buying, Sep",
+   "f": "fl[2026-09]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-09"
+  },
+  "r9": {
+   "name": "Nikkei 225, Oct",
+   "f": "pct(ixt[2026-10-30],ixt[2026-09-30])",
+   "unit": "%",
+   "period": "2026-10"
+  },
+  "q9": {
+   "name": "Foreign net buying, Oct",
+   "f": "fl[2026-10]",
+   "unit": "JPY tn",
+   "dec": 1,
+   "period": "2026-10"
+  },
+  "ty25": {
+   "name": "Net buying in 2025",
+   "x": [
+    "Companies",
+    "Foreigners",
+    "Individuals",
+    "Trust banks"
+   ],
+   "v": [
+    10.4709,
+    5.407,
+    -3.5785,
+    -6.5597
+   ],
+   "unit": "JPY tn",
+   "src": "kg",
+   "grade": "press",
+   "dec": 1
+  },
+  "ty26": {
+   "name": "Net buying in 2026 to 11 December",
+   "x": [
+    "Companies",
+    "Foreigners",
+    "Individuals",
+    "Trust banks"
+   ],
+   "v": [
+    9.0038,
+    8.0492,
+    -2.2727,
+    -5.8814
+   ],
+   "unit": "JPY tn",
+   "src": "kg",
+   "grade": "press",
+   "dec": 1
+  },
+  "nov": {
+   "name": "Foreign net buying, November",
+   "v": -1.6975,
+   "unit": "JPY tn",
+   "period": "Nov 2026",
+   "src": "kg",
+   "grade": "press",
+   "dec": 1
+  },
+  "dec2": {
+   "name": "Foreign net buying, week to 11 December",
+   "v": -0.5313,
+   "unit": "JPY tn",
+   "period": "7 to 11 Dec 2026",
+   "src": "kg",
+   "grade": "press",
+   "dec": 1
+  },
+  "o1": {
+   "name": "Foreign investors",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    30.2,
+    30.4,
+    30.1,
+    31.8,
+    32.4,
+    34.7
+   ],
+   "unit": "%",
+   "src": "jpxo",
+   "grade": "reported",
+   "note": "Fiscal years to March of the following year, by value, all listed companies."
+  },
+  "o2": {
+   "name": "Banks, insurers and funds",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    29.9,
+    30.0,
+    29.6,
+    28.9,
+    28.3,
+    27.3
+   ],
+   "unit": "%",
+   "src": "jpxo",
+   "grade": "reported",
+   "note": "Fiscal years to March of the following year, by value, all listed companies."
+  },
+  "o3": {
+   "name": "Other companies",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    20.4,
+    20.0,
+    19.6,
+    19.3,
+    18.7,
+    17.7
+   ],
+   "unit": "%",
+   "src": "jpxo",
+   "grade": "reported",
+   "note": "Fiscal years to March of the following year, by value, all listed companies."
+  },
+  "o4": {
+   "name": "Individuals",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    16.8,
+    16.6,
+    17.6,
+    16.9,
+    17.3,
+    17.4
+   ],
+   "unit": "%",
+   "src": "jpxo",
+   "grade": "reported",
+   "note": "Fiscal years to March of the following year, by value, all listed companies."
+  },
+  "o5": {
+   "name": "Brokers and government",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    2.6,
+    2.9,
+    3.1,
+    3.2,
+    3.3,
+    3.0
+   ],
+   "unit": "%",
+   "src": "jpxo",
+   "grade": "reported",
+   "note": "Fiscal years to March of the following year, by value, all listed companies."
+  },
+  "etfm": {
+   "name": "New pace, market value a year",
+   "v": 2.46,
+   "unit": "JPY tn",
+   "period": "from Jan 2027",
+   "src": "etf",
+   "grade": "reported",
+   "dec": 1
+  },
+  "etfy": {
+   "name": "Years to sell everything at the new pace",
+   "v": 43,
+   "unit": "",
+   "period": "from Jan 2027",
+   "src": "etf",
+   "grade": "reported"
+  },
+  "tv": {
+   "name": "Trading in Nikkei companies, one day",
+   "v": 5.91,
+   "unit": "JPY tn",
+   "period": "2026-12-22",
+   "src": "nk",
+   "grade": "reported",
+   "dec": 1
+  },
+  "spe": {
+   "name": "S&P 500, next twelve months",
+   "v": 16.6,
+   "unit": "x",
+   "period": "2026-12-11",
+   "src": "fs",
+   "grade": "press"
+  },
+  "sp10": {
+   "name": "S&P 500, ten-year average",
+   "v": 19.1,
+   "unit": "x",
+   "period": "2026-12-11",
+   "src": "fs",
+   "grade": "press"
+  },
+  "us10": {
+   "name": "US 10-year yield",
+   "v": 5.02,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "mkt",
+   "grade": "press",
+   "dec": 2
+  },
+  "spey": {
+   "name": "S&P 500 earnings yield",
+   "f": "100/spe",
+   "unit": "%",
+   "dec": 1
+  },
+  "usgap": {
+   "name": "S&P 500 earnings yield less US 10-year",
+   "f": "spey-us10",
+   "unit": "pp",
+   "dec": 1
+  },
+  "jey": {
+   "name": "Nikkei earnings yield, market-value basis",
+   "f": "100/pem[2026-12-22]",
+   "unit": "%",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "jgap": {
+   "name": "Nikkei earnings yield less Japan 10-year",
+   "f": "jey-jgb[2026-12-22]",
+   "unit": "pp",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "beq": {
+   "name": "Fall in forecasts that would restore last year's multiple",
+   "f": "(pe[2026-12-22]/pe[2025-12-30]-1)*100",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "y1": {
+   "name": "Multiple if the bond yield rose one point and the gap held",
+   "f": "100/(ey[2026-12-22]+1)",
+   "unit": "x",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "y1d": {
+   "name": "Index change that implies",
+   "f": "pct(y1,pe[2026-12-22])",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "capsell": {
+   "name": "Selling per trillion yen of tracking funds if Advantest's factor drops again",
+   "f": "wa[2026-12-22]/100/8*1000",
+   "unit": "JPY bn",
+   "dec": 0,
+   "period": "2026-12-22",
+   "grade": "estimate",
+   "note": "The ratio would go from 0.8 to 0.7, which cuts the holding by one eighth."
+  },
+  "z0g": {
+   "name": "Profit change",
+   "v": -15,
+   "unit": "%",
+   "period": "end of 2027",
+   "src": "sbi",
+   "grade": "estimate",
+   "note": "Our assumption, not a forecast by the source; next-year profit growth in the source is the reference point.",
+   "dec": 0
+  },
+  "z0p": {
+   "name": "Multiple",
+   "v": 15.2,
+   "unit": "x",
+   "period": "end of 2027",
+   "src": "sbi",
+   "grade": "estimate",
+   "note": "Our assumption, not a forecast by the source; next-year profit growth in the source is the reference point.",
+   "dec": 1
+  },
+  "z0y": {
+   "name": "Yen per dollar",
+   "v": 150,
+   "unit": "JPY",
+   "period": "end of 2027",
+   "src": "sbi",
+   "grade": "estimate",
+   "note": "Our assumption, not a forecast by the source; next-year profit growth in the source is the reference point.",
+   "dec": 0
+  },
+  "z0l": {
+   "name": "Index level",
+   "f": "eps[2026-12-22]*(1+z0g/100)*z0p",
+   "unit": "",
+   "dec": 0,
+   "period": "end of 2027"
+  },
+  "z0c": {
+   "name": "Change from today",
+   "f": "pct(z0l,ix[2026-12-22])",
+   "unit": "%",
+   "dec": 0,
+   "period": "end of 2027"
+  },
+  "z0d": {
+   "name": "Change in dollars",
+   "f": "pct(z0l/z0y,ix[2026-12-22]/fx[2026-12-22])",
+   "unit": "%",
+   "dec": 0,
+   "period": "end of 2027"
+  },
+  "z1g": {
+   "name": "Profit change",
+   "v": 10,
+   "unit": "%",
+   "period": "end of 2027",
+   "src": "sbi",
+   "grade": "estimate",
+   "note": "Our assumption, not a forecast by the source; next-year profit growth in the source is the reference point.",
+   "dec": 0
+  },
+  "z1p": {
+   "name": "Multiple",
+   "v": 18.8,
+   "unit": "x",
+   "period": "end of 2027",
+   "src": "sbi",
+   "grade": "estimate",
+   "note": "Our assumption, not a forecast by the source; next-year profit growth in the source is the reference point.",
+   "dec": 1
+  },
+  "z1y": {
+   "name": "Yen per dollar",
+   "v": 160,
+   "unit": "JPY",
+   "period": "end of 2027",
+   "src": "sbi",
+   "grade": "estimate",
+   "note": "Our assumption, not a forecast by the source; next-year profit growth in the source is the reference point.",
+   "dec": 0
+  },
+  "z1l": {
+   "name": "Index level",
+   "f": "eps[2026-12-22]*(1+z1g/100)*z1p",
+   "unit": "",
+   "dec": 0,
+   "period": "end of 2027"
+  },
+  "z1c": {
+   "name": "Change from today",
+   "f": "pct(z1l,ix[2026-12-22])",
+   "unit": "%",
+   "dec": 0,
+   "period": "end of 2027"
+  },
+  "z1d": {
+   "name": "Change in dollars",
+   "f": "pct(z1l/z1y,ix[2026-12-22]/fx[2026-12-22])",
+   "unit": "%",
+   "dec": 0,
+   "period": "end of 2027"
+  },
+  "z2g": {
+   "name": "Profit change",
+   "v": 20,
+   "unit": "%",
+   "period": "end of 2027",
+   "src": "sbi",
+   "grade": "estimate",
+   "note": "Our assumption, not a forecast by the source; next-year profit growth in the source is the reference point.",
+   "dec": 0
+  },
+  "z2p": {
+   "name": "Multiple",
+   "v": 21.1,
+   "unit": "x",
+   "period": "end of 2027",
+   "src": "sbi",
+   "grade": "estimate",
+   "note": "Our assumption, not a forecast by the source; next-year profit growth in the source is the reference point.",
+   "dec": 1
+  },
+  "z2y": {
+   "name": "Yen per dollar",
+   "v": 165,
+   "unit": "JPY",
+   "period": "end of 2027",
+   "src": "sbi",
+   "grade": "estimate",
+   "note": "Our assumption, not a forecast by the source; next-year profit growth in the source is the reference point.",
+   "dec": 0
+  },
+  "z2l": {
+   "name": "Index level",
+   "f": "eps[2026-12-22]*(1+z2g/100)*z2p",
+   "unit": "",
+   "dec": 0,
+   "period": "end of 2027"
+  },
+  "z2c": {
+   "name": "Change from today",
+   "f": "pct(z2l,ix[2026-12-22])",
+   "unit": "%",
+   "dec": 0,
+   "period": "end of 2027"
+  },
+  "z2d": {
+   "name": "Change in dollars",
+   "f": "pct(z2l/z2y,ix[2026-12-22]/fx[2026-12-22])",
+   "unit": "%",
+   "dec": 0,
+   "period": "end of 2027"
+  },
+  "nt_": {
+   "name": "Tokyo Electron, weight now",
+   "f": "wt[2026-12-22]",
+   "unit": "%",
+   "period": "2026-12-22"
+  }
+ },
+ "hero": {
+  "kicker": "Japan · share index · close of 22 December 2026",
+  "headline": "The Nikkei 225 is up {{px_y}} this year, though buyers pay {{pe_y|abs}} less for each yen of its profit",
+  "lead": [
+   "Japan's best-known share index ended 22 December at {{ix[2026-12-22]}}. That is a good year by any normal standard, and still {{pk_dn|abs}} below the record set on 25 June.",
+   "Cuts to profit forecasts did not cause that fall. On the index's own weights the forecasts kept rising through it. What shrank was the price investors pay for each yen of expected profit, from {{pe[2026-06-25]|bare}} times to {{pe[2026-12-22]|bare}} times. The profit itself is up {{eps_y}} on the index's arithmetic since last December, and nearer a fifth to a third when counted the ordinary way [[sbi]].",
+   "Four shares explain {{dn_p}} of the drop, because this index ranks companies by share price and not by size. The weak yen, the central bank and foreign buyers all matter less, or differently, than the usual telling suggests."
+  ],
+  "basis": "Index levels, weights and price-to-earnings ratios are Nikkei's own, at the close of 22 December 2026. The ratios use forecast profit for the current fiscal year and weight companies as the index does. \"This year\" runs from 30 December 2025. On 23 December, after the date used here, the index closed at {{d23}} [[nka]].",
+  "chart": {
+   "type": "line",
+   "title": "Profit forecasts climbed while the price of each yen of profit fell",
+   "sub": "30 December 2025 = 100. Month ends; June is the record close of the 25th",
+   "series": [
+    {
+     "ref": "epi",
+     "name": "Forecast earnings",
+     "slot": 2
+    },
+    {
+     "ref": "ixi",
+     "name": "Index level",
+     "slot": 1
+    },
+    {
+     "ref": "pei",
+     "name": "Price to earnings",
+     "slot": 3
+    }
+   ],
+   "events": [
+    {
+     "x": "2026-06-25",
+     "label": "Record close"
+    }
+   ]
+  },
+  "figures": [
+   {
+    "label": "Nikkei 225",
+    "ref": "ix[2026-12-22]",
+    "sub": "{{pk_dn}} from the June record",
+    "spark": "ix"
+   },
+   {
+    "label": "This year, in yen",
+    "ref": "px_y",
+    "sign": true
+   },
+   {
+    "label": "This year, in dollars",
+    "ref": "usd_y",
+    "sign": true
+   },
+   {
+    "label": "TOPIX this year",
+    "ref": "tp_y",
+    "sign": true,
+    "sub": "The broad Tokyo index"
+   },
+   {
+    "label": "Forecast earnings",
+    "ref": "eps_y",
+    "sign": true,
+    "sub": "Change this year, our calculation"
+   },
+   {
+    "label": "Price to earnings",
+    "ref": "pe[2026-12-22]",
+    "sub": "{{pe[2025-12-30]}} a year ago",
+    "spark": "pe"
+   },
+   {
+    "label": "Four heaviest shares",
+    "ref": "w4",
+    "sub": "Of {{members}} companies"
+   },
+   {
+    "label": "10-year government yield",
+    "ref": "jgb[2026-12-22]",
+    "sub": "{{jgb[2025-12-30]}} a year ago",
+    "spark": "jgb"
+   },
+   {
+    "label": "Yen per dollar",
+    "ref": "fxnow"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "what",
+   "nav": "What it is",
+   "title": "A third of the index is four companies, and size has little to do with it",
+   "lead": [
+    "The Nikkei adds up the adjusted share prices of {{members}} large Tokyo companies and divides by a fixed number, the divisor, now {{d3}} [[gb,nk]]. A share with a high adjusted price counts for more, whatever the company is worth. TOPIX, the other Tokyo index, weights by market value instead."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "split",
+       "title": "Four shares make up {{w4}} of the index",
+       "sub": "Weight, 22 December 2026",
+       "parts": [
+        {
+         "label": "Fast Retailing",
+         "ref": "nf"
+        },
+        {
+         "label": "Advantest",
+         "ref": "na"
+        },
+        {
+         "label": "Tokyo Electron",
+         "ref": "nt_"
+        },
+        {
+         "label": "SoftBank Group",
+         "ref": "ns"
+        },
+        {
+         "label": "Next six",
+         "ref": "w610"
+        },
+        {
+         "label": "Everyone else",
+         "ref": "wrest"
+        }
+       ]
+      },
+      {
+       "type": "bar",
+       "title": "Technology dominates and finance barely registers",
+       "sub": "Weight by Nikkei sector, 22 December 2026",
+       "rows": [
+        {
+         "label": "Technology",
+         "v": "s1",
+         "highlight": true
+        },
+        {
+         "label": "Consumer goods",
+         "v": "s2"
+        },
+        {
+         "label": "Information and communications",
+         "v": "s3"
+        },
+        {
+         "label": "Materials",
+         "v": "s4"
+        },
+        {
+         "label": "Capital goods, others",
+         "v": "s5"
+        },
+        {
+         "label": "Financials",
+         "v": "s6",
+         "highlight": true
+        },
+        {
+         "label": "Transport, utilities",
+         "v": "s7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Fast Retailing owns the clothing chain Uniqlo. Advantest and Tokyo Electron make machines for chip factories. SoftBank Group is an investment company best known now for its stake in OpenAI. Three of the four therefore rise and fall with spending on artificial intelligence.",
+      "An owner of the index earns the change in level plus dividends of about {{dyld}} a year. Japan's banks, the companies that gain most directly from higher interest rates, sit inside a sector worth {{s6}} of the index. That small number matters later."
+     ]
+    },
+    {
+     "type": "compare",
+     "title": "Two Tokyo indexes, two answers to the same question",
+     "entities": [
+      "Nikkei 225",
+      "TOPIX"
+     ],
+     "focus": "Nikkei 225",
+     "rows": [
+      {
+       "label": "Weighted by",
+       "v": [
+        "text:Adjusted share price",
+        "text:Market value in free circulation"
+       ]
+      },
+      {
+       "label": "This year",
+       "basis": "price only, yen",
+       "v": [
+        "px_y",
+        "tp_y"
+       ]
+      },
+      {
+       "label": "To the June record",
+       "basis": "30 Dec to 25 Jun",
+       "v": [
+        "pk_up",
+        "tp_pk"
+       ]
+      },
+      {
+       "label": "Since then",
+       "basis": "25 Jun to 22 Dec",
+       "v": [
+        "pk_dn",
+        "tp_dn"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "Rules and shocks that shaped today's index",
+     "items": [
+      {
+       "date": "2000-04-24",
+       "title": "Thirty members replaced at once",
+       "text": "Chip and technology names came in together, including two of today's four heaviest [[camri]]."
+      },
+      {
+       "date": "2022-10-03",
+       "title": "A weight cap arrives",
+       "text": "Shares that grow too heavy at a review have their factor cut. The limit began at a higher level and has been {{capl}} since October 2024 [[gb]]."
+      },
+      {
+       "date": "2026-03-09",
+       "title": "War in the Gulf hits",
+       "text": "The attack on Iran at the end of February pushed oil up. March brought the first monthly fall in four months [[az3]]."
+      },
+      {
+       "date": "2026-06-25",
+       "title": "Record close",
+       "text": "{{ix[2026-06-25]}}, after a US-Iran deal and a rush into chip shares [[az6]].",
+       "big": true
+      },
+      {
+       "date": "2026-10-01",
+       "title": "Advantest capped again",
+       "text": "Its factor drops for the second time in six months [[cap]]."
+      },
+      {
+       "date": "2026-11-20",
+       "title": "Second large fall in a month",
+       "text": "The index ends {{x20n|abs}} lower at {{ix20}}, the lowest close since April [[n20]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "profit",
+   "nav": "Profit and price",
+   "title": "Profits did the lifting and a lower multiple took about half of it back",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why is the index up {{px_y}} when forecast profit is up {{eps_y}}?",
+     "short": "Buyers now pay {{pe_y|abs}} less for each yen of forecast profit, and that undid about half of what profits added.",
+     "text": [
+      "The price-to-earnings ratio, or multiple, is what buyers pay for one yen of expected yearly profit. Divide the index by that ratio and you get the profit one unit of the index stands for. It went from {{eps[2025-12-30]}} to {{eps[2026-12-22]}} over the year [[nk,nkh]].",
+      "The timing is telling. Up to the June record, profit and price rose together. Since then the multiple has lost {{pk_pe|abs}}, while forecasts have gone up another {{pk_eps}} on index weights and stayed flat ({{pkm|+}}) by market value. SBI Securities reaches the same view with the other published ratio: it puts almost all of the autumn fall down to the multiple [[sbi]].",
+      "So buyers are not saying that profits are bad today. They are probably saying that profits this high may not last. At last year's multiple the index would stand near {{at_old}}. If forecasts were cut by {{beq|abs}} with the index unchanged, last year's multiple would be back."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Earnings added more than the whole gain",
+      "sub": "Nikkei 225, points, 30 December 2025 to 22 December 2026",
+      "start": {
+       "label": "End 2025",
+       "ref": "ix[2025-12-30]"
+      },
+      "steps": [
+       {
+        "label": "Higher forecast profit",
+        "ref": "sp_e"
+       },
+       {
+        "label": "Lower multiple",
+        "ref": "sp_m"
+       }
+      ],
+      "note": "The two overlap, so each bar is the average of working it out in either order.",
+      "end": {
+       "label": "22 December",
+       "ref": "ix[2026-12-22]"
+      }
+     }
+    },
+    {
+     "type": "question",
+     "q": "Is a {{eps_y}} rise in profit real?",
+     "short": "The direction is. The size is flattered by how the index is built and by one memory-chip maker.",
+     "text": [
+      "Nikkei's other ratio, by market value, gives almost the same answer, {{epsm_y}} more profit and a multiple {{pem_y|abs}} lower. Both compare two forecasts made a year apart, so they include last year's results beating expectations as well as growth since. Much of the rise came in one step: {{e2s}} of it arrived in May, when the forecasts rolled over to the new fiscal year. ",
+      "Measured in the ordinary way, companies in the index guide to {{g_gd}} more net profit this fiscal year and analysts expect {{g_cs}} [[sbi]]. A tally of the whole Prime market gives {{g_tse}}, with electrical equipment makers at {{g_el}} [[smbc]].",
+      "The growth is also narrow. In SMBC Nikko's sample of the largest companies, manufacturers expect ordinary profit to rise {{m_man}}, while the rest expect a fall of {{m_non|abs}}, mostly because of SoftBank. Without it they would be up {{m_nox}} [[nikko]].",
+      "Kioxia, which makes memory chips, joined in April and earned {{knp}} in six months [[kioit]]. By 20 November its shares had lost {{kdrop|abs}} from their June peak and had touched {{kpe|bare}} times the profit analysts forecast [[kio]]. That made it {{kw}} of the index but, on our estimate, about {{kes}} of its forecast earnings. Without it the index would have been on {{pex|bare}} times, not {{pe20|bare}}.",
+      "Kioxia therefore explains about {{kturn|bare}} points of the fall in the multiple. The rest is spread across other companies. A sharp drop in memory prices would show that part of today's low multiple was an illusion."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "bar",
+       "title": "Five ways to measure the same boom",
+       "sub": "Forecast growth in profit, %. The first two are changes in forecasts over 2026; the rest compare fiscal years",
+       "rows": [
+        {
+         "label": "Index weights",
+         "v": "eps_y",
+         "highlight": true
+        },
+        {
+         "label": "Index weights, no Kioxia",
+         "v": "gx"
+        },
+        {
+         "label": "Analysts, sum of profits",
+         "v": "g_cs"
+        },
+        {
+         "label": "Prime market tally",
+         "v": "g_tse"
+        },
+        {
+         "label": "Company guidance",
+         "v": "g_gd"
+        }
+       ]
+      },
+      {
+       "type": "bridge",
+       "title": "More than a third of the rise came in a single month",
+       "sub": "Forecast earnings per index unit, 2026",
+       "start": {
+        "label": "End 2025",
+        "ref": "eps[2025-12-30]"
+       },
+       "steps": [
+        {
+         "label": "January to April",
+         "ref": "e1"
+        },
+        {
+         "label": "May, new fiscal year",
+         "ref": "e2"
+        },
+        {
+         "label": "June to December",
+         "ref": "e3"
+        }
+       ],
+       "end": {
+        "label": "22 December",
+        "ref": "eps[2026-12-22]"
+       },
+       "note": "Companies with March year-ends publish their new forecasts in May. Kioxia, a member since April, was among them."
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "multiples",
+      "title": "Forecast earnings have more than tripled since 2020",
+      "sub": "Year ends; 2026 is 22 December",
+      "kind": "line",
+      "own_scale": true,
+      "panels": [
+       {
+        "title": "Forecast earnings per index unit",
+        "ref": "leps"
+       },
+       {
+        "title": "Price to earnings, index-weight basis",
+        "ref": "lpe"
+       }
+      ]
+     },
+     "text": [
+      "Step back and the pattern is healthier than the autumn made it look. The multiple of {{lpe[2020]|bare}} in 2020 came from pandemic profits, which were small, and not from excitement.",
+      "Since then forecast earnings per unit have risen from {{leps[2020]}} to {{leps[2026]}}. The multiple has moved around without a trend."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "four",
+   "nav": "The four",
+   "title": "The heavy four drove the climb, and even more of the fall",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "How much of the year came from four shares?",
+     "short": "{{yr_p}} of it: more than their {{w4a}} weight at the start, and still less than half of the gain.",
+     "text": [
+      "We rebuilt each share's contribution from Nikkei's published weights, allowing for the changes to Advantest's factor. The four added {{yr4}} of the {{yr_t}} points gained. The other companies added {{yr_o}}.",
+      "Treat those others as an index of their own and they rose {{rest_y}}, close to the {{tp_y}} of TOPIX. The rally was wide. SoftBank contributed almost nothing over the full year, because what it gave by June it had taken back by December."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Advantest and Fast Retailing led; SoftBank ended level",
+      "sub": "Points of the Nikkei 225, 30 December 2025 to 22 December 2026",
+      "start": {
+       "label": "End 2025",
+       "ref": "ix[2025-12-30]"
+      },
+      "steps": [
+       {
+        "label": "Advantest",
+        "ref": "yra"
+       },
+       {
+        "label": "Fast Retailing",
+        "ref": "yrf"
+       },
+       {
+        "label": "Tokyo Electron",
+        "ref": "yrt"
+       },
+       {
+        "label": "SoftBank",
+        "ref": "yrs"
+       },
+       {
+        "label": "Other companies",
+        "ref": "yr_o"
+       }
+      ],
+      "end": {
+       "label": "22 December",
+       "ref": "ix[2026-12-22]"
+      }
+     }
+    },
+    {
+     "type": "question",
+     "q": "Why did the index fall so much more than TOPIX after June?",
+     "short": "TOPIX lost {{tp_dn|abs}} and the Nikkei {{pk_dn|abs}}. Four shares supplied {{dn_p}} of the Nikkei's drop.",
+     "text": [
+      "Going up, the four gave {{up4}} points out of {{up_t}}, or {{up_p}}. Coming down, they took {{dn4|abs}} out of {{dn_t|abs}}. Tokyo Electron alone accounts for {{dnt|abs}}. Fast Retailing, which sells clothes, lost far less.",
+      "By 25 June the four had grown to {{w4j}} of the index. A price-weighted index lets winners grow heavier until the next review, so it held most of the chip makers just as they turned.",
+      "The two November crashes make a neat test. On 6 November {{fell}} members fell, and the two indexes dropped almost equally, after US midterm results that worried AI investors and a rout abroad [[n06]]. On 20 November the selling centred on AI: SoftBank lost {{sbg20|abs}}, Advantest {{adv20|abs}}, and the Nikkei fell well beyond TOPIX [[n20]]. The gap opens when the trouble is about AI. On the broad day the five biggest drags made up only {{dn6s}} of the drop."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "grouped",
+       "title": "The four gave more than half and took back two-thirds",
+       "sub": "Points of the Nikkei 225",
+       "keys": [
+        "To the record",
+        "Since the record"
+       ],
+       "rows": [
+        {
+         "label": "The four",
+         "v": [
+          "up4",
+          "dn4"
+         ]
+        },
+        {
+         "label": "Other companies",
+         "v": [
+          "up_o",
+          "dn_o"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "grouped",
+       "title": "The gap to TOPIX opens on AI days",
+       "sub": "Daily change, %",
+       "keys": [
+        "Nikkei 225",
+        "TOPIX"
+       ],
+       "rows": [
+        {
+         "label": "6 November",
+         "v": [
+          "x06n",
+          "x06t"
+         ]
+        },
+        {
+         "label": "20 November",
+         "v": [
+          "x20n",
+          "x20t"
+         ]
+        },
+        {
+         "label": "22 December",
+         "v": [
+          "x22n",
+          "x22t"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "The ratio of the two indexes rose and fell with chip shares",
+      "sub": "30 December 2025 = 100, and Nikkei divided by TOPIX below",
+      "series": [
+       {
+        "ref": "ixti",
+        "name": "Nikkei 225",
+        "slot": 1
+       },
+       {
+        "ref": "tpi",
+        "name": "TOPIX",
+        "muted": true
+       }
+      ],
+      "panel2": {
+       "title": "Nikkei divided by TOPIX, times",
+       "series": [
+        {
+         "ref": "nt"
+        }
+       ]
+      }
+     },
+     "text": [
+      "The Nikkei divided by TOPIX is known in Tokyo as the NT ratio. It went from {{nt[2025-12-30]|bare}} to {{nt[2026-06-25]|bare}} at the record and is now {{nt[2026-12-22]|bare}}.",
+      "TOPIX posted its best month end in August, two months after the Nikkei peaked. Money had moved to other Japanese shares and had not yet left the country's market."
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "dumbbell",
+       "title": "Tokyo Electron swung the most",
+       "sub": "Weight in the index, %",
+       "rows": [
+        {
+         "label": "Advantest",
+         "a": "wa[2026-06-25]",
+         "b": "wa[2026-12-22]"
+        },
+        {
+         "label": "Fast Retailing",
+         "a": "wf[2026-06-25]",
+         "b": "wf[2026-12-22]"
+        },
+        {
+         "label": "Tokyo Electron",
+         "a": "wt[2026-06-25]",
+         "b": "wt[2026-12-22]"
+        },
+        {
+         "label": "SoftBank Group",
+         "a": "ws[2026-06-25]",
+         "b": "ws[2026-12-22]"
+        }
+       ],
+       "a_name": "25 June",
+       "b_name": "22 December"
+      },
+      {
+       "type": "bar",
+       "title": "Share prices behind the points",
+       "sub": "Change in 2026, split-adjusted, %",
+       "rows": [
+        {
+         "label": "Advantest",
+         "v": "cha"
+        },
+        {
+         "label": "Fast Retailing",
+         "v": "chf"
+        },
+        {
+         "label": "Tokyo Electron",
+         "v": "cht"
+        },
+        {
+         "label": "SoftBank Group",
+         "v": "chs"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Does the weight cap fix this?",
+     "short": "It trims after the event. On 22 December two shares were over the {{capl}} line again.",
+     "text": [
+      "The cap is checked twice a year, on prices at the end of January and July. A share above {{capl}} has its factor cut by a tenth of the original, effective in April or October [[gb]]. Advantest was cut in both months this year and now counts at four-fifths of its old factor [[cap,camri]].",
+      "Even so, Advantest stands at {{na}} and Fast Retailing at {{nf}}. If either is still over at the end of January, another cut would follow in April. Funds that copy the index would then sell: about {{capsell}} of Advantest for each trillion yen they hold. They would buy a little of everything else.",
+      "Between reviews nothing stops a share from growing. The cap limits how long a share can stay very heavy, and it does little about a bad week."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "line",
+      "title": "Weights drift up until a review, then get trimmed",
+      "sub": "Weight in the index, %, month ends; June is the 25th",
+      "series": [
+       {
+        "ref": "wa",
+        "name": "Advantest",
+        "slot": 1
+       },
+       {
+        "ref": "wf",
+        "name": "Fast Retailing",
+        "slot": 2
+       },
+       {
+        "ref": "wt",
+        "name": "Tokyo Electron",
+        "slot": 3
+       },
+       {
+        "ref": "ws",
+        "name": "SoftBank Group",
+        "slot": 4
+       }
+      ],
+      "refs": [
+       {
+        "ref": "capl",
+        "label": "Cap line"
+       }
+      ],
+      "events": [
+       {
+        "x": "2026-04-01",
+        "label": "First cut"
+       },
+       {
+        "x": "2026-10-01",
+        "label": "Second cut"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "yen",
+   "nav": "The yen",
+   "title": "The weak yen helps exporters, but it did not make this year's rally",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Is this just the yen falling?",
+     "short": "Hardly, this year. The yen lost {{yen_y|abs}} against the dollar while the index gained {{px_y}}.",
+     "text": [
+      "Nikkei publishes the index in dollars too. On that measure 2026 brought {{usd_y}}, only a few points less than in yen [[nk,nkh]].",
+      "Over a longer stretch the currency is the main story. Since the end of 2021 the index has gained {{ly_g}} in yen and {{lu_g}} in dollars, because the yen lost {{yen5|abs}} of its value. Someone whose savings are in another currency should look at the second number. It leaves out the cost of hedging and any dividends."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "line",
+      "title": "More than half of the five-year gain vanishes in dollars",
+      "sub": "End of 2021 = 100, year ends; 2026 is 22 December",
+      "series": [
+       {
+        "ref": "lyi",
+        "name": "In yen",
+        "slot": 1
+       },
+       {
+        "ref": "lui",
+        "name": "In dollars",
+        "slot": 2
+       }
+      ]
+     }
+    },
+    {
+     "type": "question",
+     "q": "How much of company profit is currency?",
+     "short": "At Toyota, all of the growth and more. Without the weaker yen its forecast would be {{tonxg|abs}} below last year.",
+     "text": [
+      "Toyota expects operating profit of {{to1}} for the year to March 2027, up {{tog}}. Inside that sits a currency gain of {{tofx}} from planning on {{fxt|bare}} yen per dollar against {{fxt0|bare}} last year [[toy,yen]]. Take it out and dearer materials win.",
+      "Toyota is a carmaker, and chip-equipment makers are riding demand instead. The sum over the whole index is not published, so we do not guess it.",
+      "Companies in the December Tankan, the central bank's business survey, plan on {{fxtk|bare}} yen per dollar [[tk]]. The market rate was {{fxnow|bare}} [[mkt]]. A yen {{fxroom}} stronger would use up that cushion."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bridge",
+      "title": "Toyota's small increase hides a large currency gain",
+      "sub": "Operating profit, JPY billion, fiscal years to March",
+      "start": {
+       "label": "Last year",
+       "ref": "to0"
+      },
+      "steps": [
+       {
+        "label": "Weaker yen",
+        "ref": "tofx"
+       },
+       {
+        "label": "Sales and cost cuts",
+        "ref": "toim"
+       },
+       {
+        "label": "Materials, wages, rest",
+        "ref": "toot",
+        "note": "Leftover of the published bridge"
+       }
+      ],
+      "end": {
+       "label": "Forecast",
+       "ref": "to1"
+      }
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "line",
+       "title": "The dollar keeps coming back to the same level",
+       "sub": "Yen per dollar, month ends; up means a weaker yen. June is the 25th",
+       "series": [
+        {
+         "ref": "fx",
+         "name": "Yen per dollar"
+        }
+       ],
+       "refs": [
+        {
+         "ref": "fxtk",
+         "label": "Company planning rate"
+        }
+       ],
+       "events": [
+        {
+         "x": "2026-04-30",
+         "label": "Yen buying"
+        },
+        {
+         "x": "2026-07-31",
+         "label": "Yen buying"
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "title": "Tokyo spent {{int_t}} buying yen",
+       "sub": "Daily intervention in 2026, JPY trillion",
+       "series": [
+        {
+         "ref": "intv"
+        }
+       ],
+       "highlight": [
+        "30 July"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The finance ministry spent {{int_t}} propping up the yen in 2026, including the largest single day on record on 30 July [[mof,fxo]]. The dollar was back above its April starting point by December. Intervention bought a few months each time. It did not change the direction, because the US policy rate, at up to {{fedhi}}, still sits far above Japan's {{polnow}} [[fed,boj]]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "nav": "Rates and banks",
+   "title": "Bank shares rose with interest rates until September, then fell when long yields did",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "If rate rises are good for banks, why did bank shares fall?",
+     "short": "The central bank lifted short rates, but long yields went down. Banks earn from the gap between the two.",
+     "text": [
+      "On 18 December the Bank of Japan raised its rate to {{polnow}} by seven votes to two and said it expects to go on raising [[boj]]. It was the third rise of 2026. Bank shares had run ahead of it: Nikkei's index of ten banks was up {{v2}} for the year by the end of November [[az11]].",
+      "After the September rise the three largest banks lost between {{mzq|abs}} and {{muq|abs}}, roughly double the market's loss or more [[bank]]. The 10-year yield fell from {{y10a}} to {{y10b}} while the 2-year yield barely moved. The gap between them shrank from {{cva}} to {{cvb}}. Banks lend long and borrow short, so a narrower gap cuts what new loans earn.",
+      "US bank shares dropped over the same weeks, so part of this was probably global [[bank]]. If the Japanese gap widened again and banks still fell, our reading would be wrong."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "grouped",
+       "title": "A good year with a bad ending for the big banks",
+       "sub": "Change in share price or index to 18 December 2026, %",
+       "keys": [
+        "Twelve months",
+        "Since 18 September"
+       ],
+       "rows": [
+        {
+         "label": "Mitsubishi UFJ",
+         "v": [
+          "muy",
+          "muq"
+         ]
+        },
+        {
+         "label": "Sumitomo Mitsui",
+         "v": [
+          "smy",
+          "smq"
+         ]
+        },
+        {
+         "label": "Mizuho",
+         "v": [
+          "mzy",
+          "mzq"
+         ]
+        },
+        {
+         "label": "Nikkei 225",
+         "v": [
+          "niy",
+          "niq"
+         ]
+        },
+        {
+         "label": "TOPIX",
+         "v": [
+          "toy",
+          "toq"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "line",
+       "title": "Short rates stepped up as long yields turned down",
+       "sub": "%",
+       "series": [
+        {
+         "ref": "jgb",
+         "name": "10-year government yield",
+         "slot": 1
+        },
+        {
+         "ref": "pol",
+         "name": "Bank of Japan policy rate",
+         "step": true,
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Why do rate rises barely show in the index itself?",
+     "short": "Because the winners weigh little. Financials are {{s6}} of the Nikkei and technology is {{s1}}.",
+     "text": [
+      "Even a one-third jump in every bank and insurer would add only about one percent to the index. The effect of higher rates arrives by another road: a safer alternative pays more, so shares must offer more profit per yen of price.",
+      "The earnings yield is the multiple turned upside down, profit as a percentage of price. At the end of June it beat the 10-year bond by {{gapy[2026-06-30]}}. It now beats it by {{gapy[2026-12-22]}}, wider than a year ago. Shares have become cheaper against bonds, even though bond yields are higher than when the year began."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "line",
+       "title": "The reward for owning shares over bonds has widened again",
+       "sub": "%, with the difference in points below",
+       "series": [
+        {
+         "ref": "ey",
+         "name": "Earnings yield",
+         "slot": 2
+        },
+        {
+         "ref": "jgb",
+         "name": "10-year government yield",
+         "slot": 1
+        }
+       ],
+       "panel2": {
+        "title": "Difference, points",
+        "series": [
+         {
+          "ref": "gapy"
+         }
+        ],
+        "kind": "column"
+       }
+      },
+      {
+       "type": "bar",
+       "title": "Chips and banks led; the home economy trailed",
+       "sub": "Nikkei indexes, change in 2026 to 30 November, %",
+       "rows": [
+        {
+         "label": "Semiconductor",
+         "v": "v1"
+        },
+        {
+         "label": "Banks",
+         "v": "v2"
+        },
+        {
+         "label": "High dividend",
+         "v": "v3"
+        },
+        {
+         "label": "Nikkei 225",
+         "v": "v4",
+         "highlight": true
+        },
+        {
+         "label": "Overseas demand",
+         "v": "v5"
+        },
+        {
+         "label": "JPX-Nikkei 400",
+         "v": "v6"
+        },
+        {
+         "label": "Domestic demand",
+         "v": "v7"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flows",
+   "nav": "Who buys",
+   "title": "Foreigners bought the spring, and Japanese companies bought all year",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Do foreign investors decide where the index goes?",
+     "short": "They seemed to until May. From June to October the index moved against their buying every single month.",
+     "text": [
+      "Foreigners bought a net {{fl10}} of Tokyo shares from January to October, including {{fl[2026-04]}} in April as the index rebounded from the war scare [[jpxf]]. From January to May each month of net buying was a month of gains, and their one month of selling was March.",
+      "Then the link broke. They sold in June, August and September while the index rose, and bought in July and October while it fell. Net flows cover every Tokyo share, while the swings came from a few names, so the two can part company.",
+      "In November they sold {{nov|abs}} and in the week to 11 December another {{dec2|abs}}, their seventh week of selling in a row [[kg,mk]]. That did coincide with falling prices again. The honest answer is that foreign flows matter in some months and cannot be read as a signal."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "column",
+       "title": "April was the big month for foreign buyers",
+       "sub": "Net purchases by foreign investors, JPY trillion, by month",
+       "series": [
+        {
+         "ref": "fl"
+        }
+       ],
+       "highlight": [
+        "2026-04",
+        "2026-03"
+       ]
+      },
+      {
+       "type": "scatter",
+       "title": "The link held for five months, then reversed",
+       "sub": "Each dot is a month of 2026, January to October",
+       "x_name": "Foreign net buying, JPY trillion",
+       "y_name": "Change in the Nikkei 225, %",
+       "zero": true,
+       "points": [
+        {
+         "label": "Jan",
+         "x": "q0",
+         "y": "r0",
+         "group": "January to May"
+        },
+        {
+         "label": "Feb",
+         "x": "q1",
+         "y": "r1",
+         "group": "January to May"
+        },
+        {
+         "label": "Mar",
+         "x": "q2",
+         "y": "r2",
+         "group": "January to May"
+        },
+        {
+         "label": "Apr",
+         "x": "q3",
+         "y": "r3",
+         "group": "January to May"
+        },
+        {
+         "label": "May",
+         "x": "q4",
+         "y": "r4",
+         "group": "January to May"
+        },
+        {
+         "label": "Jun",
+         "x": "q5",
+         "y": "r5",
+         "group": "June to October"
+        },
+        {
+         "label": "Jul",
+         "x": "q6",
+         "y": "r6",
+         "group": "June to October"
+        },
+        {
+         "label": "Aug",
+         "x": "q7",
+         "y": "r7",
+         "group": "June to October"
+        },
+        {
+         "label": "Sep",
+         "x": "q8",
+         "y": "r8",
+         "group": "June to October"
+        },
+        {
+         "label": "Oct",
+         "x": "q9",
+         "y": "r9",
+         "group": "June to October"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "grouped",
+       "title": "Companies were the steadiest buyers",
+       "sub": "Net purchases, JPY trillion",
+       "series": [
+        {
+         "ref": "ty25",
+         "name": "2025"
+        },
+        {
+         "ref": "ty26",
+         "name": "2026 to 11 December"
+        }
+       ]
+      },
+      {
+       "type": "stacked",
+       "title": "Foreigners now own more than a third of the market",
+       "sub": "Share of all listed Japanese shares by value, fiscal years, %",
+       "series": [
+        {
+         "ref": "o1"
+        },
+        {
+         "ref": "o2"
+        },
+        {
+         "ref": "o3"
+        },
+        {
+         "ref": "o4"
+        },
+        {
+         "ref": "o5"
+        }
+       ],
+       "share": true
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The steadiest buyer is corporate Japan, with {{ty26[Companies]}} this year, probably mostly companies buying their own shares [[kg]]. Fewer shares left in circulation raise profit per share even when profit stands still, which is one quiet reason the earnings line keeps climbing.",
+      "Trust banks, which act for pension funds, were sellers in both years. That is probably rebalancing: when shares rise faster than bonds, a fund with fixed targets has to trim them.",
+      "One seller is about to get bigger. The Bank of Japan still holds share funds from its years of easing. From January it will sell about {{etfm}} a year at market value, more than double the old pace [[etf]]. Trading in Nikkei members came to {{tv}} on 22 December alone, so this is a slow drip and hardly a flood. Finishing would take about {{etfy}} years."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "nav": "What is priced in",
+   "title": "The price allows for a sizeable profit cut, though not a collapse",
+   "lead": [
+    "At {{pe[2026-12-22]|bare}} times forecast profit the index is a little below its average year end since 2018, {{lpe_av|bare}}. The market-value version tells the same story at a lower level."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "range",
+       "title": "Close to the middle of its own range",
+       "sub": "Price to forecast earnings, year ends 2018 to 2026",
+       "rows": [
+        {
+         "label": "Index-weight basis",
+         "lo": "lpe_lo",
+         "hi": "lpe_hi",
+         "mid": "lpe_av",
+         "now": "lpe_nw"
+        },
+        {
+         "label": "Market-value basis",
+         "lo": "lpm_lo",
+         "hi": "lpm_hi",
+         "mid": "lpm_av",
+         "now": "lpm_nw"
+        }
+       ],
+       "names": {
+        "lo": "Lowest",
+        "hi": "Highest",
+        "mid": "Average",
+        "now": "22 December"
+       }
+      },
+      {
+       "type": "bar",
+       "title": "Japan pays more over its own bonds than America does",
+       "sub": "%, December 2026. The gap between the bars is the extra reward for shares",
+       "keys": [
+        "Earnings yield",
+        "10-year bond"
+       ],
+       "rows": [
+        {
+         "label": "Nikkei 225",
+         "v": [
+          "jey",
+          "jgb[2026-12-22]"
+         ]
+        },
+        {
+         "label": "S&P 500",
+         "v": [
+          "spey",
+          "us10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "America is not dearer on the simple measure. The S&P 500 trades on {{spe|bare}} times the next twelve months' profit, below its ten-year average of {{sp10|bare}} [[fs]]. The Nikkei's comparable figure is {{pem[2026-12-22]|bare}}, on the current fiscal year. The larger difference lies in bonds. A US government bond pays {{us10}} [[mkt]], so American shares offer {{usgap}} more than the safe choice. In Japan the margin is {{jgap}}.",
+      "For today's price to be fair, two things have to hold. Forecasts for the year to March 2027 must be roughly met, and profit after that must not fall by much. Analysts expect {{g_nx}} more the year after, or {{g_nxx}} without SoftBank and Kioxia [[sbi]]. The multiple suggests that buyers doubt it.",
+      "A foreign buyer has one more thing to weigh. An unhedged holder gains if the yen recovers, yet a sharp recovery would hurt exporters' profits at the same moment. The two effects partly cancel."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paths",
+   "nav": "How it could go",
+   "title": "A profit cut hurts most if the multiple falls with it",
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "Index level for each mix of profit and multiple",
+      "sub": "Rows are the price-to-earnings multiple, columns the change in forecast earnings from today",
+      "rows": {
+       "name": "Multiple",
+       "values": [
+        15,
+        17,
+        18.79,
+        21,
+        23.5
+       ],
+       "unit": "x"
+      },
+      "cols": {
+       "name": "Change in forecast earnings",
+       "values": [
+        -20,
+        -10,
+        0,
+        10,
+        20
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "f": "eps[2026-12-22]*(1+col/100)*row",
+      "unit": "",
+      "dec": 0,
+      "mid": "ix[2026-12-22]",
+      "diverging": true,
+      "base": [
+       18.79,
+       0
+      ],
+      "note": "Multiples and profit changes are our assumptions. The outlined cell is the index on 22 December."
+     }
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Read the grid along the diagonal. Profit scares and falling multiples tend to arrive together, which is why the top-left corner matters more than any single row. In the autumn the multiple fell without a profit cut, so there is a second step down available if forecasts do turn."
+     ]
+    },
+    {
+     "type": "scenario",
+     "title": "Three versions of the end of 2027",
+     "cols": [
+      "AI spending stalls",
+      "Middle case",
+      "Boom continues"
+     ],
+     "base": "Middle case",
+     "rows": [
+      {
+       "label": "Forecast earnings",
+       "v": [
+        "z0g",
+        "z1g",
+        "z2g"
+       ]
+      },
+      {
+       "label": "Multiple",
+       "v": [
+        "z0p",
+        "z1p",
+        "z2p"
+       ]
+      },
+      {
+       "label": "Yen per dollar",
+       "v": [
+        "z0y",
+        "z1y",
+        "z2y"
+       ]
+      },
+      {
+       "label": "Index level",
+       "v": [
+        "z0l",
+        "z1l",
+        "z2l"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Change from today",
+       "v": [
+        "z0c",
+        "z1c",
+        "z2c"
+       ]
+      },
+      {
+       "label": "Change in dollars",
+       "v": [
+        "z0d",
+        "z1d",
+        "z2d"
+       ]
+      }
+     ],
+     "assumptions": [
+      "Multiples are borrowed from the record: the weak case is about the end-2022 level, the strong case the end-2024 level, and the middle case is today's.",
+      "The middle case sits below the {{g_nx}} profit growth analysts expect for the following fiscal year [[sbi]].",
+      "We assume the yen strengthens when markets are nervous, as a guess and not a rule. Dividends are left out."
+     ],
+     "note": "These are illustrations of the arithmetic, not predictions. We give no odds."
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks and dates",
+   "title": "Most of what could go wrong runs through chips, long yields or the yen",
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "AI customers cut their spending",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Large US cloud companies slow data-centre building, orders for chip machines drop, and three of the four heaviest members fall together.",
+       "size": "A tenth off Advantest, Tokyo Electron and SoftBank takes about {{ai10}} points off the index, before anything else moves. They weigh {{ai3}}.",
+       "trigger": "Lower capital-spending plans in US technology results, or lower order forecasts from Tokyo Electron.",
+       "date": "Late January to mid-February 2027"
+      },
+      {
+       "title": "Memory profits turn out to be a peak",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "Memory-chip prices fall, Kioxia's forecast collapses, and the index's apparent profit falls with it.",
+       "size": "Kioxia made up about {{kes}} of forecast earnings in November. Losing all of it would lift the multiple by over one point with no change in price.",
+       "trigger": "Falling contract prices for memory in the first quarter."
+      },
+      {
+       "title": "Japanese long yields climb",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Inflation stays near or above the central bank's target, bond buyers ask for more, and shares lose their edge over bonds.",
+       "size": "One more point on the 10-year yield, with the gap to earnings held, means a multiple of {{y1|bare}} and an index {{y1d|abs}} lower.",
+       "trigger": "The 10-year yield back above its September level of {{jgb[2026-09-29]}}."
+      },
+      {
+       "title": "The yen snaps back",
+       "odds": "low",
+       "impact": "medium",
+       "path": "US rates fall or Tokyo steps in again, the dollar drops, and exporters cut forecasts built on a weaker yen.",
+       "size": "Toyota's planned currency gain is {{tofx}}, more than its whole increase in profit. We found no index-wide figure.",
+       "trigger": "The dollar below the {{fxtk|bare}} yen that companies plan on."
+      },
+      {
+       "title": "A concentrated index meets its own rules",
+       "odds": "medium",
+       "impact": "low",
+       "path": "Advantest or Fast Retailing is over the cap at the end of January, the factor is cut, and index funds must sell in the spring.",
+       "size": "About {{capsell}} of Advantest sold per trillion yen of tracking money. We could not find a current total for such funds.",
+       "trigger": "Nikkei's notice after the base date.",
+       "date": "2027-01-29"
+      },
+      {
+       "title": "Our main reading is wrong",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "We say the multiple fell and profit rose. If forecasts are simply late, the fall in the multiple was the market seeing the cut first.",
+       "size": "A cut of {{beq|abs}} would put the multiple back at last year's level with no change in the index.",
+       "trigger": "More downward than upward revisions in the February results season.",
+       "date": "2027-02"
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "Dates that will settle some of this",
+     "items": [
+      {
+       "date": "2027-01-22",
+       "title": "Bank of Japan decision and outlook report",
+       "text": "Watch the inflation forecast and what happens to long yields afterwards [[sched]]."
+      },
+      {
+       "date": "2027-01-29",
+       "title": "Base date for the spring index review",
+       "text": "Weights at this close decide whether a further cap applies from April [[gb]]."
+      },
+      {
+       "when": "January 2027",
+       "title": "Faster sales of the central bank's share funds begin",
+       "text": "The Bank can pause if markets are disorderly [[etf]]."
+      },
+      {
+       "when": "Late January to mid-February",
+       "title": "October to December company results",
+       "text": "The share of forecasts raised against cut is the figure to read first."
+      },
+      {
+       "date": "2027-03-18",
+       "title": "Second Bank of Japan decision of the year",
+       "text": "A further rise is what the December statement points toward [[sched,boj]]."
+      },
+      {
+       "date": "2027-04-01",
+       "title": "Index changes take effect",
+       "text": "New members and any new cap start with the first trade of the fiscal year [[gb]]."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "title": "What we know, what we infer and what we could not find",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "Index levels, weights, ratios and the dollar version are Nikkei's own, read from its page for each date.",
+        "The split between earnings and multiple is plain arithmetic on those figures.",
+        "Monthly foreign buying up to October and the ownership shares come from the exchange group."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "Points contributed by each share are our calculation. The October change in Advantest's factor is placed up to two days early.",
+        "TOPIX closes come from a data site, because the exchange's own series would not open.",
+        "The bank explanation rests on timing and on one analyst's collection of prices and official yields."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "Kioxia's share of index earnings uses a multiple of {{kpe|bare}} times touched during one day, on analysts' forecasts. Nikkei's ratio may use another forecast.",
+        "We could not find how much of total index profit comes from the yen, or how much money tracks the index.",
+        "Nikkei's page for 30 September did not load, so ratios for that month are a day earlier."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Tables",
+   "title": "Month by month, the multiple peaked with the index and forecasts did not",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Index, earnings and weights in 2026",
+     "sub": "Nikkei data at each date; earnings per unit are our calculation",
+     "cols": [
+      "2025-12-30",
+      "2026-01-30",
+      "2026-02-27",
+      "2026-03-31",
+      "2026-04-30",
+      "2026-05-29",
+      "2026-06-25",
+      "2026-07-31",
+      "2026-08-31",
+      "2026-09-29",
+      "2026-10-30",
+      "2026-11-30",
+      "2026-12-22"
+     ],
+     "rows": [
+      {
+       "label": "Nikkei 225",
+       "ref": "ix",
+       "bold": true
+      },
+      {
+       "label": "In dollars",
+       "ref": "usd"
+      },
+      {
+       "label": "Price to earnings, index weights",
+       "ref": "pe"
+      },
+      {
+       "label": "Price to earnings, market value",
+       "ref": "pem"
+      },
+      {
+       "label": "Earnings per index unit",
+       "ref": "eps"
+      },
+      {
+       "label": "Advantest weight",
+       "ref": "wa"
+      },
+      {
+       "label": "Fast Retailing weight",
+       "ref": "wf"
+      },
+      {
+       "label": "Tokyo Electron weight",
+       "ref": "wt"
+      },
+      {
+       "label": "SoftBank weight",
+       "ref": "ws"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Year ends since 2018",
+     "sub": "2026 is 22 December",
+     "cols": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "rows": [
+      {
+       "label": "Nikkei 225",
+       "ref": "ly",
+       "bold": true
+      },
+      {
+       "label": "In dollars",
+       "ref": "lu"
+      },
+      {
+       "label": "Yen per dollar",
+       "ref": "lfx"
+      },
+      {
+       "label": "Price to earnings, index weights",
+       "ref": "lpe"
+      },
+      {
+       "label": "Price to earnings, market value",
+       "ref": "lpm"
+      },
+      {
+       "label": "Earnings per index unit",
+       "ref": "leps"
+      }
+     ]
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "Price-weighted",
+       "text": "A share counts by its adjusted price, not by how much the company is worth."
+      },
+      {
+       "term": "Divisor",
+       "text": "The number the summed prices are divided by. It is changed when members change, so that the swap itself does not move the index."
+      },
+      {
+       "term": "Price adjustment factor",
+       "text": "A multiplier Nikkei applies to each share price, for example after a split. The cap works by lowering it."
+      },
+      {
+       "term": "Multiple",
+       "text": "Price divided by a year of profit. Also called the price-to-earnings ratio."
+      },
+      {
+       "term": "Earnings yield",
+       "text": "Profit as a percentage of price, the multiple turned upside down."
+      },
+      {
+       "term": "NT ratio",
+       "text": "Nikkei level divided by TOPIX level."
+      },
+      {
+       "term": "Fiscal year",
+       "text": "Most Japanese companies count from April to March."
+      },
+      {
+       "term": "Intervention",
+       "text": "The finance ministry selling dollars from its reserves to buy yen."
+      },
+      {
+       "term": "Tankan",
+       "text": "The Bank of Japan's quarterly survey of companies."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

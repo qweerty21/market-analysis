@@ -1,0 +1,2361 @@
+{
+ "meta": {
+  "title": "Tamarind Nickel, format example",
+  "instrument": "Tamarind Nickel (invented)",
+  "ticker": "TMRD",
+  "module": "operating_company",
+  "sector": "Mining",
+  "country": "Sundaria",
+  "currency": "IDR",
+  "as_of": "2026-12-23",
+  "search": "An invented nickel miner used to show the report format. None of the numbers are real. It covers growth, prices, ownership and risks.",
+  "allow": [
+   "1,000 squares",
+   "1,000 a tonne"
+  ]
+ },
+ "sources": {
+  "ar": {
+   "title": "Annual report 2025 (invented)",
+   "publisher": "Tamarind Nickel",
+   "url": "https://example.com/annual-report",
+   "date": "2026-03-20",
+   "primary": true
+  },
+  "q3": {
+   "title": "Nine-month 2026 results (invented)",
+   "publisher": "Tamarind Nickel",
+   "url": "https://example.com/9m26",
+   "date": "2026-10-28",
+   "primary": true
+  },
+  "bi": {
+   "title": "Policy rate decisions (invented)",
+   "publisher": "Central Bank of Sundaria",
+   "url": "https://example.com/policy-rate",
+   "date": "2026-12-17",
+   "primary": true
+  },
+  "px": {
+   "title": "Daily closing prices (invented)",
+   "publisher": "Sundaria Exchange",
+   "url": "https://example.com/prices",
+   "date": "2026-12-22",
+   "primary": true
+  },
+  "brk": {
+   "title": "Nickel sector note (invented)",
+   "publisher": "Example Broker",
+   "url": "https://example.com/note",
+   "date": "2026-11-12",
+   "primary": false
+  }
+ },
+ "facts": {
+  "rev": {
+   "name": "Revenue",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    410,
+    520,
+    760,
+    700,
+    655,
+    690
+   ],
+   "unit": "USD m",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "ebitda": {
+   "name": "EBITDA",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    92,
+    150,
+    281,
+    205,
+    150,
+    168
+   ],
+   "unit": "USD m",
+   "src": "ar",
+   "grade": "reported",
+   "note": "Profit before interest, tax, depreciation and amortisation"
+  },
+  "capex": {
+   "name": "Capital spending",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    60,
+    75,
+    140,
+    210,
+    190,
+    120
+   ],
+   "unit": "USD m",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "ni": {
+   "name": "Net profit",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    31,
+    64,
+    148,
+    96,
+    52,
+    61
+   ],
+   "unit": "USD m",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "mgn": {
+   "name": "EBITDA margin",
+   "f": "ebitda/rev*100",
+   "unit": "%"
+  },
+  "rev_g": {
+   "name": "Revenue growth",
+   "f": "yoy(rev)",
+   "unit": "%"
+  },
+  "rev9_26": {
+   "name": "Revenue, nine months",
+   "v": 548,
+   "unit": "USD m",
+   "period": "9M 2026",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "rev9_25": {
+   "name": "Revenue, nine months",
+   "v": 521,
+   "unit": "USD m",
+   "period": "9M 2025",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "rev9_g": {
+   "name": "Revenue growth, nine months",
+   "f": "pct(rev9_26,rev9_25)",
+   "unit": "%"
+  },
+  "st_price": {
+   "name": "Effect of lower nickel prices",
+   "v": -38,
+   "unit": "USD m",
+   "period": "9M 2026 vs 9M 2025",
+   "src": "q3",
+   "grade": "estimate",
+   "note": "Price change times last year's tonnes"
+  },
+  "st_vol": {
+   "name": "Effect of more tonnes sold",
+   "v": 71,
+   "unit": "USD m",
+   "period": "9M 2026 vs 9M 2025",
+   "src": "q3",
+   "grade": "estimate"
+  },
+  "st_fx": {
+   "name": "Effect of the weaker currency",
+   "v": -9,
+   "unit": "USD m",
+   "period": "9M 2026 vs 9M 2025",
+   "src": "q3",
+   "grade": "estimate"
+  },
+  "st_oth": {
+   "name": "Everything else",
+   "f": "rev9_26-rev9_25-st_price-st_vol-st_fx",
+   "unit": "USD m"
+  },
+  "px_m": {
+   "name": "Share price, month end",
+   "x": [
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    1014,
+    1055,
+    1038,
+    1073,
+    1145,
+    1187,
+    1313,
+    1259,
+    1279,
+    1240,
+    1197,
+    1198,
+    1228,
+    1274,
+    1328,
+    1522,
+    1586,
+    1418,
+    1421,
+    1354,
+    1298,
+    1387,
+    1355,
+    1183,
+    1193,
+    1160,
+    1067,
+    997,
+    950,
+    939,
+    905,
+    900,
+    990,
+    933,
+    878,
+    857,
+    904,
+    857,
+    922,
+    841,
+    794,
+    796,
+    759,
+    736,
+    760,
+    798,
+    808,
+    799,
+    869,
+    895,
+    887,
+    957,
+    911,
+    926,
+    968,
+    973,
+    946,
+    971,
+    945,
+    917
+   ],
+   "unit": "IDR",
+   "src": "px",
+   "grade": "reported"
+  },
+  "px_i": {
+   "name": "Tamarind",
+   "f": "index(px_m)",
+   "unit": ""
+  },
+  "idx_i": {
+   "name": "Exchange index",
+   "x": [
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    96.8,
+    101.6,
+    100.1,
+    104.5,
+    106.3,
+    105.8,
+    108.7,
+    110.2,
+    111.1,
+    106.2,
+    106.9,
+    110.7,
+    113.0,
+    117.4,
+    124.0,
+    126.2,
+    135.5,
+    128.8,
+    128.3,
+    117.5,
+    121.3,
+    122.2,
+    129.9,
+    128.7,
+    120.1,
+    126.0,
+    120.6,
+    115.7,
+    115.5,
+    118.5,
+    116.8,
+    118.0,
+    110.7,
+    117.9,
+    118.1,
+    119.1,
+    122.0,
+    123.2,
+    124.5,
+    121.0,
+    121.0,
+    123.3,
+    128.3,
+    128.3,
+    129.2,
+    131.3,
+    134.4,
+    135.9,
+    135.3,
+    133.4,
+    139.2,
+    141.2,
+    141.8,
+    159.7,
+    165.2,
+    170.8,
+    172.4,
+    167.0,
+    174.3,
+    174.5
+   ],
+   "unit": "",
+   "src": "px",
+   "grade": "reported"
+  },
+  "rate": {
+   "name": "Policy rate",
+   "x": [
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    3.5,
+    3.5,
+    3.5,
+    3.5,
+    3.5,
+    3.5,
+    3.5,
+    3.5,
+    4.25,
+    4.25,
+    5.0,
+    5.0,
+    5.75,
+    5.75,
+    5.75,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.5,
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    5.5,
+    5.5,
+    5.5,
+    5.5,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.25,
+    5.25,
+    5.25,
+    5.5,
+    5.5,
+    5.5,
+    5.5,
+    5.5
+   ],
+   "unit": "%",
+   "src": "bi",
+   "grade": "reported",
+   "dec": 2
+  },
+  "px_chg": {
+   "name": "Share price since the 2023 high",
+   "f": "pct(px_m[last],px_m[max])",
+   "unit": "%"
+  },
+  "mcap": {
+   "name": "Market value",
+   "v": 1.42,
+   "unit": "USD bn",
+   "period": "2026-12-22",
+   "src": "px",
+   "grade": "reported"
+  },
+  "pe": {
+   "name": "Price to earnings, last four quarters",
+   "v": 14.6,
+   "unit": "x",
+   "period": "2026-12-22",
+   "src": "brk",
+   "grade": "press"
+  },
+  "dy": {
+   "name": "Dividend yield",
+   "v": 3.1,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "px",
+   "grade": "reported"
+  },
+  "nd": {
+   "name": "Net debt to EBITDA",
+   "v": 2.4,
+   "unit": "x",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t_ore": {
+   "name": "Ore",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    62,
+    60,
+    66,
+    64,
+    59,
+    63,
+    68
+   ],
+   "unit": "USD m",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t_npi": {
+   "name": "Pig iron",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    88,
+    85,
+    92,
+    90,
+    95,
+    99,
+    104
+   ],
+   "unit": "USD m",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t_hpal": {
+   "name": "Battery-grade",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    20,
+    22,
+    26,
+    29,
+    38,
+    41,
+    47
+   ],
+   "unit": "USD m",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t_all": {
+   "name": "Sales by quarter",
+   "f": "t_ore+t_npi+t_hpal",
+   "unit": "USD m"
+  },
+  "cost0": {
+   "name": "Tamarind, cash cost per kg",
+   "v": 9.8,
+   "unit": "USD /kg",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "mg0": {
+   "name": "Tamarind, EBITDA margin",
+   "v": 31,
+   "unit": "%",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "cost1": {
+   "name": "Peer A, cash cost per kg",
+   "v": 7.2,
+   "unit": "USD /kg",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "mg1": {
+   "name": "Peer A, EBITDA margin",
+   "v": 24,
+   "unit": "%",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "cost2": {
+   "name": "Peer B, cash cost per kg",
+   "v": 12.4,
+   "unit": "USD /kg",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "mg2": {
+   "name": "Peer B, EBITDA margin",
+   "v": 38,
+   "unit": "%",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "cost3": {
+   "name": "Peer C, cash cost per kg",
+   "v": 10.6,
+   "unit": "USD /kg",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "mg3": {
+   "name": "Peer C, EBITDA margin",
+   "v": 28,
+   "unit": "%",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "cost4": {
+   "name": "Peer D, cash cost per kg",
+   "v": 14.1,
+   "unit": "USD /kg",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "mg4": {
+   "name": "Peer D, EBITDA margin",
+   "v": 35,
+   "unit": "%",
+   "period": "2025",
+   "src": "brk",
+   "grade": "press"
+  },
+  "da0": {
+   "name": "Share of sales to China",
+   "v": 58,
+   "unit": "%",
+   "period": "2024",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "db0": {
+   "name": "Share of sales to China",
+   "v": 63,
+   "unit": "%",
+   "period": "2025",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "da1": {
+   "name": "Share of sales to South Korea",
+   "v": 21,
+   "unit": "%",
+   "period": "2024",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "db1": {
+   "name": "Share of sales to South Korea",
+   "v": 15,
+   "unit": "%",
+   "period": "2025",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "da2": {
+   "name": "Share of sales to Japan",
+   "v": 13,
+   "unit": "%",
+   "period": "2024",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "db2": {
+   "name": "Share of sales to Japan",
+   "v": 12,
+   "unit": "%",
+   "period": "2025",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "da3": {
+   "name": "Share of sales to Europe",
+   "v": 8,
+   "unit": "%",
+   "period": "2024",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "db3": {
+   "name": "Share of sales to Europe",
+   "v": 10,
+   "unit": "%",
+   "period": "2025",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "v0_lo": {
+   "name": "Price to earnings, five-year low",
+   "v": 6.1,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v0_hi": {
+   "name": "Price to earnings, five-year high",
+   "v": 24.5,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v0_mid": {
+   "name": "Price to earnings, five-year median",
+   "v": 12.8,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v0_now": {
+   "name": "Price to earnings, now",
+   "v": 14.6,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v1_lo": {
+   "name": "EV to EBITDA, five-year low",
+   "v": 3.9,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v1_hi": {
+   "name": "EV to EBITDA, five-year high",
+   "v": 13.2,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v1_mid": {
+   "name": "EV to EBITDA, five-year median",
+   "v": 7.4,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v1_now": {
+   "name": "EV to EBITDA, now",
+   "v": 9.1,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v2_lo": {
+   "name": "Price to book, five-year low",
+   "v": 0.8,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v2_hi": {
+   "name": "Price to book, five-year high",
+   "v": 3.4,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v2_mid": {
+   "name": "Price to book, five-year median",
+   "v": 1.6,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v2_now": {
+   "name": "Price to book, now",
+   "v": 1.9,
+   "unit": "x",
+   "period": "2021 to 2026",
+   "src": "px",
+   "grade": "reported"
+  },
+  "v0_gap": {
+   "name": "Premium to its own five-year median",
+   "f": "pct(v0_now,v0_mid)",
+   "unit": "%"
+  },
+  "ebitda_base": {
+   "name": "EBITDA expected for 2027",
+   "v": 180,
+   "unit": "USD m",
+   "period": "2027",
+   "src": "brk",
+   "grade": "estimate"
+  },
+  "tonnes": {
+   "name": "Nickel sold a year",
+   "v": 41,
+   "unit": "kt",
+   "period": "2025",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "local": {
+   "name": "Costs paid in local currency",
+   "v": 55,
+   "unit": "%",
+   "period": "2025",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "res_all": {
+   "name": "Ore reserves",
+   "v": 410,
+   "unit": "Mt",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "res_prov": {
+   "name": "Proven reserves",
+   "v": 118,
+   "unit": "Mt",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "res_prob": {
+   "name": "Probable reserves",
+   "v": 202,
+   "unit": "Mt",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "own_fam": {
+   "name": "Stake of the founding family",
+   "v": 41.2,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "own_cn": {
+   "name": "Stake of the smelter partner",
+   "v": 22.5,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "own_for": {
+   "name": "Foreign funds",
+   "v": 14.8,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "own_hold": {
+   "name": "Family stake in the holding company",
+   "v": 76,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "h_lo": {
+   "name": "Growth if nickel falls",
+   "v": -12,
+   "unit": "%",
+   "period": "2027",
+   "src": "brk",
+   "grade": "estimate"
+  },
+  "h_b": {
+   "name": "Growth in the middle case",
+   "v": 7,
+   "unit": "%",
+   "period": "2027",
+   "src": "brk",
+   "grade": "estimate"
+  },
+  "h_hi": {
+   "name": "Growth if nickel rises",
+   "v": 26,
+   "unit": "%",
+   "period": "2027",
+   "src": "brk",
+   "grade": "estimate"
+  },
+  "n_lo": {
+   "name": "Nickel price, weak case",
+   "v": 13500,
+   "unit": "USD /t",
+   "period": "2027",
+   "src": "brk",
+   "grade": "estimate"
+  },
+  "n_b": {
+   "name": "Nickel price, middle case",
+   "v": 16000,
+   "unit": "USD /t",
+   "period": "2027",
+   "src": "brk",
+   "grade": "estimate"
+  },
+  "n_hi": {
+   "name": "Nickel price, strong case",
+   "v": 19000,
+   "unit": "USD /t",
+   "period": "2027",
+   "src": "brk",
+   "grade": "estimate"
+  },
+  "ni_f": {
+   "name": "Net profit with forecast",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027"
+   ],
+   "v": [
+    31,
+    64,
+    148,
+    96,
+    52,
+    61,
+    68,
+    75
+   ],
+   "unit": "USD m",
+   "src": [
+    "ar",
+    "brk"
+   ],
+   "grade": "reported",
+   "est_from": "2026"
+  },
+  "royal": {
+   "name": "Cost of one more point of royalty",
+   "f": "rev[2025]*0.01",
+   "unit": "USD m",
+   "period": "a year"
+  },
+  "roy_sh": {
+   "name": "Same, as a share of EBITDA",
+   "f": "royal/ebitda[2025]*100",
+   "unit": "%",
+   "period": "a year"
+  },
+  "price_sens": {
+   "name": "EBITDA lost if nickel falls by USD 1,000 a tonne",
+   "f": "tonnes*1000*1000/1000000",
+   "unit": "USD m",
+   "period": "a year",
+   "grade": "estimate",
+   "note": "All tonnes sold at the market price, costs unchanged"
+  },
+  "g_a": {
+   "name": "Growth, Sundaria",
+   "x": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    5.1,
+    5.0,
+    4.9,
+    4.7
+   ],
+   "unit": "%",
+   "src": "bi",
+   "grade": "reported"
+  },
+  "g_b": {
+   "name": "Growth, Rest of the region",
+   "x": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    4.2,
+    4.4,
+    4.5,
+    4.3
+   ],
+   "unit": "%",
+   "src": "bi",
+   "grade": "reported"
+  },
+  "g_c": {
+   "name": "Growth, Developed markets",
+   "x": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    1.8,
+    1.9,
+    1.7,
+    1.6
+   ],
+   "unit": "%",
+   "src": "bi",
+   "grade": "reported"
+  },
+  "g_d": {
+   "name": "Growth, China",
+   "x": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    5.2,
+    5.0,
+    4.8,
+    4.4
+   ],
+   "unit": "%",
+   "src": "bi",
+   "grade": "reported"
+  },
+  "cr00": {
+   "name": "Correlation, Nickel with Nickel",
+   "v": 1,
+   "unit": "",
+   "period": "2022 to 2026",
+   "src": "px",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr01": {
+   "name": "Correlation, Nickel with Currency",
+   "v": 0.71,
+   "unit": "",
+   "period": "2022 to 2026",
+   "src": "px",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr02": {
+   "name": "Correlation, Nickel with Policy rate",
+   "v": -0.22,
+   "unit": "",
+   "period": "2022 to 2026",
+   "src": "px",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr10": {
+   "name": "Correlation, Currency with Nickel",
+   "v": 0.71,
+   "unit": "",
+   "period": "2022 to 2026",
+   "src": "px",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr11": {
+   "name": "Correlation, Currency with Currency",
+   "v": 1,
+   "unit": "",
+   "period": "2022 to 2026",
+   "src": "px",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr12": {
+   "name": "Correlation, Currency with Policy rate",
+   "v": -0.35,
+   "unit": "",
+   "period": "2022 to 2026",
+   "src": "px",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr20": {
+   "name": "Correlation, Policy rate with Nickel",
+   "v": -0.22,
+   "unit": "",
+   "period": "2022 to 2026",
+   "src": "px",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr21": {
+   "name": "Correlation, Policy rate with Currency",
+   "v": -0.35,
+   "unit": "",
+   "period": "2022 to 2026",
+   "src": "px",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr22": {
+   "name": "Correlation, Policy rate with Policy rate",
+   "v": 1,
+   "unit": "",
+   "period": "2022 to 2026",
+   "src": "px",
+   "grade": "reported",
+   "dec": 2
+  },
+  "yc_n": {
+   "name": "Yield curve now",
+   "x": [
+    "3M",
+    "1Y",
+    "2Y",
+    "5Y",
+    "10Y",
+    "20Y"
+   ],
+   "v": [
+    5.4,
+    5.6,
+    5.9,
+    6.3,
+    6.6,
+    6.9
+   ],
+   "unit": "%",
+   "src": "bi",
+   "grade": "reported"
+  },
+  "yc_o": {
+   "name": "Yield curve a year ago",
+   "x": [
+    "3M",
+    "1Y",
+    "2Y",
+    "5Y",
+    "10Y",
+    "20Y"
+   ],
+   "v": [
+    5.0,
+    5.1,
+    5.3,
+    5.9,
+    6.4,
+    6.8
+   ],
+   "unit": "%",
+   "src": "bi",
+   "grade": "reported"
+  },
+  "one_seg": {
+   "name": "Third-quarter share of battery-grade nickel",
+   "v": 21.5,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "hundred": {
+   "name": "All shares",
+   "v": 100,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "st_rest": {
+   "name": "Price, currency and everything else",
+   "f": "st_price+st_fx+st_oth",
+   "unit": "USD m"
+  }
+ },
+ "hero": {
+  "kicker": "Tamarind Nickel, Sundaria Exchange. Every figure on this page is invented to show the format",
+  "headline": "More tonnes, cheaper nickel: why sales grew only {{rev9_g}}",
+  "lead": [
+   "Tamarind dug and smelted a good deal more nickel in the first nine months of 2026, yet revenue rose just {{rev9_g|+}}. Lower prices handed back over half of what the extra tonnes earned. The shares trade {{px_chg|abs}} below their high, and the next move depends more on the metal than on the mine."
+  ],
+  "basis": "Results to 30 September 2026, unaudited. Prices at 22 December 2026.",
+  "chart": {
+   "type": "line",
+   "title": "Tamarind has fallen behind its own market",
+   "sub": "January 2022 = 100",
+   "series": [
+    {
+     "ref": "px_i"
+    },
+    {
+     "ref": "idx_i",
+     "name": "Exchange index",
+     "muted": true
+    }
+   ],
+   "events": [
+    {
+     "x": "2023-04",
+     "label": "Last rate rise of the cycle"
+    },
+    {
+     "x": "2024-09",
+     "label": "First rate cut"
+    }
+   ]
+  },
+  "figures": [
+   {
+    "label": "Share price",
+    "ref": "px_m[last]",
+    "sub": "{{px_chg}} from the high",
+    "spark": "px_m"
+   },
+   {
+    "label": "Market value",
+    "ref": "mcap"
+   },
+   {
+    "label": "Price to earnings",
+    "ref": "pe",
+    "sub": "Five-year median {{v0_mid}}"
+   },
+   {
+    "label": "Revenue, nine months",
+    "ref": "rev9_26",
+    "sub": "{{rev9_g|+}} on a year earlier"
+   },
+   {
+    "label": "EBITDA margin",
+    "ref": "mgn[2025]",
+    "sub": "{{mgn[2022]}} at the 2022 peak",
+    "spark": "mgn"
+   },
+   {
+    "label": "Net debt to EBITDA",
+    "ref": "nd"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "growth",
+   "nav": "Growth",
+   "title": "Volume did the work and price undid most of it",
+   "lead": [
+    "The company sold more of everything, so the puzzle is where the money went."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did revenue grow only {{rev9_g}}?",
+     "short": "Extra tonnes added {{st_vol}}, and cheaper nickel took back {{st_price|abs}}.",
+     "text": [
+      "The split starts from last year's revenue. Holding prices at last year's level, the extra tonnes alone would have lifted sales by more than a tenth. Nickel then averaged less than it did a year earlier, and the weaker currency shaved off a little more when local sales were converted [[q3]].",
+      "The timing fits: sales slowed in the first quarter, when the metal was at its low, and recovered with it by September. If the slowdown had come from weak demand instead, tonnes would have fallen too, and they did not. A fall in fourth-quarter tonnes would overturn this reading."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bridge",
+      "title": "Where the revenue growth came from and went",
+      "sub": "Nine months 2025 to nine months 2026",
+      "start": {
+       "label": "9M 2025",
+       "ref": "rev9_25"
+      },
+      "steps": [
+       {
+        "label": "More tonnes sold",
+        "ref": "st_vol"
+       },
+       {
+        "label": "Lower nickel price",
+        "ref": "st_price"
+       },
+       {
+        "label": "Weaker currency",
+        "ref": "st_fx"
+       },
+       {
+        "label": "Everything else",
+        "ref": "st_oth",
+        "note": "By-products and freight"
+       }
+      ],
+      "end": {
+       "label": "9M 2026",
+       "ref": "rev9_26"
+      }
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "column",
+       "title": "Net profit has halved since the 2022 peak",
+       "sub": "With broker forecasts",
+       "series": [
+        {
+         "ref": "ni_f"
+        }
+       ],
+       "highlight": [
+        "2022",
+        "2025"
+       ]
+      },
+      {
+       "type": "stacked",
+       "title": "Battery-grade nickel is the part that grows",
+       "sub": "Sales by quarter",
+       "series": [
+        {
+         "ref": "t_ore"
+        },
+        {
+         "ref": "t_npi"
+        },
+        {
+         "ref": "t_hpal"
+        }
+       ],
+       "total": "t_all"
+      },
+      {
+       "type": "column",
+       "title": "Revenue by year, with growth underneath",
+       "series": [
+        {
+         "ref": "rev"
+        }
+       ],
+       "under": {
+        "ref": "rev_g",
+        "name": "on the year before"
+       }
+      },
+      {
+       "type": "grouped",
+       "title": "Spending ran ahead of earnings in 2023 and 2024",
+       "series": [
+        {
+         "ref": "ebitda"
+        },
+        {
+         "ref": "capex"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Did higher interest rates cause the fall in the shares?",
+     "short": "Probably not. The shares kept falling after rates began to come down.",
+     "text": [
+      "Rates peaked in April 2023 and were cut from September 2024 [[bi]], yet the price went on sliding for months. A rate story would have the two moving together."
+     ],
+     "sure": "open",
+     "chart": {
+      "type": "line",
+      "title": "The shares fell through the rate cuts",
+      "series": [
+       {
+        "ref": "px_m"
+       }
+      ],
+      "bands": [
+       {
+        "from": "2024-09",
+        "to": "2025-05",
+        "label": "Rate cuts"
+       }
+      ],
+      "panel2": {
+       "title": "Policy rate",
+       "series": [
+        {
+         "ref": "rate",
+         "step": true
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "nav": "Market",
+   "title": "The mine is cheap to run, but it sells into a buyer's market",
+   "blocks": [
+    {
+     "type": "chart",
+     "text": [
+      "Cash cost, the money spent to produce each kilogram, is what keeps a miner alive when prices fall. Tamarind sits near the low end at {{cost0}}. Its margin is ordinary all the same, because it sells ore early in the chain and leaves the refining profit to others [[brk]]."
+     ],
+     "chart": {
+      "type": "scatter",
+      "title": "Low cost, middling margin",
+      "x_name": "Cash cost per kg",
+      "y_name": "EBITDA margin",
+      "points": [
+       {
+        "label": "Tamarind",
+        "x": "cost0",
+        "y": "mg0",
+        "highlight": true
+       },
+       {
+        "label": "Peer A",
+        "x": "cost1",
+        "y": "mg1",
+        "highlight": false
+       },
+       {
+        "label": "Peer B",
+        "x": "cost2",
+        "y": "mg2",
+        "highlight": false
+       },
+       {
+        "label": "Peer C",
+        "x": "cost3",
+        "y": "mg3",
+        "highlight": false
+       },
+       {
+        "label": "Peer D",
+        "x": "cost4",
+        "y": "mg4",
+        "highlight": false
+       }
+      ],
+      "note": "Peers are named by letter because this example is invented."
+     }
+    },
+    {
+     "type": "question",
+     "q": "Is a low-cost mine a safe one?",
+     "short": "Safer than most, though the margin still fell from {{mgn[2022]}} to {{mgn[2025]}}.",
+     "text": [
+      "Costs hardly moved while the metal price dropped, so the margin gave way."
+     ],
+     "sure": "firm"
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "dumbbell",
+       "title": "China took a larger share of sales",
+       "a_name": "2024",
+       "b_name": "2025",
+       "rows": [
+        {
+         "label": "China",
+         "a": "da0",
+         "b": "db0"
+        },
+        {
+         "label": "South Korea",
+         "a": "da1",
+         "b": "db1"
+        },
+        {
+         "label": "Japan",
+         "a": "da2",
+         "b": "db2"
+        },
+        {
+         "label": "Europe",
+         "a": "da3",
+         "b": "db3"
+        }
+       ]
+      },
+      {
+       "type": "bar",
+       "title": "What each buyer region is worth",
+       "sub": "Share of 2025 sales",
+       "rows": [
+        {
+         "label": "China",
+         "v": "db0",
+         "highlight": true
+        },
+        {
+         "label": "South Korea",
+         "v": "db1",
+         "highlight": false
+        },
+        {
+         "label": "Japan",
+         "v": "db2",
+         "highlight": false
+        },
+        {
+         "label": "Europe",
+         "v": "db3",
+         "highlight": false
+        }
+       ],
+       "sort": true
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "multiples",
+      "title": "Growth is easing in every market it sells to",
+      "sub": "GDP growth, same scale",
+      "panels": [
+       {
+        "title": "Sundaria",
+        "ref": "g_a",
+        "highlight": false
+       },
+       {
+        "title": "Rest of the region",
+        "ref": "g_b",
+        "highlight": false
+       },
+       {
+        "title": "Developed markets",
+        "ref": "g_c",
+        "highlight": false
+       },
+       {
+        "title": "China",
+        "ref": "g_d",
+        "highlight": true
+       }
+      ]
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "area",
+       "title": "Ore is shrinking as a share of sales",
+       "share": true,
+       "series": [
+        {
+         "ref": "t_ore"
+        },
+        {
+         "ref": "t_npi"
+        },
+        {
+         "ref": "t_hpal"
+        }
+       ]
+      },
+      {
+       "type": "line",
+       "title": "Borrowing costs rose most at the short end",
+       "sub": "Government yield by maturity",
+       "series": [
+        {
+         "ref": "yc_n",
+         "name": "Now"
+        },
+        {
+         "ref": "yc_o",
+         "name": "A year ago",
+         "muted": true
+        }
+       ]
+      },
+      {
+       "type": "heatmap",
+       "title": "Nickel and the currency move together",
+       "sub": "Correlation of monthly changes",
+       "diverging": true,
+       "rows": {
+        "labels": [
+         "Nickel",
+         "Currency",
+         "Policy rate"
+        ]
+       },
+       "cols": {
+        "labels": [
+         "Nickel",
+         "Currency",
+         "Policy rate"
+        ]
+       },
+       "cells": [
+        [
+         "cr00",
+         "cr01",
+         "cr02"
+        ],
+        [
+         "cr10",
+         "cr11",
+         "cr12"
+        ],
+        [
+         "cr20",
+         "cr21",
+         "cr22"
+        ]
+       ]
+      },
+      {
+       "type": "stacked",
+       "title": "Two buyers' share, a year apart",
+       "rows": [
+        {
+         "label": "2024",
+         "v": [
+          "da0",
+          "da1",
+          "da2",
+          "da3"
+         ]
+        },
+        {
+         "label": "2025",
+         "v": [
+          "db0",
+          "db1",
+          "db2",
+          "db3"
+         ]
+        }
+       ],
+       "keys": [
+        "China",
+        "South Korea",
+        "Japan",
+        "Europe"
+       ],
+       "share": true
+      }
+     ]
+    },
+    {
+     "type": "channels",
+     "title": "Four routes from a weaker currency to profit",
+     "items": [
+      {
+       "effect": "helps",
+       "title": "Costs shrink in dollars",
+       "text": "About {{local}} of costs are paid in local money."
+      },
+      {
+       "effect": "hurts",
+       "title": "Dollar debt grows",
+       "text": "Net debt is {{nd}} EBITDA, most of it in dollars."
+      },
+      {
+       "effect": "mixed",
+       "title": "Royalties follow the price",
+       "text": "They are set in dollars and paid locally."
+      },
+      {
+       "effect": "later",
+       "title": "Wages catch up",
+       "text": "Pay deals reset once a year."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "owners",
+   "nav": "Owners",
+   "title": "A family holds control through one company in the middle",
+   "blocks": [
+    {
+     "type": "ownership",
+     "chain": [
+      {
+       "role": "Controlling family",
+       "name": "The Example family",
+       "stake": "own_hold",
+       "text": "Of the holding company."
+      },
+      {
+       "role": "Holding company",
+       "name": "Tamarind Holdings",
+       "stake": "own_fam",
+       "text": "Of the listed miner, enough to block any special vote."
+      },
+      {
+       "role": "Listed company",
+       "name": "Tamarind Nickel",
+       "text": "Runs two mines and one smelter."
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "split",
+      "title": "Who holds the shares",
+      "parts": [
+       {
+        "label": "Founding family",
+        "ref": "own_fam"
+       },
+       {
+        "label": "Smelter partner",
+        "ref": "own_cn"
+       },
+       {
+        "label": "Foreign funds",
+        "ref": "own_for"
+       }
+      ],
+      "rest": "Local funds and individuals",
+      "whole": "hundred"
+     }
+    },
+    {
+     "type": "people",
+     "title": "Who runs it",
+     "groups": [
+      {
+       "title": "Directors",
+       "note": "They run the company.",
+       "people": [
+        {
+         "name": "A. Example",
+         "role": "Chief executive",
+         "since": "2021",
+         "text": "Ran the smelter first."
+        },
+        {
+         "name": "B. Example",
+         "role": "Finance director",
+         "since": "2024",
+         "text": "Joined from an auditor."
+        }
+       ]
+      },
+      {
+       "title": "Commissioners",
+       "note": "They supervise.",
+       "people": [
+        {
+         "name": "C. Example",
+         "role": "President commissioner",
+         "since": "2015",
+         "text": "Member of the founding family."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "How it got here",
+     "items": [
+      {
+       "date": "1998",
+       "title": "First ore shipped",
+       "text": "A single pit on the east coast."
+      },
+      {
+       "date": "2015-06",
+       "title": "Listed",
+       "text": "Sold a fifth of the shares."
+      },
+      {
+       "date": "2020-01-01",
+       "title": "Ore exports banned",
+       "text": "Pushed the company into smelting.",
+       "big": true
+      },
+      {
+       "date": "2025",
+       "title": "Battery plant opens",
+       "text": "It now brings in {{one_seg}} of sales."
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "waffle",
+      "title": "Under a third of the ore is proven",
+      "sub": "Each of the 1,000 squares is one thousandth of reserves",
+      "whole": "res_all",
+      "parts": [
+       {
+        "label": "Proven",
+        "ref": "res_prov"
+       },
+       {
+        "label": "Probable",
+        "ref": "res_prob"
+       }
+      ],
+      "rest": "Inferred",
+      "unit_name": "squares"
+     }
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "nav": "Price",
+   "title": "The shares cost more than usual for a year of flat profit",
+   "blocks": [
+    {
+     "type": "chart",
+     "flip": true,
+     "text": [
+      "At {{v0_now}} earnings the price is {{v0_gap}} above its own five-year median. Buyers are paying for the battery plant before it has proved itself."
+     ],
+     "chart": {
+      "type": "range",
+      "title": "Every measure sits above its median",
+      "sub": "Five-year range",
+      "names": {
+       "lo": "Low",
+       "hi": "High",
+       "mid": "Median",
+       "now": "Now"
+      },
+      "rows": [
+       {
+        "label": "Price to earnings",
+        "lo": "v0_lo",
+        "hi": "v0_hi",
+        "mid": "v0_mid",
+        "now": "v0_now"
+       },
+       {
+        "label": "EV to EBITDA",
+        "lo": "v1_lo",
+        "hi": "v1_hi",
+        "mid": "v1_mid",
+        "now": "v1_now"
+       },
+       {
+        "label": "Price to book",
+        "lo": "v2_lo",
+        "hi": "v2_hi",
+        "mid": "v2_mid",
+        "now": "v2_now"
+       }
+      ]
+     }
+    },
+    {
+     "type": "question",
+     "q": "What are buyers paying up for?",
+     "short": "The battery plant, which is {{one_seg}} of sales and rising.",
+     "text": [
+      "No other part of the company has grown for more than two quarters running."
+     ],
+     "sure": "likely"
+    },
+    {
+     "type": "question",
+     "q": "Could the dividend grow?",
+     "short": "Only if spending stays near {{capex[2025]}} a year.",
+     "text": [
+      "Capital spending has already fallen from {{capex[2023]}} in 2023."
+     ],
+     "sure": "open"
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "Nickel matters about three times as much as the currency",
+      "sub": "Change in 2027 EBITDA, USD m",
+      "rows": {
+       "name": "Nickel price",
+       "values": [
+        -20,
+        -10,
+        0,
+        10,
+        20
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "cols": {
+       "name": "Currency weakens by",
+       "values": [
+        0,
+        5,
+        10,
+        15
+       ],
+       "unit": "%"
+      },
+      "f": "tonnes*n_b/1000*row/100*0.8 + ebitda_base*local/100*col/100",
+      "unit": "USD m",
+      "dec": 0,
+      "diverging": true,
+      "base": [
+       2,
+       0
+      ],
+      "note": "A simple model: four fifths of a price move reaches EBITDA, and only local costs react to the currency."
+     }
+    },
+    {
+     "type": "scenario",
+     "title": "Three versions of 2027",
+     "cols": [
+      "Weak nickel",
+      "Middle case",
+      "Strong nickel"
+     ],
+     "base": "Middle case",
+     "rows": [
+      {
+       "label": "Nickel price",
+       "v": [
+        "n_lo",
+        "n_b",
+        "n_hi"
+       ]
+      },
+      {
+       "label": "EBITDA growth",
+       "v": [
+        "h_lo",
+        "h_b",
+        "h_hi"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Dividend",
+       "v": [
+        "text:Cut",
+        "text:Held",
+        "text:Raised"
+       ]
+      }
+     ],
+     "assumptions": [
+      "Tonnes sold stay at the 2025 level of {{tonnes}}.",
+      "The royalty rate does not change."
+     ]
+    },
+    {
+     "type": "compare",
+     "title": "Tamarind beside its peers",
+     "entities": [
+      "Tamarind",
+      "Peer A",
+      "Peer B"
+     ],
+     "focus": "Tamarind",
+     "rows": [
+      {
+       "label": "Cash cost",
+       "basis": "per kg, 2025",
+       "v": [
+        "cost0",
+        "cost1",
+        "cost2"
+       ],
+       "best": "low"
+      },
+      {
+       "label": "EBITDA margin",
+       "basis": "2025",
+       "v": [
+        "mg0",
+        "mg1",
+        "mg2"
+       ],
+       "best": "high"
+      }
+     ],
+     "note": "Broker figures, so definitions may differ slightly."
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks",
+   "title": "A royalty rise would hurt more surely than a price fall",
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "Nickel falls again",
+       "odds": "medium",
+       "impact": "high",
+       "path": "New smelters in the region keep adding metal faster than steelmakers and battery makers use it.",
+       "size": "Each drop of a thousand dollars a tonne would take about {{price_sens}} off EBITDA in a year.",
+       "trigger": "Exchange stocks rising for a third straight month."
+      },
+      {
+       "title": "Royalties go up",
+       "odds": "medium",
+       "impact": "medium",
+       "date": "2027-02",
+       "path": "The finance ministry is short of revenue and has said mining is under review.",
+       "size": "One extra point of royalty costs {{royal}}, or {{roy_sh}} of EBITDA.",
+       "trigger": "The draft budget lists new mining tariffs."
+      }
+     ]
+    },
+    {
+     "type": "columns",
+     "cols": [
+      {
+       "title": "Reasons to be more hopeful",
+       "items": [
+        "Battery-grade sales have grown for six quarters in a row.",
+        "Costs are near the bottom of the industry."
+       ]
+      },
+      {
+       "title": "Reasons to be more careful",
+       "items": [
+        "One country buys {{db0}} of output.",
+        "Debt leaves little room if prices fall."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "Dates that will settle some of this",
+     "items": [
+      {
+       "date": "2027-01-21",
+       "title": "Central bank meeting",
+       "text": "A third rise would lift the cost of the company's floating debt."
+      },
+      {
+       "when": "Late February",
+       "title": "Full-year results",
+       "text": "Tonnes sold in the fourth quarter are the number to read first."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "Revenue, tonnes and debt come from the company's own filings."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "The split between price and volume is our estimate."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "We could not find how much output is sold on fixed-price contracts."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": [
+      "Nothing here is real. The page exists to show every kind of block."
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Plain paragraphs look like this, with **bold** and *italic* used sparingly."
+     ]
+    },
+    {
+     "type": "stats",
+     "title": "A strip of figures inside a section",
+     "items": [
+      {
+       "label": "Reserves",
+       "ref": "res_all"
+      },
+      {
+       "label": "Tonnes sold",
+       "ref": "tonnes"
+      },
+      {
+       "label": "Dividend yield",
+       "ref": "dy"
+      }
+     ]
+    },
+    {
+     "type": "bridge",
+     "title": "The same bridge written as a block",
+     "start": {
+      "label": "9M 2025",
+      "ref": "rev9_25"
+     },
+     "steps": [
+      {
+       "label": "Tonnes",
+       "ref": "st_vol"
+      },
+      {
+       "label": "Price, currency and other",
+       "ref": "st_rest"
+      }
+     ],
+     "end": {
+      "label": "9M 2026",
+      "ref": "rev9_26"
+     },
+     "full_axis": true
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Tables",
+   "title": "The six-year record, for anyone who wants to check",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Income and spending",
+     "sub": "USD million",
+     "cols": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "rows": [
+      {
+       "label": "Revenue",
+       "ref": "rev",
+       "bold": true
+      },
+      {
+       "label": "EBITDA",
+       "ref": "ebitda"
+      },
+      {
+       "label": "Growth",
+       "ref": "rev_g"
+      },
+      {
+       "label": "Net profit",
+       "ref": "ni"
+      }
+     ]
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "EBITDA",
+       "text": "Profit before interest, tax and the wearing out of equipment."
+      },
+      {
+       "term": "Royalty",
+       "text": "A payment to the government for each tonne dug up."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

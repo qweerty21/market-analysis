@@ -1,0 +1,3961 @@
+{
+ "meta": {
+  "title": "Indonesia's 10-year government bond",
+  "instrument": "Indonesian government 10-year rupiah bond",
+  "ticker": "FR0111",
+  "module": "government_bond",
+  "sector": "Government debt",
+  "country": "Indonesia",
+  "currency": "IDR",
+  "as_of": "2026-12-23",
+  "search": "Indonesia's 10-year government bond yield rose about two points in 2026 to its highest since 2020. This report splits the rise into US yields and Indonesia's own premium. It covers who holds the bonds, the auctions, the budget and what a foreign buyer earned.",
+  "allow": [
+   "FR0108",
+   "FR0109",
+   "FR0110",
+   "FR0111",
+   "1,000 squares",
+   "100 of face value"
+  ]
+ },
+ "sources": {
+  "auc": {
+   "title": "Ringkasan Hasil Penerbitan Surat Berharga Negara Tahun 2026 (summary of 2026 government securities issuance)",
+   "publisher": "Ministry of Finance, DJPPR",
+   "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/9251CF79-F508-426F-BD18-A0EFF1E0FC43",
+   "date": "2026-10",
+   "primary": true,
+   "short": "DJPPR auction summary",
+   "lang": "id"
+  },
+  "own1": {
+   "title": "Posisi Kepemilikan SBN Rupiah yang Dapat Diperdagangkan, July 2025",
+   "publisher": "Ministry of Finance, DJPPR",
+   "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/F0ECD991-07F2-440E-9EC6-CC3865A791EB",
+   "date": "2025-07",
+   "primary": true,
+   "short": "DJPPR owners, July 2025",
+   "lang": "id"
+  },
+  "own2": {
+   "title": "Posisi Kepemilikan SBN Rupiah yang Dapat Diperdagangkan, September 2025",
+   "publisher": "Ministry of Finance, DJPPR",
+   "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/A2FD3E6F-003E-44ED-A2AE-85C450274DD2",
+   "date": "2025-09",
+   "primary": true,
+   "short": "DJPPR owners, Sept 2025",
+   "lang": "id"
+  },
+  "own3": {
+   "title": "Posisi Kepemilikan SBN Rupiah yang Dapat Diperdagangkan, September 2026",
+   "publisher": "Ministry of Finance, DJPPR",
+   "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/3354A80D-E1D7-4792-92FC-DA5D267B4677",
+   "date": "2026-09",
+   "primary": true,
+   "short": "DJPPR owners, Sept 2026",
+   "lang": "id"
+  },
+  "bi12": {
+   "title": "BI-Rate Naik 25 bps menjadi 6,25%: Memperkuat Stabilitas, Mendukung Pertumbuhan Ekonomi",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+   "date": "2026-12-16",
+   "primary": true,
+   "short": "Bank Indonesia, December",
+   "lang": "id"
+  },
+  "bi11": {
+   "title": "BI-Rate Naik 25 bps menjadi 6,00%, November 2026",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx",
+   "date": "2026-11-18",
+   "primary": true,
+   "short": "Bank Indonesia, November",
+   "lang": "id"
+  },
+  "bi05": {
+   "title": "BI-Rate Naik 50 bps menjadi 5,25%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2810726.aspx",
+   "date": "2026-05-20",
+   "primary": true,
+   "short": "Bank Indonesia, May",
+   "lang": "id"
+  },
+  "bi01": {
+   "title": "Perkembangan Indikator Stabilitas Nilai Rupiah (2 Januari 2026)",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_280126.aspx",
+   "date": "2026-01-02",
+   "primary": true,
+   "short": "Bank Indonesia, weekly indicators",
+   "lang": "id"
+  },
+  "moody": {
+   "title": "Moody's Affirmed the Republic of Indonesia's Sovereign Credit Rating at Baa2, Outlook Revised to Negative",
+   "publisher": "Bank Indonesia",
+   "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_282726.aspx",
+   "date": "2026-02",
+   "primary": true,
+   "short": "Bank Indonesia on Moody's",
+   "note": "Rating announced 5 February 2026"
+  },
+  "fed": {
+   "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "primary": true,
+   "short": "Federal Reserve"
+  },
+  "te": {
+   "title": "Indonesia 10-Year Government Bond Yield",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/indonesia/government-bond-yield",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "mkt": {
+   "title": "Markets wrap, 22 December 2026",
+   "publisher": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-22",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "mirae": {
+   "title": "Fixed Income Daily Update, 30 September 2026",
+   "publisher": "Mirae Asset Sekuritas Indonesia",
+   "url": "https://cdn.miraeasset.co.id/prd-strapi-v2/FIDU_300926_11f66c97ff.pdf",
+   "date": "2026-09-30",
+   "primary": false,
+   "short": "Mirae Asset"
+  },
+  "brids": {
+   "title": "Weekly Economic and Fixed Income Update: 2027, Finding the Turning Points",
+   "publisher": "BRI Danareksa Sekuritas",
+   "url": "https://link.brights.id/brids/storage/48214/BRIDS-Weekly-Economic-&-Fixed-Income-Update_2027-Finding-the-Turning-Points_20261207.pdf",
+   "date": "2026-12-07",
+   "primary": false,
+   "short": "BRI Danareksa"
+  },
+  "cauc": {
+   "title": "Yield Capai 7,97%, Pemerintah Serap Rp32 T Hasil Lelang Surat Utang",
+   "publisher": "CNBC Indonesia",
+   "url": "https://www.cnbcindonesia.com/market/20261209043004-17-792213/yield-capai-797-pemerintah-serap-rp32-t-hasil-lelang-surat-utang/amp",
+   "date": "2026-12-09",
+   "primary": false,
+   "short": "CNBC Indonesia, auction",
+   "lang": "id",
+   "note": "Reports the DJPPR result"
+  },
+  "kona": {
+   "title": "Yield SUN 10 Tahun Tertahan di 7,94%, Tekanan Pasar Utang Belum Mereda",
+   "publisher": "Kontan",
+   "url": "https://investasi.kontan.co.id/news/yield-sun-10-tahun-tertahan-di-794-tekanan-pasar-utang-belum-mereda",
+   "date": "2026-12-09",
+   "primary": false,
+   "lang": "id"
+  },
+  "konb": {
+   "title": "Yield SBN Bertahan Tinggi di Area 8%, Daya Tarik Asing Masih Selektif",
+   "publisher": "Kontan",
+   "url": "https://investasi.kontan.co.id/news/yield-sbn-bertahan-tinggi-di-area-8-daya-tarik-asing-masih-selektif",
+   "date": "2026-12-09",
+   "primary": false,
+   "lang": "id"
+  },
+  "moms": {
+   "title": "Kepercayaan Investor Tergerus, Yield SUN Tembus 8% dan Porsi Asing Tersisa 13%",
+   "publisher": "Kontan Momsmoney",
+   "url": "https://momsmoney.kontan.co.id/news/kepercayaan-investor-tergerus-yield-sun-tembus-8-dan-porsi-asing-tersisa-13",
+   "date": "2026-12-18",
+   "primary": false,
+   "lang": "id"
+  },
+  "asean": {
+   "title": "Yield SBN RI Tembus 8%, 2 Kali Lipat Malaysia & 4 Kali Thailand",
+   "publisher": "CNBC Indonesia",
+   "url": "https://www.cnbcindonesia.com/research/20261216120141-128-794702/yield-sbn-ri-tembus-8-2-kali-lipat-malaysia-4-kali-thailand",
+   "date": "2026-12-16",
+   "primary": false,
+   "short": "CNBC Indonesia Research",
+   "lang": "id"
+  },
+  "kita": {
+   "title": "Defisit APBN per November 2026 Capai 1,8% PDB, Pendapatan Negara Masih Kurang Rp 289,1 Triliun",
+   "publisher": "Investortrust",
+   "url": "https://investortrust.id/macro/125583/defisit-apbn-per-november-2026-capai-1-8-pdb-pendapatan-negara-masih-kurang-rp-289-1-triliun",
+   "date": "2026-12-14",
+   "primary": false,
+   "lang": "id",
+   "note": "Reports the finance ministry's APBN KiTa briefing"
+  },
+  "cint": {
+   "title": "Bunga Utang RI Tembus Rp547,2 T, Naik 14,5% dalam Setahun",
+   "publisher": "CNBC Indonesia",
+   "url": "https://www.cnbcindonesia.com/news/20261214143841-4-794022/bunga-utang-ri-tembus-rp5472-t-naik-145-dalam-setahun",
+   "date": "2026-12-14",
+   "primary": false,
+   "short": "CNBC Indonesia, interest bill",
+   "lang": "id",
+   "note": "Reports the finance ministry's APBN KiTa briefing"
+  },
+  "b27": {
+   "title": "Sah! Paripurna DPR Tetapkan APBN 2027 Rp 4.106 Triliun",
+   "publisher": "CNBC Indonesia",
+   "url": "https://www.cnbcindonesia.com/news/20260929102853-4-771681/sah-paripurna-dpr-tetapkan-apbn-2027-rp-4106-triliun",
+   "date": "2026-09-29",
+   "primary": false,
+   "short": "CNBC Indonesia, 2027 budget",
+   "lang": "id"
+  },
+  "jart": {
+   "title": "Yield SBN 10 Tahun Tembus 8,13%, Tambahan Beban Bunga APBN Bisa Rp20 Triliun",
+   "publisher": "JournalArta",
+   "url": "https://journalarta.com/news/2026/12/21/yield-sbn-10-tahun-tembus-813-tambahan-beban-bunga-apbn-bisa-rp20-triliun/",
+   "date": "2026-12-21",
+   "primary": false,
+   "lang": "id"
+  },
+  "arch": {
+   "title": "Rupiah Closes Near Mid-December Low on Fiscal Worries, Awaits US PCE Data",
+   "publisher": "Archyde",
+   "url": "https://www.archyde.com/rupiah-closes-near-mid-december-low-fiscal-worries-awaits-pce/",
+   "date": "2026-12-23",
+   "primary": false
+  },
+  "dsat": {
+   "title": "Imbal Hasil SBN 10 Tahun Tembus 8,13%, Mendekati Level Tertinggi Pandemi 2020",
+   "publisher": "Datasatu",
+   "url": "https://datasatu.com/ekonomi/2821376/imbal-hasil-sbn-10-tahun-tembus-813-mendekati-level-tertinggi-pandemi-2020",
+   "date": "2026-12-17",
+   "primary": false,
+   "lang": "id"
+  },
+  "focus": {
+   "title": "Bank Indonesia delivers an off-cycle hike in June",
+   "publisher": "FocusEconomics",
+   "url": "https://www.focus-economics.com/countries/indonesia/news/monetary-policy/indonesia-central-bank-meeting-09-06-2026-bank-indonesia-delivers-an-off-cycle-hike-in-june/",
+   "date": "2026-06-09",
+   "primary": false,
+   "note": "Date and headline only; a second report from the same publisher is headed 'Bank Indonesia hikes again in June' and dated 18 June"
+  }
+ },
+ "facts": {
+  "y0": {
+   "name": "Indonesia 10-year yield, end of 2025",
+   "v": 6.05,
+   "unit": "%",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "bi01",
+   "note": "Bank Indonesia figure. Other data vendors show 6.09% and 6.12% for the same day",
+   "dec": 2
+  },
+  "u0": {
+   "name": "US 10-year yield, end of 2025",
+   "v": 4.167,
+   "unit": "%",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "bi01",
+   "note": "As quoted by Bank Indonesia",
+   "dec": 2
+  },
+  "y1": {
+   "name": "Indonesia 10-year yield, 29 September",
+   "v": 7.22,
+   "unit": "%",
+   "period": "2026-09-29",
+   "grade": "press",
+   "src": "mirae",
+   "dec": 2
+  },
+  "u1": {
+   "name": "US 10-year yield, 29 September",
+   "v": 5.24,
+   "unit": "%",
+   "period": "2026-09-29",
+   "grade": "press",
+   "src": "mirae",
+   "dec": 2
+  },
+  "ybr": {
+   "name": "Indonesia 10-year yield, 4 December",
+   "v": 7.92,
+   "unit": "%",
+   "period": "2026-12-04",
+   "grade": "press",
+   "src": "brids",
+   "dec": 2
+  },
+  "ubr": {
+   "name": "US 10-year yield, 4 December",
+   "v": 5.01,
+   "unit": "%",
+   "period": "2026-12-04",
+   "grade": "press",
+   "src": "brids",
+   "dec": 2
+  },
+  "y2": {
+   "name": "Indonesia 10-year yield",
+   "v": 8.13,
+   "unit": "%",
+   "period": "2026-12-22",
+   "grade": "press",
+   "src": "te",
+   "note": "Over-the-counter quote",
+   "dec": 2
+  },
+  "u2": {
+   "name": "US 10-year yield",
+   "v": 5.02,
+   "unit": "%",
+   "period": "2026-12-22",
+   "grade": "press",
+   "src": "mkt",
+   "dec": 2
+  },
+  "yhi": {
+   "name": "Highest quote of December",
+   "v": 8.15,
+   "unit": "%",
+   "period": "2026-12-21",
+   "grade": "press",
+   "src": "te",
+   "dec": 2
+  },
+  "ypan": {
+   "name": "Pandemic high",
+   "v": 8.32,
+   "unit": "%",
+   "period": "2020-03-24",
+   "grade": "press",
+   "src": "dsat",
+   "dec": 2
+  },
+  "g0": {
+   "name": "Gap over US yields, end of 2025",
+   "f": "y0-u0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "g1": {
+   "name": "Gap over US yields, 29 September",
+   "f": "y1-u1",
+   "unit": "pp",
+   "dec": 2
+  },
+  "g2": {
+   "name": "Gap over US yields now",
+   "f": "y2-u2",
+   "unit": "pp",
+   "dec": 2
+  },
+  "dy": {
+   "name": "Rise in the yield in 2026",
+   "f": "y2-y0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "s1u": {
+   "name": "US yields, January to September",
+   "f": "u1-u0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "s1g": {
+   "name": "Indonesia's extra, January to September",
+   "f": "g1-g0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "s2u": {
+   "name": "US yields, October to December",
+   "f": "u2-u1",
+   "unit": "pp",
+   "dec": 2
+  },
+  "s2g": {
+   "name": "Indonesia's extra, October to December",
+   "f": "g2-g1",
+   "unit": "pp",
+   "dec": 2
+  },
+  "dyq": {
+   "name": "Rise in the yield since 29 September",
+   "f": "y2-y1",
+   "unit": "pp",
+   "dec": 2
+  },
+  "dy9": {
+   "name": "Rise in the yield to 29 September",
+   "f": "y1-y0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "beta": {
+   "name": "Fall in Indonesia's yield linked to a fall of ten basis points in US real yields",
+   "v": 2.8,
+   "unit": "bp",
+   "period": "2026-12-07",
+   "grade": "press",
+   "src": "brids",
+   "note": "Broker's own regression",
+   "dec": 1
+  },
+  "us_b": {
+   "name": "US contribution to September if only the broker's share passes through",
+   "f": "s1u*beta/10",
+   "unit": "pp",
+   "dec": 2,
+   "note": "Applies a real-yield estimate to the nominal move, so it is rough"
+  },
+  "goct": {
+   "name": "Gap over US yields, October",
+   "v": 1.85,
+   "unit": "pp",
+   "period": "Oct 2026",
+   "grade": "press",
+   "src": "brids",
+   "note": "Broker's round figure for the month",
+   "dec": 2
+  },
+  "gnov": {
+   "name": "Gap over US yields, November",
+   "v": 2.5,
+   "unit": "pp",
+   "period": "Nov 2026",
+   "grade": "press",
+   "src": "brids",
+   "note": "Broker's round figure for the month",
+   "dec": 2
+  },
+  "gbr": {
+   "name": "Gap over US yields, 4 December",
+   "f": "ybr-ubr",
+   "unit": "pp",
+   "dec": 2
+  },
+  "dout": {
+   "name": "Net foreign selling in the first days of December",
+   "v": 1.28,
+   "unit": "IDR tn",
+   "period": "1 to 3 Dec 2026",
+   "grade": "press",
+   "src": "brids",
+   "dec": 1
+  },
+  "cds0": {
+   "name": "Five-year credit default swap, start of 2026",
+   "v": 67.78,
+   "unit": "bp",
+   "period": "2026-01-01",
+   "grade": "reported",
+   "src": "bi01",
+   "dec": 0
+  },
+  "cds1": {
+   "name": "Five-year credit default swap, 4 December",
+   "v": 105,
+   "unit": "bp",
+   "period": "2026-12-04",
+   "grade": "press",
+   "src": "asean",
+   "note": "Mirae Asset figure quoted by CNBC Indonesia. BRI Danareksa shows 106",
+   "dec": 0
+  },
+  "c0": {
+   "name": "Default insurance, start of year",
+   "f": "cds0/100",
+   "unit": "pp",
+   "dec": 2
+  },
+  "c1": {
+   "name": "Default insurance, 4 December",
+   "f": "cds1/100",
+   "unit": "pp",
+   "dec": 2
+  },
+  "r0": {
+   "name": "Everything else, start of year",
+   "f": "y0-u0-c0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "r1": {
+   "name": "Everything else, 4 December",
+   "f": "ybr-ubr-c1",
+   "unit": "pp",
+   "dec": 2
+  },
+  "c0p": {
+   "name": "Default insurance, end of 2025",
+   "f": "cds0/100",
+   "unit": "%",
+   "dec": 2
+  },
+  "c1p": {
+   "name": "Default insurance, 4 December",
+   "f": "cds1/100",
+   "unit": "%",
+   "dec": 2
+  },
+  "r0p": {
+   "name": "Rupiah and local premium, end of 2025",
+   "f": "y0-u0-c0p",
+   "unit": "%",
+   "dec": 2
+  },
+  "r1p": {
+   "name": "Rupiah and local premium, 4 December",
+   "f": "ybr-ubr-c1p",
+   "unit": "%",
+   "dec": 2
+  },
+  "dr": {
+   "name": "Rise in the rupiah and local premium",
+   "f": "r1-r0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "dc": {
+   "name": "Rise in default insurance",
+   "f": "c1-c0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "t1": {
+   "name": "2-year yield, 29 September",
+   "v": 6.87,
+   "unit": "%",
+   "period": "2026-09-29",
+   "grade": "press",
+   "src": "mirae",
+   "dec": 2
+  },
+  "t2": {
+   "name": "2-year yield, 4 December",
+   "v": 7.21,
+   "unit": "%",
+   "period": "2026-12-04",
+   "grade": "press",
+   "src": "brids",
+   "dec": 2
+  },
+  "dt": {
+   "name": "Rise in the 2-year yield, 29 September to 4 December",
+   "f": "t2-t1",
+   "unit": "pp",
+   "dec": 2
+  },
+  "dyb": {
+   "name": "Rise in the 10-year yield, 29 September to 4 December",
+   "f": "ybr-y1",
+   "unit": "pp",
+   "dec": 2
+  },
+  "w2": {
+   "name": "2-year yield, change in the week to 4 December",
+   "v": 28,
+   "unit": "bp",
+   "period": "2026-12-04",
+   "grade": "press",
+   "src": "brids",
+   "dec": 0
+  },
+  "w10": {
+   "name": "10-year yield, change in the week to 4 December",
+   "v": 19,
+   "unit": "bp",
+   "period": "2026-12-04",
+   "grade": "press",
+   "src": "brids",
+   "dec": 0
+  },
+  "y10": {
+   "name": "10-year yield at auction",
+   "x": [
+    "2026-01-06",
+    "2026-01-20",
+    "2026-02-03",
+    "2026-02-18",
+    "2026-03-03",
+    "2026-03-31",
+    "2026-04-14",
+    "2026-04-28",
+    "2026-05-12",
+    "2026-05-26",
+    "2026-06-09",
+    "2026-06-23",
+    "2026-07-07",
+    "2026-07-21",
+    "2026-08-04",
+    "2026-08-18",
+    "2026-09-01",
+    "2026-09-15",
+    "2026-09-29",
+    "2026-10-13",
+    "2026-10-27",
+    "2026-12-08"
+   ],
+   "v": [
+    6.08,
+    6.32,
+    6.32,
+    6.38,
+    6.53,
+    6.87,
+    6.61,
+    6.81,
+    6.73,
+    6.7,
+    7.4,
+    7.19,
+    7.17,
+    7.29,
+    7.32,
+    7.11,
+    7.07,
+    7.21,
+    7.25,
+    7.25,
+    7.55,
+    7.97
+   ],
+   "unit": "%",
+   "src": [
+    "auc",
+    "cauc"
+   ],
+   "grade": "reported",
+   "note": "Weighted average accepted yield. FR0108 to 18 August, FR0111 from 1 September. The December point is from CNBC Indonesia",
+   "dec": 2
+  },
+  "hy": {
+   "name": "Indonesia 10-year",
+   "x": [
+    "2026-01-06",
+    "2026-01-20",
+    "2026-02-03",
+    "2026-02-18",
+    "2026-03-03",
+    "2026-03-31",
+    "2026-04-14",
+    "2026-04-28",
+    "2026-05-12",
+    "2026-05-26",
+    "2026-06-09",
+    "2026-06-23",
+    "2026-07-07",
+    "2026-07-21",
+    "2026-08-04",
+    "2026-08-18",
+    "2026-09-01",
+    "2026-09-15",
+    "2026-09-29",
+    "2026-10-13",
+    "2026-10-27",
+    "2026-12-08",
+    "2026-12-22"
+   ],
+   "v": [
+    6.08,
+    6.32,
+    6.32,
+    6.38,
+    6.53,
+    6.87,
+    6.61,
+    6.81,
+    6.73,
+    6.7,
+    7.4,
+    7.19,
+    7.17,
+    7.29,
+    7.32,
+    7.11,
+    7.07,
+    7.21,
+    7.25,
+    7.25,
+    7.55,
+    7.97,
+    8.13
+   ],
+   "unit": "%",
+   "src": [
+    "auc",
+    "cauc",
+    "te"
+   ],
+   "grade": "reported",
+   "note": "Auction averages, then the market quote of 22 December",
+   "dec": 2
+  },
+  "hu": {
+   "name": "US 10-year",
+   "x": [
+    "2025-12-31",
+    "2026-05-19",
+    "2026-09-29",
+    "2026-12-04",
+    "2026-12-22"
+   ],
+   "v": [
+    4.167,
+    4.66,
+    5.24,
+    5.01,
+    5.02
+   ],
+   "unit": "%",
+   "src": [
+    "bi01",
+    "bi05",
+    "mirae",
+    "brids",
+    "mkt"
+   ],
+   "grade": "reported",
+   "note": "Five dated readings, not a daily series",
+   "dec": 2
+  },
+  "y5": {
+   "name": "5-year yield at auction",
+   "x": [
+    "2026-01-06",
+    "2026-01-20",
+    "2026-02-03",
+    "2026-02-18",
+    "2026-03-03",
+    "2026-03-31",
+    "2026-04-14",
+    "2026-04-28",
+    "2026-05-12",
+    "2026-05-26",
+    "2026-06-09",
+    "2026-06-23",
+    "2026-07-07",
+    "2026-07-21",
+    "2026-08-04",
+    "2026-08-18",
+    "2026-09-01",
+    "2026-09-15",
+    "2026-09-29",
+    "2026-10-13",
+    "2026-10-27",
+    "2026-12-08"
+   ],
+   "v": [
+    5.435,
+    5.718,
+    5.706,
+    5.677,
+    5.888,
+    6.579,
+    6.272,
+    6.635,
+    6.679,
+    6.67,
+    7.43,
+    7.206,
+    7.104,
+    7.259,
+    7.296,
+    7.008,
+    6.979,
+    7.046,
+    7.09,
+    7.07,
+    7.38,
+    7.91
+   ],
+   "unit": "%",
+   "src": [
+    "auc",
+    "cauc"
+   ],
+   "grade": "reported",
+   "note": "FR0109 to 21 July, FR0110 from 4 August",
+   "dec": 2
+  },
+  "slope": {
+   "name": "Extra yield for ten years over five",
+   "f": "y10-y5",
+   "unit": "pp",
+   "dec": 2
+  },
+  "b10": {
+   "name": "Bids for the 10-year bond",
+   "x": [
+    "2026-01-06",
+    "2026-01-20",
+    "2026-02-03",
+    "2026-02-18",
+    "2026-03-03",
+    "2026-03-31",
+    "2026-04-14",
+    "2026-04-28",
+    "2026-05-12",
+    "2026-05-26",
+    "2026-06-09",
+    "2026-06-23",
+    "2026-07-07",
+    "2026-07-21",
+    "2026-08-04",
+    "2026-08-18",
+    "2026-09-01",
+    "2026-09-15",
+    "2026-09-29",
+    "2026-10-13",
+    "2026-10-27",
+    "2026-11-24",
+    "2026-12-08"
+   ],
+   "v": [
+    14.945,
+    14.625,
+    20.6025,
+    21.0725,
+    14.6835,
+    12.2178,
+    10.6583,
+    9.2209,
+    7.4815,
+    8.4878,
+    8.4478,
+    10.649,
+    13.7285,
+    16.3178,
+    10.1515,
+    16.1874,
+    19.9976,
+    9.385,
+    5.4275,
+    8.5375,
+    6.1555,
+    14.5,
+    9.21
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "auc",
+    "brids",
+    "cauc"
+   ],
+   "grade": "reported",
+   "note": "FR0108 to 18 August, FR0111 from 1 September. The December point is from CNBC Indonesia; 24 November from BRI Danareksa",
+   "dec": 1
+  },
+  "a10": {
+   "name": "Sold of the 10-year bond",
+   "x": [
+    "2026-01-06",
+    "2026-01-20",
+    "2026-02-03",
+    "2026-02-18",
+    "2026-03-03",
+    "2026-03-31",
+    "2026-04-14",
+    "2026-04-28",
+    "2026-05-12",
+    "2026-05-26",
+    "2026-06-09",
+    "2026-06-23",
+    "2026-07-07",
+    "2026-07-21",
+    "2026-08-04",
+    "2026-08-18",
+    "2026-09-01",
+    "2026-09-15",
+    "2026-09-29",
+    "2026-10-13",
+    "2026-10-27",
+    "2026-12-08"
+   ],
+   "v": [
+    7.3,
+    6.5,
+    10.5,
+    12.3,
+    11.3,
+    7.4,
+    5.2,
+    3.25,
+    4.2,
+    3.15,
+    1.8,
+    8.25,
+    9.0,
+    9.75,
+    3.8,
+    10.3,
+    12.0,
+    4.95,
+    4.6,
+    4.1,
+    5.1,
+    5.9
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "auc",
+    "cauc"
+   ],
+   "grade": "reported",
+   "note": "FR0108 to 18 August, FR0111 from 1 September. The December point is from CNBC Indonesia",
+   "dec": 1
+  },
+  "cov10": {
+   "name": "Bids per rupiah sold, 10-year",
+   "f": "b10/a10",
+   "unit": "x",
+   "dec": 2
+  },
+  "tb": {
+   "name": "Bids at each auction",
+   "x": [
+    "2026-01-06",
+    "2026-01-20",
+    "2026-02-03",
+    "2026-02-18",
+    "2026-03-03",
+    "2026-03-31",
+    "2026-04-14",
+    "2026-04-28",
+    "2026-05-12",
+    "2026-05-26",
+    "2026-06-09",
+    "2026-06-23",
+    "2026-07-07",
+    "2026-07-21",
+    "2026-08-04",
+    "2026-08-18",
+    "2026-09-01",
+    "2026-09-15",
+    "2026-09-29",
+    "2026-10-13",
+    "2026-10-27",
+    "2026-11-10",
+    "2026-11-24",
+    "2026-12-08"
+   ],
+   "v": [
+    90.9637,
+    82.9013,
+    76.5853,
+    63.0612,
+    50.9416,
+    58.2234,
+    78.4406,
+    74.9514,
+    51.3991,
+    57.3045,
+    46.6998,
+    46.5794,
+    55.0862,
+    67.8947,
+    70.7193,
+    84.7566,
+    65.9651,
+    60.9675,
+    42.8687,
+    64.8561,
+    31.0936,
+    79.71,
+    70.71,
+    43.77
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "auc",
+    "brids",
+    "cauc"
+   ],
+   "grade": "reported",
+   "note": "Conventional rupiah bonds and bills only, sukuk auctions left out. November from BRI Danareksa",
+   "dec": 1
+  },
+  "ta": {
+   "name": "Sold at each auction",
+   "x": [
+    "2026-01-06",
+    "2026-01-20",
+    "2026-02-03",
+    "2026-02-18",
+    "2026-03-03",
+    "2026-03-31",
+    "2026-04-14",
+    "2026-04-28",
+    "2026-05-12",
+    "2026-05-26",
+    "2026-06-09",
+    "2026-06-23",
+    "2026-07-07",
+    "2026-07-21",
+    "2026-08-04",
+    "2026-08-18",
+    "2026-09-01",
+    "2026-09-15",
+    "2026-09-29",
+    "2026-10-13",
+    "2026-10-27",
+    "2026-11-24",
+    "2026-12-08"
+   ],
+   "v": [
+    40,
+    36,
+    36,
+    40,
+    34.1,
+    40,
+    42,
+    40,
+    30.3,
+    36.85,
+    26.35,
+    30,
+    32,
+    32,
+    32,
+    34,
+    34,
+    34,
+    28.8,
+    35,
+    20.65,
+    35,
+    32.3
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "auc",
+    "brids",
+    "cauc"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "cov": {
+   "name": "Bids per rupiah sold",
+   "f": "tb/ta",
+   "unit": "x",
+   "dec": 2
+  },
+  "b10_e": {
+   "name": "Average bids for the 10-year, first four auctions of 2026",
+   "f": "avg(b10[2026-01-06],b10[2026-01-20],b10[2026-02-03],b10[2026-02-18])",
+   "unit": "IDR tn",
+   "dec": 1
+  },
+  "b10_l": {
+   "name": "Average bids for the 10-year, last four auctions we have",
+   "f": "avg(b10[2026-10-13],b10[2026-10-27],b10[2026-11-24],b10[2026-12-08])",
+   "unit": "IDR tn",
+   "dec": 1
+  },
+  "b10_d": {
+   "name": "Change in 10-year bids",
+   "f": "pct(b10_l,b10_e)",
+   "unit": "%",
+   "dec": 0
+  },
+  "jj": {
+   "name": "Jump in the auction yield, 26 May to 9 June",
+   "f": "y10[2026-06-09]-y10[2026-05-26]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "tgt": {
+   "name": "Auction target, 8 December",
+   "v": 30,
+   "unit": "IDR tn",
+   "period": "2026-12-08",
+   "grade": "press",
+   "src": "cauc",
+   "dec": 0
+  },
+  "iss": {
+   "name": "Gross government securities issued",
+   "x": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+   ],
+   "v": [
+    197.938,
+    123.19,
+    129.706,
+    188.161,
+    115.754,
+    134.129,
+    112.71,
+    128.0,
+    120.77,
+    121.846
+   ],
+   "unit": "IDR tn",
+   "src": "auc",
+   "grade": "reported",
+   "note": "All types, including private placements and foreign currency; October to the 29th",
+   "dec": 0
+  },
+  "cid": {
+   "name": "Indonesia, 8 December auction",
+   "x": [
+    "1M",
+    "3M",
+    "1Y",
+    "5Y",
+    "10Y",
+    "15Y",
+    "20Y",
+    "30Y",
+    "40Y"
+   ],
+   "v": [
+    6.312,
+    6.48,
+    6.99,
+    7.91,
+    7.97,
+    7.97,
+    7.98,
+    7.87,
+    7.849
+   ],
+   "unit": "%",
+   "src": "cauc",
+   "grade": "press",
+   "note": "Weighted averages by nearest maturity: bills, then FR0110, 0111, 0112, 0113, 0102, 0105",
+   "dec": 2
+  },
+  "cus": {
+   "name": "United States, 22 December",
+   "x": [
+    "3M",
+    "5Y",
+    "10Y",
+    "30Y"
+   ],
+   "v": [
+    4.45,
+    4.86,
+    5.02,
+    5.41
+   ],
+   "unit": "%",
+   "src": "mkt",
+   "grade": "press",
+   "dec": 2
+  },
+  "cjan": {
+   "name": "Indonesia, 6 January auction",
+   "x": [
+    "5Y",
+    "10Y"
+   ],
+   "v": [
+    5.435,
+    6.08
+   ],
+   "unit": "%",
+   "src": "auc",
+   "grade": "reported",
+   "dec": 2
+  },
+  "c105": {
+   "name": "Extra yield for ten years over five, 8 December",
+   "f": "slope[2026-12-08]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "bir": {
+   "name": "BI-Rate",
+   "x": [
+    "2025-12-31",
+    "2026-05-20",
+    "2026-06-09",
+    "2026-06-18",
+    "2026-11-18",
+    "2026-12-16"
+   ],
+   "v": [
+    4.75,
+    5.25,
+    5.5,
+    5.75,
+    6.0,
+    6.25
+   ],
+   "unit": "%",
+   "src": [
+    "bi12",
+    "bi11",
+    "bi05",
+    "focus"
+   ],
+   "grade": "reported",
+   "note": "May, November and December read from Bank Indonesia. The two June steps are dated from headlines and sized from the published total for the year",
+   "dec": 2
+  },
+  "dbi": {
+   "name": "Rise in the BI-Rate in 2026",
+   "f": "bir[last]-bir[first]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "over": {
+   "name": "10-year yield above the BI-Rate",
+   "f": "y2-bir[last]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "over0": {
+   "name": "10-year yield above the BI-Rate, end of 2025",
+   "f": "y0-bir[first]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "df": {
+   "name": "Deposit facility",
+   "v": 5.5,
+   "unit": "%",
+   "period": "2026-12-16",
+   "grade": "reported",
+   "src": "bi12",
+   "dec": 2
+  },
+  "cpi": {
+   "name": "Consumer price inflation",
+   "v": 3.01,
+   "unit": "%",
+   "period": "Nov 2026",
+   "grade": "reported",
+   "src": "bi12",
+   "note": "Year on year, statistics office figure quoted by Bank Indonesia",
+   "dec": 2
+  },
+  "core": {
+   "name": "Core inflation",
+   "v": 2.41,
+   "unit": "%",
+   "period": "Nov 2026",
+   "grade": "reported",
+   "src": "bi12",
+   "dec": 2
+  },
+  "cpi0": {
+   "name": "Consumer price inflation, 2025",
+   "v": 2.92,
+   "unit": "%",
+   "period": "Dec 2025",
+   "grade": "reported",
+   "src": "moody",
+   "note": "Year on year",
+   "dec": 2
+  },
+  "res0": {
+   "name": "Foreign reserves, end of 2025",
+   "v": 156.5,
+   "unit": "USD bn",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "moody",
+   "dec": 1
+  },
+  "real0": {
+   "name": "Yield after inflation, end of 2025",
+   "f": "y0-cpi0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "rl0": {
+   "name": "Yield after inflation, end of 2025",
+   "f": "y0-cpi0",
+   "unit": "%",
+   "dec": 2
+  },
+  "rl1": {
+   "name": "Yield after inflation, now",
+   "f": "y2-cpi",
+   "unit": "%",
+   "dec": 2
+  },
+  "dcpi": {
+   "name": "Rise in inflation",
+   "f": "cpi-cpi0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "dreal": {
+   "name": "Rise in the yield after inflation",
+   "f": "real-real0",
+   "unit": "pp",
+   "dec": 2
+  },
+  "real": {
+   "name": "Yield after inflation",
+   "f": "y2-cpi",
+   "unit": "pp",
+   "dec": 2
+  },
+  "srbi": {
+   "name": "Central bank bill (SRBI)",
+   "v": 6.9,
+   "unit": "%",
+   "period": "2026-12-04",
+   "grade": "press",
+   "src": "brids",
+   "note": "Latest auction before 7 December",
+   "dec": 2
+  },
+  "spn": {
+   "name": "12-month treasury bill",
+   "v": 6.99,
+   "unit": "%",
+   "period": "2026-12-08",
+   "grade": "press",
+   "src": "cauc",
+   "dec": 2
+  },
+  "us1": {
+   "name": "US 1-year yield",
+   "v": 4.67,
+   "unit": "%",
+   "period": "2026-12-04",
+   "grade": "press",
+   "src": "brids",
+   "dec": 2
+  },
+  "fedlo": {
+   "name": "Federal funds range, lower end",
+   "v": 4.0,
+   "unit": "%",
+   "period": "2026-12-09",
+   "grade": "reported",
+   "src": "fed",
+   "dec": 2
+  },
+  "fedhi": {
+   "name": "Federal funds range, upper end",
+   "v": 4.25,
+   "unit": "%",
+   "period": "2026-12-09",
+   "grade": "reported",
+   "src": "fed",
+   "dec": 2
+  },
+  "fx": {
+   "name": "Rupiah per dollar",
+   "x": [
+    "2025-12-31",
+    "2026-05-19",
+    "2026-09-29",
+    "2026-11-17",
+    "2026-12-22"
+   ],
+   "v": [
+    16670,
+    17700,
+    17981,
+    18245,
+    18446
+   ],
+   "unit": "IDR",
+   "src": [
+    "bi01",
+    "bi05",
+    "mirae",
+    "bi11",
+    "arch"
+   ],
+   "grade": "reported",
+   "note": "Five dated closes; higher means a weaker rupiah",
+   "dec": 0
+  },
+  "yfx": {
+   "name": "Indonesia 10-year yield",
+   "x": [
+    "2025-12-31",
+    "2026-05-12",
+    "2026-09-29",
+    "2026-12-22"
+   ],
+   "v": [
+    6.05,
+    6.73,
+    7.22,
+    8.13
+   ],
+   "unit": "%",
+   "src": [
+    "bi01",
+    "auc",
+    "mirae",
+    "te"
+   ],
+   "grade": "reported",
+   "note": "Market quotes, except 12 May, which is an auction average",
+   "dec": 2
+  },
+  "fxl": {
+   "name": "Fall in the rupiah's dollar value in 2026",
+   "f": "pct(fx[first],fx[last])",
+   "unit": "%",
+   "dec": 1
+  },
+  "fx9": {
+   "name": "Fall in the rupiah's dollar value to 29 September",
+   "f": "pct(fx[first],fx[2026-09-29])",
+   "unit": "%",
+   "dec": 1
+  },
+  "fxq": {
+   "name": "Fall in the rupiah's dollar value since 29 September",
+   "f": "pct(fx[2026-09-29],fx[last])",
+   "unit": "%",
+   "dec": 1
+  },
+  "kar": {
+   "name": "Yield rise that goes with each one percent fall in the rupiah",
+   "v": 9,
+   "unit": "bp",
+   "period": "Jun to Dec 2026",
+   "grade": "press",
+   "src": "kona",
+   "note": "Estimate by Syafruddin Karimi, Universitas Andalas, from daily data"
+  },
+  "karq": {
+   "name": "Yield rise since 29 September that this rule would explain",
+   "f": "abs(fxq)*kar/100",
+   "unit": "pp",
+   "dec": 2
+  },
+  "ph2": {
+   "name": "Philippines 10-year yield",
+   "v": 7.694,
+   "unit": "%",
+   "period": "2026-12-16",
+   "grade": "press",
+   "src": "asean",
+   "dec": 2
+  },
+  "phd": {
+   "name": "Rise in the Philippine yield in 2026",
+   "v": 1.66,
+   "unit": "pp",
+   "period": "2026-12-16",
+   "grade": "press",
+   "src": "asean",
+   "dec": 2
+  },
+  "ph0": {
+   "name": "Philippines 10-year yield, end of 2025",
+   "f": "ph2-phd",
+   "unit": "%",
+   "dec": 2
+  },
+  "idd": {
+   "name": "Rise in Indonesia's yield to 16 December, same source",
+   "v": 2.015,
+   "unit": "pp",
+   "period": "2026-12-16",
+   "grade": "press",
+   "src": "asean",
+   "dec": 2
+  },
+  "idph": {
+   "name": "Indonesia's rise beyond the Philippines'",
+   "f": "idd-phd",
+   "unit": "pp",
+   "dec": 2
+  },
+  "oth_lo": {
+   "name": "Low end for Malaysia, Vietnam and Thailand",
+   "v": 0.3,
+   "unit": "pp",
+   "period": "2026-12-16",
+   "grade": "press",
+   "src": "asean",
+   "dec": 2
+  },
+  "oth_hi": {
+   "name": "High end for Malaysia, Vietnam and Thailand",
+   "v": 0.35,
+   "unit": "pp",
+   "period": "2026-12-16",
+   "grade": "press",
+   "src": "asean",
+   "dec": 2
+  },
+  "h_bk": {
+   "name": "Banks",
+   "x": [
+    "2025-07",
+    "2025-09",
+    "2026-09",
+    "2026-12"
+   ],
+   "v": [
+    1205.14,
+    1337.63,
+    1110.22,
+    1361.8
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "own1",
+    "own2",
+    "own3",
+    "brids"
+   ],
+   "grade": "reported",
+   "note": "First of the month, except December, which is the 3rd. The December column is BRI Danareksa's copy of the ministry's table",
+   "dec": 0
+  },
+  "h_bi": {
+   "name": "Bank Indonesia",
+   "x": [
+    "2025-07",
+    "2025-09",
+    "2026-09",
+    "2026-12"
+   ],
+   "v": [
+    1587.4,
+    1535.47,
+    1952.59,
+    1775.6
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "own1",
+    "own2",
+    "own3",
+    "brids"
+   ],
+   "grade": "reported",
+   "note": "Net of repo with banks. First of the month, except December, which is the 3rd. The December column is BRI Danareksa's copy of the ministry's table",
+   "dec": 0
+  },
+  "h_mf": {
+   "name": "Mutual funds",
+   "x": [
+    "2025-07",
+    "2025-09",
+    "2026-09",
+    "2026-12"
+   ],
+   "v": [
+    182.67,
+    194.09,
+    246.13,
+    235.9
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "own1",
+    "own2",
+    "own3",
+    "brids"
+   ],
+   "grade": "reported",
+   "note": "First of the month, except December, which is the 3rd. The December column is BRI Danareksa's copy of the ministry's table",
+   "dec": 0
+  },
+  "h_ip": {
+   "name": "Insurers and pension funds",
+   "x": [
+    "2025-07",
+    "2025-09",
+    "2026-09",
+    "2026-12"
+   ],
+   "v": [
+    1198.68,
+    1186.54,
+    1440.03,
+    1441.9
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "own1",
+    "own2",
+    "own3",
+    "brids"
+   ],
+   "grade": "reported",
+   "note": "First of the month, except December, which is the 3rd. The December column is BRI Danareksa's copy of the ministry's table",
+   "dec": 0
+  },
+  "h_fr": {
+   "name": "Foreign investors",
+   "x": [
+    "2025-07",
+    "2025-09",
+    "2026-09",
+    "2026-12"
+   ],
+   "v": [
+    918.82,
+    953.66,
+    908.39,
+    941.9
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "own1",
+    "own2",
+    "own3",
+    "brids"
+   ],
+   "grade": "reported",
+   "note": "First of the month, except December, which is the 3rd. The December column is BRI Danareksa's copy of the ministry's table",
+   "dec": 0
+  },
+  "h_tot": {
+   "name": "All tradable rupiah government bonds",
+   "x": [
+    "2025-07",
+    "2025-09",
+    "2026-09",
+    "2026-12"
+   ],
+   "v": [
+    6309.27,
+    6405.98,
+    6995.67,
+    7122.8
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "own1",
+    "own2",
+    "own3",
+    "brids"
+   ],
+   "grade": "reported",
+   "note": "First of the month, except December, which is the 3rd. The December column is BRI Danareksa's copy of the ministry's table",
+   "dec": 0
+  },
+  "h_ot": {
+   "name": "Individuals and others",
+   "f": "h_tot-h_bk-h_bi-h_mf-h_ip-h_fr",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "frs": {
+   "name": "Foreign share",
+   "f": "share(h_fr,h_tot)",
+   "unit": "%",
+   "dec": 1
+  },
+  "bis": {
+   "name": "Bank Indonesia share",
+   "f": "share(h_bi,h_tot)",
+   "unit": "%",
+   "dec": 1
+  },
+  "fpre_lo": {
+   "name": "Foreign share before the pandemic, low end",
+   "v": 38,
+   "unit": "%",
+   "period": "before 2020",
+   "grade": "press",
+   "src": "moms",
+   "note": "Bond trader's recollection",
+   "dec": 0
+  },
+  "fpre_hi": {
+   "name": "Foreign share before the pandemic, high end",
+   "v": 40,
+   "unit": "%",
+   "period": "before 2020",
+   "grade": "press",
+   "src": "moms",
+   "dec": 0
+  },
+  "big0": {
+   "name": "Bank Indonesia before repo, September 2025",
+   "v": 1609.91,
+   "unit": "IDR tn",
+   "period": "2025-09-01",
+   "grade": "reported",
+   "src": "own2",
+   "dec": 0
+  },
+  "big1": {
+   "name": "Bank Indonesia before repo, September 2026",
+   "v": 1718.24,
+   "unit": "IDR tn",
+   "period": "2026-09-01",
+   "grade": "reported",
+   "src": "own3",
+   "dec": 0
+  },
+  "rp0": {
+   "name": "Bonds lent to banks, September 2025",
+   "v": 74.44,
+   "unit": "IDR tn",
+   "period": "2025-09-01",
+   "grade": "reported",
+   "src": "own2",
+   "dec": 0
+  },
+  "rp1": {
+   "name": "Bonds taken from banks, September 2026",
+   "v": 234.35,
+   "unit": "IDR tn",
+   "period": "2026-09-01",
+   "grade": "reported",
+   "src": "own3",
+   "dec": 0
+  },
+  "mi0": {
+   "name": "Others, September 2025",
+   "v": 1198.6,
+   "unit": "IDR tn",
+   "period": "2025-09-01",
+   "grade": "reported",
+   "src": "own2",
+   "note": "Individuals 570.22 plus others 628.38",
+   "dec": 0
+  },
+  "mi1": {
+   "name": "Others, September 2026",
+   "v": 1338.31,
+   "unit": "IDR tn",
+   "period": "2026-09-01",
+   "grade": "reported",
+   "src": "own3",
+   "note": "Individuals 589.86 plus others 748.45",
+   "dec": 0
+  },
+  "w_bi": {
+   "name": "Bank Indonesia, outright",
+   "f": "big1-big0",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "w_bk": {
+   "name": "Banks, counting pledged bonds as theirs",
+   "f": "(h_bk[2026-09]+rp1)-(h_bk[2025-09]-rp0)",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "w_ip": {
+   "name": "Insurers and pension funds",
+   "f": "h_ip[2026-09]-h_ip[2025-09]",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "w_mf": {
+   "name": "Mutual funds",
+   "f": "h_mf[2026-09]-h_mf[2025-09]",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "w_fr": {
+   "name": "Foreign investors",
+   "f": "h_fr[2026-09]-h_fr[2025-09]",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "w_ot": {
+   "name": "Individuals and others",
+   "f": "mi1-mi0",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "w_all": {
+   "name": "New bonds to place",
+   "f": "h_tot[2026-09]-h_tot[2025-09]",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "w_net": {
+   "name": "Bank Indonesia, headline change",
+   "f": "h_bi[2026-09]-h_bi[2025-09]",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "w_ipsh": {
+   "name": "Insurers' and pension funds' part of the new bonds",
+   "f": "share(w_ip,w_all)",
+   "unit": "%",
+   "dec": 0
+  },
+  "w_bish": {
+   "name": "Bank Indonesia's outright part",
+   "f": "share(w_bi,w_all)",
+   "unit": "%",
+   "dec": 0
+  },
+  "nov": {
+   "name": "Foreign net buying in November",
+   "v": 26.16,
+   "unit": "IDR tn",
+   "period": "Nov 2026",
+   "grade": "press",
+   "src": "kona",
+   "dec": 1
+  },
+  "bibuy": {
+   "name": "Government securities bought by Bank Indonesia",
+   "v": 140.57,
+   "unit": "IDR tn",
+   "period": "1 Jan to 19 May 2026",
+   "grade": "reported",
+   "src": "bi05",
+   "dec": 0
+  },
+  "bibuy2": {
+   "name": "Of which in the open market",
+   "v": 73.28,
+   "unit": "IDR tn",
+   "period": "1 Jan to 19 May 2026",
+   "grade": "reported",
+   "src": "bi05",
+   "dec": 0
+  },
+  "deft": {
+   "name": "Deficit in the 2026 budget",
+   "v": 689.1,
+   "unit": "IDR tn",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "defo": {
+   "name": "Deficit now expected for 2026",
+   "v": 734.3,
+   "unit": "IDR tn",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "rvt": {
+   "name": "Revenue in the 2026 budget",
+   "v": 3153.6,
+   "unit": "IDR tn",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "rvo": {
+   "name": "Revenue now expected",
+   "v": 3208.1,
+   "unit": "IDR tn",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "spt": {
+   "name": "Spending in the 2026 budget",
+   "v": 3842.7,
+   "unit": "IDR tn",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "spo": {
+   "name": "Spending now expected",
+   "v": 3942.4,
+   "unit": "IDR tn",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "rv11": {
+   "name": "Revenue",
+   "v": 2919.0,
+   "unit": "IDR tn",
+   "period": "Jan to Nov 2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "def11": {
+   "name": "Deficit",
+   "v": 464.7,
+   "unit": "IDR tn",
+   "period": "Jan to Nov 2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "sbn11": {
+   "name": "Net government securities sold",
+   "v": 713.7,
+   "unit": "IDR tn",
+   "period": "Jan to Nov 2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "sbnt": {
+   "name": "Net government securities, 2026 budget",
+   "v": 799.5,
+   "unit": "IDR tn",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "room": {
+   "name": "Room left under the legal cap",
+   "v": 38.6,
+   "unit": "IDR tn",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "defop": {
+   "name": "Deficit expected for 2026",
+   "v": 2.85,
+   "unit": "%",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Of GDP",
+   "dec": 2
+  },
+  "deftp": {
+   "name": "Deficit in the 2026 budget",
+   "v": 2.68,
+   "unit": "%",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Of GDP",
+   "dec": 2
+  },
+  "cap": {
+   "name": "Legal deficit cap",
+   "v": 3,
+   "unit": "%",
+   "period": "2026",
+   "grade": "press",
+   "src": "kita",
+   "note": "Of GDP",
+   "dec": 0
+  },
+  "e_sp": {
+   "name": "More spending",
+   "f": "spo-spt",
+   "unit": "IDR tn",
+   "dec": 1
+  },
+  "e_rv": {
+   "name": "More revenue",
+   "f": "rvt-rvo",
+   "unit": "IDR tn",
+   "dec": 1
+  },
+  "in11": {
+   "name": "Interest paid",
+   "v": 547.2,
+   "unit": "IDR tn",
+   "period": "Jan to Nov 2026",
+   "grade": "press",
+   "src": "cint",
+   "note": "Finance ministry briefing of 14 December, as reported",
+   "dec": 1
+  },
+  "in11p": {
+   "name": "Interest paid a year earlier",
+   "v": 477.9,
+   "unit": "IDR tn",
+   "period": "Jan to Nov 2025",
+   "grade": "press",
+   "src": "cint",
+   "dec": 1
+  },
+  "ing": {
+   "name": "Growth in interest paid",
+   "f": "pct(in11,in11p)",
+   "unit": "%",
+   "dec": 1
+  },
+  "ins": {
+   "name": "Interest as a share of revenue",
+   "f": "share(in11,rv11)",
+   "unit": "%",
+   "dec": 1
+  },
+  "in26": {
+   "name": "Interest expected for 2026",
+   "v": 582.2,
+   "unit": "IDR tn",
+   "period": "2026",
+   "grade": "press",
+   "src": "konb",
+   "dec": 1
+  },
+  "in27": {
+   "name": "Interest in the 2027 budget",
+   "v": 650.3,
+   "unit": "IDR tn",
+   "period": "2027",
+   "grade": "press",
+   "src": "konb",
+   "dec": 1
+  },
+  "df27": {
+   "name": "Deficit in the 2027 budget",
+   "v": 671.16,
+   "unit": "IDR tn",
+   "period": "2027",
+   "grade": "press",
+   "src": "b27",
+   "dec": 1
+  },
+  "pr27": {
+   "name": "Primary deficit in the 2027 budget",
+   "v": 20.85,
+   "unit": "IDR tn",
+   "period": "2027",
+   "grade": "press",
+   "src": "b27",
+   "dec": 1
+  },
+  "rv27": {
+   "name": "Revenue in the 2027 budget",
+   "v": 3435.1,
+   "unit": "IDR tn",
+   "period": "2027",
+   "grade": "press",
+   "src": "b27",
+   "dec": 1
+  },
+  "ya27": {
+   "name": "10-year yield assumed in the 2027 budget",
+   "v": 6.9,
+   "unit": "%",
+   "period": "2027",
+   "grade": "press",
+   "src": "b27",
+   "dec": 1
+  },
+  "gr27": {
+   "name": "Growth assumed in the 2027 budget",
+   "v": 6.0,
+   "unit": "%",
+   "period": "2027",
+   "grade": "press",
+   "src": "b27",
+   "dec": 1
+  },
+  "ins27": {
+   "name": "Interest as a share of revenue, 2027 budget",
+   "f": "share(in27,rv27)",
+   "unit": "%",
+   "dec": 1
+  },
+  "in27sh": {
+   "name": "Interest as a share of the 2027 deficit",
+   "f": "share(in27,df27)",
+   "unit": "%",
+   "dec": 0
+  },
+  "ing27": {
+   "name": "Interest growth budgeted for 2027",
+   "f": "pct(in27,in26)",
+   "unit": "%",
+   "dec": 1
+  },
+  "rvg27": {
+   "name": "Revenue growth budgeted for 2027",
+   "f": "pct(rv27,rvo)",
+   "unit": "%",
+   "dec": 1
+  },
+  "sbn27": {
+   "name": "Net government securities planned for 2027",
+   "v": 833.7,
+   "unit": "IDR tn",
+   "period": "2027",
+   "grade": "press",
+   "src": "jart",
+   "dec": 1
+  },
+  "sens": {
+   "name": "First-year interest cost of each tenth of a point above budget",
+   "v": 1.8,
+   "unit": "IDR tn",
+   "period": "2027",
+   "grade": "press",
+   "src": "jart",
+   "note": "Irman Faiz, Bank Danamon",
+   "dec": 1
+  },
+  "miss": {
+   "name": "Yield above the budget's assumption",
+   "f": "y2-ya27",
+   "unit": "pp",
+   "dec": 2
+  },
+  "missc": {
+   "name": "Extra 2027 interest if the yield averages today's level",
+   "f": "miss*10*sens",
+   "unit": "IDR tn",
+   "dec": 0
+  },
+  "missp": {
+   "name": "That extra interest as a share of the 2027 deficit",
+   "f": "share(missc,df27)",
+   "unit": "%",
+   "dec": 1
+  },
+  "cpn": {
+   "name": "FR0111 coupon",
+   "v": 7.0,
+   "unit": "%",
+   "period": "2026-12-08",
+   "grade": "press",
+   "src": "cauc",
+   "note": "Paid in two halves, March and September",
+   "dec": 2
+  },
+  "p_now": {
+   "name": "FR0111 price at today's yield",
+   "v": 92.2347,
+   "unit": "",
+   "period": "2026-12-22",
+   "grade": "estimate",
+   "note": "Our calculation from the coupon, the maturity date and the yield, half-yearly compounding. Per 100 of face value; assumes the bond trades at the quoted 10-year yield",
+   "dec": 1
+  },
+  "p_sep": {
+   "name": "FR0111 price at its first auction",
+   "v": 99.4828,
+   "unit": "",
+   "period": "2026-09-01",
+   "grade": "estimate",
+   "src": "auc",
+   "note": "Our calculation from the coupon, the maturity date and the yield, half-yearly compounding",
+   "dec": 1
+  },
+  "p_ch": {
+   "name": "Price change since the first auction",
+   "f": "pct(p_now,p_sep)",
+   "unit": "%",
+   "dec": 1
+  },
+  "dur": {
+   "name": "Price loss for each point of yield",
+   "v": 6.9163,
+   "unit": "%",
+   "period": "2026-12-22",
+   "grade": "estimate",
+   "note": "Our calculation from the coupon, the maturity date and the yield, half-yearly compounding. Modified duration",
+   "dec": 1
+  },
+  "pcv": {
+   "name": "FR0111 price",
+   "x": [
+    "5% yield",
+    "6% yield",
+    "7% yield",
+    "8% yield",
+    "9% yield",
+    "10% yield",
+    "11% yield"
+   ],
+   "v": [
+    115.85,
+    107.55,
+    99.99,
+    93.09,
+    86.79,
+    81.04,
+    75.77
+   ],
+   "unit": "",
+   "src": "cauc",
+   "grade": "estimate",
+   "note": "Our calculation from the coupon, the maturity date and the yield, half-yearly compounding. Settled 22 December 2026",
+   "dec": 1
+  },
+  "cfc": {
+   "name": "Coupons",
+   "x": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035",
+    "2036",
+    "2037"
+   ],
+   "v": [
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    3.5
+   ],
+   "unit": "",
+   "src": "cauc",
+   "grade": "estimate",
+   "note": "From the published coupon and maturity, per 100 of face value",
+   "dec": 1
+  },
+  "cfp": {
+   "name": "Face value repaid",
+   "x": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035",
+    "2036",
+    "2037"
+   ],
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    100
+   ],
+   "unit": "",
+   "src": "cauc",
+   "grade": "estimate",
+   "note": "From the published maturity, per 100 of face value",
+   "dec": 0
+  },
+  "k_inc": {
+   "name": "Coupons earned",
+   "v": 6.0505,
+   "unit": "%",
+   "period": "31 Dec 2025 to 22 Dec 2026",
+   "grade": "estimate",
+   "src": [
+    "bi01",
+    "te"
+   ],
+   "note": "FR0108 (6.5% coupon, April 2036), last year's 10-year bond, bought at the 31 December 2025 yield and valued at the 22 December 2026 quote; coupons kept in cash, no tax or fees",
+   "dec": 1
+  },
+  "k_prc": {
+   "name": "Fall in the bond's price",
+   "v": -13.2832,
+   "unit": "%",
+   "period": "31 Dec 2025 to 22 Dec 2026",
+   "grade": "estimate",
+   "src": [
+    "bi01",
+    "te"
+   ],
+   "note": "FR0108 (6.5% coupon, April 2036), last year's 10-year bond, bought at the 31 December 2025 yield and valued at the 22 December 2026 quote; coupons kept in cash, no tax or fees",
+   "dec": 1
+  },
+  "k_loc": {
+   "name": "Return in rupiah",
+   "f": "k_inc+k_prc",
+   "unit": "%",
+   "dec": 1
+  },
+  "k_usd": {
+   "name": "Return in dollars",
+   "f": "((1+k_loc/100)*(1+fxl/100)-1)*100",
+   "unit": "%",
+   "dec": 1
+  },
+  "k_fx": {
+   "name": "Weaker rupiah",
+   "f": "k_usd-k_loc",
+   "unit": "%",
+   "dec": 1
+  },
+  "start0": {
+   "name": "Starting point",
+   "f": "k_inc*0",
+   "unit": "%",
+   "dec": 0
+  },
+  "hcost": {
+   "name": "Rough yearly cost of hedging the rupiah",
+   "f": "spn-us1",
+   "unit": "pp",
+   "dec": 2,
+   "note": "One-year bill yields in the two countries; the market forward rate may differ"
+  },
+  "hy_": {
+   "name": "10-year yield after hedging",
+   "f": "y2-hcost",
+   "unit": "%",
+   "dec": 2
+  },
+  "hpick": {
+   "name": "What is left over a US bond after hedging",
+   "f": "hy_-u2",
+   "unit": "pp",
+   "dec": 2
+  },
+  "be": {
+   "name": "Rupiah fall each year that wipes out the extra yield",
+   "f": "(1-(1+u2/100)/(1+y2/100))*100",
+   "unit": "%",
+   "dec": 1,
+   "note": "Held to maturity, yields compared once a year"
+  },
+  "cush": {
+   "name": "Rise in yield over a year that a year's income would absorb",
+   "f": "y2/dur",
+   "unit": "pp",
+   "dec": 2
+  },
+  "sy_a": {
+   "name": "10-year yield at the end of 2027",
+   "v": 7.5,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "src": "jart",
+   "note": "Bank Danamon scenario",
+   "dec": 2
+  },
+  "sf_a": {
+   "name": "Rupiah against the dollar over the year",
+   "v": 0,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Assumption, see the list under the table",
+   "dec": 0
+  },
+  "sr_a": {
+   "name": "Return in rupiah over one year",
+   "v": 12.1649,
+   "unit": "%",
+   "period": "22 Dec 2026 to 22 Dec 2027",
+   "grade": "estimate",
+   "src": "cauc",
+   "note": "Our calculation from the coupon, the maturity date and the yield, half-yearly compounding",
+   "dec": 1
+  },
+  "su_a": {
+   "name": "Return in dollars over one year",
+   "f": "((1+sr_a/100)*(1+sf_a/100)-1)*100",
+   "unit": "%",
+   "dec": 1
+  },
+  "sc_a": {
+   "name": "Extra 2027 interest over budget",
+   "f": "max(0,(sy_a-ya27)*10*sens)",
+   "unit": "IDR tn",
+   "dec": 0,
+   "note": "If the yield averaged this level all year"
+  },
+  "sy_b": {
+   "name": "10-year yield at the end of 2027",
+   "v": 8.13,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "src": "te",
+   "note": "Today's quote held flat",
+   "dec": 2
+  },
+  "sf_b": {
+   "name": "Rupiah against the dollar over the year",
+   "v": -3,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Assumption, see the list under the table",
+   "dec": 0
+  },
+  "sr_b": {
+   "name": "Return in rupiah over one year",
+   "v": 7.9667,
+   "unit": "%",
+   "period": "22 Dec 2026 to 22 Dec 2027",
+   "grade": "estimate",
+   "src": "cauc",
+   "note": "Our calculation from the coupon, the maturity date and the yield, half-yearly compounding",
+   "dec": 1
+  },
+  "su_b": {
+   "name": "Return in dollars over one year",
+   "f": "((1+sr_b/100)*(1+sf_b/100)-1)*100",
+   "unit": "%",
+   "dec": 1
+  },
+  "sc_b": {
+   "name": "Extra 2027 interest over budget",
+   "f": "max(0,(sy_b-ya27)*10*sens)",
+   "unit": "IDR tn",
+   "dec": 0,
+   "note": "If the yield averaged this level all year"
+  },
+  "sy_c": {
+   "name": "10-year yield at the end of 2027",
+   "v": 9.0,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "src": "jart",
+   "note": "Bank Danamon scenario",
+   "dec": 2
+  },
+  "sf_c": {
+   "name": "Rupiah against the dollar over the year",
+   "v": -8,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Assumption, see the list under the table",
+   "dec": 0
+  },
+  "sr_c": {
+   "name": "Return in rupiah over one year",
+   "v": 2.5214,
+   "unit": "%",
+   "period": "22 Dec 2026 to 22 Dec 2027",
+   "grade": "estimate",
+   "src": "cauc",
+   "note": "Our calculation from the coupon, the maturity date and the yield, half-yearly compounding",
+   "dec": 1
+  },
+  "su_c": {
+   "name": "Return in dollars over one year",
+   "f": "((1+sr_c/100)*(1+sf_c/100)-1)*100",
+   "unit": "%",
+   "dec": 1
+  },
+  "sc_c": {
+   "name": "Extra 2027 interest over budget",
+   "f": "max(0,(sy_c-ya27)*10*sens)",
+   "unit": "IDR tn",
+   "dec": 0,
+   "note": "If the yield averaged this level all year"
+  },
+  "dur2": {
+   "name": "Price loss per point a year from now",
+   "v": 6.455,
+   "unit": "%",
+   "period": "2027-12-22",
+   "grade": "estimate",
+   "src": "cauc",
+   "note": "Our calculation from the coupon, the maturity date and the yield, half-yearly compounding",
+   "dec": 2
+  },
+  "cvx": {
+   "name": "Curvature of the price",
+   "v": 63.0365,
+   "unit": "",
+   "period": "2026-12-22",
+   "grade": "estimate",
+   "src": "cauc",
+   "note": "Our calculation from the coupon, the maturity date and the yield, half-yearly compounding",
+   "dec": 0
+  },
+  "reer": {
+   "name": "Rupiah's gap below its ten-year average, after inflation",
+   "v": 15,
+   "unit": "%",
+   "period": "2026-12-04",
+   "grade": "press",
+   "src": "brids",
+   "note": "Broker's real effective exchange rate reading",
+   "dec": 0
+  },
+  "res": {
+   "name": "Foreign reserves",
+   "v": 147.9,
+   "unit": "USD bn",
+   "period": "2026-11-30",
+   "grade": "reported",
+   "src": "bi12",
+   "dec": 1
+  },
+  "resm": {
+   "name": "Months of imports covered",
+   "v": 5.2,
+   "unit": "",
+   "period": "2026-11-30",
+   "grade": "reported",
+   "src": "bi12",
+   "dec": 1
+  },
+  "lowrec": {
+   "name": "Lowest on record",
+   "v": 4.99,
+   "unit": "%",
+   "period": "2003 to 2026",
+   "grade": "press",
+   "src": "te",
+   "note": "Trading Economics does not date it",
+   "dec": 2
+  },
+  "rs": {
+   "name": "Dollar return with yields half a point higher and the rupiah six percent lower",
+   "f": "((1+(y2-dur2*0.5+0.5*cvx*0.25/100)/100)*0.94-1)*100",
+   "unit": "%",
+   "dec": 1
+  },
+  "hp": {
+   "name": "Price loss for half a point of yield",
+   "f": "dur/2",
+   "unit": "%",
+   "dec": 1
+  },
+  "gap20": {
+   "name": "Distance below the pandemic high",
+   "f": "ypan-y2",
+   "unit": "pp",
+   "dec": 2
+  }
+ },
+ "hero": {
+  "kicker": "Indonesian government bond, ten years, rupiah. Current series FR0111",
+  "headline": "US yields have slipped since September, yet Indonesia now pays {{y2}} to borrow for ten years",
+  "lead": [
+   "Indonesia's 10-year yield began 2026 at {{y0}} and stood at {{y2}} on 22 December, close to its highest since April 2020 [[bi01,te]]. Measured from there to late September, the climb matched America's almost exactly. Since then US yields have fallen by {{s2u|abs}} and Indonesia's have risen by another {{dyq|abs}}.",
+   "Ordinary explanations cover only part of that last leg. Foreign investors were buying in November, and the rupiah's fall since September has been modest. The evidence points to a higher price for lending to this government, in this currency, for a long time.",
+   "The bond already pays far more than inflation. That did not protect anyone this year: a dollar investor who bought at the start of 2026 is down about {{k_usd|abs}}."
+  ],
+  "basis": "Yields are market quotes at 22 December 2026 unless dated otherwise. Auction figures are the finance ministry's weighted averages. Budget figures run to 30 November 2026.",
+  "chart": {
+   "type": "line",
+   "title": "The two countries climbed together into the autumn, then split",
+   "sub": "10-year government bond yield, 2026",
+   "series": [
+    {
+     "ref": "hu",
+     "slot": 2
+    },
+    {
+     "ref": "hy",
+     "slot": 1
+    }
+   ],
+   "events": [
+    {
+     "x": "2026-06-09",
+     "label": "Bank Indonesia raises rates between meetings"
+    },
+    {
+     "x": "2026-11-15",
+     "label": "The gap widens, mid-November"
+    }
+   ],
+   "note": "Indonesia's line joins auction averages and ends with the 22 December quote. The US line joins five dated readings."
+  },
+  "figures": [
+   {
+    "label": "10-year yield",
+    "ref": "y2",
+    "sub": "{{dy|+}} since the end of 2025",
+    "spark": "hy"
+   },
+   {
+    "label": "Gap over US bonds",
+    "ref": "g2",
+    "sub": "{{g1}} on 29 September"
+   },
+   {
+    "label": "Price of FR0111",
+    "ref": "p_now",
+    "sub": "{{p_ch}} since its first sale in September"
+   },
+   {
+    "label": "Price loss per point of yield",
+    "ref": "dur",
+    "sub": "Our calculation"
+   },
+   {
+    "label": "BI-Rate",
+    "ref": "bir[last]",
+    "sub": "Five rises in 2026",
+    "spark": "bir"
+   },
+   {
+    "label": "Inflation",
+    "ref": "cpi",
+    "sub": "November, year on year"
+   },
+   {
+    "label": "Rupiah per dollar",
+    "ref": "fx[last]",
+    "sub": "{{fxl}} in dollar value in 2026"
+   },
+   {
+    "label": "Foreign share of bonds",
+    "ref": "frs[last]",
+    "sub": "{{frs[first]}} in July 2025"
+   },
+   {
+    "label": "Interest in state revenue",
+    "ref": "ins",
+    "sub": "January to November"
+   },
+   {
+    "label": "Yield assumed in 2027 budget",
+    "ref": "ya27",
+    "sub": "{{miss}} below today's"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "bond",
+   "nav": "The bond",
+   "title": "A fixed promise in rupiah, so the price has to do all the moving",
+   "lead": [
+    "FR0111 is a loan to the Indonesian government. It pays {{cpn}} a year in two instalments and returns the face value on 15 March 2037. The payments never change. When investors want a higher return, the only thing that can give way is the price."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "stacked",
+       "title": "Most of the money comes back on one day in 2037",
+       "sub": "Payments on 100 of face value, by year",
+       "series": [
+        {
+         "ref": "cfc"
+        },
+        {
+         "ref": "cfp"
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "title": "The higher the yield, the less the same bond is worth",
+       "sub": "FR0111 price per 100 of face value",
+       "series": [
+        {
+         "ref": "pcv"
+        }
+       ],
+       "highlight": [
+        "8% yield"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "At today's yield the bond is worth about {{p_now}} for each hundred of face value. At its first auction on 1 September it sold for about {{p_sep}} [[auc]]. Another point on the yield would take roughly {{dur}} off the price. Bond people call that sensitivity duration.",
+      "FR0111 replaced FR0108 as the ten-year bond at the ministry's auctions in September [[auc]], and the press now treats it as the reference [[kona]]. We did not find the ministry's own benchmark notice, so that label is our reading of the auction list."
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "Seven moments in a bad year for the bond",
+     "items": [
+      {
+       "date": "2025-12-31",
+       "title": "The year opens at {{y0}}",
+       "text": "The gap over US bonds is {{g0}}. The BI-Rate is {{bir[first]}}."
+      },
+      {
+       "date": "2026-02-05",
+       "title": "Moody's turns the outlook negative",
+       "text": "It keeps the rating at Baa2, one step above the lowest investment grade, and warns that policy could become less predictable [[moody]]."
+      },
+      {
+       "date": "2026-05-20",
+       "title": "Bank Indonesia raises rates by half a point",
+       "text": "It cites a rupiah at {{fx[2026-05-19]}} and oil prices driven up by the closure of the Strait of Hormuz [[bi05]]."
+      },
+      {
+       "date": "2026-06-09",
+       "title": "An unscheduled rise, and a jolt at auction",
+       "text": "The 10-year sells at {{y10[2026-06-09]}}, up {{jj|abs}} from two weeks before [[auc,focus]].",
+       "big": true
+      },
+      {
+       "date": "2026-09-29",
+       "title": "Parliament passes the 2027 budget",
+       "text": "It assumes a 10-year yield of {{ya27}} [[b27]]. The market is at {{y1}} that day."
+      },
+      {
+       "date": "2026-12-08",
+       "title": "Last auction of the year",
+       "text": "The 10-year sells at {{y10[last]}} [[cauc]]."
+      },
+      {
+       "date": "2026-12-16",
+       "title": "Fifth rate rise, and the yield passes eight percent",
+       "text": "The BI-Rate goes to {{bir[last]}} [[bi12]]. The 10-year touches {{yhi}} on 21 December [[te]].",
+       "big": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "nav": "The rise",
+   "title": "Two different forces pushed the yield up, one after the other",
+   "lead": [
+    "The simplest useful split compares Indonesia's yield with America's on the same day. US Treasury bonds set the base rate for the world. Whatever Indonesia pays on top is its own."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did the yield rise {{dy}} in one year?",
+     "short": "US yields match the rise to September. Something Indonesian explains the rest.",
+     "text": [
+      "Between the end of 2025 and 29 September, the US 10-year yield rose {{s1u}} and Indonesia's rose {{dy9}} [[bi01,mirae]]. The gap between them hardly changed from one date to the other, though the jolt at the June auction suggests it widened for a while in between. By 22 December the US yield was lower and the gap had grown by {{s2g}} [[te,mkt]].",
+      "This is bookkeeping, and it assumes a US rise passes through in full. BRI Danareksa's own estimate is much lower: {{beta}} for every ten of US real yields [[brids]]. On that rule America explains only about {{us_b}} to September, and Indonesia's own problems started earlier. Either way, the last leg is domestic."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bridge",
+      "title": "America did the lifting until September",
+      "sub": "10-year yield, end of 2025 to 22 December 2026",
+      "start": {
+       "label": "End of 2025",
+       "ref": "y0"
+      },
+      "steps": [
+       {
+        "label": "US yields, January to September",
+        "ref": "s1u"
+       },
+       {
+        "label": "Indonesia's gap, January to September",
+        "ref": "s1g"
+       },
+       {
+        "label": "US yields, October to December",
+        "ref": "s2u"
+       },
+       {
+        "label": "Indonesia's gap, October to December",
+        "ref": "s2g"
+       }
+      ],
+      "end": {
+       "label": "22 December 2026",
+       "ref": "y2"
+      }
+     }
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "column",
+      "title": "The extra Indonesia pays jumped in November",
+      "sub": "Indonesia's 10-year yield less America's, percentage points",
+      "rows": [
+       {
+        "label": "End of 2025",
+        "v": "g0"
+       },
+       {
+        "label": "29 Sept",
+        "v": "g1"
+       },
+       {
+        "label": "October",
+        "v": "goct"
+       },
+       {
+        "label": "November",
+        "v": "gnov"
+       },
+       {
+        "label": "4 Dec",
+        "v": "gbr"
+       },
+       {
+        "label": "22 Dec",
+        "v": "g2",
+        "highlight": true
+       }
+      ],
+      "note": "October and November are a broker's round monthly figures; the others are single days."
+     },
+     "text": [
+      "The date matters. BRI Danareksa puts the gap at about {{goct}} in October and {{gnov}} in November [[brids]]. So October's higher auction yields still followed America.",
+      "The Indonesian part arrived in six or seven weeks. In that time Bank Indonesia raised rates twice, the Fed raised once, and the government set out its last borrowing of the year."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Is it fear that Indonesia will not pay?",
+     "short": "Only a small part. The larger part is what lenders charge for the rupiah and for local risk.",
+     "text": [
+      "Insurance against an Indonesian default, on its dollar debt, went from {{cds0}} to {{cds1}} by 4 December [[bi01,asean]]. That is {{dc|+}} on our scale. Take it and US yields out, and the remainder grew by {{dr}} over the same months.",
+      "The remainder holds several things at once: expected inflation, the chance of a weaker rupiah, the volume of new bonds, and doubts about policy. We cannot separate them cleanly with public data. If default insurance now jumped while the rupiah stayed calm, this reading would be wrong."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "stacked",
+      "title": "The rupiah and local premium grew more than default risk",
+      "sub": "10-year yield split into three layers",
+      "keys": [
+       "US 10-year yield",
+       "Default insurance",
+       "Rupiah and local premium"
+      ],
+      "rows": [
+       {
+        "label": "End of 2025",
+        "v": [
+         "u0",
+         "c0p",
+         "r0p"
+        ]
+       },
+       {
+        "label": "4 December 2026",
+        "v": [
+         "ubr",
+         "c1p",
+         "r1p"
+        ]
+       }
+      ],
+      "note": "Default insurance is for five years and dollar debt, so it only approximates the ten-year credit part."
+     }
+    },
+    {
+     "type": "chart",
+     "flip": true,
+     "chart": {
+      "type": "stacked",
+      "title": "Inflation barely moved; the reward on top of it jumped",
+      "sub": "10-year yield split into inflation and the rest",
+      "keys": [
+       "Inflation over the past year",
+       "Yield after inflation"
+      ],
+      "rows": [
+       {
+        "label": "End of 2025",
+        "v": [
+         "cpi0",
+         "rl0"
+        ]
+       },
+       {
+        "label": "22 December 2026",
+        "v": [
+         "cpi",
+         "rl1"
+        ]
+       }
+      ],
+      "note": "Uses the latest twelve-month inflation, December 2025 and November 2026. Buyers care about future inflation, which we cannot observe."
+     },
+     "text": [
+      "Prices do not explain the rise either. Inflation went from {{cpi0}} to {{cpi}}, a change of {{dcpi|+}} [[moody,bi12]]. The yield left after inflation grew by {{dreal}}.",
+      "Investors may still expect oil or a weak rupiah to push prices up later. If they are wrong about that, today's buyers are being paid a great deal to wait."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Did Bank Indonesia's rate rises push it up?",
+     "short": "They took part, but the long end moved further than the short end.",
+     "text": [
+      "The BI-Rate has gone up {{dbi}} this year, in five steps [[bi05,bi12]]. If investors had simply expected higher policy rates, short bonds would have moved most. From 29 September to 4 December the 2-year yield rose {{dt}} and the 10-year rose {{dyb}} [[mirae,brids]].",
+      "Timing does not clear the central bank. Its November and December rises fell in the same weeks as the widening gap [[bi11,bi12]]. Our reading is that both were answering the same pressure. One fact counts against us: in the single week to 4 December the 2-year rose {{w2}} and the 10-year only {{w10}} [[brids]]. If that lasts, policy expectations are taking over."
+     ],
+     "sure": "open",
+     "chart": {
+      "type": "line",
+      "title": "Rate rises and the auction yield went up side by side",
+      "series": [
+       {
+        "ref": "y10"
+       }
+      ],
+      "sub": "10-year yield at auction",
+      "panel2": {
+       "title": "BI-Rate",
+       "series": [
+        {
+         "ref": "bir",
+         "step": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "question",
+     "q": "Then was it the weak rupiah?",
+     "short": "Over the whole year, partly. Since September the fall is too small to explain the jump.",
+     "text": [
+      "The rupiah has lost {{fxl|abs}} of its dollar value in 2026. But {{fx9|abs}} of that had gone by 29 September [[bi01,mirae]]. The loss since then is {{fxq|abs}} [[arch]].",
+      "One academic estimate from daily data links each percent of rupiah weakness to about {{kar}} of extra yield [[kona]]. Applied to the autumn, it gives {{karq}} out of a {{dyq}} rise. Investors may be charging for falls they expect, which no exchange rate chart will show."
+     ],
+     "sure": "open",
+     "chart": {
+      "type": "line",
+      "title": "Most of the rupiah's fall came before the yield's last jump",
+      "series": [
+       {
+        "ref": "fx"
+       }
+      ],
+      "sub": "Rupiah per dollar; up means weaker",
+      "panel2": {
+       "title": "Indonesia 10-year yield",
+       "series": [
+        {
+         "ref": "yfx"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "question",
+     "q": "Did the neighbours suffer the same?",
+     "short": "The Philippines nearly did. Malaysia, Vietnam and Thailand did not.",
+     "text": [
+      "To 16 December the Philippine yield had risen {{phd}} against Indonesia's {{idd}}, on one data source [[asean]]. Malaysia, Vietnam and Thailand rose by only about {{oth_lo}} to {{oth_hi}}.",
+      "So this was no single Asian shock, and Indonesia was not alone either. The extra {{idph}} over the Philippines is the narrowest measure of a purely Indonesian problem. The wide gap over the calmer neighbours is the broadest."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "dumbbell",
+      "title": "Two countries broke away from the region",
+      "sub": "10-year yield",
+      "a_name": "End of 2025",
+      "b_name": "December 2026",
+      "rows": [
+       {
+        "label": "Indonesia",
+        "a": "y0",
+        "b": "y2"
+       },
+       {
+        "label": "Philippines",
+        "a": "ph0",
+        "b": "ph2"
+       },
+       {
+        "label": "United States",
+        "a": "u0",
+        "b": "u2"
+       }
+      ],
+      "note": "The Philippine figure is for 16 December; the others are for 22 December."
+     }
+    }
+   ]
+  },
+  {
+   "id": "curve",
+   "nav": "The curve",
+   "title": "Lending for longer no longer earns much extra",
+   "lead": [
+    "A yield curve lines up the same borrower's rates by length of loan. Lenders usually want more for tying money up longer. At the December auction, Indonesia's curve was almost flat from five years outwards."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "Indonesia's curve climbs to five years, then lies flat",
+      "sub": "Yield by length of loan",
+      "series": [
+       {
+        "ref": "cid",
+        "name": "Indonesia, December"
+       },
+       {
+        "ref": "cjan",
+        "name": "Indonesia, January"
+       },
+       {
+        "ref": "cus",
+        "name": "United States",
+        "muted": true
+       }
+      ]
+     },
+     "text": [
+      "Ten-year money cost {{cid[10Y]}} at the last auction, and forty-year money cost {{cid[40Y]}} [[cauc]]. Even a 12-month bill paid {{cid[1Y]}}, against a policy rate of {{bir[2026-11-18]}} that day.",
+      "A flat shape like this usually means investors expect rates to stay high for a while and come down later. It can also mean that insurers and pension funds, who need very long bonds, keep buying them."
+     ]
+    },
+    {
+     "type": "chart",
+     "flip": true,
+     "chart": {
+      "type": "line",
+      "title": "The reward for lending ten years over five has almost gone",
+      "sub": "Weighted average yield at auction",
+      "series": [
+       {
+        "ref": "y10",
+        "name": "10-year"
+       },
+       {
+        "ref": "y5",
+        "name": "5-year"
+       }
+      ],
+      "panel2": {
+       "title": "Difference, percentage points",
+       "kind": "column",
+       "series": [
+        {
+         "ref": "slope",
+         "name": "Difference"
+        }
+       ]
+      }
+     },
+     "text": [
+      "In January the ministry paid {{slope[first]}} more for ten years than for five. By December the difference was {{c105}}. In June it was briefly just below zero [[auc]].",
+      "Five-year yields have therefore risen more over the full year than ten-year yields have. That fits the rate rises. The autumn move is the exception, when the ten-year rose further than the 2-year."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holders",
+   "nav": "The holders",
+   "title": "Foreigners did not run; the bond pile simply outgrew them",
+   "lead": [
+    "A common story says foreign investors dumped Indonesia. The finance ministry's register of owners says otherwise."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Who owns the bonds, and who left?",
+     "short": "Foreigners hold about as many rupiah of bonds as in mid-2025. Their share fell because everybody else holds more.",
+     "text": [
+      "Foreign holdings were {{h_fr[first]}} in July 2025 and {{h_fr[last]}} on 3 December 2026 [[own1,brids]]. The total grew by far more, so the foreign share slid from {{frs[first]}} to {{frs[last]}}. Before the pandemic, a bond trader recalls, it was {{fpre_lo}} to {{fpre_hi}} [[moms]].",
+      "In November foreigners bought a net {{nov}} [[kona]], while yields were rising. That points to weaker demand at home, or to too many new bonds. December may differ: foreigners sold {{dout}} net in its first three days [[brids]], and we have no owner table for later in the month."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "stacked",
+      "title": "Local institutions carry the debt now",
+      "sub": "Share of tradable rupiah government bonds",
+      "share": true,
+      "series": [
+       {
+        "ref": "h_bi"
+       },
+       {
+        "ref": "h_ip"
+       },
+       {
+        "ref": "h_bk"
+       },
+       {
+        "ref": "h_fr"
+       },
+       {
+        "ref": "h_mf"
+       },
+       {
+        "ref": "h_ot"
+       }
+      ],
+      "note": "Bank Indonesia's part is after repo with banks, so it moves with its daily operations."
+     }
+    },
+    {
+     "type": "question",
+     "q": "Is the central bank quietly funding the government?",
+     "short": "Less than the headline suggests. Insurers and pension funds absorbed more of the new bonds.",
+     "text": [
+      "The usual figure shows Bank Indonesia's holdings up {{w_net}} in a year. Much of that is borrowed. In September 2025 it had lent {{rp0}} of bonds to banks; a year later it had taken {{rp1}} from them in exchange for cash [[own2,own3]].",
+      "Put those bonds back with the banks and Bank Indonesia bought {{w_bi}} outright, {{w_bish}} of the new supply. Insurers and pension funds took {{w_ip}}, or {{w_ipsh}}. The central bank still owns about a quarter of the market, which is a lot for one buyer whose job is inflation and the rupiah."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Insurers and pension funds took the largest slice",
+      "sub": "Tradable rupiah government bonds, 1 September 2025 to 1 September 2026",
+      "start": {
+       "label": "September 2025",
+       "ref": "h_tot[2025-09]"
+      },
+      "steps": [
+       {
+        "label": "Insurers and pension funds",
+        "ref": "w_ip"
+       },
+       {
+        "label": "Individuals and others",
+        "ref": "w_ot"
+       },
+       {
+        "label": "Bank Indonesia, outright",
+        "ref": "w_bi"
+       },
+       {
+        "label": "Banks, with pledged bonds",
+        "ref": "w_bk"
+       },
+       {
+        "label": "Mutual funds",
+        "ref": "w_mf"
+       },
+       {
+        "label": "Foreign investors",
+        "ref": "w_fr"
+       }
+      ],
+      "end": {
+       "label": "September 2026",
+       "ref": "h_tot[2026-09]"
+      }
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "column",
+       "title": "Foreign money stood still while the market grew",
+       "sub": "Foreign holdings, IDR trillion",
+       "series": [
+        {
+         "ref": "h_fr"
+        }
+       ],
+       "under": {
+        "ref": "frs",
+        "name": "share of all bonds"
+       }
+      },
+      {
+       "type": "bar",
+       "title": "Bank Indonesia is the largest single owner",
+       "sub": "Holdings on 3 December 2026, IDR trillion",
+       "sort": true,
+       "rows": [
+        {
+         "label": "Bank Indonesia",
+         "v": "h_bi[last]"
+        },
+        {
+         "label": "Insurers and pension funds",
+         "v": "h_ip[last]"
+        },
+        {
+         "label": "Banks",
+         "v": "h_bk[last]"
+        },
+        {
+         "label": "Individuals and others",
+         "v": "h_ot[last]"
+        },
+        {
+         "label": "Foreign investors",
+         "v": "h_fr[last]",
+         "highlight": true
+        },
+        {
+         "label": "Mutual funds",
+         "v": "h_mf[last]"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "supply",
+   "nav": "The auctions",
+   "title": "Buyers still come, but they ask for shorter bonds",
+   "lead": [
+    "Every second Tuesday the finance ministry offers conventional bonds and bills. Investors bid an amount and a yield, and the ministry decides how much to accept. Weak bidding shows up here before it shows up anywhere else."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Is the government struggling to sell?",
+     "short": "Not overall. It is struggling to sell ten-year bonds at the yields it would like.",
+     "text": [
+      "Bids for the 10-year averaged {{b10_e}} over the first four auctions of the year. Over the last four we have, the average was {{b10_l}}, a change of {{b10_d}} [[auc,brids,cauc]]. Total bids did not fall anything like as steadily: they were {{tb[2026-11-10]}} on 10 November.",
+      "On 8 December the ministry sold {{ta[last]}} against a target of {{tgt}} [[cauc]]. It took {{y10[last]}} on the 10-year to do so. For each rupiah it sold that day it had {{cov[last]}} of bids, against {{cov[first]}} in the first auction of January."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "column",
+       "title": "Interest in the 10-year has thinned since the summer",
+       "sub": "Bids at each auction, IDR trillion",
+       "series": [
+        {
+         "ref": "b10"
+        }
+       ],
+       "highlight": [
+        "2026-02-18",
+        "2026-09-29",
+        "2026-12-08"
+       ]
+      },
+      {
+       "type": "line",
+       "title": "Total bids swing widely, sales stay near target",
+       "sub": "Conventional bonds and bills, IDR trillion",
+       "series": [
+        {
+         "ref": "tb",
+         "name": "Bids"
+        },
+        {
+         "ref": "ta",
+         "name": "Sold"
+        }
+       ],
+       "zero": true
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "column",
+      "title": "January carries the heaviest borrowing",
+      "sub": "Gross government securities issued each month, IDR trillion",
+      "series": [
+       {
+        "ref": "iss"
+       }
+      ],
+      "highlight": [
+       "2026-01",
+       "2026-04"
+      ]
+     },
+     "text": [
+      "The government borrowed {{iss[first]}} in January 2026, more than in any month since [[auc]]. If it follows the same pattern, a heavy calendar will arrive within weeks, at the highest yields in six years.",
+      "Net borrowing through government securities is planned at {{sbn27}} for 2027 [[jart]], above the {{sbnt}} budgeted for 2026, of which {{sbn11}} was done by November [[kita]]. Old bonds that mature have to be replaced on top of that."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "budget",
+   "nav": "The budget",
+   "title": "The interest bill is heavy, though one year of high yields adds little to it",
+   "lead": [
+    "Investors watch the budget because it decides how many bonds arrive next year. Two numbers matter most: the deficit, capped by law at {{cap}} of GDP, and the share of revenue that goes on interest."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "How close is the deficit to its legal limit?",
+     "short": "Closer than planned. The room left is about {{room}}.",
+     "text": [
+      "The 2026 deficit is now expected at {{defo}}, or {{defop}} of GDP, instead of the {{deftp}} in the budget [[kita]]. Revenue came in better than planned. Spending overshot by nearly twice as much.",
+      "At the end of November the deficit was only {{def11}}. December therefore has to absorb a very large amount of spending, so the final figure is uncertain in both directions. A result under the forecast would be the cheapest way to calm the bond market."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Extra spending outran extra revenue",
+      "sub": "2026 deficit, IDR trillion",
+      "start": {
+       "label": "Budget",
+       "ref": "deft"
+      },
+      "steps": [
+       {
+        "label": "More spending",
+        "ref": "e_sp"
+       },
+       {
+        "label": "More revenue",
+        "ref": "e_rv"
+       }
+      ],
+      "end": {
+       "label": "Now expected",
+       "ref": "defo"
+      },
+      "full_axis": true
+     }
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "waffle",
+      "title": "Nearly a fifth of revenue goes to lenders",
+      "sub": "Each of the 1,000 squares is one thousandth of state revenue, January to November 2026",
+      "whole": "rv11",
+      "parts": [
+       {
+        "label": "Interest on debt",
+        "ref": "in11"
+       }
+      ],
+      "rest": "Everything else",
+      "unit_name": "squares"
+     },
+     "text": [
+      "Interest took {{ins}} of revenue in the first eleven months. The bill grew {{ing}} on a year earlier [[cint]].",
+      "The 2027 budget expects interest to rise {{ing27}} and revenue {{rvg27}}. That keeps the share near {{ins27}} [[konb,b27]], if growth reaches the assumed {{gr27}}."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "How much does an {{y2|0}} yield cost the budget?",
+     "short": "Little in the first year, because only new debt reprices. The cost builds as old bonds are replaced.",
+     "text": [
+      "The 2027 budget assumes {{ya27}}. Today's yield is {{miss}} higher. Bank Danamon's economist puts each tenth of a point at {{sens}} [[jart]]. If the yield averaged today's level all year, the extra cost would be about {{missc}}, or {{missp}} of the planned deficit.",
+      "That is why we doubt that investors are worried about next year's interest line. The larger concern is the direction: interest makes up {{in27sh}} of the 2027 deficit, so the government is borrowing roughly what it needs to pay interest on what it borrowed before."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "split",
+      "title": "The 2027 deficit is almost all interest",
+      "sub": "IDR trillion",
+      "whole": "df27",
+      "parts": [
+       {
+        "label": "Interest",
+        "ref": "in27"
+       },
+       {
+        "label": "Everything else",
+        "ref": "pr27"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "foreign",
+   "nav": "The dollar view",
+   "title": "The currency decides what a foreign buyer keeps",
+   "lead": [
+    "A yield of {{y2}} looks generous beside {{u2}} in America. The rupiah can take that gap back, and in 2026 it took much more."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "What did a foreign buyer earn this year?",
+     "short": "Roughly {{k_usd}} in dollars, by our estimate.",
+     "text": [
+      "We took FR0108, last year's 10-year bond, bought on 31 December 2025 and valued at the latest yield. Coupons brought in {{k_inc}}. The rise in yields cost {{k_prc|abs}} of the price. The rupiah took most of the rest [[bi01,te,arch]].",
+      "A local saver holding the same bond is down about {{k_loc|abs}} on paper. If the government pays as promised, someone who holds to 2036 gets every rupiah due, so the paper loss matters mainly to those who must sell or report market values."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bridge",
+      "title": "Coupons could not cover two losses at once",
+      "sub": "Return on FR0108 in 2026, in dollars",
+      "start": {
+       "label": "Start",
+       "ref": "start0"
+      },
+      "steps": [
+       {
+        "label": "Coupons",
+        "ref": "k_inc"
+       },
+       {
+        "label": "Lower price",
+        "ref": "k_prc"
+       },
+       {
+        "label": "Weaker rupiah",
+        "ref": "k_fx"
+       }
+      ],
+      "end": {
+       "label": "Total",
+       "ref": "k_usd"
+      },
+      "tol": 0.2
+     }
+    },
+    {
+     "type": "question",
+     "q": "Can a foreigner take the yield without the currency risk?",
+     "short": "Only partly. Protection costs about {{hcost}} a year and leaves a thin margin.",
+     "text": [
+      "The cost of fixing the exchange rate in advance roughly equals the difference between short-term rates in the two countries. On one-year bills that is {{hcost}} [[cauc,brids]]. After paying it, the bond yields about {{hy_}}, or {{hpick|+}} over a US bond.",
+      "Without protection, the rupiah can fall about {{be}} every year before a holder does worse than in US bonds. In 2026 it lost {{fxl|abs}}. BRI Danareksa judges the rupiah about {{reer}} below its ten-year average after inflation [[brids]], which leaves room for recovery and no guarantee of one."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bar",
+      "title": "Hedging removes most of the advantage",
+      "sub": "10-year yield, % a year",
+      "rows": [
+       {
+        "label": "Indonesia, currency risk kept",
+        "v": "y2",
+        "highlight": true
+       },
+       {
+        "label": "Indonesia, currency risk removed",
+        "v": "hy_"
+       },
+       {
+        "label": "United States",
+        "v": "u2"
+       }
+      ]
+     }
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "A steady rupiah matters more than a small move in yields",
+      "sub": "Dollar return over the next year on FR0111, %",
+      "rows": {
+       "name": "Change in yield",
+       "values": [
+        -1,
+        -0.5,
+        0,
+        0.5,
+        1
+       ],
+       "unit": "pp",
+       "sign": true
+      },
+      "cols": {
+       "name": "Rupiah against the dollar",
+       "values": [
+        -10,
+        -6,
+        -3,
+        0,
+        3
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "f": "((1+(y2-dur2*row+0.5*cvx*row**2/100)/100)*(1+col/100)-1)*100",
+      "unit": "%",
+      "dec": 1,
+      "diverging": true,
+      "mid": 0,
+      "base": [
+       2,
+       3
+      ],
+      "note": "Our estimate: one year's yield, less price sensitivity a year from now, times the currency move. Yield and currency changes are assumptions."
+     },
+     "text": [
+      "The outlined cell is a year in which nothing moves. A year's income would absorb a rise in yields of about {{cush}} for a local holder. This year's rise was {{dy}}.",
+      "The two axes tend to go wrong together. A weak rupiah and a higher yield usually arrive in the same month, so the bottom left corner is more likely than a simple count of cells implies."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "nav": "What is priced in",
+   "title": "Today's yield already pays well for ordinary trouble",
+   "lead": [
+    "To judge whether {{y2}} is enough, we set it beside the other things a rupiah can earn, and beside its own past."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "bar",
+      "title": "Ten-year money earns more than any safe short-term option",
+      "sub": "% a year",
+      "sort": true,
+      "rows": [
+       {
+        "label": "10-year government bond",
+        "v": "y2",
+        "highlight": true
+       },
+       {
+        "label": "Philippines 10-year",
+        "v": "ph2"
+       },
+       {
+        "label": "12-month treasury bill",
+        "v": "spn"
+       },
+       {
+        "label": "Central bank bill",
+        "v": "srbi"
+       },
+       {
+        "label": "2027 budget assumption",
+        "v": "ya27"
+       },
+       {
+        "label": "BI-Rate",
+        "v": "bir[last]"
+       },
+       {
+        "label": "Deposit facility",
+        "v": "df"
+       },
+       {
+        "label": "Inflation",
+        "v": "cpi"
+       }
+      ],
+      "note": "Latest readings, 4 to 22 December 2026; inflation is for November."
+     },
+     "text": [
+      "After inflation of {{cpi}}, or {{core}} without food and fuel, the bond leaves {{real}} a year [[te,bi12]]. It also pays {{over}} more than the policy rate, against {{over0}} at the end of 2025.",
+      "For {{y2}} to be too little, one of three things has to happen. Inflation settles well above target, the rupiah keeps falling at something like this year's pace, or the deficit cap is loosened. For it to be too much, none of them has to happen."
+     ]
+    },
+    {
+     "type": "chart",
+     "flip": true,
+     "chart": {
+      "type": "range",
+      "title": "The yield sits just under its pandemic peak",
+      "sub": "10-year yield; low, high and latest",
+      "names": {
+       "lo": "Low",
+       "hi": "High",
+       "now": "Now"
+      },
+      "rows": [
+       {
+        "label": "This year",
+        "lo": "y10[min]",
+        "hi": "yhi",
+        "now": "y2"
+       },
+       {
+        "label": "Record low and pandemic high",
+        "lo": "lowrec",
+        "hi": "ypan",
+        "now": "y2"
+       }
+      ]
+     },
+     "text": [
+      "The quote is {{gap20}} below the high of 24 March 2020 [[dsat]]. That peak came in a worldwide rush for cash and faded within months [[moms]]. This one was reached with moderate inflation at home and foreigners buying as late as November, which makes it harder to dismiss as panic."
+     ]
+    },
+    {
+     "type": "scenario",
+     "title": "Three versions of 2027 for someone holding FR0111",
+     "cols": [
+      "Pressure fades",
+      "Yields stay put",
+      "Another bad year"
+     ],
+     "base": "Yields stay put",
+     "rows": [
+      {
+       "label": "10-year yield at the end of 2027",
+       "v": [
+        "sy_a",
+        "sy_b",
+        "sy_c"
+       ]
+      },
+      {
+       "label": "Rupiah against the dollar",
+       "v": [
+        "sf_a",
+        "sf_b",
+        "sf_c"
+       ]
+      },
+      {
+       "label": "Return in rupiah",
+       "v": [
+        "sr_a",
+        "sr_b",
+        "sr_c"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Return in dollars",
+       "v": [
+        "su_a",
+        "su_b",
+        "su_c"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Extra interest in the 2027 budget",
+       "v": [
+        "sc_a",
+        "sc_b",
+        "sc_c"
+       ]
+      }
+     ],
+     "assumptions": [
+      "The first and third yields come from Bank Danamon's base and risk cases [[jart]]; the middle one is today's.",
+      "The rupiah moves are our assumptions, chosen to span calm and a year nearly as bad as 2026.",
+      "Coupons are kept in cash. Tax and dealing costs are left out.",
+      "Extra interest assumes that yield held on average all year, so it overstates the first and third cases."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks and dates",
+   "title": "January's supply will test the market before any reform can",
+   "lead": [
+    "The risks below are ranked by damage times odds. Each comes with a sign anyone can check."
+   ],
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "A heavy January meets thin bidding",
+       "odds": "high",
+       "impact": "medium",
+       "date": "2027-01",
+       "path": "The government borrows most at the start of the year. If bidders for ten years stay scarce, it must accept higher yields or sell shorter debt that comes due sooner.",
+       "size": "Each extra tenth of a point costs about {{sens}} in 2027 interest. It takes roughly a tenth of {{dur|bare}} percent off the bond's price.",
+       "trigger": "Bids for FR0111 below {{b10_l}} at the first two auctions."
+      },
+      {
+       "title": "The rupiah slides again",
+       "odds": "medium",
+       "impact": "high",
+       "path": "A weaker rupiah raises import prices, forces Bank Indonesia to raise rates, and drives out holders who report in dollars. They would sell into a market with few other buyers.",
+       "size": "A further fall of six percent with yields half a point higher would leave a year's dollar return at about {{rs}}.",
+       "trigger": "Reserves falling two months running. They were {{res}}, or {{resm|1}} months of imports, in November, against {{res0}} at the end of 2025."
+      },
+      {
+       "title": "The deficit cap gives way",
+       "odds": "low",
+       "impact": "high",
+       "date": "2027-01",
+       "path": "Only {{room}} separates the expected 2026 deficit from the legal limit. A breach, or a change in the law, would remove the anchor that lenders rely on.",
+       "size": "Hard to size, because we have no past breach to measure. For scale, another half point on the yield would take about {{hp}} off the price.",
+       "trigger": "The provisional 2026 deficit coming in above {{defop}} of GDP, or a cut by Moody's, whose outlook is already negative."
+      },
+      {
+       "title": "The Federal Reserve keeps going",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "The Fed raised its range to between {{fedlo}} and {{fedhi}} on 9 December and called inflation elevated [[fed]]. Higher US yields would lift the floor under Indonesia's.",
+       "size": "In full, another half point on US yields would take about {{hp}} off this bond's price. The broker's estimate suggests under a third of that.",
+       "trigger": "The US 10-year yield back above {{u1}}, its level on 29 September."
+      },
+      {
+       "title": "Bank Indonesia is seen as the buyer of last resort",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "With {{bis[last]}} of the market, the central bank can hold yields down by buying more. Doing so while the rupiah is weak would put rupiah into the system it is trying to tighten.",
+       "size": "It had bought {{bibuy}} by 19 May, {{bibuy2}} of it in the open market [[bi05]].",
+       "trigger": "The ministry's ownership table showing outright holdings rising faster than new supply."
+      },
+      {
+       "title": "Our split is wrong about the timing",
+       "odds": "medium",
+       "impact": "low",
+       "path": "We credit the rise to September to America because the gap stayed level. If US moves pass through only in part, local trouble was building all year and the autumn was no turning point.",
+       "size": "Using the broker's rule, America's part to September shrinks from {{s1u}} to about {{us_b}}.",
+       "trigger": "US yields fall sharply and Indonesia's do not follow."
+      }
+     ]
+    },
+    {
+     "type": "channels",
+     "title": "What could bring the yield down",
+     "items": [
+      {
+       "effect": "helps",
+       "title": "A smaller deficit than feared",
+       "text": "December spending that falls short would cut the bonds needed in January."
+      },
+      {
+       "effect": "helps",
+       "title": "A calm rupiah",
+       "text": "It lets Bank Indonesia stop raising rates, and hedging gets cheaper."
+      },
+      {
+       "effect": "mixed",
+       "title": "More borrowing abroad",
+       "text": "It eases the rupiah market and leaves the state with more dollar debt."
+      },
+      {
+       "effect": "later",
+       "title": "Pension and insurance growth",
+       "text": "These buyers took {{w_ipsh}} of new bonds in the year to September, and they rarely sell."
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "Dates that will settle some of this",
+     "items": [
+      {
+       "when": "Early January 2027",
+       "title": "First bond auction of the year",
+       "text": "In 2026 it fell on 6 January and drew {{tb[first]}} of bids. Compare the total and the share going to the ten-year."
+      },
+      {
+       "when": "January 2027",
+       "title": "Provisional 2026 budget result",
+       "text": "The number to beat is {{defop}} of GDP."
+      },
+      {
+       "when": "January 2027",
+       "title": "Bank Indonesia's next meeting",
+       "text": "A sixth rise would say that the rupiah still comes first."
+      },
+      {
+       "date": "2027-03-15",
+       "title": "First coupon after the new year on FR0111",
+       "text": "Holders receive half of {{cpn}}."
+      },
+      {
+       "when": "By the end of June 2027",
+       "title": "MSCI's decision on Indonesian shares",
+       "text": "It concerns equities, but Kontan's sources expect some of any outflow to reach the rupiah [[konb,kona]]."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "title": "How far the evidence goes",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "Auction yields and amounts to October, and the owner tables for 2025 and September 2026, come from the finance ministry's own files.",
+        "The gap over US bonds was much the same on 29 September as at the end of 2025, and is far wider now. Two brokers and the market quotes agree on that."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "The autumn rise is domestic. US yields and most of the rupiah's move do not explain it, and we lack proof for what remains.",
+        "Prices, returns and hedging costs are our calculations from published terms and yields."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "We found no survey or model that separates expected inflation from fear of supply in the ten-year yield.",
+        "We read Moody's February decision only through Bank Indonesia's notice. We did not get to read S&P's or Fitch's latest reports, the ministry's own November and December auction notices or its 2027 borrowing calendar.",
+        "Budget figures reached us through press reports of the ministry's briefing, not the original slides."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Tables",
+   "title": "The figures behind the charts, for anyone who wants to check",
+   "lead": [],
+   "blocks": [
+    {
+     "type": "table",
+     "title": "The 10-year bond at auction in 2026",
+     "sub": "Selected auctions",
+     "cols": [
+      "2026-01-06",
+      "2026-02-18",
+      "2026-03-31",
+      "2026-05-26",
+      "2026-06-09",
+      "2026-08-18",
+      "2026-09-29",
+      "2026-10-27",
+      "2026-12-08"
+     ],
+     "rows": [
+      {
+       "label": "Yield accepted",
+       "ref": "y10",
+       "bold": true
+      },
+      {
+       "label": "5-year yield",
+       "ref": "y5"
+      },
+      {
+       "label": "Bids for the 10-year",
+       "ref": "b10"
+      },
+      {
+       "label": "Sold of the 10-year",
+       "ref": "a10"
+      },
+      {
+       "label": "Bids per rupiah sold",
+       "ref": "cov10"
+      },
+      {
+       "label": "All bids",
+       "ref": "tb"
+      },
+      {
+       "label": "All sold",
+       "ref": "ta"
+      }
+     ],
+     "note": "FR0108 until 18 August, FR0111 afterwards."
+    },
+    {
+     "type": "table",
+     "title": "Who holds tradable rupiah government bonds",
+     "sub": "IDR trillion",
+     "cols": [
+      "2025-07",
+      "2025-09",
+      "2026-09",
+      "2026-12"
+     ],
+     "rows": [
+      {
+       "label": "Bank Indonesia, net",
+       "ref": "h_bi"
+      },
+      {
+       "label": "Banks",
+       "ref": "h_bk"
+      },
+      {
+       "label": "Insurers and pension funds",
+       "ref": "h_ip"
+      },
+      {
+       "label": "Foreign investors",
+       "ref": "h_fr"
+      },
+      {
+       "label": "Mutual funds",
+       "ref": "h_mf"
+      },
+      {
+       "label": "Individuals and others",
+       "ref": "h_ot"
+      },
+      {
+       "label": "Total",
+       "ref": "h_tot",
+       "bold": true
+      },
+      {
+       "label": "Foreign share",
+       "ref": "frs"
+      },
+      {
+       "label": "Bank Indonesia share",
+       "ref": "bis"
+      }
+     ],
+     "note": "In the broker's December copy two rows were hard to read, so individuals and others are shown together as the remainder."
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "Yield",
+       "text": "The yearly return a buyer gets from today's price if the bond is held to the end. It rises when the price falls."
+      },
+      {
+       "term": "Coupon",
+       "text": "The fixed payment printed on the bond."
+      },
+      {
+       "term": "Basis point",
+       "text": "One hundredth of a percentage point."
+      },
+      {
+       "term": "BI-Rate",
+       "text": "Bank Indonesia's policy rate, which steers what banks earn on short-term money."
+      },
+      {
+       "term": "Duration",
+       "text": "How many percent a bond's price falls when its yield rises by one point."
+      },
+      {
+       "term": "Repo",
+       "text": "Swapping bonds for cash with a promise to swap back. It moves bonds on paper without a real sale."
+      },
+      {
+       "term": "Default insurance",
+       "text": "A credit default swap: a contract that pays out if the borrower does not. Its price is a gauge of default fear."
+      },
+      {
+       "term": "Primary balance",
+       "text": "The budget balance before interest payments."
+      },
+      {
+       "term": "Hedging",
+       "text": "Paying to fix an exchange rate in advance."
+      },
+      {
+       "term": "SRBI",
+       "text": "Short-term rupiah bills sold by Bank Indonesia to attract money and support the rupiah."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

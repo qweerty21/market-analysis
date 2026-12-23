@@ -1,0 +1,5430 @@
+{
+ "meta": {
+  "title": "HDFC Bank: the deposits came, the margin has not",
+  "instrument": "HDFC Bank",
+  "ticker": "HDFCBANK",
+  "module": "bank",
+  "sector": "Banks",
+  "country": "India",
+  "currency": "INR",
+  "as_of": "2026-12-23",
+  "search": "HDFC Bank results to September 2026 explained with charts. The report covers why the margin fell after rate cuts had ended, how the 2023 merger was funded, bad loans and one-off gains, and what the share price assumes. It ends with scenarios, risks and dates to watch.",
+  "allow": [
+   "₹1,000",
+   "₹11",
+   "₹1 lakh",
+   "more than 8%",
+   "the 6% top",
+   "at 6%",
+   "only 80%",
+   "Below about 3.2%",
+   "is 100%",
+   "90 days",
+   "28-day",
+   "to 6%",
+   "below 3.2%",
+   "18 months"
+  ]
+ },
+ "sources": {
+  "q2": {
+   "title": "News release, financial results for the quarter and half year ended 30 September 2026",
+   "publisher": "HDFC Bank",
+   "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/press-release/2026/q4-oct-dec/october/press-release-september-2026.pdf",
+   "date": "2026-10-17",
+   "primary": true,
+   "short": "HDFC Bank results, Sep 2026"
+  },
+  "k6": {
+   "title": "Form 6-K with full results tables, September 2026",
+   "publisher": "HDFC Bank",
+   "url": "https://www.stocktitan.net/sec-filings/HDB/6-k-hdfc-bank-ltd-current-report-foreign-issuer-b30e79730fac.html",
+   "date": "2026-10-17",
+   "primary": true,
+   "short": "HDFC Bank Form 6-K, Oct 2026",
+   "note": "Read on StockTitan, which copies the SEC filing"
+  },
+  "bu": {
+   "title": "Form 6-K, business update for the quarter ended 30 September 2026",
+   "publisher": "HDFC Bank",
+   "url": "https://www.stocktitan.net/sec-filings/HDB/6-k-hdfc-bank-ltd-current-report-foreign-issuer-5ce6e11c9985.html",
+   "date": "2026-10-05",
+   "primary": true,
+   "short": "HDFC Bank business update, Oct 2026",
+   "note": "Read on StockTitan, which copies the SEC filing"
+  },
+  "call": {
+   "title": "Transcript of earnings call, 17 October 2026",
+   "publisher": "HDFC Bank via NSE",
+   "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_23102026224657_SEintimationTranscriptofearningscall17oct2026.pdf",
+   "date": "2026-10-23",
+   "primary": true,
+   "short": "HDFC Bank earnings call"
+  },
+  "p1": {
+   "title": "Earnings presentation, quarter ended 30 June 2026",
+   "publisher": "HDFC Bank",
+   "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/q1fy27-earnings-presentation.pdf",
+   "date": "2026-07-18",
+   "primary": true,
+   "short": "HDFC Bank presentation, Jul 2026"
+  },
+  "r2606": {
+   "title": "News release, quarter ended 30 June 2026",
+   "publisher": "HDFC Bank",
+   "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/press-release-june-2026.pdf",
+   "date": "2026-07-18",
+   "primary": true,
+   "short": "HDFC Bank results, Jun 2026"
+  },
+  "k2603": {
+   "title": "Form 6-K, results for the quarter and year ended 31 March 2026",
+   "publisher": "HDFC Bank",
+   "url": "https://www.otcmarkets.com/filing/html?id=19351878&guid=Bhj-k6XpGGX4V3h",
+   "date": "2026-04-20",
+   "primary": true,
+   "short": "HDFC Bank results, Mar 2026",
+   "note": "Read on OTC Markets, which copies the SEC filing"
+  },
+  "up4": {
+   "title": "HDFC Bank Q4 earnings: net profit rises 9%",
+   "publisher": "Upstox",
+   "url": "https://upstox.com/news/market-news/stocks/hdfc-bank-q4-earnings-net-profit-rises-9-to-19-221-crore-nii-advances-3-2/article-192357/",
+   "date": "2026-04-18",
+   "primary": false
+  },
+  "k2512": {
+   "title": "Form 6-K, results for the quarter ended 31 December 2025",
+   "publisher": "HDFC Bank",
+   "url": "https://www.stocktitan.net/sec-filings/HDB/6-k-hdfc-bank-ltd-current-report-foreign-issuer-fc42dc09e821.html",
+   "date": "2026-01-17",
+   "primary": true,
+   "short": "HDFC Bank results, Dec 2025",
+   "note": "Read on StockTitan, which copies the SEC filing"
+  },
+  "r2509": {
+   "title": "News release, quarter and half year ended 30 September 2025",
+   "publisher": "HDFC Bank",
+   "url": "https://www.hdfcbank.com/personal/about-us/news-room/press-release/2025/q4/financial-results-indian-gaap-for-the-quarter-and-half-year-ended-september-30-2025",
+   "date": "2025-10-18",
+   "primary": true,
+   "short": "HDFC Bank results, Sep 2025"
+  },
+  "r2506": {
+   "title": "News release, quarter ended 30 June 2025",
+   "publisher": "HDFC Bank",
+   "url": "https://www.hdfcbank.com/personal/about-us/news-room/press-release/2025/q2/financial-results-indian-gaap-for-the-quarter-ended-june-30-2025",
+   "date": "2025-07-19",
+   "primary": true,
+   "short": "HDFC Bank results, Jun 2025"
+  },
+  "r2503": {
+   "title": "News release, quarter and year ended 31 March 2025",
+   "publisher": "HDFC Bank",
+   "url": "https://www.hdfcbank.com/personal/about-us/news-room/press-release/2025/q1/financial-results-indian-gaap-for-the-quarter-and-year-ended-march-31-2025",
+   "date": "2025-04-19",
+   "primary": true,
+   "short": "HDFC Bank results, Mar 2025"
+  },
+  "k2412": {
+   "title": "Form 6-K, results for the quarter ended 31 December 2024",
+   "publisher": "HDFC Bank",
+   "url": "https://capedge.com/filing/1144967/0001193125-25-011770/HDB-6K/file/2",
+   "date": "2025-01-22",
+   "primary": true,
+   "short": "HDFC Bank results, Dec 2024",
+   "note": "Read on CapEdge, which copies the SEC filing"
+  },
+  "bs2409": {
+   "title": "HDFC Bank Q2 PAT rises 5% YoY to Rs 16,821 cr",
+   "publisher": "Business Standard",
+   "url": "https://business-standard.com/markets/capital-market-news/hdfc-bank-q2-pat-rises-5-yoy-to-rs-16-821-cr-124101900614_1.html",
+   "date": "2024-10-19",
+   "primary": false
+  },
+  "r2406": {
+   "title": "News release, quarter ended 30 June 2024",
+   "publisher": "HDFC Bank",
+   "url": "https://hdfcbank.com/personal/about-us/news-room/press-release/2024/q3/financial-results-indian-gaap-for-the-quarter-ended-june-30-2024",
+   "date": "2024-07-20",
+   "primary": true,
+   "short": "HDFC Bank results, Jun 2024"
+  },
+  "r2403": {
+   "title": "News release, quarter and year ended 31 March 2024",
+   "publisher": "HDFC Bank",
+   "url": "https://hdfcbank.com/personal/about-us/news-room/press-release/2024/financial-results-indian-gaap-for-the-quarter-and-year-ended",
+   "date": "2024-04-20",
+   "primary": true,
+   "short": "HDFC Bank results, Mar 2024"
+  },
+  "r2312": {
+   "title": "News release, quarter ended 31 December 2023",
+   "publisher": "HDFC Bank",
+   "url": "https://hdfcbank.com/personal/about-us/news-room/press-release/2024/financial-results-indian-gaap-for-the-quarter-and-nine-months-ended-december-31-2023",
+   "date": "2024-01-16",
+   "primary": true,
+   "short": "HDFC Bank results, Dec 2023"
+  },
+  "r2309": {
+   "title": "News release, quarter and half year ended 30 September 2023",
+   "publisher": "HDFC Bank",
+   "url": "https://www.hdfc.bank.in/press-release/2023/q4/financial-results-for-the-quarter-and-half-year-ended-september",
+   "date": "2023-10-16",
+   "primary": true,
+   "short": "HDFC Bank results, Sep 2023"
+  },
+  "c2309": {
+   "title": "Transcript of earnings call, October 2023",
+   "publisher": "HDFC Bank via NSE",
+   "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_21102023220738_SEIntimationEarning21102023.pdf",
+   "date": "2023-10-21",
+   "primary": true,
+   "short": "HDFC Bank call, Oct 2023"
+  },
+  "bs2306": {
+   "title": "HDFC Bank reports 30% increase in Q1 net profit at Rs 11,952 cr",
+   "publisher": "Business Standard",
+   "url": "https://www.business-standard.com/amp/companies/results/hdfc-bank-reports-30-increase-in-q1-net-profit-at-rs-11-952-cr-loans-grow-123071700494_1.html",
+   "date": "2023-07-17",
+   "primary": false
+  },
+  "rbi12": {
+   "title": "Governor's statement, 4 December 2026",
+   "publisher": "Reserve Bank of India",
+   "url": "https://bestcurrentaffairs.com/governors-statement-december-4-2026/",
+   "date": "2026-12-04",
+   "primary": true,
+   "short": "RBI Governor, Dec 2026",
+   "note": "Read on BestCurrentAffairs, which reprints the RBI text"
+  },
+  "rbi12b": {
+   "title": "RBI raises repo rate to 6% in December 2026 MPC meeting",
+   "publisher": "TaxGuru",
+   "url": "https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "rbi10": {
+   "title": "RBI raises repo rate by 25 bps to 5.50%, shifts stance to calibrated tightening",
+   "publisher": "TaxGuru",
+   "url": "https://taxguru.in/rbi/rbi-raises-repo-rate-25-bps-5-50-percent-shifts-stance-calibrated-tightening.html",
+   "date": "2026-10-07",
+   "primary": false
+  },
+  "repo": {
+   "title": "The repo rate is 5.50% from 7 October 2026, with history",
+   "publisher": "Shoonya",
+   "url": "https://shoonya.com/blog/rbi-repo-rate-oct-2026/",
+   "date": "2026-10-07",
+   "primary": false
+  },
+  "liq": {
+   "title": "India's banks swing from cash glut to cash squeeze in three months",
+   "publisher": "IntelliNews",
+   "url": "https://www.intellinews.com/indias-banks-swing-from-cash-glut-to-cash-squeeze-in-three-months/",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "fcnr": {
+   "title": "RBI shuts FCNR(B) swap window early",
+   "publisher": "NRI Affairs",
+   "url": "https://www.nriaffairs.com/rbi-fcnrb-swap-facility-early-closure/",
+   "date": "2026-08",
+   "primary": false
+  },
+  "spg": {
+   "title": "Indian private-sector lenders’ Q1 margins squeezed by prior rate cuts",
+   "publisher": "S&P Global Market Intelligence",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/7/indian-private-sector-lenders-q1-margins-squeezed-by-prior-rate-cuts-104030270",
+   "date": "2026-07-20",
+   "primary": false,
+   "short": "S&P Global"
+  },
+  "jm": {
+   "title": "FCNR-B deposits are boosting bank growth, but could squeeze margins",
+   "publisher": "Business Today, citing JM Financial",
+   "url": "https://www.businesstoday.in/industry/banks/story/fcnr-b-deposits-are-boosting-bank-growth-but-could-squeeze-margins-559943-2026-10-06",
+   "date": "2026-10-06",
+   "primary": false,
+   "short": "Business Today"
+  },
+  "elets": {
+   "title": "Private banks' Q2 FY27 profits climb, but margins stay under pressure",
+   "publisher": "Elets BFSI",
+   "url": "https://bfsi.eletsonline.com/private-banks-q2-fy27-profits-rise-nims-under-pressure/",
+   "date": "2026-10",
+   "primary": false
+  },
+  "fin": {
+   "title": "Axis Bank Q2 FY27 results analysis: profit up 38%, but NIM falls to 3.36%",
+   "publisher": "Finology Ticker",
+   "url": "https://ticker.finology.in/discover/market-update/axis-bank-q2-fy27-results-analysis",
+   "date": "2026-10",
+   "primary": false
+  },
+  "icici": {
+   "title": "ICICI Bank Q2 2027 earnings call transcript",
+   "publisher": "ICICI Bank via Motley Fool",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/18/icici-bank-ibn-q2-2027-earnings-call-transcript/",
+   "date": "2026-10-18",
+   "primary": true,
+   "short": "ICICI Bank earnings call",
+   "note": "Management speaking on the call; transcript by Motley Fool"
+  },
+  "dsij": {
+   "title": "Banking sector Q2 FY27: strong loan growth, healthy asset quality",
+   "publisher": "DSIJ",
+   "url": "https://insights.dsij.in/dsijarticledetail/banking-sector-q2-fy27-strong-loan-growth-healthy-asset-quality-and-the-road-ahead-60592",
+   "date": "2026-10",
+   "primary": false
+  },
+  "mc": {
+   "title": "Credit deposit gap widest since mid-August",
+   "publisher": "Marketcalls, from RBI data",
+   "url": "https://www.marketcalls.in/economy/bank-credit-outgrows-deposits-by-2-9-percentage-points-widest-since-mid-august.html",
+   "date": "2026-11",
+   "primary": false,
+   "short": "Marketcalls"
+  },
+  "slides": {
+   "title": "HDFC Bank Q2 FY27 slides: deposits surge 19%, margins stabilize",
+   "publisher": "Investing.com",
+   "url": "https://in.investing.com/news/stock-market-news/hdfc-bank-q2-fy27-slides-deposits-surge-19-margins-stabilize-93CH-5638535",
+   "date": "2026-10-17",
+   "primary": false
+  },
+  "w2w": {
+   "title": "HDFC Bank results review, 21 October 2026",
+   "publisher": "Way2Wealth",
+   "url": "https://www.way2wealth.com/Reports/RR21102026fdd06.pdf",
+   "date": "2026-10-21",
+   "primary": false
+  },
+  "scr": {
+   "title": "HDFC Bank consolidated accounts, ownership and peers",
+   "publisher": "Screener.in",
+   "url": "https://www.screener.in/company/HDFCBANK/consolidated/",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "dig": {
+   "title": "HDFCBANK.NS monthly prices",
+   "publisher": "Digrin",
+   "url": "https://www.digrin.com/stocks/detail/HDFCBANK.NS/price",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "cm": {
+   "title": "HDFC Bank share price history",
+   "publisher": "ChartMine",
+   "url": "https://chartmine.ai/seasonality/hdfcbank/",
+   "date": "2026-12-23",
+   "primary": false
+  },
+  "flat": {
+   "title": "November 2026 market wrap",
+   "publisher": "Flattrade",
+   "url": "https://flattrade.in/kosh/november-2026-market-wrap-record-fpi-inflows-falling-crude-and-a-bank-rally-power-niftys-best-month-since-2020/",
+   "date": "2026-12-01",
+   "primary": false
+  },
+  "btn": {
+   "title": "HDFC Bank shares rally 25% in November",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/markets/stocks/story/hdfc-bank-shares-rally-25-in-november-eye-biggest-monthly-return-since-2009-569874-2026-11-27",
+   "date": "2026-11-27",
+   "primary": false
+  },
+  "low": {
+   "title": "HDFC Bank shares gain 7% in five sessions",
+   "publisher": "Multibagg",
+   "url": "https://www.multibagg.ai/market-pulse/articles/hdfc-bank-rally-outlook-cmw3ipdqi000v2bo24wkd9gz8",
+   "date": "2026-11-05",
+   "primary": false
+  },
+  "gov": {
+   "title": "HDFC Bank share price: why it is down 26% in 2026",
+   "publisher": "Multibagg",
+   "url": "https://www.multibagg.ai/market-pulse/articles/hdfc-bank-governance-discount-2026-cmq6jodn200ccph0jgp62t49s",
+   "date": "2026-06",
+   "primary": false
+  },
+  "chair": {
+   "title": "RBI approves Rajiv Kumar's appointment as HDFC Bank chairman",
+   "publisher": "New Kerala",
+   "url": "https://www.newkerala.com/news/a/rbi-approves-rajiv-kumars-appointment-as-hdfc-banks-739.htm",
+   "date": "2026-07",
+   "primary": false
+  },
+  "rev": {
+   "title": "HDFC Bank review finds no basis for concerns flagged in Atanu Chakraborty’s resignation",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/hdfc-bank-review-finds-no-basis-for-concerns-flagged-in-atanu-chakrabortys-resignation-539493-2026-06-26",
+   "date": "2026-06-26",
+   "primary": false
+  },
+  "msrdc": {
+   "title": "HDFC Bank board penalises CEO, CFO over MSRDC deposit deal",
+   "publisher": "Moneylife",
+   "url": "https://www.moneylife.in/article/hdfc-bank-board-penalises-ceo-cfo-over-msrdc-deposit-deal-says-it-was-business-overreach-not-fraud/81173.html",
+   "date": "2026-07-27",
+   "primary": false
+  },
+  "wiki": {
+   "title": "HDFC Bank",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HDFC_Bank",
+   "date": "2026-12-14",
+   "primary": false
+  },
+  "ecl": {
+   "title": "RBI's expected credit loss norms may hit PSBs, mid-tier banks harder",
+   "publisher": "Business Standard",
+   "url": "https://www.business-standard.com/amp/economy/news/rbi-s-expected-credit-loss-norms-may-hit-psbs-mid-tier-banks-harder-126042801476_1.html",
+   "date": "2026-04-28",
+   "primary": false
+  },
+  "te": {
+   "title": "India 10-year government bond yield",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/india/government-bond-yield",
+   "date": "2026-12-23",
+   "primary": false
+  },
+  "sub": {
+   "title": "HDFC Bank Q2 FY27: deposits are growing. Why is ROE still falling?",
+   "publisher": "Dhruva (Substack)",
+   "url": "https://dhruva.substack.com/p/hdfc-bank-q2-fy27-deposits-are-growing",
+   "date": "2026-10",
+   "primary": false
+  }
+ },
+ "facts": {
+  "ie26": {
+   "name": "Interest earned",
+   "v": 834.266,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "iej": {
+   "name": "Interest earned",
+   "v": 793.6278,
+   "unit": "INR bn",
+   "period": "Quarter to June 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ie25": {
+   "name": "Interest earned",
+   "v": 766.907,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ieh26": {
+   "name": "Interest earned",
+   "v": 1627.8938,
+   "unit": "INR bn",
+   "period": "Half year to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ieh25": {
+   "name": "Interest earned",
+   "v": 1541.609,
+   "unit": "INR bn",
+   "period": "Half year to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ix26": {
+   "name": "Interest paid",
+   "v": 488.0742,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ixj": {
+   "name": "Interest paid",
+   "v": 458.2883,
+   "unit": "INR bn",
+   "period": "Quarter to June 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ix25": {
+   "name": "Interest paid",
+   "v": 451.392,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ixh26": {
+   "name": "Interest paid",
+   "v": 946.3625,
+   "unit": "INR bn",
+   "period": "Half year to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ixh25": {
+   "name": "Interest paid",
+   "v": 911.7143,
+   "unit": "INR bn",
+   "period": "Half year to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "oi26": {
+   "name": "Other income",
+   "v": 138.3102,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "oij": {
+   "name": "Other income",
+   "v": 128.216,
+   "unit": "INR bn",
+   "period": "Quarter to June 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "oi25": {
+   "name": "Other income",
+   "v": 143.5002,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "oih26": {
+   "name": "Other income",
+   "v": 266.5262,
+   "unit": "INR bn",
+   "period": "Half year to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "oih25": {
+   "name": "Other income",
+   "v": 360.7985,
+   "unit": "INR bn",
+   "period": "Half year to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ox26": {
+   "name": "Running costs",
+   "v": 189.6678,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "oxj": {
+   "name": "Running costs",
+   "v": 181.8749,
+   "unit": "INR bn",
+   "period": "Quarter to June 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "ox25": {
+   "name": "Running costs",
+   "v": 179.7792,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "oxh26": {
+   "name": "Running costs",
+   "v": 371.5427,
+   "unit": "INR bn",
+   "period": "Half year to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "oxh25": {
+   "name": "Running costs",
+   "v": 354.1176,
+   "unit": "INR bn",
+   "period": "Half year to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "pv26": {
+   "name": "Provisions",
+   "v": 35.7362,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "pvj": {
+   "name": "Provisions",
+   "v": 30.5976,
+   "unit": "INR bn",
+   "period": "Quarter to June 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "pv25": {
+   "name": "Provisions",
+   "v": 35.0053,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "pvh26": {
+   "name": "Provisions",
+   "v": 66.3338,
+   "unit": "INR bn",
+   "period": "Half year to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "pvh25": {
+   "name": "Provisions",
+   "v": 179.4216,
+   "unit": "INR bn",
+   "period": "Half year to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "tx26": {
+   "name": "Tax",
+   "v": 63.9984,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "txj": {
+   "name": "Tax",
+   "v": 60.4858,
+   "unit": "INR bn",
+   "period": "Quarter to June 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "tx25": {
+   "name": "Tax",
+   "v": 57.8179,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "txh26": {
+   "name": "Tax",
+   "v": 124.4842,
+   "unit": "INR bn",
+   "period": "Half year to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "txh25": {
+   "name": "Tax",
+   "v": 89.1891,
+   "unit": "INR bn",
+   "period": "Half year to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "np26": {
+   "name": "Net profit",
+   "v": 195.0996,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "npj": {
+   "name": "Net profit",
+   "v": 190.5972,
+   "unit": "INR bn",
+   "period": "Quarter to June 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "np25": {
+   "name": "Net profit",
+   "v": 186.4128,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "nph26": {
+   "name": "Net profit",
+   "v": 385.6968,
+   "unit": "INR bn",
+   "period": "Half year to September 2026",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "nph25": {
+   "name": "Net profit",
+   "v": 367.9649,
+   "unit": "INR bn",
+   "period": "Half year to September 2025",
+   "src": "k6",
+   "grade": "reported",
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "nii26": {
+   "name": "Net interest income",
+   "f": "ie26-ix26",
+   "unit": "INR bn"
+  },
+  "ppop26": {
+   "name": "Profit before provisions and tax",
+   "f": "nii26+oi26-ox26",
+   "unit": "INR bn"
+  },
+  "pbt26": {
+   "name": "Pre-tax profit",
+   "f": "ppop26-pv26",
+   "unit": "INR bn"
+  },
+  "niij": {
+   "name": "Net interest income",
+   "f": "iej-ixj",
+   "unit": "INR bn"
+  },
+  "ppopj": {
+   "name": "Profit before provisions and tax",
+   "f": "niij+oij-oxj",
+   "unit": "INR bn"
+  },
+  "pbtj": {
+   "name": "Pre-tax profit",
+   "f": "ppopj-pvj",
+   "unit": "INR bn"
+  },
+  "nii25": {
+   "name": "Net interest income",
+   "f": "ie25-ix25",
+   "unit": "INR bn"
+  },
+  "ppop25": {
+   "name": "Profit before provisions and tax",
+   "f": "nii25+oi25-ox25",
+   "unit": "INR bn"
+  },
+  "pbt25": {
+   "name": "Pre-tax profit",
+   "f": "ppop25-pv25",
+   "unit": "INR bn"
+  },
+  "niih26": {
+   "name": "Net interest income",
+   "f": "ieh26-ixh26",
+   "unit": "INR bn"
+  },
+  "ppoph26": {
+   "name": "Profit before provisions and tax",
+   "f": "niih26+oih26-oxh26",
+   "unit": "INR bn"
+  },
+  "pbth26": {
+   "name": "Pre-tax profit",
+   "f": "ppoph26-pvh26",
+   "unit": "INR bn"
+  },
+  "niih25": {
+   "name": "Net interest income",
+   "f": "ieh25-ixh25",
+   "unit": "INR bn"
+  },
+  "ppoph25": {
+   "name": "Profit before provisions and tax",
+   "f": "niih25+oih25-oxh25",
+   "unit": "INR bn"
+  },
+  "pbth25": {
+   "name": "Pre-tax profit",
+   "f": "ppoph25-pvh25",
+   "unit": "INR bn"
+  },
+  "npfy26": {
+   "name": "Net profit",
+   "v": 746.7129,
+   "unit": "INR bn",
+   "period": "Year to March 2026",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "npttm": {
+   "name": "Net profit, last four quarters",
+   "f": "npfy26+nph26-nph25",
+   "unit": "INR bn"
+  },
+  "nii_g": {
+   "name": "Net interest income growth",
+   "f": "pct(nii26,nii25)",
+   "unit": "%"
+  },
+  "np_g": {
+   "name": "Net profit growth",
+   "f": "pct(np26,np25)",
+   "unit": "%"
+  },
+  "ppop_g": {
+   "name": "Growth in profit before provisions",
+   "f": "pct(ppop26,ppop25)",
+   "unit": "%"
+  },
+  "nph_g": {
+   "name": "Net profit growth, half year",
+   "f": "pct(nph26,nph25)",
+   "unit": "%"
+  },
+  "oih_d": {
+   "name": "Change in other income",
+   "f": "oih26-oih25",
+   "unit": "INR bn"
+  },
+  "pvh_d": {
+   "name": "Saving on provisions",
+   "f": "pvh25-pvh26",
+   "unit": "INR bn"
+  },
+  "niih_d": {
+   "name": "Change in net interest income",
+   "f": "niih26-niih25",
+   "unit": "INR bn"
+  },
+  "oxh_d": {
+   "name": "Change in running costs",
+   "f": "oxh25-oxh26",
+   "unit": "INR bn"
+  },
+  "txh_d": {
+   "name": "Change in tax",
+   "f": "txh25-txh26",
+   "unit": "INR bn"
+  },
+  "fee26": {
+   "name": "Fees and commissions",
+   "v": 96.9,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "fee25": {
+   "name": "Fees and commissions",
+   "v": 88.4,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "trd26": {
+   "name": "Trading gains",
+   "v": 7.8,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "trd25": {
+   "name": "Trading gains",
+   "v": 23.9,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "d_nii": {
+   "name": "More net interest income",
+   "f": "nii26-nii25",
+   "unit": "INR bn"
+  },
+  "d_fee": {
+   "name": "More fees",
+   "f": "fee26-fee25",
+   "unit": "INR bn"
+  },
+  "d_trd": {
+   "name": "Smaller trading gains",
+   "f": "trd26-trd25",
+   "unit": "INR bn"
+  },
+  "d_ox": {
+   "name": "Higher running costs",
+   "f": "ox25-ox26",
+   "unit": "INR bn"
+  },
+  "d_tx": {
+   "name": "More tax",
+   "f": "tx25-tx26",
+   "unit": "INR bn"
+  },
+  "d_oth": {
+   "name": "Everything else",
+   "f": "np26-np25-d_nii-d_fee-d_trd-d_ox-d_tx",
+   "unit": "INR bn",
+   "note": "Exchange income, miscellaneous income, provisions and rounding"
+  },
+  "npx_g": {
+   "name": "Profit growth without trading gains, as the bank states it",
+   "v": 12.6,
+   "unit": "%",
+   "period": "Quarter to September 2026 on a year earlier",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "nim": {
+   "name": "Net interest margin",
+   "x": [
+    "2023-06",
+    "2023-09",
+    "2023-12",
+    "2024-03",
+    "2024-06",
+    "2024-09",
+    "2024-12",
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    4.1,
+    3.4,
+    3.4,
+    3.44,
+    3.47,
+    3.46,
+    3.43,
+    3.46,
+    3.35,
+    3.27,
+    3.35,
+    3.38,
+    3.26,
+    3.16
+   ],
+   "unit": "%",
+   "src": [
+    "bs2306",
+    "c2309",
+    "r2312",
+    "r2403",
+    "r2406",
+    "bs2409",
+    "k2412",
+    "r2503",
+    "r2506",
+    "r2509",
+    "k2512",
+    "up4",
+    "r2606",
+    "q2"
+   ],
+   "grade": "reported",
+   "dec": 2,
+   "note": "Net interest income as a share of total assets, annualised, as the bank reports it. September 2023 is after merger liquidity costs (3.65% before them); March 2025 leaves out interest on a tax refund (3.54% with it)"
+  },
+  "nimx23": {
+   "name": "Margin before merger liquidity costs",
+   "v": 3.65,
+   "unit": "%",
+   "period": "Quarter to September 2023",
+   "src": "r2309",
+   "grade": "reported",
+   "dec": 2
+  },
+  "repo_m": {
+   "name": "RBI repo rate",
+   "x": [
+    "2023-06",
+    "2025-01",
+    "2025-02",
+    "2025-04",
+    "2025-06",
+    "2025-12",
+    "2026-09",
+    "2026-10",
+    "2026-12"
+   ],
+   "v": [
+    6.5,
+    6.5,
+    6.25,
+    6.0,
+    5.5,
+    5.25,
+    5.25,
+    5.5,
+    6.0
+   ],
+   "unit": "%",
+   "src": [
+    "repo",
+    "rbi12"
+   ],
+   "grade": "reported",
+   "dec": 2
+  },
+  "cuts": {
+   "name": "Repo rate cuts in 2025",
+   "f": "(repo_m[2025-01]-repo_m[2025-12])*100",
+   "unit": "bp"
+  },
+  "hikes": {
+   "name": "Repo rate rises since October 2026",
+   "f": "(repo_m[2026-12]-repo_m[2026-09])*100",
+   "unit": "bp"
+  },
+  "nim_m1": {
+   "name": "The merger",
+   "f": "nim[2023-09]-nim[2023-06]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "nim_m2": {
+   "name": "Flat stretch",
+   "f": "nim[2025-03]-nim[2023-09]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "nim_m3": {
+   "name": "RBI rate cuts",
+   "f": "m25-nim[2025-03]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "nim_m4": {
+   "name": "Deposits catch up",
+   "f": "mm-m25",
+   "unit": "pp",
+   "dec": 2
+  },
+  "nim_m5": {
+   "name": "Six months without a cut",
+   "f": "m26-mm",
+   "unit": "pp",
+   "dec": 2
+  },
+  "nim_qoq": {
+   "name": "Margin change on the quarter",
+   "f": "(m26-mj)*100",
+   "unit": "bp"
+  },
+  "nim_h": {
+   "name": "Margin change since March 2026",
+   "f": "(m26-mm)*100",
+   "unit": "bp"
+  },
+  "nim_cut": {
+   "name": "Margin change, March to September 2025",
+   "f": "(m25-nim[2025-03])*100",
+   "unit": "bp"
+  },
+  "yld": {
+   "name": "Yield on assets",
+   "x": [
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    8.4,
+    8.1,
+    7.8,
+    7.8,
+    7.8,
+    7.7,
+    7.6
+   ],
+   "unit": "%",
+   "src": [
+    "p1",
+    "slides"
+   ],
+   "grade": "reported",
+   "note": "Share of all assets, annualised. September 2026 read from a press report of the slides"
+  },
+  "cof": {
+   "name": "Cost of funds",
+   "x": [
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    4.9,
+    4.8,
+    4.6,
+    4.5,
+    4.4,
+    4.4,
+    4.4
+   ],
+   "unit": "%",
+   "src": [
+    "p1",
+    "call"
+   ],
+   "grade": "reported",
+   "note": "Interest paid over all funds, including shareholders’ own money"
+  },
+  "as26": {
+   "name": "Average assets implied by the margin",
+   "f": "nii26*4/m26*100",
+   "unit": "INR bn",
+   "note": "Worked back from net interest income times four, divided by the reported margin"
+  },
+  "y26": {
+   "name": "Yield on implied assets",
+   "f": "ie26*4/as26*100",
+   "unit": "%",
+   "dec": 2
+  },
+  "f26": {
+   "name": "Interest cost on implied assets",
+   "f": "ix26*4/as26*100",
+   "unit": "%",
+   "dec": 2
+  },
+  "asj": {
+   "name": "Average assets implied by the margin",
+   "f": "niij*4/mj*100",
+   "unit": "INR bn",
+   "note": "Worked back from net interest income times four, divided by the reported margin"
+  },
+  "as25": {
+   "name": "Average assets implied by the margin",
+   "f": "nii25*4/m25*100",
+   "unit": "INR bn",
+   "note": "Worked back from net interest income times four, divided by the reported margin"
+  },
+  "y25": {
+   "name": "Yield on implied assets",
+   "f": "ie25*4/as25*100",
+   "unit": "%",
+   "dec": 2
+  },
+  "f25": {
+   "name": "Interest cost on implied assets",
+   "f": "ix25*4/as25*100",
+   "unit": "%",
+   "dec": 2
+  },
+  "v_vol": {
+   "name": "More assets at last year’s margin",
+   "f": "(as26-as25)*m25/400",
+   "unit": "INR bn",
+   "note": "Extra assets times last year’s margin"
+  },
+  "v_y": {
+   "name": "Assets earn less",
+   "f": "as26*(y26-y25)/400",
+   "unit": "INR bn"
+  },
+  "v_c": {
+   "name": "Funds cost less",
+   "f": "as26*(f25-f26)/400",
+   "unit": "INR bn"
+  },
+  "dy": {
+   "name": "Fall in yield",
+   "f": "(y26-y25)*100",
+   "unit": "bp"
+  },
+  "dc": {
+   "name": "Fall in funding cost",
+   "f": "(f26-f25)*100",
+   "unit": "bp"
+  },
+  "marg": {
+   "name": "Margin earned on the assets added in the quarter",
+   "f": "(nii26-niij)*4/(as26-asj)*100",
+   "unit": "%",
+   "note": "Annualised extra net interest income divided by extra implied assets. Rounding in the reported margin makes this approximate"
+  },
+  "ten_nim": {
+   "name": "Pre-tax profit from a tenth of a point of margin",
+   "f": "as26*0.1/100",
+   "unit": "INR bn",
+   "note": "One year, on current average assets"
+  },
+  "ten_np": {
+   "name": "The same, after tax, as a share of profit",
+   "f": "as26*0.1/100*0.75/npttm*100",
+   "unit": "%",
+   "note": "Tax at 25%"
+  },
+  "adv": {
+   "name": "Gross loans",
+   "x": [
+    "2023-06",
+    "2023-12",
+    "2024-03",
+    "2024-06",
+    "2024-09",
+    "2024-12",
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    16.15,
+    24.693,
+    25.078,
+    24.869,
+    25.19,
+    25.426,
+    26.435,
+    26.532,
+    27.692,
+    28.446,
+    29.6,
+    30.608,
+    32.195
+   ],
+   "unit": "INR tn",
+   "src": [
+    "bs2306",
+    "r2312",
+    "r2403",
+    "r2406",
+    "bs2409",
+    "k2412",
+    "r2503",
+    "r2506",
+    "r2509",
+    "k2512",
+    "bu",
+    "q2"
+   ],
+   "grade": "reported",
+   "dec": 1,
+   "note": "Period end, bank only. June 2023 is the day before the merger"
+  },
+  "dep": {
+   "name": "Deposits",
+   "x": [
+    "2023-06",
+    "2023-12",
+    "2024-03",
+    "2024-06",
+    "2024-09",
+    "2024-12",
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    19.13,
+    22.14,
+    23.798,
+    23.791,
+    25.001,
+    25.638,
+    27.147,
+    27.641,
+    28.018,
+    28.601,
+    31.053,
+    31.708,
+    33.275
+   ],
+   "unit": "INR tn",
+   "src": [
+    "bs2306",
+    "r2312",
+    "r2403",
+    "r2406",
+    "bs2409",
+    "k2412",
+    "r2503",
+    "r2506",
+    "r2509",
+    "k2512",
+    "bu",
+    "q2"
+   ],
+   "grade": "reported",
+   "dec": 1,
+   "note": "Period end, bank only. June 2023 is the day before the merger"
+  },
+  "cd": {
+   "name": "Loans as a share of deposits",
+   "f": "adv/dep*100",
+   "unit": "%",
+   "note": "Gross loans over deposits, period end"
+  },
+  "adv_g": {
+   "name": "Loan growth",
+   "f": "pct(l26,l25)",
+   "unit": "%"
+  },
+  "dep_g": {
+   "name": "Deposit growth",
+   "f": "pct(d26,d25)",
+   "unit": "%"
+  },
+  "adv_g25": {
+   "name": "Loan growth, year to March 2025",
+   "f": "pct(adv[2025-03],adv[2024-03])",
+   "unit": "%"
+  },
+  "td": {
+   "name": "Time deposits",
+   "x": [
+    "2025-09",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    18.526,
+    20.45,
+    21.455,
+    22.755
+   ],
+   "unit": "INR tn",
+   "src": "bu",
+   "grade": "reported",
+   "dec": 1
+  },
+  "casa": {
+   "name": "Current and savings accounts",
+   "x": [
+    "2025-09",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    9.492,
+    10.603,
+    10.253,
+    10.52
+   ],
+   "unit": "INR tn",
+   "src": "bu",
+   "grade": "reported",
+   "dec": 1
+  },
+  "dep4": {
+   "name": "Deposits",
+   "x": [
+    "2025-09",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    28.018,
+    31.053,
+    31.708,
+    33.275
+   ],
+   "unit": "INR tn",
+   "src": "bu",
+   "grade": "reported",
+   "dec": 1
+  },
+  "td_g": {
+   "name": "Time deposit growth",
+   "f": "pct(td[2026-09],td[2025-09])",
+   "unit": "%"
+  },
+  "casa_g": {
+   "name": "Current and savings account growth",
+   "f": "pct(casa[2026-09],casa[2025-09])",
+   "unit": "%"
+  },
+  "td_sh": {
+   "name": "Time deposits’ share of new deposits",
+   "f": "share(td[2026-09]-td[2025-09],dep4[2026-09]-dep4[2025-09])",
+   "unit": "%"
+  },
+  "casar": {
+   "name": "Low-cost deposit share",
+   "x": [
+    "2023-06",
+    "2023-09",
+    "2023-12",
+    "2024-03",
+    "2024-06",
+    "2024-09",
+    "2024-12",
+    "2025-03",
+    "2025-09",
+    "2025-12",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    42.5,
+    37.6,
+    37.7,
+    38.2,
+    36.3,
+    35.3,
+    34.0,
+    34.8,
+    33.9,
+    33.6,
+    32.3,
+    31.6
+   ],
+   "unit": "%",
+   "src": [
+    "bs2306",
+    "r2309",
+    "r2312",
+    "r2403",
+    "r2406",
+    "bs2409",
+    "k2412",
+    "r2503",
+    "r2509",
+    "k2512",
+    "r2606",
+    "q2"
+   ],
+   "grade": "reported",
+   "note": "Current and savings accounts over all deposits, period end"
+  },
+  "bor": {
+   "name": "Borrowings share of funding",
+   "x": [
+    "2023-09",
+    "2024-03",
+    "2025-03",
+    "2025-12",
+    "2026-03",
+    "2026-06"
+   ],
+   "v": [
+    21,
+    18,
+    14,
+    13,
+    11,
+    11
+   ],
+   "unit": "%",
+   "src": "p1",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Share of total liabilities, bank only"
+  },
+  "fcnr_d": {
+   "name": "FCNR(B) deposits raised",
+   "v": 1103.4,
+   "unit": "INR bn",
+   "period": "June to August 2026",
+   "src": "bu",
+   "grade": "reported",
+   "note": "$11.5 billion at the 30 September rate"
+  },
+  "fcnr_l": {
+   "name": "Overseas loans made against them",
+   "v": 547.7,
+   "unit": "INR bn",
+   "period": "2026-09-30",
+   "src": "bu",
+   "grade": "reported"
+  },
+  "dep_l": {
+   "name": "FCNR(B) lift to deposit growth",
+   "v": 4,
+   "unit": "pp",
+   "period": "Year to September 2026",
+   "src": "call",
+   "grade": "reported",
+   "dec": 0
+  },
+  "dep_x": {
+   "name": "Deposit growth without FCNR(B)",
+   "f": "dep_g-dep_l",
+   "unit": "%"
+  },
+  "adv_x": {
+   "name": "Loan growth without FCNR(B)",
+   "v": 14.3,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "jm",
+   "grade": "press"
+  },
+  "sys_l": {
+   "name": "Growth in all bank loans",
+   "v": 18.0,
+   "unit": "%",
+   "period": "2026-09-15",
+   "src": "mc",
+   "grade": "press"
+  },
+  "sys_d": {
+   "name": "Growth in all bank deposits",
+   "v": 17.2,
+   "unit": "%",
+   "period": "2026-09-15",
+   "src": "mc",
+   "grade": "press"
+  },
+  "sys_l2": {
+   "name": "Growth in all bank loans",
+   "v": 20.3,
+   "unit": "%",
+   "period": "2026-11-30",
+   "src": "liq",
+   "grade": "press"
+  },
+  "ic_l": {
+   "name": "ICICI loan growth",
+   "v": 30,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "icici",
+   "grade": "reported"
+  },
+  "ic_lx": {
+   "name": "ICICI loan growth without FCNR(B)",
+   "v": 24.1,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "icici",
+   "grade": "reported"
+  },
+  "ic_d": {
+   "name": "ICICI deposit growth",
+   "v": 27.1,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "icici",
+   "grade": "reported"
+  },
+  "ic_dx": {
+   "name": "ICICI deposit growth without FCNR(B)",
+   "v": 17.0,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "icici",
+   "grade": "reported"
+  },
+  "ax_l": {
+   "name": "Axis loan growth",
+   "v": 22.7,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "jm",
+   "grade": "press"
+  },
+  "ax_lx": {
+   "name": "Axis loan growth without FCNR(B)",
+   "v": 18.8,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "jm",
+   "grade": "press"
+  },
+  "ax_d": {
+   "name": "Axis deposit growth",
+   "v": 21,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "elets",
+   "grade": "press"
+  },
+  "ax_dx": {
+   "name": "Axis deposit growth without FCNR(B)",
+   "v": 17,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "elets",
+   "grade": "press"
+  },
+  "ic_nim": {
+   "name": "ICICI margin",
+   "v": 4.18,
+   "unit": "%",
+   "period": "Quarter to September 2026",
+   "src": "icici",
+   "grade": "reported",
+   "dec": 2
+  },
+  "ic_nimj": {
+   "name": "ICICI margin",
+   "v": 4.36,
+   "unit": "%",
+   "period": "Quarter to June 2026",
+   "src": "icici",
+   "grade": "reported",
+   "dec": 2
+  },
+  "ic_dn": {
+   "name": "ICICI margin change on the quarter",
+   "f": "(ic_nim-ic_nimj)*100",
+   "unit": "bp"
+  },
+  "ax_nim": {
+   "name": "Axis margin",
+   "v": 3.36,
+   "unit": "%",
+   "period": "Quarter to September 2026",
+   "src": [
+    "elets",
+    "fin"
+   ],
+   "grade": "press",
+   "dec": 2
+  },
+  "ax_nimx": {
+   "name": "Axis margin without FCNR(B)",
+   "v": 3.47,
+   "unit": "%",
+   "period": "Quarter to September 2026",
+   "src": [
+    "elets",
+    "fin"
+   ],
+   "grade": "press",
+   "dec": 2
+  },
+  "ax_dn": {
+   "name": "FCNR(B) effect on Axis margin",
+   "f": "(ax_nim-ax_nimx)*100",
+   "unit": "bp"
+  },
+  "nim_i": {
+   "name": "Margin on interest-earning assets",
+   "v": 3.32,
+   "unit": "%",
+   "period": "Quarter to September 2026",
+   "src": "q2",
+   "grade": "reported",
+   "dec": 2
+  },
+  "nim_ij": {
+   "name": "Margin on interest-earning assets",
+   "v": 3.4,
+   "unit": "%",
+   "period": "Quarter to June 2026",
+   "src": "r2606",
+   "grade": "reported",
+   "dec": 2
+  },
+  "jm_n": {
+   "name": "Quarterly margin fall JM Financial expected",
+   "v": 5,
+   "unit": "bp",
+   "period": "Quarter to September 2026",
+   "src": "jm",
+   "grade": "press"
+  },
+  "sbi_nim": {
+   "name": "State Bank domestic margin",
+   "v": 3.11,
+   "unit": "%",
+   "period": "Quarter to September 2026",
+   "src": "dsij",
+   "grade": "press",
+   "dec": 2
+  },
+  "sbi_l": {
+   "name": "State Bank loan growth",
+   "v": 17.84,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "dsij",
+   "grade": "press"
+  },
+  "ic_np": {
+   "name": "ICICI bad loans",
+   "v": 1.2,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "dsij",
+   "grade": "press",
+   "dec": 2
+  },
+  "ax_np": {
+   "name": "Axis bad loans",
+   "v": 1.16,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "dsij",
+   "grade": "press",
+   "dec": 2
+  },
+  "sbi_np": {
+   "name": "State Bank bad loans",
+   "v": 1.39,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "dsij",
+   "grade": "press",
+   "dec": 2
+  },
+  "ic_pg": {
+   "name": "ICICI profit growth",
+   "v": 20.1,
+   "unit": "%",
+   "period": "Quarter to September 2026 on a year earlier",
+   "src": "dsij",
+   "grade": "press"
+  },
+  "ax_pg": {
+   "name": "Axis profit growth",
+   "v": 38,
+   "unit": "%",
+   "period": "Quarter to September 2026 on a year earlier",
+   "src": "dsij",
+   "grade": "press"
+  },
+  "laf_jul": {
+   "name": "Cash parked at the RBI, daily average",
+   "v": 1.2,
+   "unit": "INR tn",
+   "period": "July 2026",
+   "src": "rbi10",
+   "grade": "press"
+  },
+  "laf_sep": {
+   "name": "Cash parked at the RBI, daily average",
+   "v": 7.8,
+   "unit": "INR tn",
+   "period": "September 2026",
+   "src": "rbi10",
+   "grade": "press"
+  },
+  "laf": {
+   "name": "Spare cash parked at the RBI",
+   "x": [
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-12"
+   ],
+   "v": [
+    1.2,
+    5.8,
+    7.8,
+    -3.76
+   ],
+   "unit": "INR tn",
+   "src": [
+    "rbi10",
+    "liq"
+   ],
+   "grade": "press",
+   "dec": 1,
+   "note": "Average daily net absorption for July to September; 21 December alone for the last bar. Negative means the RBI was lending to banks"
+  },
+  "fresh_l": {
+   "name": "Rise in the average rate on new loans, all banks",
+   "v": 12,
+   "unit": "bp",
+   "period": "October 2026",
+   "src": "rbi12",
+   "grade": "reported"
+  },
+  "fresh_d": {
+   "name": "Rise in the average rate on new time deposits, all banks",
+   "v": 21,
+   "unit": "bp",
+   "period": "October 2026",
+   "src": "rbi12",
+   "grade": "reported"
+  },
+  "flt": {
+   "name": "Loans at floating rates",
+   "v": 70,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "call",
+   "grade": "reported",
+   "dec": 0
+  },
+  "lcr": {
+   "name": "Liquidity coverage ratio",
+   "v": 113,
+   "unit": "%",
+   "period": "Quarter to September 2026",
+   "src": "call",
+   "grade": "reported",
+   "dec": 0
+  },
+  "sys_lcr": {
+   "name": "Liquidity coverage ratio, all banks",
+   "v": 132.2,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "liq",
+   "grade": "press"
+  },
+  "g_ret": {
+   "name": "Retail loan growth",
+   "v": 11.7,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "g_sme": {
+   "name": "Small and mid-sized firms loan growth",
+   "v": 23.5,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "seg25": {
+   "name": "June 2025",
+   "x": [
+    "Home loans",
+    "Other retail",
+    "Small and mid-sized firms",
+    "Corporate and other wholesale"
+   ],
+   "v": [
+    8.428,
+    6.787,
+    5.523,
+    7.082
+   ],
+   "unit": "INR tn",
+   "src": "p1",
+   "grade": "reported",
+   "dec": 1
+  },
+  "seg26": {
+   "name": "June 2026",
+   "x": [
+    "Home loans",
+    "Other retail",
+    "Small and mid-sized firms",
+    "Corporate and other wholesale"
+   ],
+   "v": [
+    9.005,
+    7.31,
+    6.556,
+    8.401
+   ],
+   "unit": "INR tn",
+   "src": "p1",
+   "grade": "reported",
+   "dec": 1
+  },
+  "b_cap": {
+   "name": "Shareholders’ equity",
+   "v": 5.84254,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "k6",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "b_borr": {
+   "name": "Borrowings",
+   "v": 4.89018,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "k6",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "b_totl": {
+   "name": "Total assets",
+   "v": 45.7776,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "k6",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "b_cash": {
+   "name": "Cash and money lent to banks",
+   "v": 2.50374,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "k6",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "b_invs": {
+   "name": "Bonds and other investments",
+   "v": 9.23997,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "k6",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "b_advn": {
+   "name": "Loans, net",
+   "v": 31.95566,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "k6",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Bank only (standalone), Indian accounting rules, unaudited"
+  },
+  "b_td": {
+   "name": "Time deposits",
+   "v": 22.755,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "q2",
+   "grade": "reported",
+   "dec": 1
+  },
+  "b_sa": {
+   "name": "Savings accounts",
+   "v": 7.163,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "q2",
+   "grade": "reported",
+   "dec": 1
+  },
+  "b_ca": {
+   "name": "Current accounts",
+   "v": 3.356,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "q2",
+   "grade": "reported",
+   "dec": 1
+  },
+  "sg_r": {
+   "name": "Retail banking pre-tax profit",
+   "v": 105.2159,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "sg_w": {
+   "name": "Wholesale banking pre-tax profit",
+   "v": 105.6324,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "sg_o": {
+   "name": "Other banking, mostly cards and fees pre-tax profit",
+   "v": 32.975,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "sg_t": {
+   "name": "Treasury pre-tax profit",
+   "v": 20.9917,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "branches": {
+   "name": "Branches",
+   "v": 9706,
+   "unit": "",
+   "period": "2026-09-30",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "cust": {
+   "name": "Customers",
+   "v": 103.6,
+   "unit": "m",
+   "period": "2026-09-30",
+   "src": "slides",
+   "grade": "press"
+  },
+  "gain24": {
+   "name": "Gain on selling most of Credila",
+   "v": 73.4,
+   "unit": "INR bn",
+   "period": "Quarter to March 2024",
+   "src": "r2403",
+   "grade": "reported"
+  },
+  "gain25": {
+   "name": "Gain on the HDB Financial share sale",
+   "v": 91.3,
+   "unit": "INR bn",
+   "period": "Quarter to June 2025",
+   "src": "r2506",
+   "grade": "reported"
+  },
+  "flo24": {
+   "name": "Floating provision made",
+   "v": 109.0,
+   "unit": "INR bn",
+   "period": "Quarter to March 2024",
+   "src": "r2403",
+   "grade": "reported"
+  },
+  "flo25": {
+   "name": "Floating and extra contingent provisions made",
+   "v": 107.0,
+   "unit": "INR bn",
+   "period": "Quarter to June 2025",
+   "src": "r2506",
+   "grade": "reported",
+   "note": "90 floating plus 17 contingent"
+  },
+  "ps_s": {
+   "name": "Against known bad loans",
+   "x": [
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06"
+   ],
+   "v": [
+    248,
+    228,
+    232,
+    229,
+    235
+   ],
+   "unit": "INR bn",
+   "src": "p1",
+   "grade": "reported"
+  },
+  "ps_g": {
+   "name": "General, on good loans",
+   "x": [
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06"
+   ],
+   "v": [
+    106,
+    113,
+    115,
+    115,
+    119
+   ],
+   "unit": "INR bn",
+   "src": "p1",
+   "grade": "reported"
+  },
+  "ps_c": {
+   "name": "Contingent",
+   "x": [
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06"
+   ],
+   "v": [
+    152,
+    167,
+    157,
+    157,
+    156
+   ],
+   "unit": "INR bn",
+   "src": "p1",
+   "grade": "reported"
+  },
+  "ps_f": {
+   "name": "Floating",
+   "x": [
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06"
+   ],
+   "v": [
+    214,
+    214,
+    214,
+    214,
+    214
+   ],
+   "unit": "INR bn",
+   "src": "p1",
+   "grade": "reported"
+  },
+  "ps_t": {
+   "name": "All provisions held",
+   "x": [
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06"
+   ],
+   "v": [
+    720,
+    722,
+    718,
+    715,
+    724
+   ],
+   "unit": "INR bn",
+   "src": "p1",
+   "grade": "reported"
+  },
+  "buf": {
+   "name": "Floating and contingent provisions together",
+   "f": "ps_f[2026-06]+ps_c[2026-06]",
+   "unit": "INR bn"
+  },
+  "gnpa": {
+   "name": "Bad loan ratio",
+   "x": [
+    "2023-06",
+    "2023-09",
+    "2023-12",
+    "2024-03",
+    "2024-06",
+    "2024-09",
+    "2024-12",
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    1.17,
+    1.34,
+    1.26,
+    1.24,
+    1.33,
+    1.36,
+    1.42,
+    1.33,
+    1.4,
+    1.24,
+    1.24,
+    1.15,
+    1.17,
+    1.11
+   ],
+   "unit": "%",
+   "src": [
+    "bs2306",
+    "r2309",
+    "r2312",
+    "r2403",
+    "r2406",
+    "bs2409",
+    "k2412",
+    "r2503",
+    "r2506",
+    "r2509",
+    "k2512",
+    "k6"
+   ],
+   "grade": "reported",
+   "dec": 2,
+   "note": "Gross non-performing assets over gross loans, period end"
+  },
+  "gn26": {
+   "name": "Bad loans",
+   "v": 358.097,
+   "unit": "INR bn",
+   "period": "2026-09-30",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "gn25": {
+   "name": "Bad loans",
+   "v": 342.8948,
+   "unit": "INR bn",
+   "period": "2025-09-30",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "nn26": {
+   "name": "Bad loans after provisions",
+   "v": 118.5086,
+   "unit": "INR bn",
+   "period": "2026-09-30",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "gn_g": {
+   "name": "Growth in bad loans",
+   "f": "pct(gn26,gn25)",
+   "unit": "%"
+  },
+  "gn_alt": {
+   "name": "Bad loan ratio if loans had not grown",
+   "f": "gn26/10/l25",
+   "unit": "%",
+   "dec": 2,
+   "note": "This year’s bad loans over last year’s loan book"
+  },
+  "gn_cov": {
+   "name": "Bad loans already provided for",
+   "f": "gn26-nn26",
+   "unit": "INR bn"
+  },
+  "slip": {
+   "name": "Loans newly turned bad",
+   "x": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    62,
+    80,
+    61
+   ],
+   "unit": "INR bn",
+   "src": [
+    "p1",
+    "sub"
+   ],
+   "grade": "reported",
+   "note": "Calendar quarters. The third comes from a commentator quoting the company’s slides"
+  },
+  "ccr": {
+   "name": "Credit cost",
+   "v": 0.44,
+   "unit": "%",
+   "period": "Quarter to September 2026",
+   "src": "q2",
+   "grade": "reported",
+   "dec": 2,
+   "note": "Provisions as an annual share of loans"
+  },
+  "car": {
+   "name": "Capital ratio",
+   "v": 18.9,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "carreq": {
+   "name": "Capital ratio required",
+   "v": 11.9,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "car25": {
+   "name": "Capital ratio",
+   "v": 20.0,
+   "unit": "%",
+   "period": "2025-09-30",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "cet": {
+   "name": "Core equity ratio",
+   "v": 17.1,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "roe": {
+   "name": "Return on equity",
+   "x": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    18.0,
+    18.0,
+    18.2,
+    16.3,
+    16.8,
+    16.6,
+    16.9,
+    17.4,
+    16.1,
+    14.6,
+    14.3
+   ],
+   "unit": "%",
+   "src": "p1",
+   "grade": "reported",
+   "note": "Fiscal years to March, as the bank reports it"
+  },
+  "roeq": {
+   "name": "Return on equity, annualised",
+   "v": 13.5,
+   "unit": "%",
+   "period": "Quarter to September 2026",
+   "src": "slides",
+   "grade": "press"
+  },
+  "eps_c": {
+   "name": "Earnings per share",
+   "x": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    20.5,
+    24.85,
+    28.87,
+    34.31,
+    41.22,
+    42.16,
+    46.26,
+    49.39
+   ],
+   "unit": "INR",
+   "src": "scr",
+   "grade": "press",
+   "dec": 1,
+   "note": "Group, fiscal years to March, adjusted for the 2025 bonus issue"
+  },
+  "eps_t": {
+   "name": "Earnings per share, last four quarters",
+   "v": 52.02,
+   "unit": "INR",
+   "period": "Year to September 2026",
+   "src": "scr",
+   "grade": "press",
+   "dec": 1,
+   "note": "Group"
+  },
+  "eq_c": {
+   "name": "Group shareholders’ equity",
+   "x": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    1536.73,
+    1763.58,
+    2098.1,
+    2473.27,
+    2894.38,
+    4563.96,
+    5217.89,
+    5860.59
+   ],
+   "unit": "INR bn",
+   "src": "scr",
+   "grade": "press"
+  },
+  "shs": {
+   "name": "Shares, adjusted for the bonus",
+   "x": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    10.9,
+    10.96,
+    11.02,
+    11.1,
+    11.16,
+    15.2,
+    15.3,
+    15.39
+   ],
+   "unit": "bn",
+   "src": "scr",
+   "grade": "press",
+   "note": "Face value one rupee; doubled before August 2025"
+  },
+  "px_fy": {
+   "name": "Share price at the end of March",
+   "x": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    579.0,
+    428.98,
+    747.2,
+    735.0,
+    804.5,
+    723.5,
+    912.75,
+    735.0
+   ],
+   "unit": "INR",
+   "src": "dig",
+   "grade": "press",
+   "note": "Quoted price divided by two for the 2025 one-for-one bonus, and again before the 2019 share split"
+  },
+  "bvps": {
+   "name": "Book value per share",
+   "f": "eq_c/shs",
+   "unit": "INR"
+  },
+  "pb": {
+   "name": "Price to book",
+   "f": "px_fy/bvps",
+   "unit": "x"
+  },
+  "pe": {
+   "name": "Price to earnings",
+   "f": "px_fy/eps_c",
+   "unit": "x"
+  },
+  "px": {
+   "name": "Share price",
+   "v": 864.7,
+   "unit": "INR",
+   "period": "2026-12-22",
+   "src": [
+    "cm",
+    "scr"
+   ],
+   "grade": "press",
+   "dec": 0
+  },
+  "nsh": {
+   "name": "Shares in issue",
+   "v": 15.4186,
+   "unit": "bn",
+   "period": "2026-09-30",
+   "src": "k6",
+   "grade": "reported",
+   "dec": 2
+  },
+  "eq26": {
+   "name": "Group shareholders’ equity",
+   "v": 6034.69,
+   "unit": "INR bn",
+   "period": "2026-09-30",
+   "src": "scr",
+   "grade": "press"
+  },
+  "bv26": {
+   "name": "Book value per share",
+   "f": "eq26/nsh",
+   "unit": "INR",
+   "dec": 0
+  },
+  "pb_n": {
+   "name": "Price to book",
+   "f": "px/bv26",
+   "unit": "x",
+   "period": "2026-12-22"
+  },
+  "pe_n": {
+   "name": "Price to earnings",
+   "f": "px/eps_t",
+   "unit": "x",
+   "period": "2026-12-22"
+  },
+  "mcap": {
+   "name": "Market value",
+   "f": "px*nsh/1000",
+   "unit": "INR tn",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "dps": {
+   "name": "Dividend per share",
+   "v": 15.5,
+   "unit": "INR",
+   "period": "Year to March 2026",
+   "src": "k2603",
+   "grade": "reported",
+   "dec": 2
+  },
+  "dy_n": {
+   "name": "Dividend yield",
+   "f": "dps/px*100",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "ey": {
+   "name": "Earnings yield",
+   "f": "eps_t/px*100",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "gsec": {
+   "name": "Ten-year government bond yield",
+   "v": 7.29,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "te",
+   "grade": "press",
+   "dec": 2
+  },
+  "npc": {
+   "name": "Group net profit",
+   "v": 207.0,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "pxm": {
+   "name": "Share price",
+   "x": [
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    802.9,
+    801.5,
+    804.5,
+    843.58,
+    805.6,
+    850.38,
+    825.0,
+    788.5,
+    762.93,
+    737.5,
+    778.3,
+    854.33,
+    731.33,
+    703.9,
+    723.5,
+    757.73,
+    762.98,
+    842.5,
+    808.98,
+    812.88,
+    866.0,
+    867.15,
+    897.75,
+    886.0,
+    849.75,
+    865.08,
+    912.75,
+    960.05,
+    970.75,
+    1000.0,
+    1009.0,
+    953.4,
+    952.5,
+    987.95,
+    1006.7,
+    992.9,
+    929,
+    887.45,
+    735,
+    774.75,
+    747.25,
+    800.45,
+    748,
+    709,
+    708.7,
+    692.8,
+    874.3,
+    864.7
+   ],
+   "unit": "INR",
+   "src": [
+    "dig",
+    "cm"
+   ],
+   "grade": "press",
+   "dec": 0,
+   "note": "Month end, dividends not included. Quoted prices before August 2025 halved for the one-for-one bonus. December 2026 is the close on 22 December"
+  },
+  "px_mrg": {
+   "name": "Price change since June 2023",
+   "f": "pct(pxm[2026-12],pxm[2023-06])",
+   "unit": "%"
+  },
+  "px_ytd": {
+   "name": "Price change, January to October 2026",
+   "f": "pct(pxm[2026-10],pxm[2025-12])",
+   "unit": "%"
+  },
+  "b_e": {
+   "name": "Higher earnings",
+   "f": "(eps_t-eps_c[2023])*pe[2023]",
+   "unit": "INR",
+   "dec": 0,
+   "note": "Extra earnings per share at the March 2023 multiple"
+  },
+  "b_m": {
+   "name": "Lower multiple",
+   "f": "(pe_n-pe[2023])*eps_t",
+   "unit": "INR",
+   "dec": 0,
+   "note": "Change in multiple at today’s earnings"
+  },
+  "eps_g": {
+   "name": "Growth in earnings per share since March 2023",
+   "f": "pct(eps_t,eps_c[2023])",
+   "unit": "%"
+  },
+  "nf": {
+   "name": "Nifty 50 in November 2026",
+   "v": 13.44,
+   "unit": "%",
+   "period": "November 2026",
+   "src": "flat",
+   "grade": "press"
+  },
+  "bn": {
+   "name": "Nifty Bank in November 2026",
+   "v": 18.47,
+   "unit": "%",
+   "period": "November 2026",
+   "src": "flat",
+   "grade": "press"
+  },
+  "lowp": {
+   "name": "Lowest price of 2026",
+   "v": 669.2,
+   "unit": "INR",
+   "period": "2026-10-28",
+   "src": "low",
+   "grade": "press",
+   "dec": 0
+  },
+  "n_mkt": {
+   "name": "The whole market",
+   "f": "pxm[2026-10]*nf/100",
+   "unit": "INR",
+   "dec": 0
+  },
+  "n_bank": {
+   "name": "Banks beating the market",
+   "f": "pxm[2026-10]*(bn-nf)/100",
+   "unit": "INR",
+   "dec": 0
+  },
+  "n_own": {
+   "name": "HDFC Bank beating other banks",
+   "f": "pxm[2026-11]-pxm[2026-10]-n_mkt-n_bank",
+   "unit": "INR",
+   "dec": 0
+  },
+  "n_tot": {
+   "name": "Share price gain in November",
+   "f": "pct(pxm[2026-11],pxm[2026-10])",
+   "unit": "%"
+  },
+  "n_sh": {
+   "name": "Share of November’s gain that came from the market and the sector",
+   "f": "(n_mkt+n_bank)/(pxm[2026-11]-pxm[2026-10])*100",
+   "unit": "%"
+  },
+  "fpi": {
+   "name": "Net foreign buying of Indian shares",
+   "v": 1.36,
+   "unit": "INR tn",
+   "period": "November 2026",
+   "src": "flat",
+   "grade": "press"
+  },
+  "rel_h": {
+   "name": "HDFC Bank",
+   "x": [
+    "One year",
+    "Three years",
+    "Five years"
+   ],
+   "v": [
+    -27,
+    -7,
+    -15
+   ],
+   "unit": "%",
+   "src": "w2w",
+   "grade": "press",
+   "dec": 0,
+   "period": "To 21 October 2026"
+  },
+  "rel_n": {
+   "name": "Nifty 50",
+   "x": [
+    "One year",
+    "Three years",
+    "Five years"
+   ],
+   "v": [
+    -10,
+    17,
+    27
+   ],
+   "unit": "%",
+   "src": "w2w",
+   "grade": "press",
+   "dec": 0,
+   "period": "To 21 October 2026"
+  },
+  "h_f": {
+   "name": "Foreign funds",
+   "x": [
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    48.3,
+    48.84,
+    48.38,
+    47.67,
+    44.05,
+    41.82,
+    39.39
+   ],
+   "unit": "%",
+   "src": "scr",
+   "grade": "press"
+  },
+  "h_d": {
+   "name": "Indian funds and insurers",
+   "x": [
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    35.68,
+    35.77,
+    36.07,
+    37.0,
+    40.14,
+    41.75,
+    43.44
+   ],
+   "unit": "%",
+   "src": "scr",
+   "grade": "press"
+  },
+  "h_p": {
+   "name": "Public and government",
+   "x": [
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+   ],
+   "v": [
+    16.02,
+    15.37,
+    15.51,
+    15.29,
+    15.82,
+    16.45,
+    17.15
+   ],
+   "unit": "%",
+   "src": "scr",
+   "grade": "press",
+   "note": "Government holds under a fifth of one percent"
+  },
+  "h_fd": {
+   "name": "Change in foreign ownership over a year",
+   "f": "h_f[2026-09]-h_f[2025-09]",
+   "unit": "pp"
+  },
+  "pg": {
+   "name": "Group profit growth",
+   "x": [
+    "HDFC Bank",
+    "ICICI Bank",
+    "Kotak Mahindra",
+    "Axis Bank",
+    "Federal Bank"
+   ],
+   "v": [
+    6,
+    22,
+    26,
+    39,
+    51
+   ],
+   "unit": "%",
+   "src": "scr",
+   "grade": "press",
+   "dec": 0,
+   "period": "Quarter to September 2026 on a year earlier"
+  },
+  "ppe": {
+   "name": "Price to earnings",
+   "x": [
+    "HDFC Bank",
+    "ICICI Bank",
+    "Kotak Mahindra",
+    "Axis Bank",
+    "Federal Bank",
+    "State Bank"
+   ],
+   "v": [
+    16.7,
+    19.7,
+    24.1,
+    14.5,
+    16.1,
+    11.8
+   ],
+   "unit": "x",
+   "src": "scr",
+   "grade": "press",
+   "period": "2026-12-22"
+  },
+  "p_hdb": {
+   "name": "HDB Financial Services, consumer lender profit",
+   "v": 7.8,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "st_hdb": {
+   "name": "HDB Financial Services, consumer lender stake",
+   "v": 74.08,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "slides",
+   "grade": "press"
+  },
+  "v_hdb": {
+   "name": "HDB Financial Services, consumer lender, bank’s share",
+   "f": "p_hdb*st_hdb/100",
+   "unit": "INR bn"
+  },
+  "p_life": {
+   "name": "HDFC Life, insurer profit",
+   "v": 5.1,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "st_life": {
+   "name": "HDFC Life, insurer stake",
+   "v": 50.53,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "slides",
+   "grade": "press"
+  },
+  "v_life": {
+   "name": "HDFC Life, insurer, bank’s share",
+   "f": "p_life*st_life/100",
+   "unit": "INR bn"
+  },
+  "p_amc": {
+   "name": "HDFC AMC, fund manager profit",
+   "v": 7.5,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "q2",
+   "grade": "reported"
+  },
+  "st_amc": {
+   "name": "HDFC AMC, fund manager stake",
+   "v": 52.29,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "slides",
+   "grade": "press"
+  },
+  "v_amc": {
+   "name": "HDFC AMC, fund manager, bank’s share",
+   "f": "p_amc*st_amc/100",
+   "unit": "INR bn"
+  },
+  "grp_d": {
+   "name": "Group profit above the bank’s own",
+   "f": "npc-np26",
+   "unit": "INR bn"
+  },
+  "m_fl": {
+   "name": "Floating-rate loans",
+   "f": "l26*1000*flt/100",
+   "unit": "INR bn"
+  },
+  "m_li": {
+   "name": "Time deposits and borrowings",
+   "f": "(b_td+b_borr)*1000",
+   "unit": "INR bn"
+  },
+  "m_be": {
+   "name": "Break-even share of a hike reaching deposits, if loans take all of it",
+   "f": "m_fl/m_li*100",
+   "unit": "%",
+   "grade": "estimate",
+   "note": "Ignores bonds, cash and savings accounts"
+  },
+  "nii_yr": {
+   "name": "Net interest income, annual pace",
+   "f": "nii26*4",
+   "unit": "INR bn"
+  },
+  "g_a": {
+   "name": "Long-run growth in book value",
+   "v": 9,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Below India’s nominal growth of 12.5% in the latest quarter",
+   "dec": 0
+  },
+  "coe": {
+   "name": "Return shareholders ask for",
+   "v": 12,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Bond yield plus a premium of nearly five points",
+   "dec": 0
+  },
+  "need": {
+   "name": "Return on equity that would justify today’s price",
+   "f": "g_a+pb_n*(coe-g_a)",
+   "unit": "%",
+   "grade": "estimate"
+  },
+  "fair_now": {
+   "name": "Price to book justified by today’s return",
+   "f": "(roeq-g_a)/(coe-g_a)",
+   "unit": "x",
+   "grade": "estimate"
+  },
+  "pb_t": {
+   "name": "Price move for a tenth of a point of book multiple",
+   "f": "0.1*bv26",
+   "unit": "INR",
+   "dec": 0
+  },
+  "pb_tp": {
+   "name": "The same as a share of the price",
+   "f": "pb_t/px*100",
+   "unit": "%"
+  },
+  "oi_a": {
+   "name": "Growth in other income",
+   "v": 5,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Close to the latest year without one-offs",
+   "dec": 0
+  },
+  "ox_a": {
+   "name": "Growth in running costs",
+   "v": 7,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "A little above the latest 5.5%",
+   "dec": 0
+  },
+  "as_g": {
+   "name": "Growth in average assets",
+   "v": 10,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Same in every case",
+   "dec": 0
+  },
+  "sm0": {
+   "name": "Margin assumed",
+   "v": 3.0,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Chosen to bracket the past two years",
+   "dec": 2
+  },
+  "sc0": {
+   "name": "Credit cost assumed",
+   "v": 0.7,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Share of loans; latest quarter was 0.44%",
+   "dec": 2
+  },
+  "sp0": {
+   "name": "Profit in the next twelve months",
+   "f": "(as26*(1+as_g/100)*sm0/100+oi26*4*(1+oi_a/100)-ox26*4*(1+ox_a/100)-l26*1000*1.06*sc0/100)*0.75",
+   "unit": "INR bn",
+   "grade": "estimate"
+  },
+  "sg0": {
+   "name": "Change from the last four quarters",
+   "f": "pct(sp0,npttm)",
+   "unit": "%",
+   "grade": "estimate"
+  },
+  "sr0": {
+   "name": "Return on equity",
+   "f": "sp0/(b_cap*1000*1.05)*100",
+   "unit": "%",
+   "grade": "estimate"
+  },
+  "sm1": {
+   "name": "Margin assumed",
+   "v": 3.2,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Chosen to bracket the past two years",
+   "dec": 2
+  },
+  "sc1": {
+   "name": "Credit cost assumed",
+   "v": 0.45,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Share of loans; latest quarter was 0.44%",
+   "dec": 2
+  },
+  "sp1": {
+   "name": "Profit in the next twelve months",
+   "f": "(as26*(1+as_g/100)*sm1/100+oi26*4*(1+oi_a/100)-ox26*4*(1+ox_a/100)-l26*1000*1.06*sc1/100)*0.75",
+   "unit": "INR bn",
+   "grade": "estimate"
+  },
+  "sg1": {
+   "name": "Change from the last four quarters",
+   "f": "pct(sp1,npttm)",
+   "unit": "%",
+   "grade": "estimate"
+  },
+  "sr1": {
+   "name": "Return on equity",
+   "f": "sp1/(b_cap*1000*1.05)*100",
+   "unit": "%",
+   "grade": "estimate"
+  },
+  "sm2": {
+   "name": "Margin assumed",
+   "v": 3.4,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Chosen to bracket the past two years",
+   "dec": 2
+  },
+  "sc2": {
+   "name": "Credit cost assumed",
+   "v": 0.4,
+   "unit": "%",
+   "period": "Our assumption",
+   "grade": "estimate",
+   "note": "Share of loans; latest quarter was 0.44%",
+   "dec": 2
+  },
+  "sp2": {
+   "name": "Profit in the next twelve months",
+   "f": "(as26*(1+as_g/100)*sm2/100+oi26*4*(1+oi_a/100)-ox26*4*(1+ox_a/100)-l26*1000*1.06*sc2/100)*0.75",
+   "unit": "INR bn",
+   "grade": "estimate"
+  },
+  "sg2": {
+   "name": "Change from the last four quarters",
+   "f": "pct(sp2,npttm)",
+   "unit": "%",
+   "grade": "estimate"
+  },
+  "sr2": {
+   "name": "Return on equity",
+   "f": "sp2/(b_cap*1000*1.05)*100",
+   "unit": "%",
+   "grade": "estimate"
+  },
+  "ccs": {
+   "name": "Pre-tax cost of a tenth of a point more credit losses",
+   "f": "l26*1000*0.1/100",
+   "unit": "INR bn"
+  },
+  "slr": {
+   "name": "Stage 2 loans, new minimum provision",
+   "v": 5,
+   "unit": "%",
+   "period": "From 1 April 2027",
+   "src": "ecl",
+   "grade": "press",
+   "dec": 0
+  },
+  "slo": {
+   "name": "The same loans, present minimum",
+   "v": 0.4,
+   "unit": "%",
+   "period": "April 2026",
+   "src": "ecl",
+   "grade": "press"
+  },
+  "drop19": {
+   "name": "Fall on 19 March 2026",
+   "v": -5.13,
+   "unit": "%",
+   "period": "2026-03-19",
+   "src": "gov",
+   "grade": "press"
+  },
+  "durl": {
+   "name": "RBI lending to banks",
+   "v": 3.76,
+   "unit": "INR tn",
+   "period": "2026-12-21",
+   "src": "liq",
+   "grade": "press"
+  },
+  "hdl": {
+   "name": "HDFC Ltd debt replaced so far",
+   "v": 2.6,
+   "unit": "INR tn",
+   "period": "Three years to September 2026",
+   "src": "call",
+   "grade": "reported"
+  },
+  "borc": {
+   "name": "Cost of borrowings",
+   "v": 7.65,
+   "unit": "%",
+   "period": "Year to March 2026",
+   "src": "w2w",
+   "grade": "press",
+   "dec": 1
+  },
+  "depc": {
+   "name": "Cost of deposits",
+   "v": 4.78,
+   "unit": "%",
+   "period": "Year to March 2026",
+   "src": "w2w",
+   "grade": "press",
+   "dec": 1
+  },
+  "nim_jq": {
+   "name": "Margin change, March to June 2026",
+   "f": "(mj-mm)*100",
+   "unit": "bp"
+  },
+  "liqhit": {
+   "name": "Margin cost of the cash held for the merger",
+   "f": "nimx23-nim[2023-09]",
+   "unit": "pp",
+   "dec": 2
+  },
+  "l26": {
+   "name": "Gross loans",
+   "v": 32.195,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "q2",
+   "grade": "reported",
+   "dec": 1
+  },
+  "l25": {
+   "name": "Gross loans",
+   "v": 27.692,
+   "unit": "INR tn",
+   "period": "2025-09-30",
+   "src": "r2509",
+   "grade": "reported",
+   "dec": 1
+  },
+  "d26": {
+   "name": "Deposits",
+   "v": 33.275,
+   "unit": "INR tn",
+   "period": "2026-09-30",
+   "src": "bu",
+   "grade": "reported",
+   "dec": 1
+  },
+  "d25": {
+   "name": "Deposits",
+   "v": 28.018,
+   "unit": "INR tn",
+   "period": "2025-09-30",
+   "src": "r2509",
+   "grade": "reported",
+   "dec": 1
+  },
+  "m26": {
+   "name": "Net interest margin",
+   "v": 3.16,
+   "unit": "%",
+   "period": "Quarter to September 2026",
+   "src": "q2",
+   "grade": "reported",
+   "dec": 2,
+   "note": "On total assets"
+  },
+  "m25": {
+   "name": "Net interest margin",
+   "v": 3.27,
+   "unit": "%",
+   "period": "Quarter to September 2025",
+   "src": "r2509",
+   "grade": "reported",
+   "dec": 2,
+   "note": "On total assets"
+  },
+  "mj": {
+   "name": "Net interest margin",
+   "v": 3.26,
+   "unit": "%",
+   "period": "Quarter to June 2026",
+   "src": "r2606",
+   "grade": "reported",
+   "dec": 2,
+   "note": "On total assets"
+  },
+  "mm": {
+   "name": "Net interest margin",
+   "v": 3.38,
+   "unit": "%",
+   "period": "Quarter to March 2026",
+   "src": "up4",
+   "grade": "press",
+   "dec": 2,
+   "note": "On total assets"
+  },
+  "g26": {
+   "name": "Bad loan ratio",
+   "v": 1.11,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q2",
+   "grade": "reported",
+   "dec": 2
+  },
+  "g25": {
+   "name": "Bad loan ratio",
+   "v": 1.24,
+   "unit": "%",
+   "period": "2025-09-30",
+   "src": "r2509",
+   "grade": "reported",
+   "dec": 2
+  },
+  "rnow": {
+   "name": "RBI repo rate",
+   "v": 6.0,
+   "unit": "%",
+   "period": "2026-12-04",
+   "src": "rbi12",
+   "grade": "reported",
+   "dec": 2
+  },
+  "out_l": {
+   "name": "Rise in the average rate on existing loans, all banks",
+   "v": 10,
+   "unit": "bp",
+   "period": "October 2026",
+   "src": "rbi12",
+   "grade": "reported"
+  },
+  "out_d": {
+   "name": "Rise in the average rate on existing time deposits, all banks",
+   "v": 2,
+   "unit": "bp",
+   "period": "October 2026",
+   "src": "rbi12",
+   "grade": "reported"
+  },
+  "ci26": {
+   "name": "Interest from the RBI and other banks",
+   "v": 13.309,
+   "unit": "INR bn",
+   "period": "Quarter to September 2026",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "ci25": {
+   "name": "Interest from the RBI and other banks",
+   "v": 5.5479,
+   "unit": "INR bn",
+   "period": "Quarter to September 2025",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "ci_x": {
+   "name": "Interest from parked cash, multiple of a year ago",
+   "f": "ci26/ci25",
+   "unit": "x"
+  },
+  "hundred": {
+   "name": "Loans equal deposits",
+   "f": "100",
+   "unit": "%",
+   "dec": 0,
+   "period": "Reference line"
+  },
+  "nimlost": {
+   "name": "Pre-tax cost of the margin lost since March",
+   "f": "as26*(0-nim_h)/10000",
+   "unit": "INR bn"
+  },
+  "hm_bad": {
+   "name": "Net interest income in the poor corner of the grid",
+   "f": "hikes/10000*(m_fl*0.8-m_li)",
+   "unit": "INR bn",
+   "grade": "estimate"
+  },
+  "advbn": {
+   "name": "Gross loans",
+   "f": "l26*1000",
+   "unit": "INR bn"
+  }
+ },
+ "hero": {
+  "kicker": "HDFC Bank, India’s largest private-sector bank. NSE: HDFCBANK",
+  "headline": "Deposits grew {{dep_g}}, profit {{np_g}}: HDFC Bank found the money it needed, but it earns little on it so far",
+  "lead": [
+   "When HDFC Bank absorbed India’s biggest mortgage lender in 2023, it inherited a mountain of loans and far too few deposits to fund them. Three years of repair have brought loans back below deposits. The repair is close to done, and the profit from it has not arrived.",
+   "The net interest margin, which is what the bank keeps after paying for its money, fell to {{m26}} in the September quarter. That is the lowest since the merger. Earlier rate cuts explain part of the fall, but the last one was nine months old by then. We think a flood of dollar deposits did most of the damage in the latest quarter.",
+   "The share price hit its low for the year in late October and has since climbed to {{px}}. Most of that came from a rally in Indian shares, banks above all."
+  ],
+  "basis": "Bank-only (standalone) figures under Indian accounting rules, unaudited, to 30 September 2026, unless we say group. Fiscal years end in March. Share price at the close on 22 December 2026, adjusted for the one-for-one bonus issue of August 2025. A trillion (tn) rupees is one lakh crore.",
+  "chart": {
+   "type": "bar",
+   "title": "Growth fades on the way from deposits to profit",
+   "sub": "September 2026 quarter against a year earlier. Deposits and loans at period end",
+   "rows": [
+    {
+     "label": "Deposits",
+     "v": "dep_g",
+     "highlight": true
+    },
+    {
+     "label": "Loans",
+     "v": "adv_g"
+    },
+    {
+     "label": "Net interest income",
+     "v": "nii_g"
+    },
+    {
+     "label": "Profit before provisions",
+     "v": "ppop_g"
+    },
+    {
+     "label": "Net profit",
+     "v": "np_g",
+     "highlight": true
+    }
+   ]
+  },
+  "figures": [
+   {
+    "label": "Share price",
+    "ref": "px",
+    "sub": "{{px_mrg|+}} since June 2023",
+    "spark": "pxm"
+   },
+   {
+    "label": "Market value",
+    "ref": "mcap",
+    "sub": "{{pb_n}} group book value"
+   },
+   {
+    "label": "Price to earnings",
+    "ref": "pe_n",
+    "sub": "{{pe[2023]}} in March 2023"
+   },
+   {
+    "label": "Dividend yield",
+    "ref": "dy_n",
+    "sub": "{{dps}} a share for fiscal 2026"
+   },
+   {
+    "label": "Margin on assets",
+    "ref": "m26",
+    "sub": "{{m25}} a year earlier",
+    "spark": "nim"
+   },
+   {
+    "label": "Loans to deposits",
+    "ref": "cd[2026-09]",
+    "sub": "{{cd[max]}} in December 2023",
+    "spark": "cd"
+   },
+   {
+    "label": "Bad loan ratio",
+    "ref": "g26",
+    "sub": "{{g25}} a year earlier",
+    "spark": "gnpa"
+   },
+   {
+    "label": "Capital ratio",
+    "ref": "car",
+    "sub": "{{carreq}} required, at 30 September"
+   },
+   {
+    "label": "Return on equity",
+    "ref": "roeq",
+    "sub": "{{roe[2023]}} in fiscal 2023"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "bank",
+   "nav": "The bank",
+   "title": "A bank that takes in savings, lends them on, and lives on the gap",
+   "lead": [
+    "HDFC Bank serves {{cust|0}} customers through {{branches}} branches. It gathers deposits, lends most of them out, and keeps the difference in interest. That difference made {{nii26}} in the September quarter. Fees and other income added {{oi26}}."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "split",
+       "title": "Where the money comes from",
+       "sub": "Funding at 30 September 2026, share of {{b_totl}}",
+       "parts": [
+        {
+         "label": "Time deposits",
+         "ref": "b_td"
+        },
+        {
+         "label": "Savings accounts",
+         "ref": "b_sa"
+        },
+        {
+         "label": "Current accounts",
+         "ref": "b_ca"
+        },
+        {
+         "label": "Borrowings",
+         "ref": "b_borr"
+        },
+        {
+         "label": "Shareholders’ equity",
+         "ref": "b_cap"
+        }
+       ],
+       "whole": "b_totl",
+       "rest": "Other liabilities"
+      },
+      {
+       "type": "split",
+       "title": "Where the money goes",
+       "sub": "Assets at 30 September 2026",
+       "parts": [
+        {
+         "label": "Loans",
+         "ref": "b_advn"
+        },
+        {
+         "label": "Bonds and other investments",
+         "ref": "b_invs"
+        },
+        {
+         "label": "Cash and money lent to banks",
+         "ref": "b_cash"
+        }
+       ],
+       "whole": "b_totl",
+       "rest": "Buildings and other assets"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The funding side is the one to watch. Current and savings accounts are nearly free money for a bank. Time deposits, where savers lock cash away for a set rate, are not, and they are now the largest single block.",
+      "Lending to households and lending to companies earn almost the same pre-tax profit. Growth is less even. Lending to small and mid-sized firms is up {{g_sme}}, twice the pace of retail at {{g_ret}}."
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "bar",
+       "title": "Two equal engines",
+       "sub": "Pre-tax profit by segment, September 2026 quarter, before unallocated costs",
+       "rows": [
+        {
+         "label": "Wholesale banking",
+         "v": "sg_w"
+        },
+        {
+         "label": "Retail banking",
+         "v": "sg_r"
+        },
+        {
+         "label": "Other banking, mostly cards and fees",
+         "v": "sg_o"
+        },
+        {
+         "label": "Treasury",
+         "v": "sg_t"
+        }
+       ]
+      },
+      {
+       "type": "dumbbell",
+       "title": "Lending to firms is growing much faster than lending to households",
+       "sub": "Loans under management, INR trillion. June 2025 to June 2026",
+       "a_name": "June 2025",
+       "b_name": "June 2026",
+       "rows": [
+        {
+         "label": "Home loans",
+         "a": "seg25[Home loans]",
+         "b": "seg26[Home loans]"
+        },
+        {
+         "label": "Other retail",
+         "a": "seg25[Other retail]",
+         "b": "seg26[Other retail]"
+        },
+        {
+         "label": "Small and mid-sized firms",
+         "a": "seg25[Small and mid-sized firms]",
+         "b": "seg26[Small and mid-sized firms]"
+        },
+        {
+         "label": "Corporate and other wholesale",
+         "a": "seg25[Corporate and other wholesale]",
+         "b": "seg26[Corporate and other wholesale]"
+        }
+       ],
+       "note": "Amounts by segment are from the June presentation, the latest one we could open"
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "Seven dates that shaped today’s bank",
+     "items": [
+      {
+       "date": "1995-01",
+       "title": "Opens for business",
+       "text": "Set up by the mortgage lender HDFC Ltd. [[wiki]]"
+      },
+      {
+       "date": "2023-07-01",
+       "title": "Swallows its founder",
+       "big": true,
+       "text": "HDFC Ltd merges into the bank. Its shareholders get HDFC Bank shares, its home loans move across, and so does its debt. [[wiki]]"
+      },
+      {
+       "date": "2025-08",
+       "title": "One-for-one bonus issue",
+       "text": "Every holder gets a second share and the price halves. Nothing else changes. [[r2506]]"
+      },
+      {
+       "date": "2026-03-18",
+       "title": "The chairman walks out",
+       "big": true,
+       "text": "Atanu Chakraborty resigns, citing “certain happenings and practices” at odds with personal values and ethics. A legal review later finds nothing to support this. [[chair,rev]]"
+      },
+      {
+       "date": "2026-06-08",
+       "title": "The dollar deposit window opens",
+       "text": "The Reserve Bank of India (RBI) offers cheap swaps so that banks will bring in dollars from Indians abroad. [[fcnr]]"
+      },
+      {
+       "date": "2026-10-07",
+       "title": "Rates start rising",
+       "text": "The first RBI rise in more than three years, followed by a double-size one on 4 December. [[rbi10,rbi12]]"
+      },
+      {
+       "date": "2026-10-27",
+       "title": "A new chief executive",
+       "text": "Anup Bagchi takes over from Sashidhar Jagdishan. [[low,wiki]]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "repair",
+   "nav": "The repair",
+   "title": "It took three years to fund the loans that came with the merger",
+   "lead": [
+    "A mortgage lender borrows from the bond market; a bank borrows from savers. Put the two together and the loan book is suddenly far larger than the deposits beneath it."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "Loans outran deposits overnight, and have slowly been brought back",
+      "sub": "Gross loans as a share of deposits, period end",
+      "series": [
+       {
+        "ref": "cd"
+       }
+      ],
+      "refs": [
+       {
+        "ref": "hundred",
+        "label": "Loans equal deposits"
+       }
+      ],
+      "events": [
+       {
+        "x": "2023-07",
+        "label": "Merger"
+       }
+      ],
+      "h": 300
+     },
+     "text": [
+      "The day before the merger the bank had lent out {{cd[2023-06]|0}} of its deposits. Six months later the figure was {{cd[2023-12]|0}}.",
+      "It is now {{cd[2026-09]|0}}. It has barely moved this year, because lending picked up as fast as deposits."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "How did it bring the ratio down?",
+     "short": "It nearly stopped lending for a year, then collected time deposits at speed.",
+     "text": [
+      "In the year to March 2025 loans grew only {{adv_g25}}. That gave deposits time to catch up. Lending picked up in fiscal 2026, and deposits kept pace.",
+      "The money raised replaced HDFC Ltd’s old bonds, about {{hdl}} of them so far [[call]]. Those bonds cost more than 8% when they arrived [[c2309]], so replacing them helps every year. One broker puts the cost of borrowings at {{borc}} and of deposits at {{depc}} [[w2w]]."
+     ],
+     "sure": "firm"
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "column",
+       "title": "Borrowed money has halved as a share of funding",
+       "sub": "Percent of total liabilities",
+       "series": [
+        {
+         "ref": "bor"
+        }
+       ],
+       "highlight": [
+        "2023-09",
+        "2026-06"
+       ]
+      },
+      {
+       "type": "line",
+       "title": "The cheapest deposits have shrunk as a share",
+       "sub": "Current and savings accounts, percent of all deposits",
+       "series": [
+        {
+         "ref": "casar"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "What kind of deposits did it win?",
+     "short": "Mostly the dear kind. Time deposits supplied {{td_sh|0}} of the past year’s increase.",
+     "text": [
+      "Time deposits grew {{td_g}} and low-cost accounts {{casa_g}}. The low-cost share fell from {{casar[2023-06]}} before the merger to {{casar[2026-09]}}. Part of that fall was unavoidable, since HDFC Ltd brought no savings accounts at all.",
+      "The rest is competition. Savers across India have been moving idle cash into time deposits, funds and shares, and the low-cost share is falling at Axis and Kotak too [[elets]]."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "stacked",
+      "title": "Almost all the growth is in time deposits",
+      "sub": "Deposits at period end, INR trillion",
+      "series": [
+       {
+        "ref": "td",
+        "slot": 1
+       },
+       {
+        "ref": "casa",
+        "slot": 3
+       }
+      ],
+      "total": "dep4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "margin",
+   "nav": "The margin",
+   "title": "Rate cuts thinned the margin in 2025, and rate cuts alone do not explain 2026",
+   "lead": [
+    "A bank’s margin usually dips when the central bank cuts rates, because loans reprice faster than deposits. About {{flt}} of HDFC Bank’s loans float [[call]]. The RBI cut four times in 2025, by {{cuts}} in all, and the margin duly slipped."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "The latest slide came after the cuts were over",
+      "sub": "Net interest margin on total assets, by quarter",
+      "series": [
+       {
+        "ref": "nim"
+       }
+      ],
+      "events": [
+       {
+        "x": "2023-07",
+        "label": "Merger"
+       }
+      ],
+      "bands": [
+       {
+        "from": "2026-04",
+        "to": "2026-09",
+        "label": "No rate cut"
+       }
+      ],
+      "panel2": {
+       "title": "RBI repo rate",
+       "series": [
+        {
+         "ref": "repo_m",
+         "step": true,
+         "name": "Repo rate"
+        }
+       ]
+      },
+      "h": 400
+     },
+     "text": [
+      "Between March and September 2025, while rates were falling, the margin lost {{nim_cut|abs}}, where one bp is a hundredth of a point. Deposits then caught up, and by March 2026 it had won back more than half.",
+      "In the next two quarters it lost {{nim_h|abs}} while the repo rate stood still. That fall came in two steps, probably with different causes."
+     ]
+    },
+    {
+     "type": "bridge",
+     "title": "Five stages from {{nim[2023-06]}} to {{m26}}",
+     "sub": "Net interest margin on total assets, change in points",
+     "start": {
+      "label": "June 2023",
+      "ref": "nim[2023-06]"
+     },
+     "steps": [
+      {
+       "label": "The merger",
+       "ref": "nim_m1"
+      },
+      {
+       "label": "Flat for 18 months",
+       "ref": "nim_m2"
+      },
+      {
+       "label": "Rates fall",
+       "ref": "nim_m3"
+      },
+      {
+       "label": "Deposits catch up",
+       "ref": "nim_m4"
+      },
+      {
+       "label": "April to September 2026",
+       "ref": "nim_m5"
+      }
+     ],
+     "end": {
+      "label": "September 2026",
+      "ref": "m26"
+     },
+     "text": [
+      "The merger did the greatest damage. Home loans earn less than personal loans or cards, and the bonds that funded them were expensive. About {{liqhit}} of the drop went on cash held for the changeover [[r2309,c2309]].",
+      "The last step is the puzzle, because it is larger than the loss while rates were being cut. The June quarter supplied {{nim_jq|abs}} of it. Few dollar deposits had arrived by then, and S&P Global blamed the earlier cuts [[spg]]. That is plausible: old fixed-rate loans keep being replaced at lower rates for a year or more."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "What took another {{nim_qoq|abs}} off between June and September?",
+     "short": "Probably the dollar deposits. They swelled the balance sheet with money that earns very little at first.",
+     "text": [
+      "In June the RBI wanted dollars to steady the rupee. It offered banks a cheap currency swap on three- to five-year dollar deposits from Indians living abroad, called FCNR(B) deposits [[fcnr]]. HDFC Bank raised {{fcnr_d}} and its overseas branches lent {{fcnr_l}} against them [[bu]]. Loans secured on a deposit usually carry thin spreads.",
+      "The rupees from the swaps landed in the banks together. Spare cash parked at the RBI jumped from {{laf_jul}} a day in July to {{laf_sep}} in September [[rbi10]], where it earns less than the repo rate. HDFC Bank’s own interest from the RBI and other banks was {{ci_x}} its year-ago level.",
+      "Our arithmetic says the assets added in the quarter earned a margin of roughly {{marg}}, against {{mj}} for the whole bank a quarter earlier. Rounding makes that approximate, but the gap is wide."
+     ],
+     "sure": "likely"
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "column",
+       "title": "A cash glut, then a shortage",
+       "sub": "Spare cash all banks parked at the RBI, INR trillion. Below zero, the RBI is lending to them",
+       "series": [
+        {
+         "ref": "laf"
+        }
+       ],
+       "highlight": [
+        "2026-09",
+        "2026-12"
+       ],
+       "note": "Daily averages for July to September, and 21 December alone"
+      },
+      {
+       "type": "grouped",
+       "title": "Every large private bank lost margin",
+       "sub": "Net interest margin. Each bank defines it slightly differently, so compare the drops",
+       "keys": [
+        "Before",
+        "September 2026 quarter"
+       ],
+       "rows": [
+        {
+         "label": "ICICI, against June",
+         "v": [
+          "ic_nimj",
+          "ic_nim"
+         ]
+        },
+        {
+         "label": "HDFC Bank, against June",
+         "v": [
+          "nim_ij",
+          "nim_i"
+         ]
+        },
+        {
+         "label": "Axis, without the dollar deposits",
+         "v": [
+          "ax_nimx",
+          "ax_nim"
+         ]
+        }
+       ],
+       "note": "HDFC Bank on interest-earning assets, the closer match to peers"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The peers offer a test. Had the trouble been HDFC Bank’s own, others would have held steady. ICICI lost {{ic_dn|abs}} in the same quarter [[icici]]. Axis put a number on the cause. The deposits, and the cash left idle with them, cost it {{ax_dn|abs}}, slightly more than its whole fall in the quarter [[fin]].",
+      "This is not proven. HDFC Bank has not published its own figure, and JM Financial had expected a fall of only about {{jm_n}} [[jm]] where the bank’s asset margin fell {{nim_qoq|abs}}. Management also spoke of large one-off outflows without giving an amount [[call]]. If the December quarter’s margin stays near {{m26}} now that the cash glut has gone, our explanation is wrong or incomplete."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Over a full year, did cheaper deposits make up for lower loan rates?",
+     "short": "About two-thirds of the way. Assets earn {{dy|abs}} less, and funds cost {{dc|abs}} less.",
+     "text": [
+      "A bigger balance sheet should have added {{v_vol}} to net interest income at last year’s margin. Lower yields took back {{v_y|abs}}, and cheaper funding returned {{v_c}}. The bank ended up with {{nii_g}} growth on assets that grew by more than a tenth.",
+      "Funding costs have stopped helping, for now. They have been stuck at {{cof[2026-09]}} since March while the yield on assets kept slipping."
+     ],
+     "sure": "likely"
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "bridge",
+       "title": "Growth paid for the thinner margin",
+       "sub": "Net interest income, September 2025 quarter to September 2026 quarter, INR billion",
+       "start": {
+        "label": "2025",
+        "ref": "nii25"
+       },
+       "steps": [
+        {
+         "label": "More assets",
+         "ref": "v_vol"
+        },
+        {
+         "label": "Lower yield",
+         "ref": "v_y"
+        },
+        {
+         "label": "Cheaper funds",
+         "ref": "v_c"
+        }
+       ],
+       "end": {
+        "label": "2026",
+        "ref": "nii26"
+       },
+       "note": "Average assets are worked back from the reported margin, so the split is ours"
+      },
+      {
+       "type": "line",
+       "title": "Yields still falling, costs now flat",
+       "sub": "Percent of total assets and funds, by quarter",
+       "series": [
+        {
+         "ref": "yld",
+         "slot": 1
+        },
+        {
+         "ref": "cof",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "nav": "Growth",
+   "title": "Strip out the dollar deposits and it is growing slower than its rivals",
+   "lead": [
+    "Headline growth of {{adv_g}} in loans and {{dep_g}} in deposits looks strong. The rest of the industry had the same tailwind."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Is HDFC Bank winning or losing ground?",
+     "short": "Losing a little on loans. Its rivals and the industry are lending faster.",
+     "text": [
+      "Loans at all Indian banks grew {{sys_l}} in the year to mid-September and deposits {{sys_d}}. By the end of November loan growth was {{sys_l2}} [[mc,liq]]. HDFC Bank managed {{adv_g}}, or {{adv_x}} without loans tied to the dollar deposits [[jm]]. ICICI and Axis are well ahead on either measure.",
+      "On deposits the bank says the dollar window supplied {{dep_l}} of growth [[call]]. Take that away and {{dep_x|0}} is left, below both big rivals. Those three- to five-year deposits will not leave soon, but the window that attracted them shut on 31 August."
+     ],
+     "sure": "likely"
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "dumbbell",
+       "title": "Loan growth with and without the dollar deposits",
+       "sub": "Year to September 2026",
+       "a_name": "Without",
+       "b_name": "As reported",
+       "rows": [
+        {
+         "label": "ICICI Bank",
+         "a": "ic_lx",
+         "b": "ic_l"
+        },
+        {
+         "label": "Axis Bank",
+         "a": "ax_lx",
+         "b": "ax_l"
+        },
+        {
+         "label": "HDFC Bank",
+         "a": "adv_x",
+         "b": "adv_g"
+        }
+       ]
+      },
+      {
+       "type": "dumbbell",
+       "title": "Deposit growth with and without them",
+       "sub": "Year to September 2026",
+       "a_name": "Without",
+       "b_name": "As reported",
+       "rows": [
+        {
+         "label": "ICICI Bank",
+         "a": "ic_dx",
+         "b": "ic_d"
+        },
+        {
+         "label": "Axis Bank",
+         "a": "ax_dx",
+         "b": "ax_d"
+        },
+        {
+         "label": "HDFC Bank",
+         "a": "dep_x",
+         "b": "dep_g"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "title": "HDFC Bank beside its rivals",
+     "sub": "September 2026 quarter",
+     "entities": [
+      "HDFC Bank",
+      "ICICI Bank",
+      "Axis Bank",
+      "State Bank"
+     ],
+     "focus": "HDFC Bank",
+     "rows": [
+      {
+       "label": "Loan growth",
+       "basis": "on the year",
+       "v": [
+        "adv_g",
+        "ic_l",
+        "ax_l",
+        "sbi_l"
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Profit growth",
+       "basis": "bank only, on the year",
+       "v": [
+        "np_g",
+        "ic_pg",
+        "ax_pg",
+        null
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Net interest margin",
+       "basis": "each bank’s own definition",
+       "v": [
+        "nim_i",
+        "ic_nim",
+        "ax_nim",
+        "sbi_nim"
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Bad loan ratio",
+       "basis": "gross",
+       "v": [
+        "g26",
+        "ic_np",
+        "ax_np",
+        "sbi_np"
+       ],
+       "best": "low"
+      },
+      {
+       "label": "Price to earnings",
+       "basis": "group, last four quarters, 22 December",
+       "v": [
+        "pe_n",
+        "ppe[ICICI Bank]",
+        "ppe[Axis Bank]",
+        "ppe[State Bank]"
+       ]
+      }
+     ],
+     "note": "Peer figures come from a call transcript and the press. State Bank’s margin covers its domestic business only. We found no like-for-like profit growth for it."
+    }
+   ]
+  },
+  {
+   "id": "profit",
+   "nav": "Profit",
+   "title": "Profit is steadier than it looks, because two windfalls were stored as provisions",
+   "lead": [
+    "Profit growth of {{np_g}} is low for this bank, and last year’s numbers are unusually hard to compare. Both facts have the same root: gains that will not repeat."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did profit rise only {{np_g}} when lending income rose {{nii_g}}?",
+     "short": "Last year had {{trd25}} of trading gains. This year had {{trd26}}.",
+     "text": [
+      "When interest rates fall, the bonds a bank already owns are worth more. The 2025 cuts handed HDFC Bank such gains. With the ten-year government yield now at {{gsec}} and rising, they have mostly dried up.",
+      "Leave trading out of both years and the bank says profit grew {{npx_g}} [[q2]]. That is a fair measure of the everyday business."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Vanished trading gains ate half of the extra interest income",
+      "sub": "Net profit, September 2025 quarter to September 2026 quarter, INR billion",
+      "start": {
+       "label": "2025",
+       "ref": "np25"
+      },
+      "steps": [
+       {
+        "label": "Net interest income",
+        "ref": "d_nii"
+       },
+       {
+        "label": "Fees",
+        "ref": "d_fee"
+       },
+       {
+        "label": "Trading gains",
+        "ref": "d_trd"
+       },
+       {
+        "label": "Running costs",
+        "ref": "d_ox"
+       },
+       {
+        "label": "Tax",
+        "ref": "d_tx"
+       },
+       {
+        "label": "Everything else",
+        "ref": "d_oth"
+       }
+      ],
+      "end": {
+       "label": "2026",
+       "ref": "np26"
+      }
+     }
+    },
+    {
+     "type": "question",
+     "q": "How did half-year profit grow {{nph_g}} when income fell?",
+     "short": "Last year’s first half held a one-time gain, and the bank tucked it away as provisions.",
+     "text": [
+      "In June 2025 the bank sold shares in its consumer lender, HDB Financial Services, and booked {{gain25}}. In the same quarter it set aside {{flo25}} against loans that had not gone bad [[r2506]]. It had done the same in March 2024: a {{gain24}} gain on Credila, and {{flo24}} of provisions [[r2403]].",
+      "So this year’s missing income of {{oih_d|abs}} is matched by {{pvh_d}} of provisions not made. The practice is cautious and disclosed. It also means that provisions in those quarters say little about borrowers’ health."
+     ],
+     "sure": "firm"
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "bridge",
+       "title": "One gain gone, one provision gone",
+       "sub": "Net profit, half year to September, INR billion",
+       "start": {
+        "label": "2025",
+        "ref": "nph25"
+       },
+       "steps": [
+        {
+         "label": "Net interest income",
+         "ref": "niih_d"
+        },
+        {
+         "label": "Other income",
+         "ref": "oih_d"
+        },
+        {
+         "label": "Provisions",
+         "ref": "pvh_d"
+        },
+        {
+         "label": "Running costs",
+         "ref": "oxh_d"
+        },
+        {
+         "label": "Tax",
+         "ref": "txh_d"
+        }
+       ],
+       "end": {
+        "label": "2026",
+        "ref": "nph26"
+       }
+      },
+      {
+       "type": "grouped",
+       "title": "Twice, a windfall went straight into reserves",
+       "sub": "INR billion",
+       "keys": [
+        "One-time gain",
+        "Extra provisions"
+       ],
+       "rows": [
+        {
+         "label": "March 2024 quarter",
+         "v": [
+          "gain24",
+          "flo24"
+         ]
+        },
+        {
+         "label": "June 2025 quarter",
+         "v": [
+          "gain25",
+          "flo25"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Bank only or group?",
+     "sub": "The September quarter, INR billion. The group adds the bank’s share of its subsidiaries",
+     "cols": [
+      "Profit",
+      "Bank’s stake",
+      "Bank’s share"
+     ],
+     "collapsed": false,
+     "rows": [
+      {
+       "label": "HDFC Bank alone",
+       "v": [
+        "np26",
+        null,
+        null
+       ],
+       "bold": true
+      },
+      {
+       "label": "HDB Financial Services",
+       "v": [
+        "p_hdb",
+        "st_hdb",
+        "v_hdb"
+       ]
+      },
+      {
+       "label": "HDFC Life",
+       "v": [
+        "p_life",
+        "st_life",
+        "v_life"
+       ]
+      },
+      {
+       "label": "HDFC AMC",
+       "v": [
+        "p_amc",
+        "st_amc",
+        "v_amc"
+       ]
+      },
+      {
+       "label": "Group",
+       "v": [
+        "npc",
+        null,
+        null
+       ],
+       "bold": true
+      }
+     ],
+     "note": "The three do not add exactly to the gap of {{grp_d}} because dividends between group companies are cancelled out and smaller units are left off."
+    }
+   ]
+  },
+  {
+   "id": "credit",
+   "nav": "Bad loans",
+   "title": "Bad loans rose, even though the ratio fell to {{g26}}",
+   "lead": [
+    "Credit quality is this bank’s strongest part, though growth flatters it."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "waffle",
+      "title": "For every ₹1,000 lent, about ₹11 has gone bad",
+      "sub": "Each square is a thousandth of gross loans, September 2026",
+      "whole": "advbn",
+      "parts": [
+       {
+        "label": "Bad, already provided for",
+        "ref": "gn_cov"
+       },
+       {
+        "label": "Bad, not yet provided for",
+        "ref": "nn26"
+       }
+      ],
+      "rest": "Being repaid",
+      "unit_name": "squares"
+     },
+     "text": [
+      "A loan counts as bad once payment is 90 days late. About two-thirds of the bank’s bad loans are already covered by provisions.",
+      "Bad loans came to {{gn26}}, up {{gn_g}} in a year in which lending grew {{adv_g}}."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Are borrowers really getting healthier?",
+     "short": "The ratio does not show it. All of its improvement comes from a bigger loan book.",
+     "text": [
+      "The ratio fell from {{g25}} to {{g26}}. Set this year’s bad loans against last year’s book and it would have risen to {{gn_alt}}. New loans are rarely bad in their first year, so quick growth improves the ratio before anyone has been tested.",
+      "New bad loans do look calm. They were {{slip[Q3 2026]}} in the September quarter against {{slip[Q2 2026]}} in the one before, but June and December are the seasonal high points [[bs2306]]. The loans to watch are those to small firms, the fastest-growing group and the one least tested by higher rates."
+     ],
+     "sure": "likely"
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "line",
+       "title": "The bad loan ratio is back below its level before the merger",
+       "sub": "Percent of gross loans, period end",
+       "series": [
+        {
+         "ref": "gnpa"
+        }
+       ],
+       "events": [
+        {
+         "x": "2023-07",
+         "label": "Merger"
+        }
+       ]
+      },
+      {
+       "type": "stacked",
+       "title": "Half the provisions are not for any particular bad loan",
+       "sub": "INR billion, period end",
+       "series": [
+        {
+         "ref": "ps_s",
+         "slot": 1
+        },
+        {
+         "ref": "ps_g",
+         "slot": 2
+        },
+        {
+         "ref": "ps_c",
+         "slot": 3
+        },
+        {
+         "ref": "ps_f",
+         "slot": 4
+        }
+       ],
+       "total": "ps_t"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Those two windfalls are the reason for the thick upper layers in the chart above. Floating and contingent provisions together hold {{buf}}, more than all the bad loans on the books.",
+      "They matter because the rules change on 1 April 2027. Indian banks will have to provide for losses they expect, not only losses that have happened. For loans one to three months late the minimum rises from {{slo}} to about {{slr}}. Nomura calls HDFC Bank “largely insulated” [[ecl]], and these reserves are why."
+     ]
+    },
+    {
+     "type": "chart",
+     "flip": true,
+     "chart": {
+      "type": "bar",
+      "title": "Capital stands well above the minimum",
+      "sub": "Share of risk-weighted assets, 30 September 2026",
+      "rows": [
+       {
+        "label": "Total capital, a year ago",
+        "v": "car25"
+       },
+       {
+        "label": "Total capital, now",
+        "v": "car",
+        "highlight": true
+       },
+       {
+        "label": "Of which core equity",
+        "v": "cet"
+       },
+       {
+        "label": "Total capital required",
+        "v": "carreq"
+       }
+      ]
+     },
+     "text": [
+      "Capital is the shareholders’ money that takes losses first. The ratio has slipped by a point in a year because loans grew faster than retained profit.",
+      "A bank with much more capital than it needs earns a lower return on it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "nav": "Rates",
+   "title": "Rising rates help first, and then new deposits start to bite",
+   "lead": [
+    "The RBI has raised the repo rate by {{hikes}} since October, to {{rnow}}, after inflation passed the 6% top of its range [[rbi12b]]. Management expects the October rise to be in loan rates by December and says the margin has hit bottom [[call]]."
+   ],
+   "blocks": [
+    {
+     "type": "channels",
+     "title": "Three ways the rate rises reach HDFC Bank",
+     "items": [
+      {
+       "effect": "helps",
+       "title": "Floating loans reset within months",
+       "text": "{{m_fl}} of loans follow a benchmark rate. Across all banks, October’s rise lifted rates on existing loans by {{out_l}} and on existing time deposits by only {{out_d}} [[rbi12]]."
+      },
+      {
+       "effect": "later",
+       "title": "New deposits already cost more",
+       "text": "In the same month, rates on fresh time deposits rose {{fresh_d}} and on fresh loans {{fresh_l}} [[rbi12]]. Fresh deposits become existing ones as old ones mature."
+      },
+      {
+       "effect": "hurts",
+       "title": "The spare cash has gone",
+       "text": "By 21 December the RBI was lending banks {{durl}} [[liq]]. Banks short of cash bid up deposit rates."
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Would another year at 6% lift the margin?",
+     "short": "Yes, if less than about {{m_be|0}} of the rise reaches the cost of time deposits and borrowings.",
+     "text": [
+      "Loans that float total {{m_fl}}. Time deposits and borrowings total {{m_li}}. The second pile is bigger, but it reprices slowly, because a one-year deposit keeps its old rate until it matures. For the first few quarters the bank should gain, and the October figures for all banks agree.",
+      "Later quarters are less certain. New deposits are repricing faster than new loans, though that is one month’s evidence and covers every bank. If savers keep winning the larger increase, the benefit shrinks and could reverse."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "heatmap",
+      "title": "What {{hikes}} of rate rises would do to a year’s net interest income",
+      "sub": "INR billion, before tax. Positive helps. The outlined cell is our middle case",
+      "diverging": true,
+      "mid": 0,
+      "rows": {
+       "name": "Share of the rise passed to floating loans",
+       "values": [
+        60,
+        80,
+        100
+       ],
+       "unit": "%"
+      },
+      "cols": {
+       "name": "Share reaching time deposits and borrowings",
+       "values": [
+        20,
+        40,
+        60,
+        80,
+        100
+       ],
+       "unit": "%"
+      },
+      "f": "hikes/10000*(m_fl*row/100-m_li*col/100)",
+      "unit": "INR bn",
+      "dec": 0,
+      "base": [
+       2,
+       2
+      ],
+      "note": "The percentages are our assumptions. Bonds, cash and savings accounts are left out. A year’s net interest income runs at {{nii_yr}}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "nav": "The price",
+   "title": "Earnings are up by a quarter since the merger, and the share price has barely moved",
+   "lead": [
+    "The shares are {{px_mrg}} above their June 2023 price, on the eve of the merger. Earnings per share have grown {{eps_g|0}} since March 2023. Investors now pay a good deal less for each rupee of profit."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "The merger, a resignation and a rally",
+      "sub": "Share price in rupees, month end, adjusted for the bonus issue, dividends not included",
+      "series": [
+       {
+        "ref": "pxm"
+       }
+      ],
+      "events": [
+       {
+        "x": "2023-07",
+        "label": "Merger"
+       },
+       {
+        "x": "2026-03",
+        "label": "Chairman resigns"
+       },
+       {
+        "x": "2026-10",
+        "label": "New chief executive"
+       }
+      ],
+      "h": 320
+     },
+     "text": [
+      "From January to October 2026 the shares lost {{px_ytd|abs}}. They bottomed at {{lowp}} on 28 October, the day after the new chief executive started.",
+      "November brought a gain of {{n_tot}}, the best month since May 2009 [[btn]]."
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "bridge",
+       "title": "Earnings added, the multiple took away",
+       "sub": "Rupees a share, March 2023 to 22 December 2026",
+       "start": {
+        "label": "March 2023",
+        "ref": "px_fy[2023]"
+       },
+       "steps": [
+        {
+         "label": "Higher earnings",
+         "ref": "b_e"
+        },
+        {
+         "label": "Lower multiple",
+         "ref": "b_m"
+        }
+       ],
+       "end": {
+        "label": "Now",
+        "ref": "px"
+       },
+       "note": "Group earnings over the last four reported quarters"
+      },
+      {
+       "type": "line",
+       "title": "Price to book has almost halved since 2019",
+       "sub": "Group book value, end of March each year. Now {{pb_n}}",
+       "series": [
+        {
+         "ref": "pb"
+        }
+       ],
+       "h": 300
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "What drove the November jump?",
+     "short": "Mostly the tide. The market and the banking sector account for {{n_sh|0}} of it.",
+     "text": [
+      "Foreign investors had sold Indian shares for sixteen months. In November they bought a record {{fpi}} [[flat]]. Oil fell and the rupee rose. Nifty Bank, the index of large banks, gained {{bn}}.",
+      "The remainder, about {{n_own}} a share, belongs to HDFC Bank. The timing fits the end of the doubt over who would run it, and the claim that margins had hit bottom. The bank published no new accounts that month, so this part rests on hope until the January results."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bridge",
+      "title": "The share price in November 2026",
+      "sub": "Rupees a share, month end to month end",
+      "start": {
+       "label": "End of October",
+       "ref": "pxm[2026-10]"
+      },
+      "steps": [
+       {
+        "label": "The whole market",
+        "ref": "n_mkt"
+       },
+       {
+        "label": "Banks ahead of the market",
+        "ref": "n_bank"
+       },
+       {
+        "label": "HDFC Bank ahead of banks",
+        "ref": "n_own"
+       }
+      ],
+      "end": {
+       "label": "End of November",
+       "ref": "pxm[2026-11]"
+      }
+     }
+    },
+    {
+     "type": "question",
+     "q": "Who was selling?",
+     "short": "Foreign funds. Their holding dropped {{h_fd|abs}} in a year, to {{h_f[2026-09]}}.",
+     "text": [
+      "Indian mutual funds and insurers took the other side and now own more than foreigners do. No founder or family controls the bank, so these institutions decide who sits on its board.",
+      "Foreign selling was heaviest from January to March, when the chairman resigned. The whole market was being sold too, so we cannot say how much was a verdict on this bank. Trailing the Nifty over one, three and five years suggests that some of it was."
+     ],
+     "sure": "likely"
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "area",
+       "title": "Indian funds bought what foreigners sold",
+       "sub": "Share of all shares, end of quarter",
+       "share": true,
+       "series": [
+        {
+         "ref": "h_f",
+         "slot": 1
+        },
+        {
+         "ref": "h_d",
+         "slot": 2
+        },
+        {
+         "ref": "h_p",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "type": "grouped",
+       "title": "A long stretch behind the market",
+       "sub": "Price change to 21 October 2026, before the rally",
+       "series": [
+        {
+         "ref": "rel_h",
+         "slot": 1
+        },
+        {
+         "ref": "rel_n",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fair",
+   "nav": "What it assumes",
+   "title": "Today’s price needs a better return than the bank now earns",
+   "lead": [
+    "A bank is worth more than its book value only if it earns more on that book than shareholders demand. This one earned {{roe[2023]}} on equity in fiscal 2023, and {{roeq}} now."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "column",
+       "title": "Return on equity has slid since the merger",
+       "sub": "Fiscal years to March. The latest quarter ran at {{roeq}}",
+       "series": [
+        {
+         "ref": "roe"
+        }
+       ],
+       "highlight": [
+        "2023",
+        "2026"
+       ]
+      },
+      {
+       "type": "scatter",
+       "title": "Slow growth, middling price",
+       "sub": "Group profit growth in the September quarter against price to earnings",
+       "x_name": "Profit growth on the year",
+       "y_name": "Price to earnings",
+       "points": [
+        {
+         "label": "HDFC Bank",
+         "x": "pg[HDFC Bank]",
+         "y": "ppe[HDFC Bank]",
+         "highlight": true
+        },
+        {
+         "label": "ICICI Bank",
+         "x": "pg[ICICI Bank]",
+         "y": "ppe[ICICI Bank]"
+        },
+        {
+         "label": "Kotak Mahindra",
+         "x": "pg[Kotak Mahindra]",
+         "y": "ppe[Kotak Mahindra]"
+        },
+        {
+         "label": "Axis Bank",
+         "x": "pg[Axis Bank]",
+         "y": "ppe[Axis Bank]"
+        },
+        {
+         "label": "Federal Bank",
+         "x": "pg[Federal Bank]",
+         "y": "ppe[Federal Bank]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Suppose shareholders ask for {{coe}} a year and book value grows {{g_a}} for a long time. At that rate {{roeq}} on equity justifies about {{fair_now}} book, and the price is {{pb_n}}. To earn it, the return would need to reach about {{need|0}}. The bank last managed that in fiscal 2024.",
+      "A ten-year Indian government bond pays {{gsec}}, against an earnings yield of {{ey}} on the shares. Buyers accept less today because they expect profit to grow, and {{np_g}} is thin support for that."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "What the shares are worth depends on two numbers nobody can measure",
+      "sub": "Price to book that would be fair. Today it is {{pb_n}}",
+      "rows": {
+       "name": "Return on equity",
+       "values": [
+        12.5,
+        13.5,
+        14.5,
+        15.5,
+        16.5
+       ],
+       "unit": "%"
+      },
+      "cols": {
+       "name": "Return shareholders ask for",
+       "values": [
+        11,
+        11.5,
+        12,
+        12.5,
+        13
+       ],
+       "unit": "%"
+      },
+      "f": "(row-g_a)/(col-g_a)",
+      "unit": "x",
+      "dec": 1,
+      "base": [
+       1,
+       2
+      ],
+      "note": "Book value is assumed to grow {{g_a}} a year. This is a textbook formula, and small changes move it a long way"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "nav": "The year ahead",
+   "title": "A few tenths of a point of margin decide the next year",
+   "lead": [
+    "Each tenth of a point of margin is worth {{ten_nim}} a year before tax, or about {{ten_np}} of profit."
+   ],
+   "blocks": [
+    {
+     "type": "scenario",
+     "title": "Three versions of the next twelve months",
+     "sub": "October 2026 to September 2027, bank only. Our model, not a forecast",
+     "cols": [
+      "Deposit fight",
+      "Slow recovery",
+      "Margin restored"
+     ],
+     "base": "Slow recovery",
+     "rows": [
+      {
+       "label": "Net interest margin",
+       "v": [
+        "sm0",
+        "sm1",
+        "sm2"
+       ]
+      },
+      {
+       "label": "Credit cost, share of loans",
+       "v": [
+        "sc0",
+        "sc1",
+        "sc2"
+       ]
+      },
+      {
+       "label": "Net profit",
+       "v": [
+        "sp0",
+        "sp1",
+        "sp2"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Change from the last four quarters",
+       "v": [
+        "sg0",
+        "sg1",
+        "sg2"
+       ]
+      },
+      {
+       "label": "Return on equity",
+       "v": [
+        "sr0",
+        "sr1",
+        "sr2"
+       ],
+       "bold": true
+      }
+     ],
+     "assumptions": [
+      "Average assets grow {{as_g}} from the September quarter in every case.",
+      "Other income grows {{oi_a}} and running costs {{ox_a}} from the latest quarter’s pace. Tax takes a quarter of profit.",
+      "The latest quarter had a margin of {{m26}} and a credit cost of {{ccr}}."
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Even the best case leaves the return on equity near the level that today’s price already needs. The middle case, with the margin back to {{sm1}}, falls short of it. The rally has already paid for a recovery."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks",
+   "title": "A bidding war for deposits is the risk to watch first",
+   "lead": [
+    "Ranked by likely damage times odds. Sizes are our own sums, with the assumptions shown above."
+   ],
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "Deposits reprice faster than loans",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Lending outruns deposits across India. Banks bid for savings, the cost of time deposits rises with or ahead of the repo rate, and the margin does not recover.",
+       "size": "If all of the rate rise reached time deposits and borrowings, and only 80% reached floating loans, net interest income would fall by about {{hm_bad|abs}} a year.",
+       "trigger": "RBI’s monthly table of lending and deposit rates. Watch whether fresh deposit rates keep rising by more than fresh loan rates.",
+       "date": "2027-02-05"
+      },
+      {
+       "title": "The rally in Indian banks reverses",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Foreign funds bought at record speed in November. If American yields keep rising or oil climbs again, the same money can leave as quickly.",
+       "size": "The market and sector supplied {{n_sh|0}} of November’s gain. Each tenth of a point off the price-to-book multiple is {{pb_t}} a share, or {{pb_tp}}.",
+       "trigger": "Foreign holding in the December shareholding table, due in January. It was {{h_f[2026-09]}} in September.",
+       "date": "2027-01"
+      },
+      {
+       "title": "Our reading of the margin is wrong",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "We blame the dollar deposits for the latest slide. If the cause is weaker loan pricing or a poorer deposit mix, it will not fade as they are put to work.",
+       "size": "Failing to win back the {{nim_h|abs}} lost since March would cost {{nimlost}} a year before tax.",
+       "trigger": "The December-quarter margin on total assets. Below about 3.2% would count against us.",
+       "date": "2027-01"
+      },
+      {
+       "title": "Cash gets tight",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "The bank’s liquidity ratio, which is easily sold assets against a month of stressed outflows, is {{lcr}}. The average for all banks is {{sys_lcr|0}}. Less slack means paying up for deposits when the system is short.",
+       "size": "We cannot size this, because the bank does not publish its daily cash position. The legal minimum is 100%.",
+       "trigger": "The RBI’s 28-day loans to banks fall due on 18 and 19 January. Another large round would show the shortage lasting.",
+       "date": "2027-01-18"
+      },
+      {
+       "title": "New loans to small firms sour",
+       "odds": "low",
+       "impact": "medium",
+       "path": "Small-firm lending grew {{g_sme}}, and its borrowers now face higher rates. Trouble in new loans usually takes a year or two to show.",
+       "size": "Each extra tenth of a point of credit cost takes {{ccs}} before tax. The {{buf}} of spare provisions could absorb about eleven such years.",
+       "trigger": "New bad loans above {{slip[Q2 2026]}} in any quarter other than June or December, the seasonal highs."
+      },
+      {
+       "title": "More comes out about how the bank was run",
+       "odds": "low",
+       "impact": "medium",
+       "path": "A review by two law firms found nothing to support the former chairman’s concerns, but the chairman did not take part [[rev]]. The board has since fined two top executives, and a class action was filed in New York [[msrdc,wiki]].",
+       "size": "It cannot be sized. For scale, the shares fell {{drop19|abs}} on the day after the resignation.",
+       "trigger": "Court filings in New York, and any RBI order on the deposit-pricing case."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "title": "Almost the whole top table changed in 2026",
+     "groups": [
+      {
+       "title": "Arrived",
+       "people": [
+        {
+         "name": "Rajiv Kumar",
+         "role": "Part-time chairman",
+         "since": "July 2026",
+         "text": "Former chief election commissioner. The RBI approved a three-year term. [[chair]]"
+        },
+        {
+         "name": "Anup Bagchi",
+         "role": "Chief executive",
+         "since": "October 2026",
+         "text": "Promised on the October call to set out plans for growth, margins and quality. [[call]]"
+        }
+       ]
+      },
+      {
+       "title": "Left or leaving",
+       "people": [
+        {
+         "name": "Atanu Chakraborty",
+         "role": "Chairman until March 2026",
+         "text": "Resigned over values and ethics. A review commissioned by the bank found no support for the concerns. [[chair,rev]]"
+        },
+        {
+         "name": "Sashidhar Jagdishan",
+         "role": "Chief executive until October 2026",
+         "text": "Fined ₹1 lakh by the board in July over how a public client’s deposits were priced. The board called it overreach, not misconduct. [[msrdc]]"
+        },
+        {
+         "name": "Kaizad Bharucha",
+         "role": "Deputy managing director until December 2026",
+         "text": "Asked to retire early. [[call]]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "Dates that will settle some of this",
+     "items": [
+      {
+       "date": "2026-12-31",
+       "title": "The deputy managing director’s requested leaving date",
+       "text": "Subject to approval. A named successor would calm one worry."
+      },
+      {
+       "when": "Early January 2027",
+       "title": "December-quarter business update",
+       "text": "Loans and deposits arrive first. Look for growth without the help of the dollar window."
+      },
+      {
+       "when": "Mid to late January 2027",
+       "title": "December-quarter results",
+       "text": "The margin is the number to read first. Management has said it will be higher. The date was not announced when we wrote."
+      },
+      {
+       "date": "2027-02-05",
+       "title": "RBI decision",
+       "text": "The next meeting runs from 3 to 5 February. [[rbi12b]]"
+      },
+      {
+       "date": "2027-04-01",
+       "title": "Expected-loss provisioning begins",
+       "text": "The gap is spread over four years for capital purposes. [[ecl]]"
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "title": "How far to trust this page",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "Loans, deposits, income, bad loans and capital come from the bank’s own releases and filings.",
+        "The margin fell in two quarters without a rate cut, and rivals’ margins fell in the second of them too.",
+        "The half-year comparison is distorted by a one-time gain and matching provisions."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "Dollar deposits and idle cash caused most of the last quarter’s margin fall. Peers support this, and HDFC Bank has not published its own figure.",
+        "The split of growth into volume, yield and cost, because average assets are worked back from a rounded margin.",
+        "Margins for June 2023, September 2024 and March 2026 come from the press quoting the bank."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "We could not open the September presentation itself. Return on equity, stakes and yield on assets come from a press summary of it.",
+        "Peers’ price-to-book ratios on one consistent basis, so we compare price to earnings.",
+        "How much of the foreign selling was about this bank."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Tables",
+   "title": "The numbers in full, with the terms explained",
+   "lead": [
+    "Everything here is bank only unless marked."
+   ],
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Income statement",
+     "sub": "INR billion",
+     "cols": [
+      "Sep 2025 quarter",
+      "Jun 2026 quarter",
+      "Sep 2026 quarter",
+      "Half year 2025",
+      "Half year 2026"
+     ],
+     "rows": [
+      {
+       "label": "Interest earned",
+       "v": [
+        "ie25",
+        "iej",
+        "ie26",
+        "ieh25",
+        "ieh26"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Interest paid",
+       "v": [
+        "ix25",
+        "ixj",
+        "ix26",
+        "ixh25",
+        "ixh26"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Net interest income",
+       "v": [
+        "nii25",
+        "niij",
+        "nii26",
+        "niih25",
+        "niih26"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Other income",
+       "v": [
+        "oi25",
+        "oij",
+        "oi26",
+        "oih25",
+        "oih26"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Running costs",
+       "v": [
+        "ox25",
+        "oxj",
+        "ox26",
+        "oxh25",
+        "oxh26"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Profit before provisions",
+       "v": [
+        "ppop25",
+        "ppopj",
+        "ppop26",
+        "ppoph25",
+        "ppoph26"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Provisions",
+       "v": [
+        "pv25",
+        "pvj",
+        "pv26",
+        "pvh25",
+        "pvh26"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Pre-tax profit",
+       "v": [
+        "pbt25",
+        "pbtj",
+        "pbt26",
+        "pbth25",
+        "pbth26"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Tax",
+       "v": [
+        "tx25",
+        "txj",
+        "tx26",
+        "txh25",
+        "txh26"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Net profit",
+       "v": [
+        "np25",
+        "npj",
+        "np26",
+        "nph25",
+        "nph26"
+       ],
+       "bold": true
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Balance sheet and ratios by quarter",
+     "sub": "Period end, or the quarter to that date",
+     "cols": [
+      "Mar 2025",
+      "Jun 2025",
+      "Sep 2025",
+      "Dec 2025",
+      "Mar 2026",
+      "Jun 2026",
+      "Sep 2026"
+     ],
+     "rows": [
+      {
+       "label": "Gross loans, INR tn",
+       "v": [
+        "adv[2025-03]",
+        "adv[2025-06]",
+        "adv[2025-09]",
+        "adv[2025-12]",
+        "adv[2026-03]",
+        "adv[2026-06]",
+        "adv[2026-09]"
+       ]
+      },
+      {
+       "label": "Deposits, INR tn",
+       "v": [
+        "dep[2025-03]",
+        "dep[2025-06]",
+        "dep[2025-09]",
+        "dep[2025-12]",
+        "dep[2026-03]",
+        "dep[2026-06]",
+        "dep[2026-09]"
+       ]
+      },
+      {
+       "label": "Loans to deposits",
+       "v": [
+        "cd[2025-03]",
+        "cd[2025-06]",
+        "cd[2025-09]",
+        "cd[2025-12]",
+        "cd[2026-03]",
+        "cd[2026-06]",
+        "cd[2026-09]"
+       ]
+      },
+      {
+       "label": "Low-cost deposit share",
+       "v": [
+        "casar[2025-03]",
+        null,
+        "casar[2025-09]",
+        "casar[2025-12]",
+        null,
+        "casar[2026-06]",
+        "casar[2026-09]"
+       ]
+      },
+      {
+       "label": "Net interest margin",
+       "v": [
+        "nim[2025-03]",
+        "nim[2025-06]",
+        "nim[2025-09]",
+        "nim[2025-12]",
+        "nim[2026-03]",
+        "nim[2026-06]",
+        "nim[2026-09]"
+       ]
+      },
+      {
+       "label": "Yield on assets",
+       "v": [
+        "yld[2025-03]",
+        "yld[2025-06]",
+        "yld[2025-09]",
+        "yld[2025-12]",
+        "yld[2026-03]",
+        "yld[2026-06]",
+        "yld[2026-09]"
+       ]
+      },
+      {
+       "label": "Cost of funds",
+       "v": [
+        "cof[2025-03]",
+        "cof[2025-06]",
+        "cof[2025-09]",
+        "cof[2025-12]",
+        "cof[2026-03]",
+        "cof[2026-06]",
+        "cof[2026-09]"
+       ]
+      },
+      {
+       "label": "Bad loan ratio",
+       "v": [
+        "gnpa[2025-03]",
+        "gnpa[2025-06]",
+        "gnpa[2025-09]",
+        "gnpa[2025-12]",
+        "gnpa[2026-03]",
+        "gnpa[2026-06]",
+        "gnpa[2026-09]"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Group value per share by fiscal year",
+     "sub": "Years to March, adjusted for the bonus issue",
+     "cols": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "rows": [
+      {
+       "label": "Earnings per share",
+       "ref": "eps_c"
+      },
+      {
+       "label": "Book value per share",
+       "ref": "bvps"
+      },
+      {
+       "label": "Share price at year end",
+       "ref": "px_fy"
+      },
+      {
+       "label": "Price to earnings",
+       "ref": "pe"
+      },
+      {
+       "label": "Price to book",
+       "ref": "pb"
+      }
+     ]
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "Net interest margin",
+       "text": "Interest earned less interest paid, as a yearly share of assets. This page uses total assets, as the bank’s headline does."
+      },
+      {
+       "term": "Repo rate",
+       "text": "The rate at which the RBI lends to banks. Most new Indian home and small-business loans follow it."
+      },
+      {
+       "term": "Basis point (bp)",
+       "text": "One hundredth of a percentage point."
+      },
+      {
+       "term": "Low-cost deposits",
+       "text": "Current and savings accounts, known in India as CASA."
+      },
+      {
+       "term": "FCNR(B) deposit",
+       "text": "A foreign-currency time deposit held in India by an Indian living abroad."
+      },
+      {
+       "term": "Swap",
+       "text": "Here, a deal in which a bank hands dollars to the RBI for rupees and agrees to reverse it later."
+      },
+      {
+       "term": "Provisions",
+       "text": "Money set aside for loan losses. Specific ones cover known bad loans. Floating and contingent ones are kept for surprises."
+      },
+      {
+       "term": "Bad loan ratio",
+       "text": "Loans at least 90 days late, as a share of all loans. Also called gross NPA."
+      },
+      {
+       "term": "Credit cost",
+       "text": "Provisions made in a period, as a yearly share of loans."
+      },
+      {
+       "term": "Return on equity",
+       "text": "Yearly profit divided by shareholders’ money."
+      },
+      {
+       "term": "Price to book",
+       "text": "Market value divided by shareholders’ money."
+      },
+      {
+       "term": "Bonus issue",
+       "text": "Free extra shares for existing holders. The price adjusts, and nobody gains or loses."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

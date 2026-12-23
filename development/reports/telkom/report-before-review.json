@@ -1,0 +1,5296 @@
+{
+ "meta": {
+  "title": "Telkom Indonesia: more revenue, less profit",
+  "instrument": "Telkom Indonesia",
+  "ticker": "TLKM",
+  "module": "operating_company",
+  "sector": "Telecommunications",
+  "country": "Indonesia",
+  "currency": "IDR",
+  "as_of": "2026-12-23",
+  "search": "A deep look at Telkom Indonesia's results to September 2026. It explains why profit fell while sales rose, how the mobile price war eased, and whether cash covers the dividend. It also covers the restated accounts, the tax dispute and the share price.",
+  "allow": [
+   "16 percent",
+   "25 years",
+   "for each 100 invested"
+  ]
+ },
+ "sources": {
+  "fs9": {
+   "title": "Consolidated financial statements, nine months to 30 September 2026 (unaudited)",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1793379510627_original_Financial-Statements-Unaudited-3Q-2026.pdf",
+   "date": "2026-10-30",
+   "primary": true,
+   "short": "Telkom 9M 2026 accounts"
+  },
+  "im9": {
+   "title": "9M 2026 corporate presentation and info memo, 17 November version",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1794908459970_original_9M26-Corpres-Infomemo-261117.pdf",
+   "date": "2026-11-17",
+   "primary": true,
+   "short": "Telkom 9M 2026 info memo"
+  },
+  "h1a": {
+   "title": "Consolidated financial statements, six months to 30 June 2026 (unaudited, first filing)",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1785496444169_original_Telkom-FS-English-TW-II-2026.pdf",
+   "date": "2026-07-31",
+   "primary": true,
+   "short": "Telkom 1H 2026, first filing"
+  },
+  "h1b": {
+   "title": "Consolidated financial statements, six months to 30 June 2026 (limited review, restated)",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1795574328532_original_Financial-Statements-Unaudited-2Q-2026-Limited-Review.pdf",
+   "date": "2026-11-24",
+   "primary": true,
+   "short": "Telkom 1H 2026, reviewed"
+  },
+  "q1": {
+   "title": "Consolidated financial statements, three months to 31 March 2026 (unaudited)",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1780050217919_original_TW-I-2026-FS-Konsolidasian-Telkom-Eng.pdf",
+   "date": "2026-05-29",
+   "primary": true,
+   "short": "Telkom 1Q 2026 accounts"
+  },
+  "fy": {
+   "title": "Consolidated financial statements 2025 (audited)",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1778544447359_original_LK-Konsolidasian-Telkom-Tahun-2025-Audited-Eng.pdf",
+   "date": "2026-05-11",
+   "primary": true,
+   "short": "Telkom 2025 accounts"
+  },
+  "imfy": {
+   "title": "FY 2025 corporate presentation and info memo",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1780929942193_original_TLKM-FY25-Corporate-Presentation.pdf",
+   "date": "2026-06-08",
+   "primary": true,
+   "short": "Telkom FY 2025 info memo"
+  },
+  "hl": {
+   "title": "Financial highlights 2018 to 2025",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/sites/investor-relations/en_US/page/financial-highlights-542",
+   "date": "2026-05",
+   "primary": true,
+   "short": "Telkom financial highlights"
+  },
+  "ar": {
+   "title": "Annual report 2025, pages 144 to 173",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/image_upload/page/1787711081597_original_C-2-2-Annual-Report-FY-2025-page-144-173.pdf",
+   "date": "2026-05-12",
+   "primary": true,
+   "short": "Telkom annual report 2025"
+  },
+  "k6": {
+   "title": "Form 6-K on the SEC and DOJ inquiries and non-reliance on 2023 and 2024 accounts",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1773209113991_original_20260310-Pelaporan-Form-6-K-web.pdf",
+   "date": "2026-03-10",
+   "primary": true,
+   "short": "Telkom Form 6-K"
+  },
+  "infra": {
+   "title": "Information to shareholders on the second fibre spin-off",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1786097765609_original_INFRACO-2-0-ENG.pdf",
+   "date": "2026-08",
+   "primary": true,
+   "short": "Telkom fibre circular"
+  },
+  "msci": {
+   "title": "MSCI consults on reclassifying the MSCI Indonesia Indexes to Standalone Market status",
+   "publisher": "MSCI",
+   "url": "https://www.msci.com/downloads/documents/press-releases/media-room/Indonesia_PR_Oct_26.pdf",
+   "date": "2026-10-15",
+   "primary": true,
+   "short": "MSCI"
+  },
+  "blt": {
+   "title": "Laba Bersih Telkom (TLKM) Jadi Rp9,96 Triliun Semester I-2026",
+   "publisher": "Bloomberg Technoz",
+   "url": "https://www.bloombergtechnoz.com/detail-news/128852/laba-bersih-telkom-tlkm-jadi-rp9-96-triliun-semester-i-2026/2",
+   "date": "2026-11-25",
+   "primary": false,
+   "lang": "id"
+  },
+  "b_ops": {
+   "title": "Pelanggan Operator Menyusut, ARPU dan Pendapatan Justru Tumbuh",
+   "publisher": "Bisnis.com",
+   "url": "https://teknologi.bisnis.com/read/20261119/101/2022738/pelanggan-operator-menyusut-arpu-dan-pendapatan-justru-tumbuh",
+   "date": "2026-11-19",
+   "primary": false,
+   "short": "Bisnis.com, operators",
+   "lang": "id"
+  },
+  "b_isat": {
+   "title": "Indosat Raup Pendapatan Rp45,75 Triliun, ARPU dan Trafik Data Melesat",
+   "publisher": "Bisnis.com",
+   "url": "https://teknologi.bisnis.com/read/20261108/101/2019439/indosat-raup-pendapatan-rp4575-triliun-arpu-dan-trafik-data-melesat",
+   "date": "2026-11-08",
+   "primary": false,
+   "lang": "id"
+  },
+  "d_isat": {
+   "title": "Indosat Profit Surges as of Q3 2026, Highest in Five Years",
+   "publisher": "Databoks",
+   "url": "https://databoks.katadata.co.id/en/market/statistics/6afcf8eea4684/indosat-profit-surges-372-as-of-q3-2026-highest-in-five-years",
+   "date": "2026-11-18",
+   "primary": false
+  },
+  "xl": {
+   "title": "XLSMART bukukan pendapatan Rp35,77 triliun, tumbuh 17% hingga September 2026",
+   "publisher": "IndoTelko",
+   "url": "https://www.indotelko.com/amp/read/1795011568/xlsmart-bukukan-pendapatan-rp3577-triliun-tumbuh-17-hingga-september-2026",
+   "date": "2026-11-18",
+   "primary": false,
+   "lang": "id"
+  },
+  "xlq": {
+   "title": "XLSMART Q3 2026 earnings summary",
+   "publisher": "Quartr",
+   "url": "https://quartr.com/events/pt-xlsmart-telecom-sejahtera-tbk-excl-q3-2026_FLGUfbh7",
+   "date": "2026-11",
+   "primary": false
+  },
+  "sim": {
+   "title": "Pelanggan Seluler Susut Jadi 297 Juta, ARPU Operator Naik Usai Registrasi Biometrik",
+   "publisher": "Bisnis.com",
+   "url": "https://teknologi.bisnis.com/read/20261113/101/2021204/pelanggan-seluler-susut-jadi-297-juta-arpu-operator-naik-usai-registrasi-biometrik",
+   "date": "2026-11-13",
+   "primary": false,
+   "short": "Bisnis.com, citing Komdigi",
+   "lang": "id"
+  },
+  "spec": {
+   "title": "Frekuensi 700 MHz & 2,6 GHz: hasil lelang",
+   "publisher": "Bisnis.com",
+   "url": "https://teknologi.bisnis.com/read/20260710/101/1987261/frekuensi-700-mhz-26-ghz-xlsmart-rogoh-rp129-trilun-telkomsel-rp118-triliun",
+   "date": "2026-07-10",
+   "primary": false,
+   "lang": "id"
+  },
+  "mk": {
+   "title": "Analis Ungkap Dampak Putusan MK Kuota Internet Hangus ke Bisnis Operator Seluler",
+   "publisher": "Katadata",
+   "url": "https://katadata.co.id/digital/teknologi/6a68b11dd56a5/analis-ungkap-dampak-putusan-mk-kuota-internet-hangus-ke-bisnis-operator-seluler",
+   "date": "2026-07-28",
+   "primary": false,
+   "lang": "id"
+  },
+  "px": {
+   "title": "IHSG Ditutup Melemah ke 5.186,45, Terganjal Laju TLKM & AMMN Cs",
+   "publisher": "Bisnis.com",
+   "url": "https://market.bisnis.com/read/20261222/7/2031550/ihsg-ditutup-melemah-ke-518645-terganjal-laju-tlkm-ammn-cs",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "Bisnis.com, 22 Dec close",
+   "lang": "id"
+  },
+  "inv": {
+   "title": "Telkom Indonesia (TLKM) historical data",
+   "publisher": "Investing.com",
+   "url": "https://www.investing.com/equities/telkom-indones-historical-data",
+   "date": "2026-10-24",
+   "primary": false
+  },
+  "dt": {
+   "title": "Saham Telkom Turun Nyaris 12%, Ada Apa?",
+   "publisher": "detikFinance",
+   "url": "https://finance.detik.com/bursa-dan-valas/d-8522724/saham-telkom-turun-nyaris-12-ada-apa",
+   "date": "2026-06-08",
+   "primary": false,
+   "lang": "id"
+  },
+  "i25": {
+   "title": "IHSG Ditutup Kinclong ke Level 8.646,94 pada Akhir 2025",
+   "publisher": "Bisnis.com",
+   "url": "https://market.bisnis.com/read/20251230/7/1940522/ihsg-ditutup-kinclong-ke-level-864694-pada-akhir-2025",
+   "date": "2025-12-30",
+   "primary": false,
+   "lang": "id"
+  },
+  "emt": {
+   "title": "RUPSLB Telkom: Dian Siswarini Digantikan Nanang Hendarno",
+   "publisher": "Emiten.org",
+   "url": "https://www.emiten.org/berita/rupslb-telkom-dian-siswarini-nanang-hendarno-asing-net-sell-rp161-triliun",
+   "date": "2026-10-01",
+   "primary": false,
+   "lang": "id"
+  },
+  "i19": {
+   "title": "IHSG Babak Belur Dihantam MSCI, Hari Ini Merosot 3,64 ke 4.996",
+   "publisher": "RCTI+ / Sindonews",
+   "url": "https://www.rctiplus.com/news/detail/ekonomi/5497471/ihsg-babak-belur-dihantam-msci--hari-ini-merosot-3-64-ke-4-996",
+   "date": "2026-10-19",
+   "primary": false,
+   "lang": "id"
+  },
+  "bb": {
+   "title": "Telkom (TLKM) Percepat Buyback, Harga Saham Melejit 16 Persen",
+   "publisher": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/telkom-tlkm-percepat-buyback-harga-saham-melejit-16-persen",
+   "date": "2026-10-20",
+   "primary": false,
+   "lang": "id"
+  },
+  "cr": {
+   "title": "TLK monthly total returns",
+   "publisher": "Chartrow",
+   "url": "https://chartrow.com/quote/tlk/monthly-returns",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "kb": {
+   "title": "Telkom Indonesia company report, 1H 2026",
+   "publisher": "KB Valbury Sekuritas",
+   "url": "https://www.kbvalbury.com/cfind/source/files/tlkm-1h26-260803.pdf",
+   "date": "2026-08-03",
+   "primary": false
+  },
+  "sub": {
+   "title": "Telkom Indonesia (TLKM/TLK): 9x P/E, 11% dividend",
+   "publisher": "No Brainer Investments",
+   "url": "https://nobrainerinvestments.substack.com/p/telkom-indonesia-tlkmtlk-9x-pe-11",
+   "date": "2026-11-05",
+   "primary": false
+  },
+  "y10": {
+   "title": "Imbal Hasil SBN 10 Tahun Tembus 8,13%",
+   "publisher": "Data Satu",
+   "url": "https://datasatu.com/ekonomi/2821376/imbal-hasil-sbn-10-tahun-tembus-813-mendekati-level-tertinggi-pandemi-2020",
+   "date": "2026-12-16",
+   "primary": false,
+   "lang": "id"
+  },
+  "bi": {
+   "title": "BI Rate Naik Lagi, Ini Daftar Kenaikannya Sepanjang 2026",
+   "publisher": "RMOL",
+   "url": "https://rmol.id/read/2026/12/16/732035/bi-rate-naik-lagi-ini-daftar-kenaikannya-sepanjang-2026",
+   "date": "2026-12-16",
+   "primary": false,
+   "lang": "id"
+  },
+  "brd": {
+   "title": "Nanang Hendarno Jadi Direktur Utama, Ini Susunan Pengurus Terbaru Telkom",
+   "publisher": "Liputan6",
+   "url": "https://www.liputan6.com/bisnis/read/8303232/nanang-hendarno-jadi-direktur-utama-ini-susunan-pengurus-terbaru-telkom",
+   "date": "2026-09-30",
+   "primary": false,
+   "lang": "id"
+  },
+  "mrg": {
+   "title": "Direstui, Merger Operator XLSmart Resmi Beroperasi 16 April 2025",
+   "publisher": "detikInet",
+   "url": "https://inet.detik.com/telecommunication/d-7841280/direstui-merger-operator-xlsmart-resmi-beroperasi-16-april-2025",
+   "date": "2025-03-25",
+   "primary": false,
+   "lang": "id"
+  },
+  "lr": {
+   "title": "Telkom Indonesia completes $4.8B InfraCo spinoff",
+   "publisher": "Light Reading",
+   "url": "https://www.lightreading.com/business-transformation/telkom-indonesia-completes-4-8b-infraco-spin-off",
+   "date": "2026-10",
+   "primary": false
+  },
+  "im1": {
+   "title": "1H 2026 corporate presentation and info memo",
+   "publisher": "Telkom Indonesia",
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1788315630312_original_260902-TLKM-1H26-Corporate-Presentation-Infomemo.pdf",
+   "date": "2026-09-02",
+   "primary": true,
+   "short": "Telkom 1H 2026 info memo"
+  }
+ },
+ "facts": {
+  "rev5": {
+   "name": "Revenue",
+   "v": 109.617,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "rev6": {
+   "name": "Revenue",
+   "v": 113.502,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "om5": {
+   "name": "Network and maintenance costs",
+   "v": 30.284,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "om6": {
+   "name": "Network and maintenance costs",
+   "v": 32.088,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "da5": {
+   "name": "Depreciation and amortisation",
+   "v": 25.996,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "da6": {
+   "name": "Depreciation and amortisation",
+   "v": 25.77,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "pe5": {
+   "name": "Staff costs",
+   "v": 11.903,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "pe6": {
+   "name": "Staff costs",
+   "v": 11.681,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "ga5": {
+   "name": "General and administrative costs",
+   "v": 5.003,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "ga6": {
+   "name": "General and administrative costs",
+   "v": 5.961,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "ic5": {
+   "name": "Interconnection costs",
+   "v": 5.661,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "ic6": {
+   "name": "Interconnection costs",
+   "v": 5.742,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "mk5": {
+   "name": "Marketing costs",
+   "v": 2.378,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "mk6": {
+   "name": "Marketing costs",
+   "v": 2.543,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "fv5": {
+   "name": "Paper loss on investments",
+   "v": 0.36,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "fv6": {
+   "name": "Paper loss on investments",
+   "v": 1.663,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "op5": {
+   "name": "Operating profit",
+   "v": 28.244,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "op6": {
+   "name": "Operating profit",
+   "v": 27.999,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "ebt5": {
+   "name": "Profit before tax",
+   "v": 25.493,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "ebt6": {
+   "name": "Profit before tax",
+   "v": 25.726,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "tax5": {
+   "name": "Income tax",
+   "v": 5.651,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "tax6": {
+   "name": "Income tax",
+   "v": 6.264,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "pfp5": {
+   "name": "Profit for the period",
+   "v": 19.842,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "pfp6": {
+   "name": "Profit for the period",
+   "v": 19.462,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "ni5": {
+   "name": "Profit for Telkom shareholders",
+   "v": 15.031,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "ni6": {
+   "name": "Profit for Telkom shareholders",
+   "v": 14.446,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "mi5": {
+   "name": "Profit for minority owners",
+   "v": 4.811,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "mi6": {
+   "name": "Profit for minority owners",
+   "v": 5.016,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "rev_g": {
+   "name": "Revenue growth",
+   "f": "pct(rev6,rev5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "ni_g": {
+   "name": "Reported profit growth",
+   "f": "pct(ni6,ni5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "nn5": {
+   "name": "Profit after management's adjustments",
+   "v": 15.906,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported",
+   "note": "Management removes accelerated depreciation, investment marks and similar items"
+  },
+  "nn6": {
+   "name": "Profit after management's adjustments",
+   "v": 16.533,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported",
+   "note": "Management removes extra depreciation, investment losses, advisory fees, a transfer tax charge and a divestment gain"
+  },
+  "nn_g": {
+   "name": "Adjusted profit growth",
+   "f": "pct(nn6,nn5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "gap6": {
+   "name": "Adjusted less reported profit",
+   "f": "nn6-ni6",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "xd5": {
+   "name": "Extra depreciation from shorter asset lives, before tax",
+   "v": 0.771,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported",
+   "note": "Pre-tax basis is our reading: 771 plus the 361 of net investment losses, after tax and minorities, gives the gap between the reported and adjusted profit"
+  },
+  "xd6": {
+   "name": "Extra depreciation from shorter asset lives, before tax",
+   "v": 1.171,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported",
+   "note": "The presentation text rounds this to 1.2"
+  },
+  "tx": {
+   "name": "Tax rate assumed",
+   "v": 22,
+   "unit": "%",
+   "period": "2026",
+   "grade": "estimate",
+   "note": "Indonesian headline corporate rate; the holding company itself pays a lower rate"
+  },
+  "mid5": {
+   "name": "Adjusted profit with the extra depreciation left in",
+   "f": "nn5-xd5*(1-tx/100)",
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "note": "Our version: tax at the headline rate, minority share ignored"
+  },
+  "mid6": {
+   "name": "Adjusted profit with the extra depreciation left in",
+   "f": "nn6-xd6*(1-tx/100)",
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "note": "Our version: tax at the headline rate, minority share ignored"
+  },
+  "mid_g": {
+   "name": "Growth with the extra depreciation left in",
+   "f": "pct(mid6,mid5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "st_inv": {
+   "name": "Paper losses on GoTo and other holdings, after tax",
+   "v": 1.2,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported",
+   "note": "The info memo rounds this to one decimal"
+  },
+  "st_adv": {
+   "name": "Advisory fees, before tax",
+   "v": 0.22,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "st_dtl": {
+   "name": "Tax charge on moving the fibre",
+   "v": 0.18,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "st_med": {
+   "name": "Gain on selling AdMedika, after tax",
+   "v": -0.429,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "st_tax": {
+   "name": "Tax, minority share and rounding",
+   "f": "nn6-ni6-st_inv-st_adv-st_dtl-st_med-xd6",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "b_rev": {
+   "name": "More revenue",
+   "f": "rev6-rev5",
+   "unit": "IDR tn"
+  },
+  "b_om": {
+   "name": "Network and spectrum costs",
+   "f": "om5-om6",
+   "unit": "IDR tn"
+  },
+  "b_ga": {
+   "name": "Overheads and advisers",
+   "f": "ga5-ga6",
+   "unit": "IDR tn"
+  },
+  "b_fv": {
+   "name": "Paper losses on investments",
+   "f": "fv5-fv6",
+   "unit": "IDR tn"
+  },
+  "b_tax": {
+   "name": "Higher income tax",
+   "f": "tax5-tax6",
+   "unit": "IDR tn"
+  },
+  "b_mi": {
+   "name": "Minority owners",
+   "f": "mi5-mi6",
+   "unit": "IDR tn"
+  },
+  "b_da": {
+   "name": "Depreciation and staff",
+   "f": "da5-da6+pe5-pe6",
+   "unit": "IDR tn"
+  },
+  "b_rest": {
+   "name": "Finance costs and all other lines",
+   "f": "ni6-ni5-b_rev-b_om-b_ga-b_fv-b_tax-b_mi-b_da",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "om_g": {
+   "name": "Growth in network costs",
+   "f": "pct(om6,om5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "ga_g": {
+   "name": "Growth in overheads",
+   "f": "pct(ga6,ga5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "fc5": {
+   "name": "Finance cost",
+   "v": 4.031,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "fc6": {
+   "name": "Finance cost",
+   "v": 3.461,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "fc_d": {
+   "name": "Fall in finance cost",
+   "f": "fc5-fc6",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "oinv": {
+   "name": "Paper loss on other holdings",
+   "v": 0.904,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "gp25": {
+   "name": "GoTo share price",
+   "v": 64,
+   "unit": "IDR",
+   "period": "2025-12-31",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "gp26": {
+   "name": "GoTo share price",
+   "v": 32,
+   "unit": "IDR",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "qrev": {
+   "name": "Revenue by quarter",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    36.639,
+    36.365,
+    36.613,
+    37.125,
+    37.189,
+    38.689,
+    37.624
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "q1",
+    "h1a",
+    "fs9",
+    "fy",
+    "imfy"
+   ],
+   "grade": "reported",
+   "note": "Second and fourth quarters are differences between cumulative filings"
+  },
+  "qeb": {
+   "name": "EBITDA by quarter",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    18.232,
+    17.869,
+    18.287,
+    17.852,
+    17.97,
+    19.494,
+    18.023
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "q1",
+    "h1a",
+    "fs9",
+    "fy",
+    "imfy"
+   ],
+   "grade": "reported",
+   "note": "Revenue less the five cash cost lines, which reproduces the EBITDA Telkom reports"
+  },
+  "qm": {
+   "name": "EBITDA margin by quarter",
+   "f": "share(qeb,qrev)",
+   "unit": "%"
+  },
+  "eb5": {
+   "name": "EBITDA",
+   "v": 54.388,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "eb6": {
+   "name": "EBITDA",
+   "v": 55.487,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ebm5": {
+   "name": "EBITDA margin",
+   "f": "share(eb5,rev5)",
+   "unit": "%",
+   "period": "9M 2025"
+  },
+  "ebm6": {
+   "name": "EBITDA margin",
+   "f": "share(eb6,rev6)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "qni": {
+   "name": "Profit for shareholders, as first filed",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    5.549,
+    4.924,
+    4.558,
+    2.783,
+    4.344,
+    6.279,
+    3.823
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "q1",
+    "h1a",
+    "fs9",
+    "fy"
+   ],
+   "grade": "reported",
+   "note": "2025 quarters on the restated basis used as comparatives in 2026; later quarters are differences between cumulative filings"
+  },
+  "h5a": {
+   "name": "First half 2025, first filing",
+   "v": 10.473,
+   "unit": "IDR tn",
+   "period": "1H 2025",
+   "src": "h1a",
+   "grade": "reported"
+  },
+  "h6a": {
+   "name": "First half 2026, first filing",
+   "v": 10.623,
+   "unit": "IDR tn",
+   "period": "1H 2026",
+   "src": "h1a",
+   "grade": "reported"
+  },
+  "h5b": {
+   "name": "First half 2025, after review",
+   "v": 10.783,
+   "unit": "IDR tn",
+   "period": "1H 2025",
+   "src": "h1b",
+   "grade": "reported"
+  },
+  "h6b": {
+   "name": "First half 2026, after review",
+   "v": 9.956,
+   "unit": "IDR tn",
+   "period": "1H 2026",
+   "src": "h1b",
+   "grade": "reported"
+  },
+  "hga": {
+   "name": "First-half profit growth, first filing",
+   "f": "pct(h6a,h5a)",
+   "unit": "%",
+   "period": "1H 2026"
+  },
+  "hgb": {
+   "name": "First-half profit growth, after review",
+   "f": "pct(h6b,h5b)",
+   "unit": "%",
+   "period": "1H 2026"
+  },
+  "hcut": {
+   "name": "Cut to first-half 2026 profit",
+   "f": "h6b-h6a",
+   "unit": "IDR tn",
+   "period": "1H 2026"
+  },
+  "hup": {
+   "name": "Rise in first-half 2025 profit",
+   "f": "h5b-h5a",
+   "unit": "IDR tn",
+   "period": "1H 2025"
+  },
+  "hfa": {
+   "name": "Paper loss on investments, first filing",
+   "v": 0.335,
+   "unit": "IDR tn",
+   "period": "1H 2026",
+   "src": "h1a",
+   "grade": "reported"
+  },
+  "hfb": {
+   "name": "Paper loss on investments, after review",
+   "v": 1.236,
+   "unit": "IDR tn",
+   "period": "1H 2026",
+   "src": "h1b",
+   "grade": "reported"
+  },
+  "hfd": {
+   "name": "Loss added to the first half",
+   "f": "hfb-hfa",
+   "unit": "IDR tn",
+   "period": "1H 2026"
+  },
+  "q3a": {
+   "name": "Third-quarter profit on the first filing",
+   "f": "ni6-h6a",
+   "unit": "IDR tn",
+   "period": "Q3 2026"
+  },
+  "q3b": {
+   "name": "Third-quarter profit on the reviewed first half",
+   "f": "ni6-h6b",
+   "unit": "IDR tn",
+   "period": "Q3 2026",
+   "note": "Assumes the nine-month total stands"
+  },
+  "q2a": {
+   "name": "Second-quarter profit on the first filing",
+   "f": "h6a-q1n",
+   "unit": "IDR tn",
+   "period": "Q2 2026"
+  },
+  "q2b": {
+   "name": "Second-quarter profit on the reviewed first half",
+   "f": "h6b-q1n",
+   "unit": "IDR tn",
+   "period": "Q2 2026",
+   "note": "Assumes the first quarter stands"
+  },
+  "q1n": {
+   "name": "First-quarter profit",
+   "v": 4.344,
+   "unit": "IDR tn",
+   "period": "Q1 2026",
+   "src": "q1",
+   "grade": "reported"
+  },
+  "ann": {
+   "name": "Profit for shareholders, as first published",
+   "x": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    18.032,
+    18.663,
+    20.804,
+    24.76,
+    20.753,
+    24.56,
+    23.649,
+    17.814
+   ],
+   "unit": "IDR tn",
+   "src": "hl",
+   "grade": "reported"
+  },
+  "annr": {
+   "name": "Restated for shorter asset lives",
+   "x": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    23.2,
+    22.403,
+    17.814
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "imfy",
+    "fy"
+   ],
+   "grade": "reported",
+   "note": "2023 is rounded in the info memo"
+  },
+  "arev": {
+   "name": "Revenue",
+   "x": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    130.784,
+    135.567,
+    136.462,
+    143.21,
+    147.306,
+    149.216,
+    149.967,
+    146.742
+   ],
+   "unit": "IDR tn",
+   "src": "hl",
+   "grade": "reported"
+  },
+  "aeb": {
+   "name": "EBITDA",
+   "x": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    59.181,
+    64.832,
+    72.08,
+    75.723,
+    78.992,
+    77.579,
+    75.029,
+    72.24
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "hl",
+    "fy"
+   ],
+   "grade": "reported",
+   "note": "2024 restated; earlier years as published"
+  },
+  "aebm": {
+   "name": "EBITDA margin",
+   "f": "share(aeb,arev)",
+   "unit": "%"
+  },
+  "acx": {
+   "name": "Capital spending",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    33.4,
+    37.2,
+    36.0,
+    28.0,
+    27.5
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "imfy",
+    "im9"
+   ],
+   "grade": "reported"
+  },
+  "ac2": {
+   "name": "Capital spending as a share of revenue",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    23.3,
+    25.2,
+    24.1,
+    18.6,
+    18.8
+   ],
+   "unit": "%",
+   "src": [
+    "imfy",
+    "im9"
+   ],
+   "grade": "reported"
+  },
+  "da24": {
+   "name": "Depreciation and amortisation",
+   "v": 34.181,
+   "unit": "IDR tn",
+   "period": "2024",
+   "src": "fy",
+   "grade": "reported"
+  },
+  "da25": {
+   "name": "Depreciation and amortisation",
+   "v": 37.649,
+   "unit": "IDR tn",
+   "period": "2025",
+   "src": "fy",
+   "grade": "reported"
+  },
+  "da_d": {
+   "name": "Rise in depreciation",
+   "f": "da25-da24",
+   "unit": "IDR tn",
+   "period": "2025"
+  },
+  "ni25g": {
+   "name": "Change in restated profit",
+   "f": "pct(annr[2025],annr[2024])",
+   "unit": "%",
+   "period": "2025"
+  },
+  "rev25g": {
+   "name": "Revenue change in 2025",
+   "f": "pct(arev[2025],arev[2024])",
+   "unit": "%",
+   "period": "2025"
+  },
+  "ppe": {
+   "name": "Cut to end-2024 fixed assets",
+   "v": 10.231,
+   "unit": "IDR tn",
+   "period": "2024-12-31",
+   "src": "imfy",
+   "grade": "reported"
+  },
+  "pay": {
+   "name": "Mobile data carried",
+   "x": [
+    "Q1 2023",
+    "Q2 2023",
+    "Q3 2023",
+    "Q4 2023",
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    4119,
+    4406,
+    4419,
+    4538,
+    4711,
+    4814,
+    5028,
+    5355,
+    5643,
+    5798,
+    5622,
+    5832,
+    5770,
+    5758,
+    5803
+   ],
+   "unit": "PB",
+   "src": [
+    "imfy",
+    "im9"
+   ],
+   "grade": "reported"
+  },
+  "yld": {
+   "name": "Revenue per megabyte",
+   "x": [
+    "Q1 2023",
+    "Q2 2023",
+    "Q3 2023",
+    "Q4 2023",
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    4.1,
+    4.1,
+    3.9,
+    3.9,
+    3.7,
+    3.6,
+    3.33,
+    3.22,
+    2.89,
+    2.75,
+    3.05,
+    3.07,
+    3.12,
+    3.1,
+    3.03
+   ],
+   "unit": "IDR /MB",
+   "src": [
+    "imfy",
+    "im9"
+   ],
+   "grade": "reported",
+   "dec": 2,
+   "note": "One decimal until Q2 2024"
+  },
+  "cus": {
+   "name": "Mobile customers",
+   "x": [
+    "Q1 2023",
+    "Q2 2023",
+    "Q3 2023",
+    "Q4 2023",
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    151.1,
+    153.3,
+    158.3,
+    159.3,
+    159.7,
+    159.9,
+    158.4,
+    159.4,
+    158.8,
+    158.4,
+    157.6,
+    156.1,
+    153.7,
+    153.5,
+    151.1
+   ],
+   "unit": "m",
+   "src": [
+    "imfy",
+    "im9"
+   ],
+   "grade": "reported"
+  },
+  "arpu": {
+   "name": "Monthly revenue per customer",
+   "x": [
+    "Q1 2023",
+    "Q2 2023",
+    "Q3 2023",
+    "Q4 2023",
+    "Q1 2024",
+    "Q2 2024",
+    "Q3 2024",
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    45.3,
+    49.7,
+    48.6,
+    46.5,
+    45.3,
+    45.0,
+    43.1,
+    44.0,
+    42.4,
+    41.3,
+    43.4,
+    45.0,
+    45.1,
+    46.0,
+    44.9
+   ],
+   "unit": "IDR k",
+   "src": [
+    "imfy",
+    "im9"
+   ],
+   "grade": "reported"
+  },
+  "payi": {
+   "name": "Data carried",
+   "f": "index(pay,100)",
+   "unit": ""
+  },
+  "yldi": {
+   "name": "Revenue per megabyte",
+   "f": "index(yld,100)",
+   "unit": ""
+  },
+  "dr": {
+   "name": "Data revenue implied",
+   "f": "pay*yld/1000",
+   "unit": "IDR tn"
+  },
+  "dri": {
+   "name": "Data revenue implied",
+   "f": "index(dr,100)",
+   "unit": ""
+  },
+  "pay23": {
+   "name": "Data carried",
+   "f": "pay[Q1 2023]+pay[Q2 2023]+pay[Q3 2023]+pay[Q4 2023]",
+   "unit": "PB",
+   "period": "2023"
+  },
+  "pay25": {
+   "name": "Data carried",
+   "f": "pay[Q1 2025]+pay[Q2 2025]+pay[Q3 2025]+pay[Q4 2025]",
+   "unit": "PB",
+   "period": "2025"
+  },
+  "dr23": {
+   "name": "Data revenue implied",
+   "f": "dr[Q1 2023]+dr[Q2 2023]+dr[Q3 2023]+dr[Q4 2023]",
+   "unit": "IDR tn",
+   "period": "2023"
+  },
+  "dr25": {
+   "name": "Data revenue implied",
+   "f": "dr[Q1 2025]+dr[Q2 2025]+dr[Q3 2025]+dr[Q4 2025]",
+   "unit": "IDR tn",
+   "period": "2025"
+  },
+  "pay_g": {
+   "name": "Growth in data carried, 2023 to 2025",
+   "f": "pct(pay25,pay23)",
+   "unit": "%",
+   "period": "2023 to 2025"
+  },
+  "dr_g": {
+   "name": "Change in implied data revenue, 2023 to 2025",
+   "f": "pct(dr25,dr23)",
+   "unit": "%",
+   "period": "2023 to 2025"
+  },
+  "yl_g": {
+   "name": "Fall in revenue per megabyte, first to lowest quarter",
+   "f": "pct(yld[Q2 2025],yld[first])",
+   "unit": "%",
+   "period": "Q1 2023 to Q2 2025"
+  },
+  "p5": {
+   "name": "Data carried",
+   "v": 17063,
+   "unit": "PB",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "p6": {
+   "name": "Data carried",
+   "v": 17331,
+   "unit": "PB",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "y5": {
+   "name": "Revenue per megabyte",
+   "v": 2.89,
+   "unit": "IDR /MB",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported",
+   "dec": 2
+  },
+  "y6": {
+   "name": "Revenue per megabyte",
+   "v": 3.08,
+   "unit": "IDR /MB",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported",
+   "dec": 2
+  },
+  "p_g": {
+   "name": "Growth in data carried",
+   "f": "pct(p6,p5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "y_g": {
+   "name": "Growth in revenue per megabyte",
+   "f": "pct(y6,y5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "dg5": {
+   "name": "Mobile data and digital revenue",
+   "v": 56.339,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "dg6": {
+   "name": "Mobile data and digital revenue",
+   "v": 60.668,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "dv": {
+   "name": "More data carried",
+   "f": "(p6-p5)*y5/1000",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "dp": {
+   "name": "Higher price per megabyte",
+   "f": "(y6-y5)*p6/1000",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "do": {
+   "name": "Digital services and rounding",
+   "f": "dg6-dg5-dv-dp",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "dpsh": {
+   "name": "Share of the gain that came from price",
+   "f": "share(dp,dg6-dg5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "lg5": {
+   "name": "Voice and text messages",
+   "v": 5.264,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "lg6": {
+   "name": "Voice and text messages",
+   "v": 3.09,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ih5": {
+   "name": "IndiHome home internet",
+   "v": 19.771,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ih6": {
+   "name": "IndiHome home internet",
+   "v": 19.099,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "lg_d": {
+   "name": "Lost voice and text revenue",
+   "f": "lg6-lg5",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "ih_d": {
+   "name": "Lost IndiHome revenue",
+   "f": "ih6-ih5",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "lg_g": {
+   "name": "Voice and text revenue change",
+   "f": "pct(lg6,lg5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "ts5": {
+   "name": "Telkomsel revenue",
+   "v": 81.375,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ts6": {
+   "name": "Telkomsel revenue",
+   "v": 82.857,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ts_g": {
+   "name": "Telkomsel revenue growth",
+   "f": "pct(ts6,ts5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "dg_d": {
+   "name": "Data and digital revenue gained",
+   "f": "dg6-dg5",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "dg_g": {
+   "name": "Data and digital growth",
+   "f": "pct(dg6,dg5)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "mob6": {
+   "name": "Telkomsel mobile revenue",
+   "v": 63.758,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ar_t5": {
+   "name": "Telkomsel",
+   "v": 43.4,
+   "unit": "IDR k",
+   "period": "Q3 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ar_t6": {
+   "name": "Telkomsel",
+   "v": 44.9,
+   "unit": "IDR k",
+   "period": "Q3 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ar_x5": {
+   "name": "XLSMART",
+   "v": 38.9,
+   "unit": "IDR k",
+   "period": "Q3 2025",
+   "src": "xl",
+   "grade": "press"
+  },
+  "ar_x6": {
+   "name": "XLSMART",
+   "v": 47.5,
+   "unit": "IDR k",
+   "period": "Q3 2026",
+   "src": "xl",
+   "grade": "press"
+  },
+  "ar_i5": {
+   "name": "Indosat",
+   "v": 39.0,
+   "unit": "IDR k",
+   "period": "9M 2025",
+   "src": "b_isat",
+   "grade": "press",
+   "note": "Nine-month average, rounded in the source"
+  },
+  "ar_i6": {
+   "name": "Indosat",
+   "v": 46.0,
+   "unit": "IDR k",
+   "period": "9M 2026",
+   "src": "b_isat",
+   "grade": "press",
+   "note": "Nine-month average, rounded in the source"
+  },
+  "ar_tg": {
+   "name": "Telkomsel, growth in revenue per customer",
+   "f": "pct(ar_t6,ar_t5)",
+   "unit": "%",
+   "period": "Q3 2026"
+  },
+  "ar_xg": {
+   "name": "XLSMART, growth in revenue per customer",
+   "f": "pct(ar_x6,ar_x5)",
+   "unit": "%",
+   "period": "Q3 2026"
+  },
+  "irev6": {
+   "name": "Indosat revenue",
+   "v": 45.75,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "d_isat",
+   "grade": "press"
+  },
+  "irev_g": {
+   "name": "Indosat revenue growth",
+   "v": 11.15,
+   "unit": "%",
+   "period": "9M 2026",
+   "src": "d_isat",
+   "grade": "press"
+  },
+  "xrev6": {
+   "name": "XLSMART revenue",
+   "v": 35.77,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "xl",
+   "grade": "press"
+  },
+  "xrev_g": {
+   "name": "XLSMART revenue growth",
+   "v": 17,
+   "unit": "%",
+   "period": "9M 2026",
+   "src": "xl",
+   "grade": "press",
+   "note": "Flattered by the merger: Smartfren is missing from early 2025"
+  },
+  "ini_g": {
+   "name": "Indosat profit growth",
+   "v": 37.2,
+   "unit": "%",
+   "period": "9M 2026",
+   "src": "d_isat",
+   "grade": "press"
+  },
+  "xni6": {
+   "name": "XLSMART reported loss",
+   "v": -1.604,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "xlq",
+   "grade": "press"
+  },
+  "inc5": {
+   "name": "Indosat customers",
+   "v": 94.6,
+   "unit": "m",
+   "period": "2025-09-30",
+   "src": "b_ops",
+   "grade": "press"
+  },
+  "inc6": {
+   "name": "Indosat customers",
+   "v": 91.5,
+   "unit": "m",
+   "period": "2026-09-30",
+   "src": "b_ops",
+   "grade": "press"
+  },
+  "xc5": {
+   "name": "XLSMART customers",
+   "v": 79.6,
+   "unit": "m",
+   "period": "2025-09-30",
+   "src": "b_ops",
+   "grade": "press"
+  },
+  "xc6": {
+   "name": "XLSMART customers",
+   "v": 70,
+   "unit": "m",
+   "period": "2026-09-30",
+   "src": "b_ops",
+   "grade": "press"
+  },
+  "tc5": {
+   "name": "Telkomsel customers",
+   "v": 157.6,
+   "unit": "m",
+   "period": "2025-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "tc6": {
+   "name": "Telkomsel customers",
+   "v": 151.1,
+   "unit": "m",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "cg_t": {
+   "name": "Telkomsel customer change",
+   "f": "pct(tc6,tc5)",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "cg_i": {
+   "name": "Indosat customer change",
+   "f": "pct(inc6,inc5)",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "cg_x": {
+   "name": "XLSMART customer change",
+   "f": "pct(xc6,xc5)",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "tshare": {
+   "name": "Telkomsel share of the three operators' customers",
+   "f": "share(tc6,tc6+inc6+xc6)",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "tshare5": {
+   "name": "Telkomsel share a year earlier",
+   "f": "share(tc5,tc5+inc5+xc5)",
+   "unit": "%",
+   "period": "2025-09-30"
+  },
+  "trg_i": {
+   "name": "Indosat data traffic growth",
+   "v": 16,
+   "unit": "%",
+   "period": "9M 2026",
+   "src": "b_ops",
+   "grade": "press"
+  },
+  "trg_x": {
+   "name": "XLSMART data traffic growth",
+   "v": 15,
+   "unit": "%",
+   "period": "9M 2026",
+   "src": "b_ops",
+   "grade": "press"
+  },
+  "sim5": {
+   "name": "Active mobile numbers in Indonesia",
+   "v": 308.04,
+   "unit": "m",
+   "period": "Q3 2025",
+   "src": "sim",
+   "grade": "press"
+  },
+  "sim6": {
+   "name": "Active mobile numbers in Indonesia",
+   "v": 297.19,
+   "unit": "m",
+   "period": "Q3 2026",
+   "src": "sim",
+   "grade": "press"
+  },
+  "ch5": {
+   "name": "Industry churn",
+   "v": 20,
+   "unit": "%",
+   "period": "early 2025",
+   "src": "sim",
+   "grade": "press",
+   "note": "Source says more than this"
+  },
+  "ch6": {
+   "name": "Industry churn",
+   "v": 2.8,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "sim",
+   "grade": "press"
+  },
+  "hs5": {
+   "name": "IndiHome subscribers",
+   "v": 10.261,
+   "unit": "m",
+   "period": "2025-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "hs2": {
+   "name": "IndiHome subscribers",
+   "v": 9.513,
+   "unit": "m",
+   "period": "2026-06-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "hs6": {
+   "name": "IndiHome subscribers",
+   "v": 9.631,
+   "unit": "m",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "hs_d": {
+   "name": "Change in IndiHome subscribers",
+   "f": "hs6-hs5",
+   "unit": "m",
+   "period": "2026-09-30"
+  },
+  "hs_g": {
+   "name": "Change in IndiHome subscribers",
+   "f": "pct(hs6,hs5)",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "ha5": {
+   "name": "IndiHome revenue per home",
+   "v": 217,
+   "unit": "IDR k",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ha6": {
+   "name": "IndiHome revenue per home",
+   "v": 211,
+   "unit": "IDR k",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ha63": {
+   "name": "IndiHome revenue per home",
+   "v": 218,
+   "unit": "IDR k",
+   "period": "Q3 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "clean": {
+   "name": "Inactive homes removed",
+   "v": 1.2,
+   "unit": "m",
+   "period": "1H 2026",
+   "src": "im1",
+   "grade": "reported",
+   "note": "Company describes about this many"
+  },
+  "sg1": {
+   "name": "Consumers (mobile and home)",
+   "v": 81.6,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "sg2": {
+   "name": "Data centres, towers and fibre",
+   "v": 7.1,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "sg3": {
+   "name": "Business IT services",
+   "v": 11.2,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "sg4": {
+   "name": "International and wholesale",
+   "v": 8.9,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "sg1s": {
+   "name": "Consumer share of outside revenue",
+   "f": "share(sg1,rev6)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "l1a": {
+   "name": "Data, internet and IT",
+   "v": 66.1,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "l1b": {
+   "name": "Data, internet and IT",
+   "v": 71.5,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "l2a": {
+   "name": "IndiHome",
+   "v": 19.7,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "l2b": {
+   "name": "IndiHome",
+   "v": 19.1,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "l3a": {
+   "name": "Interconnection",
+   "v": 7.1,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "l3b": {
+   "name": "Interconnection",
+   "v": 6.7,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "l4a": {
+   "name": "Voice and text",
+   "v": 6.7,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "l4b": {
+   "name": "Voice and text",
+   "v": 5.3,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "l5a": {
+   "name": "Network and other",
+   "v": 10.0,
+   "unit": "IDR tn",
+   "period": "9M 2025",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "l5b": {
+   "name": "Network and other",
+   "v": 10.8,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ocf": {
+   "name": "Cash from operations",
+   "x": [
+    "2024",
+    "2025",
+    "12M to Sep 2026"
+   ],
+   "v": [
+    61.6,
+    63.842,
+    62.245
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "fy",
+    "fs9"
+   ],
+   "grade": "reported",
+   "note": "Last column is 2025 less the first nine months of 2025 plus the first nine months of 2026"
+  },
+  "ppe_": {
+   "name": "Equipment and software bought",
+   "x": [
+    "2024",
+    "2025",
+    "12M to Sep 2026"
+   ],
+   "v": [
+    29.663,
+    25.768,
+    24.278
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "fy",
+    "fs9"
+   ],
+   "grade": "reported",
+   "note": "Last column is 2025 less the first nine months of 2025 plus the first nine months of 2026"
+  },
+  "lea": {
+   "name": "Lease repayments",
+   "x": [
+    "2024",
+    "2025",
+    "12M to Sep 2026"
+   ],
+   "v": [
+    7.387,
+    7.356,
+    8.041
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "fy",
+    "fs9"
+   ],
+   "grade": "reported",
+   "note": "Last column is 2025 less the first nine months of 2025 plus the first nine months of 2026"
+  },
+  "nci": {
+   "name": "Dividends to minority owners",
+   "x": [
+    "2024",
+    "2025",
+    "12M to Sep 2026"
+   ],
+   "v": [
+    7.099,
+    7.359,
+    6.559
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "fy",
+    "fs9"
+   ],
+   "grade": "reported",
+   "note": "Last column is 2025 less the first nine months of 2025 plus the first nine months of 2026"
+  },
+  "div": {
+   "name": "Dividends to Telkom shareholders",
+   "x": [
+    "2024",
+    "2025",
+    "12M to Sep 2026"
+   ],
+   "v": [
+    17.683,
+    21.047,
+    21.999
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "fy",
+    "fs9"
+   ],
+   "grade": "reported",
+   "note": "Last column is 2025 less the first nine months of 2025 plus the first nine months of 2026"
+  },
+  "bbk": {
+   "name": "Share buybacks",
+   "x": [
+    "2024",
+    "2025",
+    "12M to Sep 2026"
+   ],
+   "v": [
+    0.704,
+    0.109,
+    2.437
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "fy",
+    "fs9"
+   ],
+   "grade": "reported",
+   "note": "Last column is 2025 less the first nine months of 2025 plus the first nine months of 2026"
+  },
+  "fcf": {
+   "name": "Cash left for shareholders",
+   "f": "ocf-ppe_-lea-nci",
+   "unit": "IDR tn"
+  },
+  "fcov": {
+   "name": "Dividend covered by cash",
+   "f": "fcf[last]/div[last]",
+   "unit": "x",
+   "period": "12M to Sep 2026"
+  },
+  "after_": {
+   "name": "Cash after everything",
+   "f": "ocf[last]-ppe_[last]-lea[last]-nci[last]-div[last]-bbk[last]",
+   "unit": "IDR tn",
+   "period": "12M to Sep 2026"
+  },
+  "m_ppe": {
+   "name": "Equipment and software",
+   "f": "0-ppe_[last]",
+   "unit": "IDR tn",
+   "period": "12M to Sep 2026"
+  },
+  "m_lea": {
+   "name": "Lease repayments",
+   "f": "0-lea[last]",
+   "unit": "IDR tn",
+   "period": "12M to Sep 2026"
+  },
+  "m_nci": {
+   "name": "Minority owners",
+   "f": "0-nci[last]",
+   "unit": "IDR tn",
+   "period": "12M to Sep 2026"
+  },
+  "m_div": {
+   "name": "Telkom dividend",
+   "f": "0-div[last]",
+   "unit": "IDR tn",
+   "period": "12M to Sep 2026"
+  },
+  "m_bb": {
+   "name": "Buybacks",
+   "f": "0-bbk[last]",
+   "unit": "IDR tn",
+   "period": "12M to Sep 2026"
+  },
+  "ttmni": {
+   "name": "Profit for shareholders, last twelve months",
+   "f": "annr[2025]-ni5+ni6",
+   "unit": "IDR tn",
+   "period": "12M to Sep 2026"
+  },
+  "nis": {
+   "name": "Reported profit",
+   "x": [
+    "2024",
+    "2025",
+    "12M to Sep 2026"
+   ],
+   "v": [
+    22.403,
+    17.814,
+    17.229
+   ],
+   "unit": "IDR tn",
+   "src": [
+    "fy",
+    "fs9"
+   ],
+   "grade": "reported",
+   "note": "Restated where Telkom restated"
+  },
+  "pay_r": {
+   "name": "Share of profit paid out",
+   "x": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    70,
+    60,
+    60,
+    70,
+    75,
+    90,
+    81.78,
+    80,
+    60,
+    80,
+    72,
+    89,
+    123.5
+   ],
+   "unit": "%",
+   "src": [
+    "im9"
+   ],
+   "grade": "reported"
+  },
+  "dps": {
+   "name": "Dividend per share",
+   "x": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    102.4,
+    89.46,
+    94.64,
+    136.75,
+    167.66,
+    163.82,
+    154.07,
+    168.01,
+    149.97,
+    167.6,
+    178.5,
+    212.47,
+    223.17
+   ],
+   "unit": "IDR",
+   "src": [
+    "im9"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "eq25": {
+   "name": "Equity of Telkom shareholders",
+   "v": 130.685,
+   "unit": "IDR tn",
+   "period": "2025-12-31",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "eq26": {
+   "name": "Equity of Telkom shareholders",
+   "v": 122.296,
+   "unit": "IDR tn",
+   "period": "2026-09-30",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "eq_d": {
+   "name": "Change in shareholders' equity",
+   "f": "eq26-eq25",
+   "unit": "IDR tn",
+   "period": "2026-09-30"
+  },
+  "cx9": {
+   "name": "Capital spending",
+   "v": 15.7,
+   "unit": "IDR tn",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "c2r": {
+   "name": "Capital spending as a share of revenue",
+   "v": 13.8,
+   "unit": "%",
+   "period": "9M 2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "c2lo": {
+   "name": "Guided capital spending, low end",
+   "v": 17,
+   "unit": "%",
+   "period": "2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "c2hi": {
+   "name": "Guided capital spending, high end",
+   "v": 19,
+   "unit": "%",
+   "period": "2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "q4cx": {
+   "name": "Fourth-quarter spending needed to reach the low end",
+   "f": "c2lo/100*(rev6+qrev[Q4 2025])-cx9",
+   "unit": "IDR tn",
+   "period": "Q4 2026",
+   "note": "Assumes fourth-quarter revenue equals that of a year earlier"
+  },
+  "ttmrev": {
+   "name": "Revenue, last twelve months",
+   "f": "arev[2025]-rev5+rev6",
+   "unit": "IDR tn",
+   "period": "12M to Sep 2026"
+  },
+  "ttmeb": {
+   "name": "EBITDA, last twelve months",
+   "f": "aeb[2025]-eb5+eb6",
+   "unit": "IDR tn",
+   "period": "12M to Sep 2026"
+  },
+  "debt": {
+   "name": "Total debt including leases",
+   "v": 79.049,
+   "unit": "IDR tn",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "dcur": {
+   "name": "Falls due within a year",
+   "v": 34.555,
+   "unit": "IDR tn",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "dvar": {
+   "name": "Floating-rate borrowing",
+   "v": 32.175,
+   "unit": "IDR tn",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "cash": {
+   "name": "Cash",
+   "v": 33.626,
+   "unit": "IDR tn",
+   "period": "2026-09-30",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "drp": {
+   "name": "Debt in rupiah",
+   "v": 99.3,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "cod26": {
+   "name": "Average cost of debt",
+   "v": 5.8,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported",
+   "note": "Annualised"
+  },
+  "nd": {
+   "name": "Net debt to EBITDA",
+   "f": "(debt-cash)/ttmeb",
+   "unit": "x",
+   "period": "2026-09-30"
+  },
+  "ratehit": {
+   "name": "Profit lost per point on floating debt",
+   "f": "dvar*0.01*(1-tx/100)",
+   "unit": "IDR tn",
+   "period": "2026-09-30",
+   "note": "Tax at the assumed rate; minority share ignored"
+  },
+  "bir": {
+   "name": "Bank Indonesia policy rate",
+   "x": [
+    "2026-05-19",
+    "2026-05-20",
+    "2026-06-09",
+    "2026-06-18",
+    "2026-11-18",
+    "2026-12-16"
+   ],
+   "v": [
+    4.75,
+    5.25,
+    5.5,
+    5.75,
+    6.0,
+    6.25
+   ],
+   "unit": "%",
+   "src": "bi",
+   "grade": "press",
+   "dec": 2
+  },
+  "y10": {
+   "name": "Ten-year government bond yield",
+   "v": 8.13,
+   "unit": "%",
+   "period": "2026-12-16",
+   "src": "y10",
+   "grade": "press",
+   "dec": 2
+  },
+  "y10o": {
+   "name": "Ten-year government bond yield",
+   "v": 6.119,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "y10",
+   "grade": "press",
+   "dec": 2
+  },
+  "px": {
+   "name": "Share price",
+   "v": 2160,
+   "unit": "IDR",
+   "period": "2026-12-22",
+   "src": "px",
+   "grade": "press"
+  },
+  "pj": {
+   "name": "Share price",
+   "v": 2430,
+   "unit": "IDR",
+   "period": "2026-06-08",
+   "src": "dt",
+   "grade": "press",
+   "note": "Midday price"
+  },
+  "ytdj": {
+   "name": "Fall since the start of the year",
+   "v": -30.17,
+   "unit": "%",
+   "period": "2026-06-08",
+   "src": "dt",
+   "grade": "press"
+  },
+  "p0": {
+   "name": "Share price at the end of 2025",
+   "f": "pj/(1+ytdj/100)",
+   "unit": "IDR",
+   "period": "2025-12-30",
+   "note": "Worked back from the June price and its stated fall for the year"
+  },
+  "p930": {
+   "name": "Share price",
+   "v": 2290,
+   "unit": "IDR",
+   "period": "2026-09-30",
+   "src": "inv",
+   "grade": "press"
+  },
+  "p1019": {
+   "name": "Share price",
+   "v": 1770,
+   "unit": "IDR",
+   "period": "2026-10-19",
+   "src": "inv",
+   "grade": "press"
+  },
+  "i0": {
+   "name": "Jakarta Composite Index",
+   "v": 8646.94,
+   "unit": "",
+   "period": "2025-12-30",
+   "src": "i25",
+   "grade": "press",
+   "dec": 0
+  },
+  "i930": {
+   "name": "Jakarta Composite Index",
+   "v": 6071.13,
+   "unit": "",
+   "period": "2026-09-30",
+   "src": "emt",
+   "grade": "press",
+   "dec": 0
+  },
+  "i1019": {
+   "name": "Jakarta Composite Index",
+   "v": 4996.61,
+   "unit": "",
+   "period": "2026-10-19",
+   "src": "i19",
+   "grade": "press",
+   "dec": 0
+  },
+  "i1": {
+   "name": "Jakarta Composite Index",
+   "v": 5186.45,
+   "unit": "",
+   "period": "2026-12-22",
+   "src": "px",
+   "grade": "press",
+   "dec": 0
+  },
+  "ct1": {
+   "name": "Telkom shares since the end of 2025",
+   "f": "pct(p930,p0)",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "ci1": {
+   "name": "Jakarta index since the end of 2025",
+   "f": "pct(i930,i0)",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "ct2": {
+   "name": "Telkom shares since the end of 2025",
+   "f": "pct(p1019,p0)",
+   "unit": "%",
+   "period": "2026-10-19"
+  },
+  "ci2": {
+   "name": "Jakarta index since the end of 2025",
+   "f": "pct(i1019,i0)",
+   "unit": "%",
+   "period": "2026-10-19"
+  },
+  "ct3": {
+   "name": "Telkom shares since the end of 2025",
+   "f": "pct(px,p0)",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "ci3": {
+   "name": "Jakarta index since the end of 2025",
+   "f": "pct(i1,i0)",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "pd": {
+   "name": "Telkom share price",
+   "x": [
+    "2026-09-24",
+    "2026-09-25",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23"
+   ],
+   "v": [
+    2410,
+    2410,
+    2370,
+    2370,
+    2290,
+    2250,
+    2250,
+    2290,
+    2280,
+    2310,
+    2260,
+    2320,
+    2280,
+    2240,
+    2250,
+    2230,
+    1900,
+    1770,
+    2060,
+    2120,
+    2200,
+    2240
+   ],
+   "unit": "IDR",
+   "src": "inv",
+   "grade": "press"
+  },
+  "pdrop": {
+   "name": "Two-day fall after the MSCI notice",
+   "f": "pct(pd[2026-10-19],pd[2026-10-15])",
+   "unit": "%",
+   "period": "2026-10-19"
+  },
+  "mr": {
+   "name": "Monthly total return in dollars",
+   "x": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    -2.3,
+    1.7,
+    -13.0,
+    -12.6,
+    -2.1,
+    4.1,
+    -4.6,
+    9.9,
+    0.9,
+    -11.1,
+    -2.9,
+    -3.7,
+    -2.6,
+    -9.4,
+    1.7,
+    5.8,
+    9.7,
+    6.4,
+    3.9,
+    10.2,
+    -2.9,
+    4.1,
+    10.0,
+    -2.3,
+    0.3,
+    0.7,
+    -12.2,
+    -9.5,
+    -2.9,
+    -11.4,
+    9.2,
+    -0.5,
+    -12.6,
+    -12.4,
+    1.3,
+    2.2
+   ],
+   "unit": "%",
+   "src": "cr",
+   "grade": "press",
+   "note": "New York listing, dividends reinvested; December 2026 to the 22nd"
+  },
+  "mi_": {
+   "name": "Telkom in dollars, dividends reinvested",
+   "f": "100*exp(cum(log(1+mr/100)))",
+   "unit": "",
+   "dec": 0
+  },
+  "eps": {
+   "name": "Profit per share, last twelve months",
+   "f": "eps25-eps5+eps6",
+   "unit": "IDR",
+   "period": "12M to Sep 2026"
+  },
+  "eps25": {
+   "name": "Profit per share",
+   "v": 179.83,
+   "unit": "IDR",
+   "period": "2025",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 0
+  },
+  "eps5": {
+   "name": "Profit per share",
+   "v": 151.73,
+   "unit": "IDR",
+   "period": "9M 2025",
+   "src": "fs9",
+   "grade": "reported",
+   "dec": 0
+  },
+  "eps6": {
+   "name": "Profit per share",
+   "v": 146.31,
+   "unit": "IDR",
+   "period": "9M 2026",
+   "src": "fs9",
+   "grade": "reported",
+   "dec": 0
+  },
+  "pe": {
+   "name": "Price to earnings",
+   "f": "px/eps",
+   "unit": "x",
+   "period": "2026-12-22"
+  },
+  "dy": {
+   "name": "Dividend yield",
+   "f": "dps[last]/px*100",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "shs": {
+   "name": "Shares outstanding",
+   "f": "ni6/eps6*1000",
+   "unit": "bn",
+   "period": "9M 2026",
+   "dec": 1,
+   "note": "Average implied by profit and profit per share"
+  },
+  "mcap": {
+   "name": "Market value",
+   "f": "shs*px/1000",
+   "unit": "IDR tn",
+   "period": "2026-12-22",
+   "dec": 0
+  },
+  "mib": {
+   "name": "Minority owners' equity",
+   "v": 18.166,
+   "unit": "IDR tn",
+   "period": "2026-09-30",
+   "src": "fs9",
+   "grade": "reported"
+  },
+  "ev": {
+   "name": "Market value plus net debt and minorities",
+   "f": "mcap+debt-cash+mib",
+   "unit": "IDR tn",
+   "period": "2026-12-22",
+   "dec": 0,
+   "note": "Minorities at book value"
+  },
+  "evx": {
+   "name": "Value to EBITDA now",
+   "f": "ev/ttmeb",
+   "unit": "x",
+   "period": "2026-12-22"
+  },
+  "evj": {
+   "name": "Broker estimate at the end of July",
+   "v": 4.1,
+   "unit": "x",
+   "period": "2026-07-31",
+   "src": "kb",
+   "grade": "press"
+  },
+  "eva": {
+   "name": "Five-year average",
+   "v": 4.8,
+   "unit": "x",
+   "period": "2026-07-31",
+   "src": "kb",
+   "grade": "press"
+  },
+  "fcfy": {
+   "name": "Cash yield",
+   "f": "fcf[last]/mcap*100",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "dysp": {
+   "name": "Dividend yield less bond yield",
+   "f": "dy-y10",
+   "unit": "pp",
+   "period": "2026-12-22"
+  },
+  "dcut": {
+   "name": "Dividend that would only match the bond",
+   "f": "px*y10/100",
+   "unit": "IDR",
+   "period": "2026-12-22",
+   "dec": 0
+  },
+  "dcutp": {
+   "name": "Cut to reach it",
+   "f": "pct(dcut,dps[last])",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "own_g": {
+   "name": "Danantara and the state agency BP BUMN",
+   "v": 52.1,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "flo": {
+   "name": "Free float",
+   "v": 47.3,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "forf": {
+   "name": "Foreign share of the free float",
+   "v": 80.1,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "own_f": {
+   "name": "Foreign investors",
+   "f": "flo*forf/100",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "own_t": {
+   "name": "Shares Telkom bought back",
+   "v": 0.6,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "own_dam": {
+   "name": "Danantara Asset Management",
+   "v": 51.5699,
+   "unit": "%",
+   "period": "2026-07-31",
+   "src": "infra",
+   "grade": "reported"
+  },
+  "own_bp": {
+   "name": "BP BUMN",
+   "v": 0.5209,
+   "unit": "%",
+   "period": "2026-07-31",
+   "src": "infra",
+   "grade": "reported"
+  },
+  "own_ts": {
+   "name": "Telkom's share of Telkomsel",
+   "v": 69.9,
+   "unit": "%",
+   "period": "2026-11-05",
+   "src": "sub",
+   "grade": "press"
+  },
+  "divst": {
+   "name": "Dividend that went to the state",
+   "f": "div[last]*own_g/100",
+   "unit": "IDR tn",
+   "period": "2026-07-10"
+  },
+  "ph1": {
+   "name": "First fibre transfer",
+   "v": 35.8,
+   "unit": "IDR tn",
+   "period": "2026",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ph2": {
+   "name": "Second fibre transfer",
+   "v": 49.9,
+   "unit": "IDR tn",
+   "period": "2026-09-30",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ph2b": {
+   "name": "Book equity of the second transfer",
+   "v": 28.837,
+   "unit": "IDR tn",
+   "period": "2025-12-31",
+   "src": "infra",
+   "grade": "reported"
+  },
+  "ph2x": {
+   "name": "Appraised value to book",
+   "f": "ph2/ph2b",
+   "unit": "x",
+   "period": "2025-12-31"
+  },
+  "txd": {
+   "name": "Telkomsel tax claim for 2023",
+   "v": 14.5,
+   "unit": "IDR tn",
+   "period": "2026-09-15",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "txw": {
+   "name": "Withholding tax part",
+   "v": 12.8,
+   "unit": "IDR tn",
+   "period": "2026-09-15",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "txt": {
+   "name": "Telkom's share of the claim",
+   "f": "txd*own_ts/100",
+   "unit": "IDR tn",
+   "period": "2026-09-15"
+  },
+  "txs": {
+   "name": "Claim as a share of a year's profit",
+   "f": "share(txt,ttmni)",
+   "unit": "%",
+   "period": "2026-09-15"
+  },
+  "txps": {
+   "name": "Claim per Telkom share",
+   "f": "txt/shs*1000",
+   "unit": "IDR",
+   "period": "2026-09-15",
+   "dec": 0
+  },
+  "sec": {
+   "name": "Overstated revenue",
+   "x": [
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "v": [
+    0.031,
+    0.01,
+    0.291,
+    2.285,
+    0.721,
+    0.368,
+    0.058,
+    0.378,
+    0.247,
+    0.011,
+    0.039
+   ],
+   "unit": "IDR tn",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "sect": {
+   "name": "Overstated revenue, all years",
+   "f": "sec[2014]+sec[2015]+sec[2016]+sec[2017]+sec[2018]+sec[2019]+sec[2020]+sec[2021]+sec[2022]+sec[2023]+sec[2024]",
+   "unit": "IDR tn",
+   "period": "2014 to 2024"
+  },
+  "secn": {
+   "name": "Transactions under inquiry",
+   "v": 140,
+   "unit": "",
+   "period": "2026-03-10",
+   "src": "k6",
+   "grade": "reported"
+  },
+  "spc": {
+   "name": "Telkomsel spectrum bid",
+   "v": 1.18,
+   "unit": "IDR tn",
+   "period": "2026-07-10",
+   "src": "spec",
+   "grade": "press"
+  },
+  "spm": {
+   "name": "New spectrum",
+   "v": 100,
+   "unit": "MHz",
+   "period": "2026-07-10",
+   "src": "spec",
+   "grade": "press"
+  },
+  "bbb": {
+   "name": "Buyback budget",
+   "v": 4,
+   "unit": "IDR tn",
+   "period": "2026-06-09",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "bbr": {
+   "name": "Buyback budget left",
+   "v": 3,
+   "unit": "IDR tn",
+   "period": "2026-10-19",
+   "src": "bb",
+   "grade": "press"
+  },
+  "g_m": {
+   "name": "EBITDA margin guidance",
+   "v": 50,
+   "unit": "%",
+   "period": "2026",
+   "src": "im9",
+   "grade": "reported",
+   "dec": 0
+  },
+  "flow": {
+   "name": "Share of extra mobile revenue that reaches EBITDA",
+   "v": 70,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption: networks cost much the same whether customers pay a little more or less",
+   "dec": 0
+  },
+  "mob_a": {
+   "name": "Mobile revenue, yearly rate",
+   "f": "mob6/9*12",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "sens": {
+   "name": "Profit change per point of mobile price",
+   "f": "mob_a*0.01*flow/100*(1-tx/100)*own_ts/100",
+   "unit": "IDR tn",
+   "period": "2027",
+   "dec": 2
+  },
+  "sensp": {
+   "name": "As a share of profit",
+   "f": "share(sens,ttmni)",
+   "unit": "%",
+   "period": "2027"
+  },
+  "zaw": {
+   "name": "Change in revenue per customer",
+   "v": -3,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption"
+  },
+  "zcw": {
+   "name": "Change in customers",
+   "v": -4,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption"
+  },
+  "zxw": {
+   "name": "Capital spending as a share of revenue",
+   "v": 19,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption"
+  },
+  "zrw": {
+   "name": "Change in mobile revenue",
+   "f": "mob_a*((1+zaw/100)*(1+zcw/100)-1)",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "znw": {
+   "name": "Change in shareholders' profit",
+   "f": "zrw*flow/100*(1-tx/100)*own_ts/100",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "zfw": {
+   "name": "Cash for shareholders",
+   "f": "ocf[last]+zrw*flow/100*(1-tx/100)-zxw/100*(ttmrev+zrw)-lea[last]-nci[last]",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "zvw": {
+   "name": "Cover of a flat dividend",
+   "f": "zfw/div[last]",
+   "unit": "x",
+   "period": "2027"
+  },
+  "zam": {
+   "name": "Change in revenue per customer",
+   "v": 2,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption"
+  },
+  "zcm": {
+   "name": "Change in customers",
+   "v": -2,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption"
+  },
+  "zxm": {
+   "name": "Capital spending as a share of revenue",
+   "v": 17.5,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption"
+  },
+  "zrm": {
+   "name": "Change in mobile revenue",
+   "f": "mob_a*((1+zam/100)*(1+zcm/100)-1)",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "znm": {
+   "name": "Change in shareholders' profit",
+   "f": "zrm*flow/100*(1-tx/100)*own_ts/100",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "zfm": {
+   "name": "Cash for shareholders",
+   "f": "ocf[last]+zrm*flow/100*(1-tx/100)-zxm/100*(ttmrev+zrm)-lea[last]-nci[last]",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "zvm": {
+   "name": "Cover of a flat dividend",
+   "f": "zfm/div[last]",
+   "unit": "x",
+   "period": "2027"
+  },
+  "zag": {
+   "name": "Change in revenue per customer",
+   "v": 6,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption"
+  },
+  "zcg": {
+   "name": "Change in customers",
+   "v": 0,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption"
+  },
+  "zxg": {
+   "name": "Capital spending as a share of revenue",
+   "v": 15.5,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption"
+  },
+  "zrg": {
+   "name": "Change in mobile revenue",
+   "f": "mob_a*((1+zag/100)*(1+zcg/100)-1)",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "zng": {
+   "name": "Change in shareholders' profit",
+   "f": "zrg*flow/100*(1-tx/100)*own_ts/100",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "zfg": {
+   "name": "Cash for shareholders",
+   "f": "ocf[last]+zrg*flow/100*(1-tx/100)-zxg/100*(ttmrev+zrg)-lea[last]-nci[last]",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "zvg": {
+   "name": "Cover of a flat dividend",
+   "f": "zfg/div[last]",
+   "unit": "x",
+   "period": "2027"
+  },
+  "ni_d": {
+   "name": "Change in reported profit",
+   "f": "ni6-ni5",
+   "unit": "IDR tn",
+   "period": "9M 2026"
+  },
+  "gap1": {
+   "name": "Telkom less the market",
+   "f": "ct1-ci1",
+   "unit": "pp",
+   "period": "2026-09-30"
+  },
+  "hcutp": {
+   "name": "Cut to first-half profit",
+   "f": "pct(h6b,h6a)",
+   "unit": "%",
+   "period": "1H 2026"
+  },
+  "gap19": {
+   "name": "Cash after the dividend at the top of guidance",
+   "f": "ocf[last]-c2hi/100*ttmrev-lea[last]-nci[last]-div[last]",
+   "unit": "IDR tn",
+   "period": "2027"
+  },
+  "util": {
+   "name": "Wholesale fibre in use",
+   "v": 40,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "lr",
+   "grade": "press"
+  },
+  "hund": {
+   "name": "All shares",
+   "f": "own_g+flo+own_t",
+   "unit": "%",
+   "period": "2026-09-30"
+  },
+  "hs_s": {
+   "name": "IndiHome subscribers",
+   "x": [
+    "Sep 2025",
+    "Sep 2026"
+   ],
+   "v": [
+    10.261,
+    9.631
+   ],
+   "unit": "m",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "ha_s": {
+   "name": "IndiHome revenue per home",
+   "x": [
+    "9M 2025",
+    "9M 2026"
+   ],
+   "v": [
+    217,
+    211
+   ],
+   "unit": "IDR k",
+   "src": "im9",
+   "grade": "reported"
+  },
+  "cv_s": {
+   "name": "Homes that also take mobile",
+   "x": [
+    "Sep 2025",
+    "Sep 2026"
+   ],
+   "v": [
+    55,
+    65
+   ],
+   "unit": "%",
+   "src": "im9",
+   "grade": "reported"
+  }
+ },
+ "hero": {
+  "kicker": "Telkom Indonesia, IDX: TLKM. Results to 30 September 2026, share price of 22 December 2026",
+  "headline": "Telkom's profit fell {{ni_g|abs}} this year, or rose {{nn_g|abs}}, and which one is true depends on what you call unusual",
+  "lead": [
+   "In the first nine months of 2026 Telkom sold {{rev_g}} more than a year earlier and still reported {{ni_g|abs}} less profit [[fs9]]. After taking out items it considers unusual, the company says profit went up by almost the same percentage [[im9]]. We think the fair answer sits between the two, at about {{mid_g|+0}}.",
+   "The bigger change is in the business. Indonesia's mobile price war has eased, so a megabyte earns more than it did in mid-2025. Telkom's smaller rivals have gained far more from that than the market leader has.",
+   "The shares have lost {{ct3|abs}} since the end of 2025, about as much as the whole Jakarta market. They yield {{dy}} on the last dividend, and cash covers that dividend with very little to spare."
+  ],
+  "basis": "Group figures in rupiah under Indonesian accounting standards. The nine-month accounts are unaudited. Comparatives for 2025 are the restated ones printed in the 2026 filings. Share prices are closes on 22 December 2026 unless dated otherwise, and bond yields are from 16 December.",
+  "chart": {
+   "type": "bar",
+   "title": "One nine-month period, three answers",
+   "h": 260,
+   "rows": [
+    {
+     "label": "As Telkom reports it",
+     "v": "ni_g"
+    },
+    {
+     "label": "Our middle version",
+     "v": "mid_g",
+     "highlight": true
+    },
+    {
+     "label": "As Telkom adjusts it",
+     "v": "nn_g"
+    }
+   ],
+   "note": "The middle version keeps the extra depreciation in, because it will come back every year.",
+   "sub": "Change in profit for shareholders, January to September 2026 on a year earlier"
+  },
+  "figures": [
+   {
+    "label": "Share price",
+    "ref": "px",
+    "sub": "{{ct3}} since the end of 2025"
+   },
+   {
+    "label": "Market value",
+    "ref": "mcap"
+   },
+   {
+    "label": "Revenue, nine months",
+    "ref": "rev6",
+    "sub": "{{rev_g|+}} on a year earlier"
+   },
+   {
+    "label": "Reported profit, nine months",
+    "ref": "ni6",
+    "sub": "{{ni_g}} on a year earlier"
+   },
+   {
+    "label": "EBITDA margin",
+    "ref": "ebm6",
+    "sub": "{{ebm5}} a year earlier"
+   },
+   {
+    "label": "Mobile price per megabyte",
+    "ref": "y6",
+    "sub": "{{y_g|+}} on a year earlier"
+   },
+   {
+    "label": "Mobile customers",
+    "ref": "cus[last]",
+    "sub": "{{cus[max]}} at the 2024 peak",
+    "spark": "cus"
+   },
+   {
+    "label": "Dividend yield",
+    "ref": "dy",
+    "sub": "Government bond: {{y10}}"
+   },
+   {
+    "label": "Price to earnings",
+    "ref": "pe",
+    "sub": "Last twelve months"
+   },
+   {
+    "label": "Dividend covered by cash",
+    "ref": "fcov",
+    "sub": "Before buybacks"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "shape",
+   "nav": "The business",
+   "title": "Seven of every ten rupiah come from phones and home internet",
+   "lead": [
+    "Telkom is the state's telephone company, listed in 1995. It owns most of Telkomsel, the country's largest mobile operator, and has put fibre, towers and data centres into separate units around it. Consumers bring in {{sg1s|0}} of outside revenue."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "split",
+       "title": "Consumers pay for almost everything",
+       "whole": "rev6",
+       "parts": [
+        {
+         "label": "Consumers (mobile and home)",
+         "ref": "sg1"
+        },
+        {
+         "label": "Data centres, towers and fibre",
+         "ref": "sg2"
+        },
+        {
+         "label": "Business IT services",
+         "ref": "sg3"
+        },
+        {
+         "label": "International and wholesale",
+         "ref": "sg4"
+        }
+       ],
+       "rest": "Everything else",
+       "sub": "Revenue from outside customers, nine months of 2026"
+      },
+      {
+       "type": "dumbbell",
+       "title": "Data grew while calls and texts shrank",
+       "a_name": "9M 2025",
+       "b_name": "9M 2026",
+       "rows": [
+        {
+         "label": "Data, internet and IT",
+         "a": "l1a",
+         "b": "l1b"
+        },
+        {
+         "label": "IndiHome",
+         "a": "l2a",
+         "b": "l2b"
+        },
+        {
+         "label": "Network and other",
+         "a": "l5a",
+         "b": "l5b"
+        },
+        {
+         "label": "Interconnection",
+         "a": "l3a",
+         "b": "l3b"
+        },
+        {
+         "label": "Voice and text",
+         "a": "l4a",
+         "b": "l4b"
+        }
+       ],
+       "sub": "Revenue by line, nine months, IDR trillion"
+      }
+     ]
+    },
+    {
+     "type": "ownership",
+     "title": "The state controls Telkom through a sovereign fund",
+     "text": [
+      "Most of the government's shares now sit in Danantara, the state investment fund. It earns its return from dividends, so it has a clear interest in Telkom paying them [[infra]]."
+     ],
+     "chain": [
+      {
+       "role": "The state's fund",
+       "name": "Danantara Asset Management",
+       "stake": "own_dam",
+       "text": "Of Telkom. A state agency, BP BUMN, holds another {{own_bp}}."
+      },
+      {
+       "role": "Listed company",
+       "name": "Telkom Indonesia",
+       "stake": "own_ts",
+       "text": "Of Telkomsel. Singapore's Singtel holds the rest."
+      },
+      {
+       "role": "Mobile and home internet",
+       "name": "Telkomsel",
+       "text": "Runs the phone network and IndiHome. Most of the group's minority profit belongs to its other owner."
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "waffle",
+      "title": "Foreign funds own more than a third of Telkom",
+      "whole": "hund",
+      "parts": [
+       {
+        "label": "The state",
+        "ref": "own_g"
+       },
+       {
+        "label": "Foreign investors",
+        "ref": "own_f"
+       },
+       {
+        "label": "Bought back by Telkom",
+        "ref": "own_t"
+       }
+      ],
+      "rest": "Indonesian public",
+      "unit_name": "squares",
+      "sub": "One square is a thousandth of the shares, 30 September 2026"
+     },
+     "flip": true,
+     "text": [
+      "Foreigners hold {{forf}} of the shares that trade freely, or {{own_f}} of the whole company [[im9]]. That makes the price sensitive to decisions taken a long way from Jakarta, as October showed."
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "Seven dates that shaped this year's numbers",
+     "items": [
+      {
+       "date": "2025-04",
+       "title": "Three operators left",
+       "text": "XL and Smartfren, two smaller rivals, combined on 16 April. That left Telkomsel, Indosat and XLSMART [[mrg]]."
+      },
+      {
+       "date": "2026-03-10",
+       "title": "Old accounts withdrawn",
+       "text": "Telkom said its 2023 and 2024 accounts could no longer be relied on [[k6]].",
+       "big": true
+      },
+      {
+       "date": "2026-07-01",
+       "title": "Face scans for new SIM cards",
+       "text": "Cheap throwaway numbers became harder to sell [[sim]]."
+      },
+      {
+       "date": "2026-09-15",
+       "title": "Tax objection rejected",
+       "text": "The tax office upheld a claim of {{txd}} against Telkomsel [[im9]]."
+      },
+      {
+       "date": "2026-09-30",
+       "title": "New chief executive, fibre moved",
+       "text": "Nanang Hendarno took over on the day the second fibre transfer was approved [[brd]]."
+      },
+      {
+       "date": "2026-10-15",
+       "title": "MSCI's warning",
+       "text": "The index firm proposed taking Indonesia out of its emerging-market indexes [[msci]].",
+       "big": true
+      },
+      {
+       "date": "2026-11-24",
+       "title": "First-half profit cut",
+       "text": "Reviewed accounts came out {{hcut|abs}} lower than the first filing [[h1b]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "profit",
+   "nav": "Profit",
+   "title": "Higher sales were swallowed by costs, advisers and a bad bet on GoTo",
+   "lead": [
+    "Telkom earned {{b_rev}} more revenue in nine months. Its shareholders ended up with {{ni_d|abs}} less."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Where did the extra {{b_rev}} go?",
+     "short": "Nearly half went on running the network, and a third disappeared in paper losses on investments.",
+     "text": [
+      "Network and maintenance costs grew {{om_g}}, faster than sales. Telkom blames higher fees for newly allotted airwaves and dearer equipment [[im9]]. Overheads rose {{ga_g|0}}, partly on advisers and lawyers hired for the clean-up of its accounts.",
+      "Losses on holdings of other companies' shares were {{b_fv|abs}} larger than a year earlier. Before tax, that alone is more than twice the fall in profit. No cash left the company, because the shares are still owned.",
+      "Lower borrowing costs helped. Finance cost fell by {{fc_d}} [[fs9]]."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Costs and paper losses outran the new revenue",
+      "start": {
+       "label": "9M 2025",
+       "ref": "ni5"
+      },
+      "steps": [
+       {
+        "label": "Revenue",
+        "ref": "b_rev"
+       },
+       {
+        "label": "Network",
+        "ref": "b_om"
+       },
+       {
+        "label": "Paper losses",
+        "ref": "b_fv"
+       },
+       {
+        "label": "Overheads",
+        "ref": "b_ga"
+       },
+       {
+        "label": "Income tax",
+        "ref": "b_tax"
+       },
+       {
+        "label": "Minority owners",
+        "ref": "b_mi"
+       },
+       {
+        "label": "Depreciation and staff",
+        "ref": "b_da"
+       },
+       {
+        "label": "Finance and other",
+        "ref": "b_rest"
+       }
+      ],
+      "end": {
+       "label": "9M 2026",
+       "ref": "ni6"
+      },
+      "sub": "Profit for Telkom shareholders, nine months, IDR trillion"
+     }
+    },
+    {
+     "type": "question",
+     "q": "Did profit rise or fall?",
+     "short": "Reported profit fell and adjusted profit rose. Our own version, about {{mid_g|+0}}, says the core business improved a little.",
+     "text": [
+      "Telkom adds back {{gap6}} of items to reach its adjusted figure. Some of them deserve it. The GoTo loss came from the technology company's shares halving from {{gp25}} to {{gp26}} in nine months, which says nothing about telephones.",
+      "The extra depreciation is different. Telkom decided its cables and equipment wear out sooner than it used to assume. That cost, {{xd6}} before tax so far this year, will return in later years as well. We therefore leave it in.",
+      "Doing so gives {{mid6}} for this year against {{mid5}} last year. The calculation taxes the depreciation at {{tx|0}} and ignores the small part that belongs to minority owners."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bridge",
+      "title": "Two adjustments do most of the lifting",
+      "start": {
+       "label": "Reported",
+       "ref": "ni6"
+      },
+      "steps": [
+       {
+        "label": "Investment losses",
+        "ref": "st_inv"
+       },
+       {
+        "label": "Extra depreciation",
+        "ref": "xd6"
+       },
+       {
+        "label": "Advisers",
+        "ref": "st_adv"
+       },
+       {
+        "label": "Fibre transfer tax",
+        "ref": "st_dtl"
+       },
+       {
+        "label": "AdMedika sale",
+        "ref": "st_med"
+       },
+       {
+        "label": "Tax and other",
+        "ref": "st_tax"
+       }
+      ],
+      "end": {
+       "label": "Adjusted",
+       "ref": "nn6"
+      },
+      "sub": "From reported to adjusted profit, nine months of 2026, IDR trillion"
+     }
+    },
+    {
+     "type": "question",
+     "q": "Why was the first half reported twice?",
+     "short": "The review pushed a loss back into the first half, which turned growth of {{hga}} into a fall of {{hgb|abs}}.",
+     "text": [
+      "Telkom first said first-half profit was {{h6a}}. In November, after a review by its auditor, the figure became {{h6b}} [[h1a]] [[h1b]]. The profit for the first half of 2025 went the other way, up {{hup}}.",
+      "Paper losses on investments explain most of the 2026 cut. They rose from {{hfa}} to {{hfb}}, an increase of {{hfd}}. That nearly equals the {{oinv}} of losses on holdings other than GoTo that Telkom had shown in its nine-month results three weeks earlier. The loss seems to have been moved from the third quarter back into the second.",
+      "Press reports say changes also touched pension obligations [[blt]]. The note explaining the restatement lies beyond the part of the filing we could open, so our reading would be wrong if that note gives another cause."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "grouped",
+       "title": "The review turned a rise into a fall",
+       "keys": [
+        "1H 2025",
+        "1H 2026"
+       ],
+       "rows": [
+        {
+         "label": "First filing",
+         "v": [
+          "h5a",
+          "h6a"
+         ]
+        },
+        {
+         "label": "After the review",
+         "v": [
+          "h5b",
+          "h6b"
+         ]
+        }
+       ],
+       "sub": "First-half profit for shareholders, IDR trillion"
+      },
+      {
+       "type": "grouped",
+       "title": "Moving the loss changes the story of each quarter",
+       "keys": [
+        "Q2 2026",
+        "Q3 2026"
+       ],
+       "rows": [
+        {
+         "label": "First filing",
+         "v": [
+          "q2a",
+          "q3a"
+         ]
+        },
+        {
+         "label": "On the reviewed first half",
+         "v": [
+          "q2b",
+          "q3b"
+         ]
+        }
+       ],
+       "note": "Second version assumes the first quarter and the nine-month total both stand.",
+       "sub": "Profit for shareholders by quarter in 2026, IDR trillion"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "This matters for anyone reading the headlines from early November. Telkom's presentation says profit dropped by more than a third between the second and third quarters. On the reviewed first half, the same nine-month total implies a fall of roughly a fifth: from {{q2b}} to {{q3b}}."
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "column",
+       "title": "The margin gave back its second-quarter gain",
+       "series": [
+        {
+         "ref": "qm"
+        }
+       ],
+       "highlight": [
+        "Q3 2026"
+       ],
+       "note": "Telkom's target for 2026 is above {{g_m}}, measured after its own adjustments.",
+       "sub": "EBITDA margin by quarter"
+      },
+      {
+       "type": "line",
+       "title": "Last year's profit was the lowest in the eight years shown",
+       "series": [
+        {
+         "ref": "ann",
+         "muted": true
+        },
+        {
+         "ref": "annr"
+        }
+       ],
+       "zero": true,
+       "sub": "Profit for Telkom shareholders, IDR trillion"
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Is this a one-year dip or something longer?",
+     "short": "Longer. EBITDA has slipped since 2022, and shorter asset lives then took a second bite out of profit.",
+     "text": [
+      "EBITDA is profit before interest, tax and the wearing out of equipment. It peaked at {{aeb[2022]}} in 2022 and was {{aeb[2025]}} in 2025, so the business was already earning less before any accounting change.",
+      "In 2025 restated profit fell {{ni25g|abs}}. Revenue slipped {{rev25g|abs}}, and depreciation went up by {{da_d}} [[fy]]. Part of that increase came from cutting the assumed life of the cable into customers' homes from 25 years to five.",
+      "Telkom applied the change to earlier years too, which wiped {{ppe}} off the value of its fixed assets at the end of 2024 [[imfy]]. The money was spent long ago. What changed is the admission that the equipment was worth less than the books said."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "column",
+      "title": "Margins have narrowed every year since 2022",
+      "series": [
+       {
+        "ref": "aebm"
+       }
+      ],
+      "highlight": [
+       "2025"
+      ],
+      "under": {
+       "ref": "aeb",
+       "name": "EBITDA, IDR tn"
+      },
+      "sub": "EBITDA as a share of revenue"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mobile",
+   "nav": "Mobile prices",
+   "title": "People used nearly a third more data and paid slightly less for it, until prices turned",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did more traffic not bring more money?",
+     "short": "The price of a megabyte fell as fast as people's use of it grew.",
+     "text": [
+      "Between 2023 and 2025 the data carried by Telkomsel grew {{pay_g}}. Revenue per megabyte fell {{yl_g|abs}} from the start of 2023 to its low in the second quarter of 2025. Multiply the two and data revenue comes out {{dr_g|abs}} smaller in 2025 than in 2023.",
+      "Carrying the extra traffic was not free. It needed more antennas, more airwaves and more power, which probably helps explain the thinner margin above.",
+      "The annual report agrees: mobile data revenue fell in 2025 even though traffic rose [[ar]]. It lists intense price competition among the company's main problems."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "line",
+      "title": "Traffic climbed, price sank, and the money stood still",
+      "series": [
+       {
+        "ref": "payi"
+       },
+       {
+        "ref": "yldi"
+       },
+       {
+        "ref": "dri",
+        "step": false
+       }
+      ],
+      "events": [
+       {
+        "x": "Q2 2025",
+        "label": "XL and Smartfren combine"
+       }
+      ],
+      "sub": "First quarter of 2023 = 100"
+     }
+    },
+    {
+     "type": "question",
+     "q": "What changed in the middle of 2025?",
+     "short": "A smaller field of rivals, and a rule that made cheap SIM cards harder to sell.",
+     "text": [
+      "The turn came in the third quarter of 2025, just after XL and Smartfren became one company. With three operators instead of four, each had less reason to buy customers with giveaways. The timing fits, though Telkom also says it trimmed its own cheap starter packs [[im1]].",
+      "Rules then pushed the same way. From 1 July 2026 every new number needs a face scan. Active mobile numbers in Indonesia fell from {{sim5}} to {{sim6}} in a year, and the share of customers leaving dropped from more than {{ch5|0}} in early 2025 to {{ch6}} [[sim]].",
+      "Since prices began rising a year earlier, the rule cannot have started the recovery. It probably helps to keep it going. If prices slide again while only three operators remain, this explanation is wrong."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "line",
+      "title": "Customers left and each remaining one paid more",
+      "series": [
+       {
+        "ref": "arpu",
+        "name": "Revenue per customer"
+       }
+      ],
+      "events": [
+       {
+        "x": "Q3 2025",
+        "label": "Prices turn"
+       }
+      ],
+      "panel2": {
+       "title": "Mobile customers, millions",
+       "series": [
+        {
+         "ref": "cus",
+         "name": "Customers"
+        }
+       ],
+       "kind": "line"
+      },
+      "sub": "Telkomsel, monthly revenue per customer"
+     }
+    },
+    {
+     "type": "bridge",
+     "title": "Price brought in three-quarters of this year's gain",
+     "sub": "Telkomsel data and digital revenue, nine months, IDR trillion",
+     "start": {
+      "label": "9M 2025",
+      "ref": "dg5"
+     },
+     "steps": [
+      {
+       "label": "More data",
+       "ref": "dv"
+      },
+      {
+       "label": "Higher price",
+       "ref": "dp"
+      },
+      {
+       "label": "Digital services",
+       "ref": "do"
+      }
+     ],
+     "end": {
+      "label": "9M 2026",
+      "ref": "dg6"
+     },
+     "text": [
+      "Higher prices supplied {{dpsh|0}} of the extra data revenue in 2026. The volume of data grew only {{p_g}}, a sharp slowdown from the double-digit growth of 2025.",
+      "That is a healthier mix, because price rises need no new antennas. It also has a limit, since customers can leave or cut back."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "If data revenue grew {{dg_g}}, why did Telkomsel grow only {{ts_g}}?",
+     "short": "Phone calls, texts and home internet gave back two-thirds of what data gained.",
+     "text": [
+      "Voice and text messages lost {{lg_d|abs}}, a fall of {{lg_g|abs0}} in one year, as people moved to WhatsApp and similar services. Home internet lost {{ih_d|abs}}.",
+      "The old business is now small, at {{lg6}} for nine months. The drag should therefore fade."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Two shrinking lines hid the growth in data",
+      "start": {
+       "label": "9M 2025",
+       "ref": "ts5"
+      },
+      "steps": [
+       {
+        "label": "Data and digital",
+        "ref": "dg_d"
+       },
+       {
+        "label": "Voice and text",
+        "ref": "lg_d"
+       },
+       {
+        "label": "IndiHome",
+        "ref": "ih_d"
+       }
+      ],
+      "end": {
+       "label": "9M 2026",
+       "ref": "ts6"
+      },
+      "sub": "Telkomsel revenue, nine months, IDR trillion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rivals",
+   "nav": "Rivals",
+   "title": "The price recovery has helped Telkom's rivals much more than Telkom",
+   "lead": [
+    "All three operators lost customers and raised what each remaining one pays. The gains were far from equal."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Is the market leader winning the peace?",
+     "short": "No. A year ago its customers paid the most. Now they pay the least of the three.",
+     "text": [
+      "XLSMART lifted monthly revenue per customer by {{ar_xg|0}} in a year. Telkomsel managed {{ar_tg}} [[xl]]. Indosat has also moved past it.",
+      "Part of this is catching up from a low base. XLSMART also shed {{cg_x|abs0}} of its customers, and the lowest payers tend to go first, which raises the average without anyone paying more.",
+      "Still, an operator with the widest network would normally charge a premium. Losing it suggests Telkomsel held its prices back, or that rivals' networks have caught up. The accounts cannot tell us which."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "dumbbell",
+      "title": "Telkomsel went from first to last in a year",
+      "a_name": "2025",
+      "b_name": "2026",
+      "rows": [
+       {
+        "label": "XLSMART",
+        "a": "ar_x5",
+        "b": "ar_x6"
+       },
+       {
+        "label": "Indosat",
+        "a": "ar_i5",
+        "b": "ar_i6"
+       },
+       {
+        "label": "Telkomsel",
+        "a": "ar_t5",
+        "b": "ar_t6"
+       }
+      ],
+      "note": "Third quarter for Telkomsel and XLSMART. Indosat is the nine-month average, rounded to the nearest thousand.",
+      "sub": "Monthly revenue per mobile customer"
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "bar",
+       "title": "Rivals' sales grew several times faster",
+       "rows": [
+        {
+         "label": "XLSMART",
+         "v": "xrev_g"
+        },
+        {
+         "label": "Indosat",
+         "v": "irev_g"
+        },
+        {
+         "label": "Telkomsel",
+         "v": "ts_g",
+         "highlight": true
+        }
+       ],
+       "note": "XLSMART's rate is flattered by the merger, because Smartfren is missing from early 2025.",
+       "sub": "Revenue growth, nine months of 2026"
+      },
+      {
+       "type": "bar",
+       "title": "Rivals also carried more of the new traffic",
+       "rows": [
+        {
+         "label": "Indosat",
+         "v": "trg_i"
+        },
+        {
+         "label": "XLSMART",
+         "v": "trg_x"
+        },
+        {
+         "label": "Telkomsel",
+         "v": "p_g",
+         "highlight": true
+        }
+       ],
+       "note": "The merger lifts XLSMART's rate here too.",
+       "sub": "Growth in data carried, nine months of 2026"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "title": "Three operators, one recovery",
+     "entities": [
+      "Telkomsel",
+      "Indosat",
+      "XLSMART"
+     ],
+     "focus": "Telkomsel",
+     "rows": [
+      {
+       "label": "Revenue",
+       "v": [
+        "ts6",
+        "irev6",
+        "xrev6"
+       ],
+       "basis": "Nine months of 2026"
+      },
+      {
+       "label": "Revenue growth",
+       "v": [
+        "ts_g",
+        "irev_g",
+        "xrev_g"
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Mobile customers",
+       "v": [
+        "tc6",
+        "inc6",
+        "xc6"
+       ],
+       "basis": "30 September 2026"
+      },
+      {
+       "label": "Change in customers",
+       "v": [
+        "cg_t",
+        "cg_i",
+        "cg_x"
+       ],
+       "basis": "On a year earlier"
+      },
+      {
+       "label": "Data carried, growth",
+       "v": [
+        "p_g",
+        "trg_i",
+        "trg_x"
+       ],
+       "best": "high"
+      }
+     ],
+     "note": "Indosat and XLSMART figures come from press reports of their results. Telkomsel has {{tshare|0}} of the three operators' customers, against {{tshare5|0}} a year ago."
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The peace is also expensive for the rivals. Indosat's profit rose {{ini_g}}, while XLSMART still reported a loss of {{xni6|abs}}, probably because it is paying to join two networks [[d_isat]] [[xlq]]. It has reason to want price rises to continue, and reason to win customers back once the networks are joined."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Why is home internet shrinking?",
+     "short": "Telkom removed customers who were not using or paying for the line, and those who stayed pay less than a year ago.",
+     "text": [
+      "IndiHome lost {{hs_d|abs}} subscribers in a year, or {{hs_g|abs}}. Telkom says it cleared out about {{clean}} inactive accounts [[im1]]. Average revenue per home fell from {{ha5}} to {{ha6}} a month over the nine months.",
+      "There are early signs of a floor. Subscribers rose again in the third quarter, from {{hs2}} to {{hs6}}, and monthly revenue per home recovered to {{ha63}}. One quarter is too short to call it a trend."
+     ],
+     "sure": "open",
+     "chart": {
+      "type": "multiples",
+      "title": "Fewer homes, but more of them buy both services",
+      "kind": "column",
+      "own_scale": true,
+      "panels": [
+       {
+        "title": "Subscribers, millions",
+        "ref": "hs_s"
+       },
+       {
+        "title": "Monthly revenue per home",
+        "ref": "ha_s"
+       },
+       {
+        "title": "Homes that also take mobile, %",
+        "ref": "cv_s",
+        "highlight": true
+       }
+      ],
+      "sub": "IndiHome, a year apart"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "nav": "Dividend and cash",
+   "title": "The dividend is larger than profit and only just smaller than the cash",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "How can a company pay out {{pay_r[last]}} of its profit?",
+     "short": "Depreciation cuts profit without using cash, so the cash was there. It was barely enough.",
+     "text": [
+      "In July 2026 Telkom paid {{dps[last]}} a share, {{div[last]}} in all, out of a 2025 profit of {{annr[2025]}}. About {{divst}} of that went to the state [[im9]].",
+      "Cash tells a kinder story than profit. Over the last twelve months the business brought in {{ocf[last]}}. Equipment, leases and Telkomsel's other owner took most of it and left {{fcf[last]}} for shareholders.",
+      "That covers the dividend {{fcov|bare2}} times. Adding buybacks takes the total slightly beyond what came in, and the difference was borrowed or drawn from cash."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Almost nothing is left after everyone is paid",
+      "start": {
+       "label": "From operations",
+       "ref": "ocf[last]"
+      },
+      "steps": [
+       {
+        "label": "Equipment",
+        "ref": "m_ppe"
+       },
+       {
+        "label": "Leases",
+        "ref": "m_lea"
+       },
+       {
+        "label": "Minority owners",
+        "ref": "m_nci"
+       },
+       {
+        "label": "Dividend",
+        "ref": "m_div"
+       },
+       {
+        "label": "Buybacks",
+        "ref": "m_bb"
+       }
+      ],
+      "end": {
+       "label": "Left over",
+       "ref": "after_"
+      },
+      "sub": "Cash over twelve months to September 2026, IDR trillion"
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "grouped",
+       "title": "Cash has covered the dividend, but profit no longer does",
+       "series": [
+        {
+         "ref": "fcf",
+         "name": "Cash for shareholders"
+        },
+        {
+         "ref": "nis",
+         "name": "Reported profit"
+        },
+        {
+         "ref": "div",
+         "name": "Dividend paid"
+        }
+       ],
+       "sub": "IDR trillion"
+      },
+      {
+       "type": "column",
+       "title": "Telkom now pays out more than it earns",
+       "series": [
+        {
+         "ref": "pay_r"
+        }
+       ],
+       "highlight": [
+        "2025"
+       ],
+       "under": {
+        "ref": "dps",
+        "name": "Rupiah per share"
+       },
+       "sub": "Dividend as a share of that year's profit"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Paying out more than it earns has shrunk the company's own capital. Shareholders' equity fell by {{eq_d|abs}} in nine months, to {{eq26}} [[fs9]]."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "What let cash hold up while profit fell?",
+     "short": "Telkom has been spending far less on its network, and that saving may already be over.",
+     "text": [
+      "Capital spending fell from {{acx[2022]}} in 2022 to {{acx[2025]}} in 2025. In the first nine months of 2026 it was just {{c2r}} of revenue, against a full-year target of {{c2lo|0}} to {{c2hi|0}}.",
+      "Management says it still expects to reach the target. Even the low end would need about {{q4cx}} in the fourth quarter, compared with {{cx9}} in the nine months before. Either spending jumps, or Telkom misses its own plan and the savings carry on.",
+      "The new airwaves point to more spending. Telkomsel won {{spm|0}} at the July auction with bids of about {{spc}}, and the licences come with duties to build [[spec]]."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "column",
+      "title": "Spending has come down by a quarter since 2022",
+      "series": [
+       {
+        "ref": "acx"
+       }
+      ],
+      "highlight": [
+       "2025"
+      ],
+      "under": {
+       "ref": "ac2",
+       "name": "Share of revenue"
+      },
+      "sub": "Capital spending, IDR trillion"
+     }
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "At the top of its spending plan, Telkom would pay out more than it takes in",
+      "rows": {
+       "name": "Capital spending, share of revenue",
+       "values": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "unit": "%"
+      },
+      "cols": {
+       "name": "Growth in cash from operations",
+       "values": [
+        -5,
+        0,
+        5,
+        10
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "f": "ocf[last]*(1+col/100)-row/100*ttmrev-lea[last]-nci[last]-div[last]",
+      "unit": "IDR tn",
+      "dec": 1,
+      "diverging": true,
+      "mid": 0,
+      "base": [
+       3,
+       1
+      ],
+      "note": "Assumes revenue, leases, minority dividends and the Telkom dividend stay at the level of the last twelve months. Capital spending is treated as paid in cash in the same year.",
+      "sub": "Cash left after a flat dividend, IDR trillion"
+     },
+     "text": [
+      "The outlined square is the low end of Telkom's spending guidance with no growth in cash. There the dividend is covered, with nothing left for buybacks. At the top end it falls short by about {{gap19|abs}}.",
+      "Cash from operations would have to grow about five percent to close that gap. The disputed tax bill is left out here."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "split",
+      "title": "Nearly half of the debt falls due within a year",
+      "whole": "debt",
+      "parts": [
+       {
+        "label": "Due within a year",
+        "ref": "dcur"
+       }
+      ],
+      "rest": "Due later",
+      "sub": "Debt including leases, 30 September 2026, IDR trillion"
+     },
+     "text": [
+      "Debt itself is modest. Net of cash it equals {{nd|bare}} times a year's EBITDA, and {{drp}} of it is in rupiah, so a weaker currency does little damage [[im9]].",
+      "Interest rates matter more. The average cost of debt fell to {{cod26}}, but Bank Indonesia has raised its rate five times since May, to {{bir[last]|2}} [[bi]]. Floating-rate loans of {{dvar}} will feel it. Each full point costs about {{ratehit|2}} of profit a year."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trust",
+   "nav": "Accounts and tax",
+   "title": "Two old problems, the accounts and a tax bill, still hang over the company",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "What are the American investigators looking at?",
+     "short": "About {{secn}} deals, mostly from 2016 to 2019, that Telkom now says had no real business behind them.",
+     "text": [
+      "Telkom's shares also trade in New York, which gives American authorities a say. The securities regulator and the Justice Department are examining deals in the unit that sells to companies. Telkom's own review found that former managers used most of them to improve reported earnings [[k6]].",
+      "The inflated revenue adds up to {{sect}} over eleven years, half of it in 2017. That is small beside a company with {{arev[2025]}} of annual sales, and the related unpaid bills were written down by 2020.",
+      "The larger worry is control. The company admitted a serious weakness in its financial controls. This year it has restated three sets of figures: 2023, 2024 and the first half of 2026."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "column",
+      "title": "Most of the inflated revenue dates from 2017",
+      "series": [
+       {
+        "ref": "sec"
+       }
+      ],
+      "highlight": [
+       "2017"
+      ],
+      "note": "Amounts after 2021 are mostly late cash receipts from earlier deals.",
+      "sub": "Revenue overstated, IDR trillion, unaudited"
+     }
+    },
+    {
+     "type": "question",
+     "q": "How large could the tax bill be?",
+     "short": "Telkom's share of the claim is about {{txs|0}} of a year's profit.",
+     "text": [
+      "The tax office says Telkomsel owes {{txd}} for 2023, the year IndiHome was moved into it. Most of that, {{txw}}, is withholding tax. The office rejected Telkomsel's objection on 15 September, and the company said it would go to the Tax Court by 14 December [[im9]].",
+      "We found no public confirmation that the appeal was filed, and the presentation does not say how much has been set aside. If the whole claim stood, Telkom's part would be about {{txt}}, or {{txps}} a share.",
+      "A second dispute concerns the fibre transfer. Telkom asked to move the assets at book value for tax purposes and was refused in July. It has challenged that as well."
+     ],
+     "sure": "open",
+     "chart": {
+      "type": "bar",
+      "title": "The claim would eat more than half a year's profit",
+      "rows": [
+       {
+        "label": "Profit, last twelve months",
+        "v": "ttmni"
+       },
+       {
+        "label": "Telkom's share of the claim",
+        "v": "txt",
+        "highlight": true
+       },
+       {
+        "label": "Paper losses this year, before tax",
+        "v": "fv6"
+       }
+      ],
+      "sub": "IDR trillion"
+     }
+    },
+    {
+     "type": "columns",
+     "title": "What the fibre company does and does not change",
+     "cols": [
+      {
+       "title": "What has happened",
+       "items": [
+        "Telkom moved most of its fibre into a unit called InfraNexia, in two transfers valued at {{ph1}} and {{ph2}}.",
+        "Telkom still owns practically all of it [[infra]].",
+        "Its wholesale lines were only about {{util|0}} used, mostly by Telkomsel [[lr]].",
+        "The second transfer was valued at {{ph2x|bare}} times its book value."
+       ]
+      },
+      {
+       "title": "What that means for shareholders",
+       "items": [
+        "Group profit, debt and assets are unchanged, because nothing has left the group.",
+        "Value would appear only if an outsider bought a stake at a good price.",
+        "No buyer has been named. A sale would bring in cash once and then share the fibre income every year after."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "title": "Who runs it now",
+     "text": [
+      "The chief executive changed on 30 September 2026. The reports we read give no reason [[brd]]."
+     ],
+     "groups": [
+      {
+       "title": "Directors",
+       "note": "They run the company.",
+       "people": [
+        {
+         "name": "Nanang Hendarno",
+         "role": "President director",
+         "since": "2026",
+         "text": "Was network director, and before that ran a Telkom infrastructure unit."
+        },
+        {
+         "name": "Arthur Angelo Syailendra",
+         "role": "Finance and risk",
+         "text": "The job covers the accounts, the controls over them and borrowing."
+        },
+        {
+         "name": "Andy Kelana",
+         "role": "Legal and compliance",
+         "text": "Heads a department set up in 2025 as part of the clean-up."
+        }
+       ]
+      },
+      {
+       "title": "Commissioners",
+       "note": "They supervise.",
+       "people": [
+        {
+         "name": "Angga Raka Prabowo",
+         "role": "President commissioner",
+         "text": "Chairs a board of eight, four of them independent."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "nav": "Share price",
+   "title": "The shares fell with the whole market, and now yield more than the government's bonds",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Did Telkom's troubles sink the shares?",
+     "short": "Mostly no. The Jakarta market fell by nearly the same amount.",
+     "text": [
+      "Telkom is down {{ct3|abs}} since the end of 2025, and the Jakarta index is down {{ci3|abs}}. If tax, the accounts or rivals were the main cause, Telkom should have done clearly worse than the rest.",
+      "It did for a while. By 30 September it was {{gap1|abs}} behind the market, and it fell further when MSCI made its proposal. It then recovered faster. The shares jumped 16 percent on the day Telkom said it would speed up its buyback [[bb]].",
+      "Telkom is a large part of the index, so the two are not fully independent."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "grouped",
+       "title": "Behind the market in September, level with it by December",
+       "keys": [
+        "30 Sep",
+        "19 Oct",
+        "22 Dec"
+       ],
+       "rows": [
+        {
+         "label": "Telkom",
+         "v": [
+          "ct1",
+          "ct2",
+          "ct3"
+         ]
+        },
+        {
+         "label": "Jakarta Composite",
+         "v": [
+          "ci1",
+          "ci2",
+          "ci3"
+         ]
+        }
+       ],
+       "note": "The end-2025 Telkom price is worked back from a report in June.",
+       "sub": "Change since 30 December 2025"
+      },
+      {
+       "type": "line",
+       "title": "Two days in October cost a fifth of the value",
+       "series": [
+        {
+         "ref": "pd",
+         "name": "Share price"
+        }
+       ],
+       "events": [
+        {
+         "x": "2026-10-16",
+         "label": "MSCI notice"
+        },
+        {
+         "x": "2026-10-20",
+         "label": "Faster buyback"
+        }
+       ],
+       "sub": "Telkom closing price, rupiah"
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "MSCI decides which countries sit in the indexes that big funds copy. On 15 October 2026 it said Indonesia might be moved out, citing hidden ownership and suspected coordinated trading [[msci]]. Telkom dropped {{pdrop|abs}} in two sessions."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "In dollars, two bad years sit either side of a good one",
+      "series": [
+       {
+        "ref": "mi_",
+        "name": "Telkom"
+       }
+      ],
+      "events": [
+       {
+        "x": "2025-04",
+        "label": "Rival merger"
+       },
+       {
+        "x": "2026-03",
+        "label": "Accounts withdrawn"
+       },
+       {
+        "x": "2026-10",
+        "label": "MSCI"
+       }
+      ],
+      "sub": "New York-listed shares with dividends reinvested, end of 2023 = 100"
+     },
+     "text": [
+      "A foreign holder feels both the share price and the rupiah. After the gains of 2025, that holder ended up with {{mi_[last]}} for each 100 invested at the end of 2023, dividends included.",
+      "The slide of 2026 began in March, the month Telkom withdrew its old accounts. We cannot separate that news from the general selling of Indonesian shares."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Is a yield of {{dy}} generous or a warning?",
+     "short": "Both. It pays {{dysp}} more than a government bond, and the market seems to doubt it will last.",
+     "text": [
+      "A ten-year Indonesian government bond yields {{y10|2}}, up from {{y10o|2}} at the end of 2025 [[y10]]. When safe income pays more, buyers demand more from riskier income too, so share prices fall.",
+      "Telkom's dividend could be cut by {{dcutp|abs0}}, to {{dcut}} a share, before it merely matched the bond. Even that would leave nothing extra for the risk of owning shares. Today's price is fair if the dividend roughly holds. It is too high if spending rises to plan and the payout has to follow profit down."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bar",
+      "title": "Telkom pays more than the bond, for now",
+      "rows": [
+       {
+        "label": "Telkom dividend",
+        "v": "dy",
+        "highlight": true
+       },
+       {
+        "label": "Telkom cash for shareholders",
+        "v": "fcfy"
+       },
+       {
+        "label": "Government bond, ten years",
+        "v": "y10"
+       },
+       {
+        "label": "Bank Indonesia rate",
+        "v": "bir[last]"
+       }
+      ],
+      "sub": "Yearly return on today's price"
+     }
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "bar",
+      "title": "The whole business is priced below its five-year average",
+      "rows": [
+       {
+        "label": "Average of five years",
+        "v": "eva"
+       },
+       {
+        "label": "Broker estimate, July 2026",
+        "v": "evj"
+       },
+       {
+        "label": "Our estimate, December 2026",
+        "v": "evx",
+        "highlight": true
+       }
+      ],
+      "note": "The two broker figures use forecast EBITDA. Ours uses the last twelve months and counts minority owners at book value, which flatters the result.",
+      "sub": "Company value as a multiple of yearly EBITDA"
+     },
+     "text": [
+      "Measured against earnings, the shares cost {{pe|bare}} times the last twelve months' profit. Depreciation holds that profit down, so many analysts prefer to compare the value of the whole company with EBITDA.",
+      "On that basis Telkom is priced below its own past. A rising bond yield and doubts about the accounts are good reasons for a lower multiple."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "next",
+   "nav": "What could happen",
+   "title": "A small change in mobile prices decides whether the dividend is safe",
+   "lead": [
+    "Telkomsel's mobile revenue runs at {{mob_a}} a year. If {{flow|0}} of any price change reaches EBITDA, each one percent on prices is worth about {{sens}} to Telkom's shareholders, or {{sensp}} of profit."
+   ],
+   "blocks": [
+    {
+     "type": "scenario",
+     "title": "Three versions of 2027",
+     "cols": [
+      "Price war returns",
+      "Prices creep up",
+      "Prices keep rising"
+     ],
+     "base": "Prices creep up",
+     "rows": [
+      {
+       "label": "Revenue per customer",
+       "v": [
+        "zaw",
+        "zam",
+        "zag"
+       ]
+      },
+      {
+       "label": "Customers",
+       "v": [
+        "zcw",
+        "zcm",
+        "zcg"
+       ]
+      },
+      {
+       "label": "Capital spending, share of revenue",
+       "v": [
+        "zxw",
+        "zxm",
+        "zxg"
+       ]
+      },
+      {
+       "label": "Change in shareholders' profit",
+       "v": [
+        "znw",
+        "znm",
+        "zng"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Cash for shareholders",
+       "v": [
+        "zfw",
+        "zfm",
+        "zfg"
+       ]
+      },
+      {
+       "label": "Cover of an unchanged dividend",
+       "v": [
+        "zvw",
+        "zvm",
+        "zvg"
+       ],
+       "bold": true
+      }
+     ],
+     "assumptions": [
+      "Only mobile revenue changes. Home internet, data centres and other lines stay at the level of the last twelve months.",
+      "{{flow|0}} of any change in mobile revenue reaches EBITDA, and tax is {{tx|0}}.",
+      "Paper gains and losses, the tax claim and any sale of fibre are left out.",
+      "These are our own illustrations. They are not forecasts from the company."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "Keeping customers matters as much as raising prices",
+      "rows": {
+       "name": "Revenue per customer",
+       "values": [
+        -6,
+        -3,
+        0,
+        3,
+        6
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "cols": {
+       "name": "Customers",
+       "values": [
+        -6,
+        -4,
+        -2,
+        0,
+        2
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "f": "mob_a*((1+row/100)*(1+col/100)-1)*flow/100*(1-tx/100)*own_ts/100",
+      "unit": "IDR tn",
+      "dec": 2,
+      "diverging": true,
+      "mid": 0,
+      "base": [
+       2,
+       3
+      ],
+      "note": "Same assumptions as the table above.",
+      "sub": "Change in yearly profit for shareholders, IDR trillion"
+     },
+     "flip": true,
+     "text": [
+      "Telkomsel lost {{cg_t|abs}} of its customers in the last year while revenue per customer rose {{ar_tg}} in the third quarter. Those two nearly cancel out.",
+      "So a further rise in what customers pay will only help if the exodus slows. The number of customers is the figure to read first in the next results."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks",
+   "title": "What could prove us wrong, and when we would know",
+   "blocks": [
+    {
+     "type": "risks",
+     "title": "Ranked by damage and likelihood",
+     "items": [
+      {
+       "title": "Spending climbs back to plan and the dividend gives way",
+       "odds": "medium",
+       "impact": "high",
+       "path": "New airwaves come with duties to build. Capital spending rises towards the guided range, cash for shareholders falls below the dividend, and the payout is cut.",
+       "size": "At {{c2hi|0}} of revenue and flat cash, the gap would be about {{gap19|abs}} a year. A smaller dividend would remove the main support for the price.",
+       "trigger": "Full-year capital spending above {{c2lo|0}} of revenue in the 2026 results."
+      },
+      {
+       "title": "Indonesia leaves the MSCI emerging-market indexes",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Funds that copy the index must sell. Foreign investors hold {{forf|0}} of Telkom's free float, so it is one of the first shares they would sell.",
+       "size": "We cannot size it well. The proposal alone took {{pdrop|abs0}} off the shares in two sessions, and much of that came back.",
+       "trigger": "MSCI's decision, due by 30 June 2027.",
+       "date": "2027-06-30"
+      },
+      {
+       "title": "The tax claim is upheld",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Telkomsel loses in the Tax Court, books the bill and pays a smaller dividend to its owners.",
+       "size": "About {{txt}} for Telkom's shareholders, or {{txps}} a share, if the whole claim stands and none has been set aside.",
+       "trigger": "Any new provision for tax in Telkomsel's accounts."
+      },
+      {
+       "title": "Rivals start buying customers again",
+       "odds": "medium",
+       "impact": "high",
+       "path": "XLSMART finishes joining its networks and has capacity to fill. It cuts prices, and Telkomsel must match them or lose more customers.",
+       "size": "Each one percent off mobile prices costs about {{sens}} of profit.",
+       "trigger": "Telkomsel's revenue per megabyte falling for a third quarter. It has already slipped in the last two."
+      },
+      {
+       "title": "More restatements",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "The full-year audit changes the nine-month figures again, or the American inquiries end in a fine or new findings.",
+       "size": "The last review moved half-year profit by {{hcutp|abs}}. We cannot estimate a fine.",
+       "trigger": "A late full-year report. A clean and timely one would count against this risk."
+      },
+      {
+       "title": "Our middle estimate of profit is too kind",
+       "odds": "low",
+       "impact": "medium",
+       "path": "Advisers' fees and investment losses may keep coming back, in which case they are ordinary costs and the reported fall is the honest number.",
+       "size": "Leaving every item in takes growth from {{mid_g|+}} back to {{ni_g}}.",
+       "trigger": "A further round of adjustments of similar size in the 2026 full-year results."
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "Dates that will settle some of this",
+     "items": [
+      {
+       "date": "2027-01-01",
+       "title": "Two network units merge",
+       "text": "Telkominfra is due to be folded into Telkom Akses, part of a plan to run fewer companies."
+      },
+      {
+       "when": "By spring 2027",
+       "title": "Full-year 2026 results",
+       "text": "Read customers, capital spending and the size of the adjustments. The 2025 accounts were signed only in May."
+      },
+      {
+       "date": "2027-04-30",
+       "title": "Feedback to MSCI closes",
+       "text": "The index firm may publish an early view of what investors said."
+      },
+      {
+       "when": "Around June 2027",
+       "title": "Shareholders' meeting",
+       "text": "The dividend for 2026 is set here. A flat payment would again exceed reported profit unless the fourth quarter is strong."
+      },
+      {
+       "date": "2027-06-08",
+       "title": "Buyback ends",
+       "text": "The programme had {{bbr}} of its {{bbb}} left in October, a source of support until then."
+      },
+      {
+       "date": "2027-06-30",
+       "title": "MSCI decides on Indonesia",
+       "text": "The latest date for a final answer."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "title": "How far to trust this page",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "Revenue, costs, profit and cash come from Telkom's own filings. The nine-month accounts are unaudited.",
+        "The two versions of first-half profit come from two filings on Telkom's website.",
+        "Traffic, price per megabyte and customer numbers come from the company's presentations."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "Data revenue is our product of traffic and price per megabyte. Older prices are published to one decimal, so quarterly values can be off by a percent or two.",
+        "The middle version of profit rests on our choice to keep the extra depreciation in.",
+        "We read the first-half restatement as mainly a shift in timing. The totals fit, but we could not open the explanatory note.",
+        "Indosat and XLSMART figures come from the press."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "How much of the tax claim Telkomsel has already set aside, and whether its appeal was filed on time.",
+        "Whether the reviewed first half changes the nine-month total, since those accounts came out before the review.",
+        "A court ruled in July that unused data must stay usable. The rules to apply it are not out, so we left it out of the sums [[mk]].",
+        "December valuations for Indosat and XLSMART."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Tables",
+   "title": "The figures in full, for anyone who wants to check",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Nine months, line by line",
+     "sub": "IDR trillion",
+     "cols": [
+      "9M 2025",
+      "9M 2026"
+     ],
+     "collapsed": false,
+     "rows": [
+      {
+       "label": "Revenue",
+       "v": [
+        "rev5",
+        "rev6"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Network and maintenance costs",
+       "v": [
+        "om5",
+        "om6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Depreciation and amortisation",
+       "v": [
+        "da5",
+        "da6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Staff costs",
+       "v": [
+        "pe5",
+        "pe6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "General and administrative costs",
+       "v": [
+        "ga5",
+        "ga6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Interconnection costs",
+       "v": [
+        "ic5",
+        "ic6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Marketing costs",
+       "v": [
+        "mk5",
+        "mk6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Paper loss on investments",
+       "v": [
+        "fv5",
+        "fv6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Operating profit",
+       "v": [
+        "op5",
+        "op6"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Profit before tax",
+       "v": [
+        "ebt5",
+        "ebt6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Income tax",
+       "v": [
+        "tax5",
+        "tax6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Profit for the period",
+       "v": [
+        "pfp5",
+        "pfp6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Profit for Telkom shareholders",
+       "v": [
+        "ni5",
+        "ni6"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Profit for minority owners",
+       "v": [
+        "mi5",
+        "mi6"
+       ],
+       "bold": false
+      },
+      {
+       "label": "Finance cost",
+       "v": [
+        "fc5",
+        "fc6"
+       ]
+      },
+      {
+       "label": "EBITDA",
+       "v": [
+        "eb5",
+        "eb6"
+       ]
+      },
+      {
+       "label": "Adjusted profit, Telkom's version",
+       "v": [
+        "nn5",
+        "nn6"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Seven quarters",
+     "sub": "IDR trillion unless marked",
+     "cols": [
+      "Q1 2025",
+      "Q2 2025",
+      "Q3 2025",
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+     ],
+     "rows": [
+      {
+       "label": "Revenue",
+       "ref": "qrev",
+       "bold": true
+      },
+      {
+       "label": "EBITDA",
+       "ref": "qeb"
+      },
+      {
+       "label": "EBITDA margin",
+       "ref": "qm"
+      },
+      {
+       "label": "Profit for shareholders, as first filed",
+       "ref": "qni"
+      }
+     ],
+     "note": "The reviewed first half would move part of the third-quarter loss into the second quarter of 2026."
+    },
+    {
+     "type": "table",
+     "title": "Telkomsel's mobile business",
+     "sub": "By quarter",
+     "cols": [
+      "Q4 2024",
+      "Q1 2025",
+      "Q2 2025",
+      "Q3 2025",
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+     ],
+     "rows": [
+      {
+       "label": "Customers",
+       "ref": "cus"
+      },
+      {
+       "label": "Revenue per customer, a month",
+       "ref": "arpu"
+      },
+      {
+       "label": "Data carried",
+       "ref": "pay"
+      },
+      {
+       "label": "Revenue per megabyte",
+       "ref": "yld"
+      },
+      {
+       "label": "Data revenue implied, IDR tn",
+       "ref": "dr"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Eight years",
+     "sub": "IDR trillion",
+     "cols": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "rows": [
+      {
+       "label": "Revenue",
+       "ref": "arev",
+       "bold": true
+      },
+      {
+       "label": "EBITDA",
+       "ref": "aeb"
+      },
+      {
+       "label": "EBITDA margin",
+       "ref": "aebm"
+      },
+      {
+       "label": "Profit as first published",
+       "ref": "ann"
+      },
+      {
+       "label": "Profit restated",
+       "ref": "annr"
+      },
+      {
+       "label": "Capital spending",
+       "ref": "acx"
+      },
+      {
+       "label": "Dividend per share",
+       "ref": "dps"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Cash",
+     "sub": "IDR trillion",
+     "cols": [
+      "2024",
+      "2025",
+      "12M to Sep 2026"
+     ],
+     "rows": [
+      {
+       "label": "Cash from operations",
+       "ref": "ocf",
+       "bold": true
+      },
+      {
+       "label": "Equipment and software bought",
+       "ref": "ppe_",
+       "bold": false
+      },
+      {
+       "label": "Lease repayments",
+       "ref": "lea",
+       "bold": false
+      },
+      {
+       "label": "Dividends to minority owners",
+       "ref": "nci",
+       "bold": false
+      },
+      {
+       "label": "Cash left for shareholders",
+       "ref": "fcf",
+       "bold": true
+      },
+      {
+       "label": "Dividends to Telkom shareholders",
+       "ref": "div",
+       "bold": false
+      },
+      {
+       "label": "Share buybacks",
+       "ref": "bbk",
+       "bold": false
+      }
+     ]
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "EBITDA",
+       "text": "Profit before interest, tax and the wearing out of equipment. A rough measure of what the business earns before paying for its network."
+      },
+      {
+       "term": "Depreciation",
+       "text": "The yearly charge for equipment wearing out. The cash was spent earlier."
+      },
+      {
+       "term": "Adjusted profit",
+       "text": "Profit after the company removes items it considers unusual. Telkom calls it normalised net income."
+      },
+      {
+       "term": "Revenue per megabyte",
+       "text": "What Telkomsel earns from data divided by the data it carries. The industry calls it data yield."
+      },
+      {
+       "term": "Minority owners",
+       "text": "Outside shareholders in Telkom's units, above all Singtel in Telkomsel."
+      },
+      {
+       "term": "Paper loss",
+       "text": "A fall in the market price of something still owned. It lowers profit without using cash."
+      },
+      {
+       "term": "Payout ratio",
+       "text": "Dividend as a share of profit."
+      },
+      {
+       "term": "Dividend yield",
+       "text": "Yearly dividend divided by the share price."
+      },
+      {
+       "term": "Restatement",
+       "text": "Publishing old figures again after changing them."
+      },
+      {
+       "term": "MSCI",
+       "text": "A firm whose country indexes are copied by large funds."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

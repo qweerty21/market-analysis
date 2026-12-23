@@ -1,0 +1,11 @@
+> Kept as it was used on 23 December 2026. Paths such as `/home/user/work` and `/mnt/project-files` belong to the workspace of that day and do not exist here. The folder names are the old ones: `final` is novo-nordisk, `tlkm` is telkom, `cict-reit` is capitaland-reit.
+
+# Shared market facts, read 2026-12-23 (so nobody looks them up twice)
+Still cite them as sources in your report, with these URLs. "press" = news site.
+- Fed: raised by 0.25pt to 4.00-4.25% on 2026-12-09, vote 12-0, "inflation remains elevated". PRIMARY https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+- Fed path: Dec 2025 cut (https://federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm); first hike since 2023 on 2026-09-16 (https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm); Oct 28 meeting statement: https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm. Open these before quoting the ranges.
+- 2026-12-22 closes, press, https://ceoeconomy.com/article/markets-wrap-2026-12-22 : US yields 3M 4.45, 2Y 4.85, 5Y 4.86, 10Y 5.02, 30Y 5.41 %; dollar index 106.13; EUR/USD 1.0703; USD/JPY 161.67; gold futures 3,613.90 USD/oz; Brent 91.44; WTI futures 84.51; copper 5.48 USD/lb.
+- 2026-12-22, press, https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22 : S&P 500 7,318 as a CFD (cash index moved -0.44%, look up the cash close); DXY 106.11; spot gold about 3,600; bitcoin about 47,001 USD, low near 44,700 overnight. US consumer confidence Dec 92.2 (102.4 before). US core PCE Oct 3.3% y/y; the Nov figure is due 23-24 Dec.
+- Bank Indonesia: BI-Rate up 0.25pt to 6.25% on 2026-12-16; deposit facility 5.50, lending facility 7.00. Press: https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-jadi-625-di-desember-2026 (prefer bi.go.id). Reported background, verify before use: six cuts Sep 2024-Sep 2025, then five hikes from May 2026.
+- Indonesia 10Y government yield 8.13% on 2026-12-16, 7.977% on 12-15, 6.119% end 2025. Press, source box unclear: https://datasatu.com/ekonomi/2821376/imbal-hasil-sbn-10-tahun-tembus-813-mendekati-level-tertinggi-pandemi-2020
+- MSCI proposed in Oct 2026 reclassifying Indonesia out of emerging markets (reported, verify if you use it).

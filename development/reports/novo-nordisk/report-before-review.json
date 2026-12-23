@@ -1,0 +1,4982 @@
+{
+ "meta": {
+  "title": "Novo Nordisk: more patients, less money each",
+  "instrument": "Novo Nordisk A/S, B shares",
+  "ticker": "NOVO B",
+  "module": "operating_company",
+  "sector": "Pharmaceuticals",
+  "country": "Denmark",
+  "currency": "DKK",
+  "as_of": "2026-12-23",
+  "search": "An in-depth look at Novo Nordisk after its third-quarter 2026 results. It explains why Wegovy prescriptions doubled while sales rose far less, how the company compares with Eli Lilly, when semaglutide patents expire, and what the share price assumes.",
+  "allow": [
+   "REDEFINE 1",
+   "REDEFINE 4",
+   "SURMOUNT-1",
+   "SURMOUNT-5",
+   "REIMAGINE 5",
+   "OASIS 4",
+   "ATTAIN-1",
+   "TRIUMPH-1",
+   "STEP 1",
+   "340B",
+   "GLP-1",
+   "IL-6",
+   "G7",
+   "type 2 diabetes",
+   "25 mg",
+   "36 mg",
+   "2.4 mg",
+   "15 mg",
+   "12 mg",
+   "5 mg",
+   "1.0 mg",
+   "Phase 3",
+   "64 to 80 weeks",
+   "times 13",
+   "8% a year",
+   "2% after 2032",
+   "-2% to +2%",
+   "= 100"
+  ]
+ },
+ "sources": {
+  "q3": {
+   "title": "Financial report for the period 1 January 2026 to 30 September 2026",
+   "publisher": "Novo Nordisk",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/8d56aec0-b469-4180-81ee-3c3c000beca2",
+   "date": "2026-11-04",
+   "primary": true,
+   "short": "Novo Nordisk Q3 2026 report"
+  },
+  "q3sec": {
+   "title": "Form 6-K with the third-quarter 2026 financial report",
+   "publisher": "Novo Nordisk, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
+   "date": "2026-11-04",
+   "primary": true,
+   "short": "Novo Nordisk Q3 2026 Form 6-K"
+  },
+  "q2": {
+   "title": "Form 6-K with the first-half 2026 financial report",
+   "publisher": "Novo Nordisk, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000035327826000023/caq22026.htm",
+   "date": "2026-08-04",
+   "primary": true,
+   "short": "Novo Nordisk Q2 2026 report"
+  },
+  "q1": {
+   "title": "Form 6-K with the first-quarter 2026 financial report",
+   "publisher": "Novo Nordisk, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000035327826000018/caq12026.htm",
+   "date": "2026-05-06",
+   "primary": true,
+   "short": "Novo Nordisk Q1 2026 report"
+  },
+  "q325": {
+   "title": "Financial report for the period 1 January 2025 to 30 September 2025",
+   "publisher": "Novo Nordisk",
+   "url": "https://filings.xbrl.org/549300DAQ1CVT6CXN342/2025-09-30/ESEF/DK/0/NOVO-2025-09-30-en/reports/NOVO-2025-09-30-en.xhtml",
+   "date": "2025-11-05",
+   "primary": true,
+   "short": "Novo Nordisk Q3 2025 report"
+  },
+  "ar": {
+   "title": "Annual Report 2025",
+   "publisher": "Novo Nordisk",
+   "url": "https://filings.xbrl.org/549300DAQ1CVT6CXN342/2025-12-31/ESEF/DK/0/NOVO-2025-12-31-1-en/reports/NOVO-2025-12-31-1-en.xhtml",
+   "date": "2026-02-04",
+   "primary": true,
+   "short": "Novo Nordisk Annual Report 2025"
+  },
+  "arweb": {
+   "title": "Annual Report 2025, financial performance and share information",
+   "publisher": "Novo Nordisk",
+   "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html",
+   "date": "2026-02-04",
+   "primary": true,
+   "short": "Novo Nordisk Annual Report 2025 (web)"
+  },
+  "armsg": {
+   "title": "Annual Report 2025, message from the chair and the CEO",
+   "publisher": "Novo Nordisk",
+   "url": "https://annualreport.novonordisk.com/2025/introducing-novo-nordisk/message-from-the-chair-and-the-ceo.html",
+   "date": "2026-02-04",
+   "primary": true
+  },
+  "guide": {
+   "title": "2026 sales and operating profit outlook, company announcement No 3/2026",
+   "publisher": "Novo Nordisk",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916482",
+   "date": "2026-02-03",
+   "primary": true
+  },
+  "call": {
+   "title": "Q3 2026 earnings call transcript",
+   "publisher": "Roic.ai",
+   "url": "https://www.roic.ai/quote/NVO/transcripts/2026-year/3-quarter",
+   "date": "2026-11-04",
+   "primary": false,
+   "short": "Novo Nordisk Q3 2026 call transcript"
+  },
+  "lly": {
+   "title": "Q3 2026 sales and earnings press release (Form 8-K)",
+   "publisher": "Eli Lilly, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+   "date": "2026-10-29",
+   "primary": true,
+   "short": "Eli Lilly Q3 2026 release"
+  },
+  "llys": {
+   "title": "Q3 2026 earnings call slides",
+   "publisher": "Eli Lilly",
+   "url": "https://investor.lilly.com/static-files/4580c401-611c-406b-8964-88cb8d887bd4",
+   "date": "2026-10-29",
+   "primary": true,
+   "short": "Eli Lilly Q3 2026 slides"
+  },
+  "llyq2": {
+   "title": "Eli Lilly Q2 2026 slides: incretin revenue surges",
+   "publisher": "Investing.com",
+   "url": "https://za.investing.com/news/company-news/eli-lilly-q2-2026-slides-incretin-revenue-surges-67-guidance-raised-93CH-4409399",
+   "date": "2026-08",
+   "primary": false,
+   "short": "Investing.com on Lilly Q2 2026 slides"
+  },
+  "llyq325": {
+   "title": "Eli Lilly Q3 2025 slides: revenue surges as incretin analogs dominate market",
+   "publisher": "Investing.com",
+   "url": "https://www.investing.com/news/company-news/eli-lilly-q3-2025-slides-revenue-surges-54-as-incretin-analogs-dominate-market-93CH-4321108",
+   "date": "2025-10-30",
+   "primary": false,
+   "short": "Investing.com on Lilly Q3 2025 slides"
+  },
+  "llyq": {
+   "title": "Eli Lilly and Company stock overview",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/lly/",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "wac": {
+   "title": "Form 6-K on US list prices from 1 January 2027 (filing text)",
+   "publisher": "Novo Nordisk, via StockTitan",
+   "url": "https://www.stocktitan.net/sec-filings/NVO/6-k-novo-nordisk-a-s-current-report-foreign-issuer-13db585c0c4d.html",
+   "date": "2026",
+   "primary": true,
+   "short": "Novo Nordisk Form 6-K on list prices",
+   "note": "Company filing read on a site that reproduces it."
+  },
+  "wh": {
+   "title": "Fact sheet: most-favored-nation pricing agreements",
+   "publisher": "The White House",
+   "url": "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-announces-major-developments-in-bringing-most-favored-nation-pricing-to-american-patients/?query-11-page=63",
+   "date": "2025-11-06",
+   "primary": true
+  },
+  "kff": {
+   "title": "Understanding the negotiated drug prices for Medicare",
+   "publisher": "KFF",
+   "url": "https://www.kff.org/quick-insights/understanding-the-trump-administrations-negotiated-drug-prices-for-medicare/",
+   "date": "2025-12",
+   "primary": false
+  },
+  "kffb": {
+   "title": "CMS extends Medicare's short-term Bridge program for GLP-1 obesity drug coverage",
+   "publisher": "KFF",
+   "url": "https://www.kff.org/quick-insights/cms-extends-medicares-short-term-bridge-program-for-glp-1-obesity-drug-coverage/",
+   "date": "2026-04-23",
+   "primary": false
+  },
+  "hc": {
+   "title": "Canada becomes the first G7 country to approve a generic version of semaglutide",
+   "publisher": "Health Canada",
+   "url": "https://www.canada.ca/en/health-canada/news/2026/04/canada-becomes-the-first-g7-country-to-approve-a-generic-version-of-semaglutide.html",
+   "date": "2026-04-28",
+   "primary": true
+  },
+  "glem": {
+   "title": "FDA approves Novo's Glemway (CagriSema)",
+   "publisher": "Novo Nordisk",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+   "date": "2026-12-17",
+   "primary": true
+  },
+  "glemp": {
+   "title": "Novo to undercut Lilly on price with new obesity drug",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/healthcare/articles/novo-undercut-lilly-price-obesity-165300066.html",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "red4": {
+   "title": "REDEFINE 4 headline results (Form 6-K)",
+   "publisher": "Novo Nordisk, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326000996/f6k_022326.htm",
+   "date": "2026-02-23",
+   "primary": true,
+   "short": "Novo Nordisk on REDEFINE 4"
+  },
+  "zeus": {
+   "title": "ZEUS headline results, ziltivekimab",
+   "publisher": "Novo Nordisk",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916587",
+   "date": "2026-07-31",
+   "primary": true,
+   "short": "Novo Nordisk on ZEUS"
+  },
+  "step1": {
+   "title": "Once-weekly semaglutide in adults with overweight or obesity (STEP 1)",
+   "publisher": "New England Journal of Medicine, via PubMed",
+   "url": "https://doi.org/10.1056/NEJMoa2032183",
+   "date": "2021-03-18",
+   "primary": true,
+   "short": "STEP 1, NEJM"
+  },
+  "oasis": {
+   "title": "Oral semaglutide at a dose of 25 mg in adults with overweight or obesity (OASIS 4)",
+   "publisher": "New England Journal of Medicine, via PubMed",
+   "url": "https://doi.org/10.1056/NEJMoa2500969",
+   "date": "2025-09-18",
+   "primary": true,
+   "short": "OASIS 4, NEJM"
+  },
+  "attain": {
+   "title": "Orforglipron for obesity treatment (ATTAIN-1)",
+   "publisher": "New England Journal of Medicine, via PubMed",
+   "url": "https://doi.org/10.1056/NEJMoa2511774",
+   "date": "2025-11-06",
+   "primary": true,
+   "short": "ATTAIN-1, NEJM"
+  },
+  "sur1": {
+   "title": "Tirzepatide once weekly for the treatment of obesity (SURMOUNT-1)",
+   "publisher": "New England Journal of Medicine, via PubMed",
+   "url": "https://doi.org/10.1056/NEJMoa2206038",
+   "date": "2022-07-21",
+   "primary": true,
+   "short": "SURMOUNT-1, NEJM"
+  },
+  "sur5": {
+   "title": "Tirzepatide as compared with semaglutide for obesity (SURMOUNT-5)",
+   "publisher": "New England Journal of Medicine, via PubMed",
+   "url": "https://doi.org/10.1056/NEJMoa2416394",
+   "date": "2025-07-03",
+   "primary": true,
+   "short": "SURMOUNT-5, NEJM"
+  },
+  "red1": {
+   "title": "Coadministered cagrilintide and semaglutide in overweight or obesity (REDEFINE 1)",
+   "publisher": "New England Journal of Medicine, via PubMed",
+   "url": "https://doi.org/10.1056/NEJMoa2502081",
+   "date": "2025-08-14",
+   "primary": true,
+   "short": "REDEFINE 1, NEJM"
+  },
+  "select": {
+   "title": "Semaglutide and cardiovascular outcomes in obesity without diabetes (SELECT)",
+   "publisher": "New England Journal of Medicine, via PubMed",
+   "url": "https://doi.org/10.1056/NEJMoa2307563",
+   "date": "2023-12-14",
+   "primary": true,
+   "short": "SELECT, NEJM"
+  },
+  "tri1": {
+   "title": "Retatrutide TRIUMPH-1 topline results",
+   "publisher": "Eli Lilly",
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-powerful-weight-loss",
+   "date": "2026-05-21",
+   "primary": true,
+   "short": "Eli Lilly on TRIUMPH-1"
+  },
+  "drop": {
+   "title": "Novo Nordisk stocks fall despite FDA approval of Glemway",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-stocks-fall-3-180022399.html",
+   "date": "2026-12-18",
+   "primary": false
+  },
+  "px": {
+   "title": "C25 market report, 22 December 2026 (in Danish)",
+   "publisher": "NPinvestor",
+   "url": "https://npinvestor.dk/nyheder/saadan-gik-c25-tirsdag-op-096-pct-med-torm-plc-oeverst/",
+   "date": "2026-12-22",
+   "primary": false
+  },
+  "hist": {
+   "title": "NOVO-B.CO monthly prices",
+   "publisher": "Digrin",
+   "url": "https://www.digrin.com/stocks/detail/NOVO-B.CO/price",
+   "date": "2026-12-22",
+   "primary": false,
+   "note": "October 2025 to August 2026 checked against Yahoo Finance month-end closes."
+  },
+  "ms": {
+   "title": "Novo Nordisk quote page",
+   "publisher": "MarketScreener",
+   "url": "https://www.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/",
+   "date": "2026-12-21",
+   "primary": false
+  },
+  "dk10": {
+   "title": "Denmark 10-year government bond yield, December 2026",
+   "publisher": "countryeconomy.com",
+   "url": "https://countryeconomy.com/bonds/denmark?dr=2026-12",
+   "date": "2026-12-23",
+   "primary": false
+  },
+  "fed": {
+   "title": "FOMC statement, 9 December 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "primary": true
+  },
+  "bb": {
+   "title": "Share repurchase programme, transactions to 11 December 2026 (Form 6-K)",
+   "publisher": "Novo Nordisk, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/f6k_121426.htm",
+   "date": "2026-12-14",
+   "primary": true,
+   "short": "Novo Nordisk buyback filing"
+  }
+ },
+ "facts": {
+  "w25": {
+   "name": "US Wegovy sales, all injectable",
+   "v": 12532,
+   "unit": "DKK m",
+   "period": "Q3 2025",
+   "grade": "reported",
+   "src": "q325"
+  },
+  "wi26": {
+   "name": "US Wegovy injection sales",
+   "v": 11066,
+   "unit": "DKK m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "wp26": {
+   "name": "US Wegovy pill sales",
+   "v": 4178,
+   "unit": "DKK m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "w26": {
+   "name": "US Wegovy sales, injection and pill",
+   "f": "wi26+wp26",
+   "unit": "DKK m",
+   "period": "Q3 2026"
+  },
+  "w_g": {
+   "name": "Growth in US Wegovy sales",
+   "f": "pct(w26,w25)",
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "note": "In kroner. The company reports 21% at constant exchange rates."
+  },
+  "wcer": {
+   "name": "Growth in US Wegovy sales at constant currency",
+   "v": 21,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 0
+  },
+  "wk25": {
+   "name": "US Wegovy prescriptions a week",
+   "v": 270,
+   "unit": "thousand",
+   "period": "Q3 2025",
+   "grade": "reported",
+   "src": "q325",
+   "note": "The report says \"around 270,000 weekly prescriptions\".",
+   "dec": 0
+  },
+  "wks": {
+   "name": "Weeks in a quarter",
+   "v": 13,
+   "unit": "",
+   "period": "Q3 2025",
+   "grade": "estimate",
+   "note": "Turns the weekly run rate into a quarter; assumes the rate held all quarter.",
+   "dec": 0
+  },
+  "wk26": {
+   "name": "US Wegovy injection prescriptions a week",
+   "v": 310,
+   "unit": "thousand",
+   "period": "2026-07-17",
+   "grade": "reported",
+   "src": "q2",
+   "note": "Week ending 17 July 2026.",
+   "dec": 0
+  },
+  "wk_g": {
+   "name": "Weekly injection prescriptions, change",
+   "f": "pct(wk26,wk25)",
+   "unit": "%",
+   "period": "July 2026 on Q3 2025",
+   "dec": 0
+  },
+  "rx25": {
+   "name": "US Wegovy prescriptions",
+   "f": "wk25*wks/1000",
+   "unit": "m",
+   "period": "Q3 2025",
+   "dec": 1
+  },
+  "rxi26": {
+   "name": "US Wegovy injection prescriptions",
+   "v": 4.1,
+   "unit": "m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "\"Approximately 4.1 million\".",
+   "dec": 1
+  },
+  "rxp26": {
+   "name": "US Wegovy pill prescriptions",
+   "v": 3.6,
+   "unit": "m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "\"Around 3.6 million\".",
+   "dec": 1
+  },
+  "rx26": {
+   "name": "US Wegovy prescriptions, injection and pill",
+   "f": "rxi26+rxp26",
+   "unit": "m",
+   "period": "Q3 2026",
+   "dec": 1
+  },
+  "rxi_g": {
+   "name": "Growth in injection prescriptions",
+   "f": "pct(rxi26,rx25)",
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "dec": 0
+  },
+  "s25": {
+   "name": "Sales per US Wegovy prescription",
+   "f": "w25/rx25",
+   "unit": "DKK",
+   "period": "Q3 2025",
+   "dec": 0
+  },
+  "si26": {
+   "name": "Sales per US Wegovy injection prescription",
+   "f": "wi26/rxi26",
+   "unit": "DKK",
+   "period": "Q3 2026",
+   "dec": 0
+  },
+  "sp26": {
+   "name": "Sales per US Wegovy pill prescription",
+   "f": "wp26/rxp26",
+   "unit": "DKK",
+   "period": "Q3 2026",
+   "dec": 0
+  },
+  "s26": {
+   "name": "Sales per US Wegovy prescription, both forms",
+   "f": "w26/rx26",
+   "unit": "DKK",
+   "period": "Q3 2026",
+   "dec": 0
+  },
+  "si_g": {
+   "name": "Change in sales per injection prescription",
+   "f": "pct(si26,s25)",
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "dec": 0
+  },
+  "hundred": {
+   "name": "Index base",
+   "v": 100,
+   "unit": "",
+   "period": "Q3 2025",
+   "grade": "estimate",
+   "note": "Base of the index: Q3 2025 set to 100.",
+   "dec": 0
+  },
+  "ix_rx": {
+   "name": "Prescriptions, index",
+   "f": "rx26/rx25*100",
+   "unit": "",
+   "period": "Q3 2026",
+   "dec": 0
+  },
+  "ix_s": {
+   "name": "Sales, index",
+   "f": "w26/w25*100",
+   "unit": "",
+   "period": "Q3 2026",
+   "dec": 0
+  },
+  "ix_p": {
+   "name": "Sales per prescription, index",
+   "f": "s26/s25*100",
+   "unit": "",
+   "period": "Q3 2026",
+   "dec": 0
+  },
+  "b_vol": {
+   "name": "More injection prescriptions",
+   "f": "(rxi26-rx25)*s25",
+   "unit": "DKK m",
+   "period": "Q3 2026"
+  },
+  "b_px": {
+   "name": "Less money per injection prescription",
+   "f": "rxi26*(si26-s25)",
+   "unit": "DKK m",
+   "period": "Q3 2026"
+  },
+  "rate9": {
+   "name": "Average dollar rate, nine months",
+   "v": 6.43,
+   "unit": "DKK",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 2
+  },
+  "rateh": {
+   "name": "Average dollar rate, first half",
+   "v": 6.4,
+   "unit": "DKK",
+   "period": "H1 2026",
+   "grade": "reported",
+   "src": "q2",
+   "dec": 2
+  },
+  "fx": {
+   "name": "Average dollar rate in the quarter",
+   "f": "3*rate9-2*rateh",
+   "unit": "DKK",
+   "period": "Q3 2026",
+   "note": "Worked back from the company’s nine-month and half-year averages.",
+   "dec": 2
+  },
+  "ui": {
+   "name": "Novo keeps, injection",
+   "f": "si26/fx",
+   "unit": "USD",
+   "period": "Q3 2026",
+   "dec": 0
+  },
+  "up": {
+   "name": "Novo keeps, pill",
+   "f": "sp26/fx",
+   "unit": "USD",
+   "period": "Q3 2026",
+   "dec": 0
+  },
+  "l_now": {
+   "name": "Wegovy list price",
+   "v": 1350,
+   "unit": "USD",
+   "period": "2025-11-06",
+   "grade": "reported",
+   "src": "wh",
+   "dec": 0
+  },
+  "l_27": {
+   "name": "Wegovy and Ozempic list price from 2027",
+   "v": 675,
+   "unit": "USD",
+   "period": "2027-01-01",
+   "grade": "reported",
+   "src": "wac",
+   "dec": 0
+  },
+  "l_rx": {
+   "name": "TrumpRx price for Ozempic and Wegovy",
+   "v": 350,
+   "unit": "USD",
+   "period": "2025-11-06",
+   "grade": "reported",
+   "src": "wh",
+   "dec": 0
+  },
+  "l_med": {
+   "name": "Medicare price in the White House deal",
+   "v": 245,
+   "unit": "USD",
+   "period": "2025-11-06",
+   "grade": "reported",
+   "src": "wh",
+   "dec": 0
+  },
+  "l_mfp": {
+   "name": "Medicare negotiated price for semaglutide",
+   "v": 274,
+   "unit": "USD",
+   "period": "2027-01-01",
+   "grade": "press",
+   "src": "kff",
+   "dec": 0
+  },
+  "l_pill": {
+   "name": "TrumpRx price of the starting pill dose",
+   "v": 150,
+   "unit": "USD",
+   "period": "2025-11-06",
+   "grade": "reported",
+   "src": "wh",
+   "dec": 0
+  },
+  "l_glem": {
+   "name": "Glemway maintenance dose, monthly price",
+   "v": 299,
+   "unit": "USD",
+   "period": "2026-12-18",
+   "grade": "press",
+   "src": "glemp",
+   "dec": 0
+  },
+  "gfall": {
+   "name": "Fall in the New York-listed shares",
+   "v": 4,
+   "unit": "%",
+   "period": "2026-12-18",
+   "grade": "press",
+   "src": "drop",
+   "note": "3.95% at 10:32 in New York.",
+   "dec": 0
+  },
+  "cutw": {
+   "name": "List price cut, Wegovy",
+   "v": 50,
+   "unit": "%",
+   "period": "2027-01-01",
+   "grade": "reported",
+   "src": "wac",
+   "dec": 0
+  },
+  "cuto": {
+   "name": "List price cut, Ozempic",
+   "v": 35,
+   "unit": "%",
+   "period": "2027-01-01",
+   "grade": "reported",
+   "src": "wac",
+   "dec": 0
+  },
+  "selfpay": {
+   "name": "Share of US Wegovy injection prescriptions paid by patients themselves",
+   "v": 35,
+   "unit": "%",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 0
+  },
+  "copay": {
+   "name": "Medicare copay",
+   "v": 50,
+   "unit": "USD",
+   "period": "2025-11-06",
+   "grade": "reported",
+   "src": "wh",
+   "dec": 0
+  },
+  "er_lo": {
+   "name": "Wegovy net price erosion, low end",
+   "v": 30,
+   "unit": "%",
+   "period": "Q3 2026",
+   "grade": "press",
+   "src": "call",
+   "dec": 0
+  },
+  "er_hi": {
+   "name": "Wegovy net price erosion, high end",
+   "v": 35,
+   "unit": "%",
+   "period": "Q3 2026",
+   "grade": "press",
+   "src": "call",
+   "dec": 0
+  },
+  "oz_lo": {
+   "name": "Ozempic net price erosion a year, low end",
+   "v": 10,
+   "unit": "%",
+   "period": "2026",
+   "grade": "press",
+   "src": "call",
+   "dec": 0
+  },
+  "oz_hi": {
+   "name": "Ozempic net price erosion a year, high end",
+   "v": 15,
+   "unit": "%",
+   "period": "2026",
+   "grade": "press",
+   "src": "call",
+   "dec": 0
+  },
+  "pus": {
+   "name": "US Wegovy pill sales",
+   "x": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    2256,
+    3141,
+    4178
+   ],
+   "unit": "DKK m",
+   "src": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "grade": "reported"
+  },
+  "ius": {
+   "name": "US Wegovy injection sales",
+   "x": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    9493,
+    9636,
+    11066
+   ],
+   "unit": "DKK m",
+   "src": [
+    "q1",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "The second quarter is nine months less the first and third quarters."
+  },
+  "prx": {
+   "name": "US Wegovy pill prescriptions",
+   "x": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    1.3,
+    2.9,
+    3.6
+   ],
+   "unit": "m",
+   "src": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "pps": {
+   "name": "Sales per US pill prescription",
+   "f": "pus/prx",
+   "unit": "DKK",
+   "dec": 0
+  },
+  "mgdose": {
+   "name": "Share of pill prescriptions at the two higher doses",
+   "v": 30,
+   "unit": "%",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "\"More than 30%\" are for the 9 mg and 25 mg doses.",
+   "dec": 0
+  },
+  "found": {
+   "name": "Foundayo sales",
+   "v": 184,
+   "unit": "USD m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "lly",
+   "dec": 0
+  },
+  "pillall": {
+   "name": "Wegovy pill sales worldwide",
+   "v": 5394,
+   "unit": "DKK m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "pillx": {
+   "name": "Wegovy pill sales against Foundayo",
+   "f": "pillall/fx/found",
+   "unit": "x",
+   "period": "Q3 2026"
+  },
+  "d_or": {
+   "name": "Oral semaglutide dose a day",
+   "v": 25,
+   "unit": "mg",
+   "period": "2025-09-18",
+   "grade": "reported",
+   "src": "oasis",
+   "dec": 0
+  },
+  "d_inj": {
+   "name": "Injected semaglutide dose a week",
+   "v": 2.4,
+   "unit": "mg",
+   "period": "2021-03-18",
+   "grade": "reported",
+   "src": "step1"
+  },
+  "d_x": {
+   "name": "Active ingredient a week, pill against injection",
+   "f": "d_or*7/d_inj",
+   "unit": "x",
+   "period": "Full obesity doses",
+   "dec": 0
+  },
+  "t9": {
+   "name": "Adjusted sales",
+   "v": 227746,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "r9": {
+   "name": "Reported sales",
+   "v": 254506,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "r925": {
+   "name": "Reported sales",
+   "v": 229920,
+   "unit": "DKK m",
+   "period": "9M 2025",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "oz": {
+   "name": "Ozempic injection",
+   "v": 88906,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "wi": {
+   "name": "Wegovy injection",
+   "v": 58126,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "wp": {
+   "name": "Wegovy pill",
+   "v": 10868,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "ry": {
+   "name": "Ozempic pill and Rybelsus",
+   "v": 14738,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "ins": {
+   "name": "Insulin",
+   "v": 36851,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "rare": {
+   "name": "Blood and endocrine disorders",
+   "v": 14626,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "sema": {
+   "name": "Semaglutide sales, four brands",
+   "f": "oz+wi+wp+ry",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "sema_s": {
+   "name": "Semaglutide share of adjusted sales",
+   "f": "share(sema,t9)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "us9": {
+   "name": "US adjusted sales",
+   "v": 118134,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "us_s": {
+   "name": "US share of adjusted sales",
+   "f": "share(us9,t9)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "g_eu": {
+   "name": "Europe and Canada, adjusted sales growth",
+   "v": 19,
+   "unit": "%",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "At constant exchange rates.",
+   "dec": 0
+  },
+  "g_us": {
+   "name": "United States, adjusted sales growth",
+   "v": -2,
+   "unit": "%",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "At constant exchange rates.",
+   "dec": 0
+  },
+  "g_em": {
+   "name": "Emerging markets, adjusted sales growth",
+   "v": -3,
+   "unit": "%",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "At constant exchange rates.",
+   "dec": 0
+  },
+  "g_ap": {
+   "name": "Asia Pacific, adjusted sales growth",
+   "v": 2,
+   "unit": "%",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "At constant exchange rates.",
+   "dec": 0
+  },
+  "g_cn": {
+   "name": "China, adjusted sales growth",
+   "v": -2,
+   "unit": "%",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "At constant exchange rates.",
+   "dec": 0
+  },
+  "g_all": {
+   "name": "Whole company, adjusted sales growth",
+   "v": 2,
+   "unit": "%",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "At constant exchange rates.",
+   "dec": 0
+  },
+  "cer": {
+   "name": "Sales growth at constant exchange rates",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    13.8,
+    16.4,
+    35.6,
+    25.7,
+    10.3,
+    0
+   ],
+   "unit": "%",
+   "src": [
+    "ar",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "2026 is the middle of the company range of -2% to +2%, on adjusted sales.",
+   "est_from": "2026"
+  },
+  "g_lo": {
+   "name": "2026 growth range, low end",
+   "v": -2,
+   "unit": "%",
+   "period": "2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 0
+  },
+  "g_hi": {
+   "name": "2026 growth range, high end",
+   "v": 2,
+   "unit": "%",
+   "period": "2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 0
+  },
+  "gf_lo": {
+   "name": "First 2026 guidance, low end",
+   "v": -13,
+   "unit": "%",
+   "period": "2026",
+   "grade": "reported",
+   "src": "guide",
+   "dec": 0
+  },
+  "gf_hi": {
+   "name": "First 2026 guidance, high end",
+   "v": -5,
+   "unit": "%",
+   "period": "2026",
+   "grade": "reported",
+   "src": "guide",
+   "dec": 0
+  },
+  "cap": {
+   "name": "Share capital held by Novo Holdings",
+   "v": 125243250,
+   "unit": "DKK",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "arweb"
+  },
+  "capt": {
+   "name": "Total share capital",
+   "v": 446500000,
+   "unit": "DKK",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "arweb"
+  },
+  "own": {
+   "name": "Novo Holdings share of capital",
+   "f": "share(cap,capt)",
+   "unit": "%",
+   "period": "2025-12-31"
+  },
+  "na": {
+   "name": "A shares",
+   "v": 1075,
+   "unit": "m",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "arweb",
+   "dec": 0
+  },
+  "nb": {
+   "name": "B shares",
+   "v": 3390,
+   "unit": "m",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "arweb",
+   "dec": 0
+  },
+  "nbh": {
+   "name": "B shares held by Novo Holdings, nominal value",
+   "v": 17756050,
+   "unit": "DKK",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "arweb"
+  },
+  "va": {
+   "name": "Votes per A share",
+   "v": 100,
+   "unit": "",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "arweb",
+   "dec": 0
+  },
+  "vb": {
+   "name": "Votes per B share",
+   "v": 10,
+   "unit": "",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "arweb",
+   "dec": 0
+  },
+  "votes": {
+   "name": "Novo Holdings share of votes",
+   "f": "(na*va+nbh/0.1/1000000*vb)/(na*va+nb*vb)*100",
+   "unit": "%",
+   "period": "2025-12-31",
+   "note": "Counts all shares, including the few the company holds itself."
+  },
+  "o325": {
+   "name": "Operating profit, reported",
+   "v": 23682,
+   "unit": "DKK m",
+   "period": "Q3 2025",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "o326": {
+   "name": "Operating profit, reported",
+   "v": 23011,
+   "unit": "DKK m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "a326": {
+   "name": "Operating profit, adjusted",
+   "v": 31720,
+   "unit": "DKK m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "tr25": {
+   "name": "Transformation costs a year earlier",
+   "v": 9000,
+   "unit": "DKK m",
+   "period": "Q3 2025",
+   "grade": "reported",
+   "src": "q3",
+   "note": "\"Approximately DKK 9 billion\"."
+  },
+  "on26": {
+   "name": "One-time costs this year",
+   "v": 3500,
+   "unit": "DKK m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3",
+   "note": "\"About DKK 3.5 billion\"."
+  },
+  "im3": {
+   "name": "Impairments",
+   "v": 8709,
+   "unit": "DKK m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "m_tr": {
+   "name": "Last year’s job-cut costs drop out",
+   "f": "tr25",
+   "unit": "DKK m",
+   "period": "Q3 2026"
+  },
+  "m_on": {
+   "name": "New one-time costs",
+   "f": "-on26",
+   "unit": "DKK m",
+   "period": "Q3 2026"
+  },
+  "m_im": {
+   "name": "Failed drug and plant write-downs",
+   "f": "-im3",
+   "unit": "DKK m",
+   "period": "Q3 2026"
+  },
+  "m_un": {
+   "name": "Everything else, the running business",
+   "f": "a326-o325-tr25+on26",
+   "unit": "DKK m",
+   "period": "Q3 2026"
+  },
+  "a_cer": {
+   "name": "Adjusted operating profit growth at constant currency",
+   "v": 27,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 0
+  },
+  "like25": {
+   "name": "Operating profit before one-time costs",
+   "f": "o325+tr25",
+   "unit": "DKK m",
+   "period": "Q3 2025"
+  },
+  "like26": {
+   "name": "Operating profit before one-time costs",
+   "f": "a326+on26",
+   "unit": "DKK m",
+   "period": "Q3 2026"
+  },
+  "like_g": {
+   "name": "Growth before one-time costs on both sides",
+   "f": "pct(like26,like25)",
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "dec": 0
+  },
+  "fxo": {
+   "name": "Currency effect on operating profit",
+   "v": 1584,
+   "unit": "DKK m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "like_c": {
+   "name": "Growth before one-time costs, currency removed",
+   "f": "pct(like26-fxo,like25)",
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "dec": 0
+  },
+  "i_z": {
+   "name": "Ziltivekimab",
+   "v": 4.6,
+   "unit": "DKK bn",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 1
+  },
+  "i_m": {
+   "name": "Manufacturing network",
+   "v": 4.1,
+   "unit": "DKK bn",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 1
+  },
+  "i_mo": {
+   "name": "Monlunabant",
+   "v": 4.0,
+   "unit": "DKK bn",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 1
+  },
+  "i_o": {
+   "name": "Other pipeline assets",
+   "v": 2.3,
+   "unit": "DKK bn",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 1
+  },
+  "orq": {
+   "name": "Reported",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    38791,
+    33449,
+    23682,
+    31736,
+    59618,
+    27061,
+    23011
+   ],
+   "unit": "DKK m",
+   "src": [
+    "q1",
+    "q2",
+    "q3",
+    "ar"
+   ],
+   "grade": "reported",
+   "note": "Q4 2025 is the full year less nine months."
+  },
+  "oaq": {
+   "name": "Adjusted",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    38791,
+    30800,
+    23682,
+    31736,
+    32858,
+    33389,
+    31720
+   ],
+   "unit": "DKK m",
+   "src": [
+    "q1",
+    "q2",
+    "q3",
+    "ar"
+   ],
+   "grade": "reported",
+   "note": "2026 as the company adjusts it. In 2025 only the rebate reversal of Q2 is taken out; the job-cut costs in Q3 stay in."
+  },
+  "srq": {
+   "name": "Sales as reported",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    78087,
+    76857,
+    74976,
+    79144,
+    96823,
+    78488,
+    79195
+   ],
+   "unit": "DKK m",
+   "src": [
+    "q1",
+    "q2",
+    "q3",
+    "ar"
+   ],
+   "grade": "reported",
+   "note": "Q4 2025 is the full year less nine months."
+  },
+  "rev340": {
+   "name": "US rebate provision released",
+   "v": 26760,
+   "unit": "DKK m",
+   "period": "Q1 2026",
+   "grade": "reported",
+   "src": "q1"
+  },
+  "rev25": {
+   "name": "US rebate provision released a year earlier",
+   "v": 2649,
+   "unit": "DKK m",
+   "period": "Q2 2025",
+   "grade": "reported",
+   "src": "q3",
+   "note": "The text says DKK 2.6 billion, booked in Q2 2025."
+  },
+  "fx9": {
+   "name": "Currency effect on adjusted sales",
+   "v": 4899,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "a925": {
+   "name": "Adjusted sales",
+   "f": "r925-rev25",
+   "unit": "DKK m",
+   "period": "9M 2025"
+  },
+  "k1": {
+   "name": "Last year’s smaller release drops out",
+   "f": "-rev25",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "k2": {
+   "name": "Volume, price and mix together",
+   "f": "t9+fx9-a925",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "k3": {
+   "name": "Weaker dollar and other currencies",
+   "f": "-fx9",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "k4": {
+   "name": "Old US rebate provision released",
+   "f": "rev340",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "r9_g": {
+   "name": "Growth in reported sales",
+   "f": "pct(r9,r925)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "t9_g": {
+   "name": "Growth in adjusted sales, in kroner",
+   "f": "pct(t9,a925)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "t9_c": {
+   "name": "Growth in adjusted sales, constant currency",
+   "f": "pct(t9+fx9,a925)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "gd": {
+   "name": "In kroner",
+   "x": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -10,
+    6,
+    6
+   ],
+   "unit": "%",
+   "src": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "Q2 is our calculation after removing the DKK 2,649m release from Q2 2025.",
+   "dec": 0
+  },
+  "gc": {
+   "name": "At constant exchange rates",
+   "x": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    -4,
+    7,
+    4
+   ],
+   "unit": "%",
+   "src": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "grade": "reported",
+   "dec": 0
+  },
+  "fy25": {
+   "name": "Sales, full year",
+   "v": 309064,
+   "unit": "DKK m",
+   "period": "2025",
+   "grade": "reported",
+   "src": "ar"
+  },
+  "b25": {
+   "name": "Adjusted sales, full year",
+   "f": "fy25-rev25",
+   "unit": "DKK m",
+   "period": "2025",
+   "note": "Assumes no further rebate release in Q4 2025."
+  },
+  "q425": {
+   "name": "Sales",
+   "f": "fy25-r925",
+   "unit": "DKK m",
+   "period": "Q4 2025"
+  },
+  "q4lo": {
+   "name": "Implied Q4 growth, low end",
+   "f": "pct(b25*(1+g_lo/100)-(t9+fx9),q425)",
+   "unit": "%",
+   "period": "Q4 2026 on Q4 2025",
+   "note": "Assumes no rebate release in Q4 2025.",
+   "dec": 0
+  },
+  "q4hi": {
+   "name": "Implied Q4 growth, high end",
+   "f": "pct(b25*(1+g_hi/100)-(t9+fx9),q425)",
+   "unit": "%",
+   "period": "Q4 2026 on Q4 2025",
+   "note": "Assumes no rebate release in Q4 2025.",
+   "dec": 0
+  },
+  "gm": {
+   "name": "Adjusted gross margin",
+   "v": 80.3,
+   "unit": "%",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "jobs": {
+   "name": "Positions cut",
+   "v": 9000,
+   "unit": "",
+   "period": "2025",
+   "grade": "reported",
+   "src": "ar"
+  },
+  "sav": {
+   "name": "Yearly savings from the job cuts",
+   "v": 8,
+   "unit": "DKK bn",
+   "period": "2026",
+   "grade": "reported",
+   "src": "ar",
+   "dec": 0
+  },
+  "u_z": {
+   "name": "Zepbound (Lilly), US sales growth",
+   "v": 48,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "lly",
+   "note": "Novo at constant exchange rates, Lilly in dollars.",
+   "dec": 0
+  },
+  "u_m": {
+   "name": "Mounjaro (Lilly), US sales growth",
+   "v": 41,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "lly",
+   "note": "Novo at constant exchange rates, Lilly in dollars.",
+   "dec": 0
+  },
+  "u_l": {
+   "name": "All Lilly, US sales growth",
+   "v": 34,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "lly",
+   "note": "Novo at constant exchange rates, Lilly in dollars.",
+   "dec": 0
+  },
+  "u_w": {
+   "name": "Wegovy, both forms (Novo), US sales growth",
+   "v": 21,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "q3",
+   "note": "Novo at constant exchange rates, Lilly in dollars.",
+   "dec": 0
+  },
+  "u_n": {
+   "name": "All Novo Nordisk, US sales growth",
+   "v": 1,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "q3",
+   "note": "Novo at constant exchange rates, Lilly in dollars.",
+   "dec": 0
+  },
+  "u_o": {
+   "name": "Ozempic injection (Novo), US sales growth",
+   "v": -11,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "q3",
+   "note": "Novo at constant exchange rates, Lilly in dollars.",
+   "dec": 0
+  },
+  "lv": {
+   "name": "Lilly US volume growth",
+   "v": 41,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "lly",
+   "dec": 0
+  },
+  "lp": {
+   "name": "Lilly US price change",
+   "v": -7,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "lly",
+   "dec": 0
+  },
+  "lsh": {
+   "name": "Lilly share of US incretin prescriptions",
+   "x": [
+    "Q3 2025",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    57.9,
+    60.9,
+    63.0
+   ],
+   "unit": "%",
+   "src": [
+    "llyq325",
+    "llyq2",
+    "llys"
+   ],
+   "grade": "reported"
+  },
+  "nsh": {
+   "name": "Novo share of US incretin prescriptions",
+   "v": 36.6,
+   "unit": "%",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "llys"
+  },
+  "mkt": {
+   "name": "Growth of US incretin prescriptions",
+   "v": 32,
+   "unit": "%",
+   "period": "Q3 2026 on Q3 2025",
+   "grade": "reported",
+   "src": "llys",
+   "dec": 0
+  },
+  "shd": {
+   "name": "Gain in Lilly share over a year",
+   "f": "lsh[Q3 2026]-lsh[Q3 2025]",
+   "unit": "pp",
+   "period": "Q3 2026 on Q3 2025"
+  },
+  "nbrx": {
+   "name": "Wegovy pill share of patients starting an oral drug",
+   "v": 80,
+   "unit": "%",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 0
+  },
+  "fnb": {
+   "name": "Foundayo share of new oral starts, by Lilly’s count",
+   "v": 40,
+   "unit": "%",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "llys",
+   "dec": 0
+  },
+  "llb": {
+   "name": "Lilly Bridge prescriptions in September",
+   "v": 527,
+   "unit": "thousand",
+   "period": "2026-09",
+   "grade": "reported",
+   "src": "llys",
+   "dec": 0
+  },
+  "nvb": {
+   "name": "Novo Bridge prescriptions a week",
+   "v": 60,
+   "unit": "thousand",
+   "period": "Q3 2026",
+   "grade": "press",
+   "src": "call",
+   "dec": 0
+  },
+  "nvbm": {
+   "name": "Novo Bridge prescriptions, monthly rate",
+   "f": "nvb*52/12",
+   "unit": "thousand",
+   "period": "Q3 2026",
+   "note": "Weekly rate times 52 over 12.",
+   "dec": 0
+  },
+  "orf_p": {
+   "name": "Orforglipron 36 mg pill, ATTAIN-1, placebo group",
+   "v": 2.1,
+   "unit": "%",
+   "period": "2025-11-06",
+   "grade": "reported",
+   "src": "attain",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "orf_d": {
+   "name": "Orforglipron 36 mg pill, ATTAIN-1, drug group",
+   "v": 11.2,
+   "unit": "%",
+   "period": "2025-11-06",
+   "grade": "reported",
+   "src": "attain",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "ose_p": {
+   "name": "Semaglutide 25 mg pill, OASIS 4, placebo group",
+   "v": 2.2,
+   "unit": "%",
+   "period": "2025-09-18",
+   "grade": "reported",
+   "src": "oasis",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "ose_d": {
+   "name": "Semaglutide 25 mg pill, OASIS 4, drug group",
+   "v": 13.6,
+   "unit": "%",
+   "period": "2025-09-18",
+   "grade": "reported",
+   "src": "oasis",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "sem_p": {
+   "name": "Semaglutide 2.4 mg, STEP 1, placebo group",
+   "v": 2.4,
+   "unit": "%",
+   "period": "2021-03-18",
+   "grade": "reported",
+   "src": "step1",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "sem_d": {
+   "name": "Semaglutide 2.4 mg, STEP 1, drug group",
+   "v": 14.9,
+   "unit": "%",
+   "period": "2021-03-18",
+   "grade": "reported",
+   "src": "step1",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "cag_p": {
+   "name": "CagriSema 2.4 mg, REDEFINE 1, placebo group",
+   "v": 3.0,
+   "unit": "%",
+   "period": "2025-08-14",
+   "grade": "reported",
+   "src": "red1",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "cag_d": {
+   "name": "CagriSema 2.4 mg, REDEFINE 1, drug group",
+   "v": 20.4,
+   "unit": "%",
+   "period": "2025-08-14",
+   "grade": "reported",
+   "src": "red1",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "tir_p": {
+   "name": "Tirzepatide 15 mg, SURMOUNT-1, placebo group",
+   "v": 3.1,
+   "unit": "%",
+   "period": "2022-07-21",
+   "grade": "reported",
+   "src": "sur1",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "tir_d": {
+   "name": "Tirzepatide 15 mg, SURMOUNT-1, drug group",
+   "v": 20.9,
+   "unit": "%",
+   "period": "2022-07-21",
+   "grade": "reported",
+   "src": "sur1",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "ret_p": {
+   "name": "Retatrutide 12 mg, TRIUMPH-1, placebo group",
+   "v": 3.9,
+   "unit": "%",
+   "period": "2026-05-21",
+   "grade": "reported",
+   "src": "tri1",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "ret_d": {
+   "name": "Retatrutide 12 mg, TRIUMPH-1, drug group",
+   "v": 25.0,
+   "unit": "%",
+   "period": "2026-05-21",
+   "grade": "reported",
+   "src": "tri1",
+   "note": "Mean weight loss counting everyone, whether or not they stayed on treatment."
+  },
+  "h4c": {
+   "name": "CagriSema in REDEFINE 4",
+   "v": 20.2,
+   "unit": "%",
+   "period": "2026-02-23",
+   "grade": "reported",
+   "src": "red4"
+  },
+  "h4t": {
+   "name": "Tirzepatide in REDEFINE 4",
+   "v": 23.6,
+   "unit": "%",
+   "period": "2026-02-23",
+   "grade": "reported",
+   "src": "red4"
+  },
+  "h5s": {
+   "name": "Semaglutide in SURMOUNT-5",
+   "v": 13.7,
+   "unit": "%",
+   "period": "2025-07-03",
+   "grade": "reported",
+   "src": "sur5"
+  },
+  "h5t": {
+   "name": "Tirzepatide in SURMOUNT-5",
+   "v": 20.2,
+   "unit": "%",
+   "period": "2025-07-03",
+   "grade": "reported",
+   "src": "sur5"
+  },
+  "hrc": {
+   "name": "CagriSema in REIMAGINE 5",
+   "v": 12.4,
+   "unit": "%",
+   "period": "2026-11-04",
+   "grade": "reported",
+   "src": "q3",
+   "note": "Dose of 1.0 mg of each component."
+  },
+  "hrt": {
+   "name": "Tirzepatide 5 mg in REIMAGINE 5",
+   "v": 9.1,
+   "unit": "%",
+   "period": "2026-11-04",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "r4n": {
+   "name": "People in REDEFINE 4",
+   "v": 809,
+   "unit": "",
+   "period": "2026-02-23",
+   "grade": "reported",
+   "src": "red4"
+  },
+  "r4w": {
+   "name": "Weeks in REDEFINE 4",
+   "v": 84,
+   "unit": "",
+   "period": "2026-02-23",
+   "grade": "reported",
+   "src": "red4",
+   "dec": 0
+  },
+  "r4ce": {
+   "name": "CagriSema, if everyone stayed on treatment",
+   "v": 23.0,
+   "unit": "%",
+   "period": "2026-02-23",
+   "grade": "reported",
+   "src": "red4"
+  },
+  "r4te": {
+   "name": "Tirzepatide, if everyone stayed on treatment",
+   "v": 25.5,
+   "unit": "%",
+   "period": "2026-02-23",
+   "grade": "reported",
+   "src": "red4"
+  },
+  "hrs": {
+   "name": "Hazard ratio in SELECT",
+   "v": 0.8,
+   "unit": "",
+   "period": "2023-12-14",
+   "grade": "reported",
+   "src": "select",
+   "dec": 2
+  },
+  "seln": {
+   "name": "People in SELECT",
+   "v": 17604,
+   "unit": "",
+   "period": "2023-12-14",
+   "grade": "reported",
+   "src": "select"
+  },
+  "hrz": {
+   "name": "Hazard ratio in ZEUS",
+   "v": 0.99,
+   "unit": "",
+   "period": "2026-07-31",
+   "grade": "reported",
+   "src": "zeus",
+   "dec": 2
+  },
+  "zlo": {
+   "name": "ZEUS confidence interval, low",
+   "v": 0.88,
+   "unit": "",
+   "period": "2026-07-31",
+   "grade": "reported",
+   "src": "zeus",
+   "dec": 2
+  },
+  "zhi": {
+   "name": "ZEUS confidence interval, high",
+   "v": 1.11,
+   "unit": "",
+   "period": "2026-07-31",
+   "grade": "reported",
+   "src": "zeus",
+   "dec": 2
+  },
+  "zn": {
+   "name": "People in ZEUS",
+   "v": 6300,
+   "unit": "",
+   "period": "2026-07-31",
+   "grade": "reported",
+   "src": "zeus",
+   "note": "\"Over 6,300\"."
+  },
+  "gi_o": {
+   "name": "Gut side effects on oral semaglutide",
+   "v": 74.0,
+   "unit": "%",
+   "period": "2025-09-18",
+   "grade": "reported",
+   "src": "oasis"
+  },
+  "gi_p": {
+   "name": "Gut side effects on placebo",
+   "v": 42.2,
+   "unit": "%",
+   "period": "2025-09-18",
+   "grade": "reported",
+   "src": "oasis"
+  },
+  "gi_c": {
+   "name": "Gut side effects on CagriSema",
+   "v": 79.6,
+   "unit": "%",
+   "period": "2025-08-14",
+   "grade": "reported",
+   "src": "red1"
+  },
+  "now_y": {
+   "name": "Year now",
+   "v": 2026,
+   "unit": "",
+   "period": "2026",
+   "grade": "reported",
+   "src": "ar",
+   "dec": 0
+  },
+  "p_usx": {
+   "name": "Patent expiry year",
+   "v": 2032,
+   "unit": "",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p_us": {
+   "name": "Years of patent left",
+   "f": "p_usx-now_y",
+   "unit": "years",
+   "period": "End of 2026",
+   "dec": 0
+  },
+  "p_eux": {
+   "name": "Patent expiry year",
+   "v": 2031,
+   "unit": "",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p_eu": {
+   "name": "Years of patent left",
+   "f": "p_eux-now_y",
+   "unit": "years",
+   "period": "End of 2026",
+   "dec": 0
+  },
+  "p_jpx": {
+   "name": "Patent expiry year",
+   "v": 2031,
+   "unit": "",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p_jp": {
+   "name": "Years of patent left",
+   "f": "p_jpx-now_y",
+   "unit": "years",
+   "period": "End of 2026",
+   "dec": 0
+  },
+  "p_cnx": {
+   "name": "Patent expiry year",
+   "v": 2026,
+   "unit": "",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 0
+  },
+  "p_cn": {
+   "name": "Years of patent left",
+   "f": "p_cnx-now_y",
+   "unit": "years",
+   "period": "End of 2026",
+   "dec": 0
+  },
+  "t_usx": {
+   "name": "Patent expiry year",
+   "v": 2029,
+   "unit": "",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 0
+  },
+  "t_us": {
+   "name": "Years of patent left",
+   "f": "t_usx-now_y",
+   "unit": "years",
+   "period": "End of 2026",
+   "dec": 0
+  },
+  "t_eux": {
+   "name": "Patent expiry year",
+   "v": 2028,
+   "unit": "",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 0
+  },
+  "t_eu": {
+   "name": "Years of patent left",
+   "f": "t_eux-now_y",
+   "unit": "years",
+   "period": "End of 2026",
+   "dec": 0
+  },
+  "t_jpx": {
+   "name": "Patent expiry year",
+   "v": 2027,
+   "unit": "",
+   "period": "2025-12-31",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 0
+  },
+  "t_jp": {
+   "name": "Years of patent left",
+   "f": "t_jpx-now_y",
+   "unit": "years",
+   "period": "End of 2026",
+   "dec": 0
+  },
+  "p0": {
+   "name": "Years of patent left, already expired",
+   "v": 0,
+   "unit": "years",
+   "period": "2025-12-31",
+   "grade": "reported",
+   "src": "ar",
+   "dec": 0
+  },
+  "zus": {
+   "name": "Ozempic, US",
+   "v": 57473,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "wus": {
+   "name": "Wegovy injection, US",
+   "v": 30195,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "zeu": {
+   "name": "Ozempic, Europe and Canada",
+   "v": 20854,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "weu": {
+   "name": "Wegovy injection, Europe and Canada",
+   "v": 16359,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "zem": {
+   "name": "Ozempic, emerging markets",
+   "v": 4093,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "wem": {
+   "name": "Wegovy injection, emerging markets",
+   "v": 5726,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "zap": {
+   "name": "Ozempic, Asia Pacific",
+   "v": 2503,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "wap": {
+   "name": "Wegovy injection, Asia Pacific",
+   "v": 4769,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "zcn": {
+   "name": "Ozempic, China",
+   "v": 3983,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "wcn": {
+   "name": "Wegovy injection, China",
+   "v": 1077,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "inj": {
+   "name": "Injected semaglutide sales",
+   "f": "oz+wi",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "j_us": {
+   "name": "Injected semaglutide, United States",
+   "f": "zus+wus",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "j_eu": {
+   "name": "Injected semaglutide, Europe and Canada",
+   "f": "zeu+weu",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "j_em": {
+   "name": "Injected semaglutide, Emerging markets",
+   "f": "zem+wem",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "j_ap": {
+   "name": "Injected semaglutide, Asia Pacific",
+   "f": "zap+wap",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "j_cn": {
+   "name": "Injected semaglutide, China",
+   "f": "zcn+wcn",
+   "unit": "DKK m",
+   "period": "9M 2026"
+  },
+  "jus_s": {
+   "name": "US share of injected semaglutide",
+   "f": "share(j_us,inj)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "jcn_s": {
+   "name": "China share of injected semaglutide",
+   "f": "share(j_cn,inj)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "gen_lo": {
+   "name": "Usual discount of a generic in Canada, low",
+   "v": 45,
+   "unit": "%",
+   "period": "2026-04-28",
+   "grade": "reported",
+   "src": "hc",
+   "dec": 0
+  },
+  "gen_hi": {
+   "name": "Usual discount of a generic in Canada, high",
+   "v": 90,
+   "unit": "%",
+   "period": "2026-04-28",
+   "grade": "reported",
+   "src": "hc",
+   "dec": 0
+  },
+  "fcf": {
+   "name": "Free cash flow",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    29319,
+    57362,
+    68326,
+    -14707,
+    28295,
+    65000
+   ],
+   "unit": "DKK m",
+   "src": [
+    "ar",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "2026 is the middle of the company range of DKK 60 to 70 billion.",
+   "est_from": "2026"
+  },
+  "capex": {
+   "name": "Spending on plants and equipment",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    6335,
+    12146,
+    25806,
+    47164,
+    60140,
+    50000
+   ],
+   "unit": "DKK m",
+   "src": [
+    "ar",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "2026 is the company forecast.",
+   "est_from": "2026"
+  },
+  "roic": {
+   "name": "Return on invested capital",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    69.0,
+    73.6,
+    88.5,
+    63.9,
+    39.3
+   ],
+   "unit": "%",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "nd": {
+   "name": "Net cash or debt",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    -5031,
+    2319,
+    8950,
+    -69713,
+    -95424
+   ],
+   "unit": "DKK m",
+   "src": "ar",
+   "grade": "reported",
+   "note": "Negative means net debt."
+  },
+  "nd9": {
+   "name": "Net debt",
+   "v": 79725,
+   "unit": "DKK m",
+   "period": "2026-09-30",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "ded": {
+   "name": "US and other rebates owed, due within a year",
+   "v": 140271,
+   "unit": "DKK m",
+   "period": "2026-09-30",
+   "grade": "reported",
+   "src": "q3",
+   "note": "Balance sheet line \"Sales deductions and product returns\"."
+  },
+  "cash": {
+   "name": "Cash at bank",
+   "v": 44151,
+   "unit": "DKK m",
+   "period": "2026-09-30",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "bor1": {
+   "name": "Non-current borrowings",
+   "v": 117742,
+   "unit": "DKK m",
+   "period": "2026-09-30",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "bor2": {
+   "name": "Current borrowings",
+   "v": 16738,
+   "unit": "DKK m",
+   "period": "2026-09-30",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "bor": {
+   "name": "Borrowings",
+   "f": "bor1+bor2",
+   "unit": "DKK m",
+   "period": "2026-09-30"
+  },
+  "q4f_lo": {
+   "name": "Implied free cash flow in Q4, low end",
+   "f": "fl-f9/1000",
+   "unit": "DKK bn",
+   "period": "Q4 2026",
+   "dec": 0
+  },
+  "q4f_hi": {
+   "name": "Implied free cash flow in Q4, high end",
+   "f": "fh-f9/1000",
+   "unit": "DKK bn",
+   "period": "Q4 2026",
+   "dec": 0
+  },
+  "usq": {
+   "name": "US sales",
+   "v": 41880,
+   "unit": "DKK m",
+   "period": "Q3 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "dedq": {
+   "name": "Rebates owed, in quarters of US sales",
+   "f": "ded/usq",
+   "unit": "x",
+   "period": "2026-09-30"
+  },
+  "f9": {
+   "name": "Free cash flow",
+   "v": 83780,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "np9": {
+   "name": "Net profit",
+   "v": 86286,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "fl": {
+   "name": "2026 free cash flow forecast, low end",
+   "v": 60,
+   "unit": "DKK bn",
+   "period": "2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 0
+  },
+  "fh": {
+   "name": "2026 free cash flow forecast, high end",
+   "v": 70,
+   "unit": "DKK bn",
+   "period": "2026",
+   "grade": "reported",
+   "src": "q3",
+   "dec": 0
+  },
+  "unw": {
+   "name": "Assumed fall in rebates owed",
+   "v": 25,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption, for scale only.",
+   "dec": 0
+  },
+  "unwd": {
+   "name": "Cash that a quarter less rebate debt would use",
+   "f": "ded*unw/100/1000",
+   "unit": "DKK bn",
+   "period": "2027",
+   "dec": 0
+  },
+  "pm": {
+   "name": "Novo Nordisk B share, month end",
+   "x": [
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    643.9,
+    677,
+    695.5,
+    698.1,
+    774.8,
+    819.7,
+    881.3,
+    902.6,
+    927.3,
+    1005.6,
+    912,
+    938.1,
+    786.8,
+    763.1,
+    757.3,
+    624.2,
+    607.3,
+    644.5,
+    469.8,
+    435.1,
+    453.65,
+    439.6,
+    314.5,
+    358.8,
+    344.65,
+    315.95,
+    317,
+    325.25,
+    369.55,
+    237.9,
+    230.9,
+    272.25,
+    292.95,
+    314.6,
+    306.5,
+    292.4,
+    253.2,
+    266.1,
+    280.25,
+    273.45
+   ],
+   "unit": "DKK",
+   "src": [
+    "hist",
+    "px"
+   ],
+   "grade": "press",
+   "note": "December 2026 is the close of the 22nd."
+  },
+  "p": {
+   "name": "Share price",
+   "v": 273.45,
+   "unit": "DKK",
+   "period": "2026-12-22",
+   "grade": "press",
+   "src": "px"
+  },
+  "pk": {
+   "name": "Fall from the June 2024 month-end high",
+   "f": "pct(p,pm[max])",
+   "unit": "%",
+   "period": "2026-12-22",
+   "dec": 0
+  },
+  "feb": {
+   "name": "Share price change in February 2026",
+   "f": "pct(pm[2026-02],pm[2026-01])",
+   "unit": "%",
+   "period": "2026-02",
+   "dec": 0
+  },
+  "ytd": {
+   "name": "Share price change in 2026",
+   "f": "pct(p,pm[2025-12])",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "eps": {
+   "name": "Earnings per share",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    10.37,
+    12.22,
+    18.62,
+    22.63,
+    23.03
+   ],
+   "unit": "DKK",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 2
+  },
+  "ype": {
+   "name": "Share price at year end",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    368,
+    469,
+    698,
+    624,
+    325
+   ],
+   "unit": "DKK",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 0
+  },
+  "pe": {
+   "name": "Price to earnings at year end",
+   "f": "ype/eps",
+   "unit": "x"
+  },
+  "ype6": {
+   "name": "Share price",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    368,
+    469,
+    698,
+    624,
+    325,
+    273.45
+   ],
+   "unit": "DKK",
+   "src": [
+    "ar",
+    "px"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "est_from": "2026"
+  },
+  "eps6": {
+   "name": "Earnings per share",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    10.37,
+    12.22,
+    18.62,
+    22.63,
+    23.03,
+    23.13
+   ],
+   "unit": "DKK",
+   "src": [
+    "ar",
+    "ms"
+   ],
+   "grade": "reported",
+   "note": "2026 is the analysts’ figure implied by MarketScreener’s multiple.",
+   "dec": 2,
+   "est_from": "2026"
+  },
+  "pe6": {
+   "name": "Price to earnings",
+   "f": "ype6/eps6",
+   "unit": "x"
+  },
+  "ms_pe": {
+   "name": "Price to 2026 forecast earnings",
+   "v": 11.8,
+   "unit": "x",
+   "period": "2026-12-18",
+   "grade": "press",
+   "src": "ms"
+  },
+  "ms_p": {
+   "name": "Share price used by MarketScreener",
+   "v": 272.95,
+   "unit": "DKK",
+   "period": "2026-12-18",
+   "grade": "press",
+   "src": "ms",
+   "dec": 2
+  },
+  "e26": {
+   "name": "Analysts’ earnings per share for 2026",
+   "f": "ms_p/ms_pe",
+   "unit": "DKK",
+   "period": "2026",
+   "note": "Worked back from the price and the multiple.",
+   "dec": 1
+  },
+  "pen": {
+   "name": "Price to 2026 forecast earnings",
+   "f": "p/e26",
+   "unit": "x",
+   "period": "2026-12-22"
+  },
+  "lpe": {
+   "name": "Lilly, price to forecast earnings",
+   "v": 27.7,
+   "unit": "x",
+   "period": "2026-12-18",
+   "grade": "press",
+   "src": "llyq"
+  },
+  "dps": {
+   "name": "Dividend per share",
+   "v": 11.7,
+   "unit": "DKK",
+   "period": "2025",
+   "grade": "reported",
+   "src": "ar",
+   "dec": 2
+  },
+  "dy": {
+   "name": "Dividend yield",
+   "f": "dps/p*100",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "dk": {
+   "name": "Danish 10-year government yield",
+   "v": 3.05,
+   "unit": "%",
+   "period": "2026-12-22",
+   "grade": "press",
+   "src": "dk10",
+   "note": "3.07% on 23 December, up 0.02 points on the day.",
+   "dec": 2
+  },
+  "ey": {
+   "name": "Earnings yield",
+   "f": "100/pen",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "ley": {
+   "name": "Lilly earnings yield",
+   "f": "100/lpe",
+   "unit": "%",
+   "period": "2026-12-18"
+  },
+  "v_e": {
+   "name": "Higher earnings",
+   "f": "(e26-eps[2023])*pe[2023]",
+   "unit": "DKK",
+   "period": "2023 to 2026",
+   "dec": 0
+  },
+  "v_m": {
+   "name": "Lower price per krone earned",
+   "f": "e26*(pen-pe[2023])",
+   "unit": "DKK",
+   "period": "2023 to 2026",
+   "dec": 0
+  },
+  "mcap": {
+   "name": "Market value",
+   "v": 1202,
+   "unit": "DKK bn",
+   "period": "2026-12-18",
+   "grade": "press",
+   "src": "ms",
+   "dec": 0
+  },
+  "pfcf": {
+   "name": "Market value to 2026 free cash flow",
+   "f": "mcap/((fl+fh)/2)",
+   "unit": "x",
+   "period": "2026-12-18"
+  },
+  "ni26": {
+   "name": "Analysts’ net profit forecast, 2026",
+   "v": 103,
+   "unit": "DKK bn",
+   "period": "2026",
+   "grade": "press",
+   "src": "ms",
+   "dec": 0
+  },
+  "ni27": {
+   "name": "Analysts’ net profit forecast, 2027",
+   "v": 100,
+   "unit": "DKK bn",
+   "period": "2027",
+   "grade": "press",
+   "src": "ms",
+   "dec": 0
+  },
+  "op_g": {
+   "name": "Operating profit growth since 2023",
+   "f": "pct(eb,opy[2023])",
+   "unit": "%",
+   "period": "2023 to the last four quarters",
+   "note": "Last four quarters, leaving out the rebate release and major write-downs in 2026.",
+   "dec": 0
+  },
+  "eg": {
+   "name": "Earnings per share growth since 2023",
+   "f": "pct(e26,eps[2023])",
+   "unit": "%",
+   "period": "2023 to 2026",
+   "dec": 0
+  },
+  "ke": {
+   "name": "Return an investor wants",
+   "v": 8,
+   "unit": "%",
+   "period": "2026",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "tg": {
+   "name": "Growth after 2032",
+   "v": 2,
+   "unit": "%",
+   "period": "2033 on",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "v70": {
+   "name": "Value with flat profit and seven tenths kept",
+   "f": "e26*(1+0/100)/(1+ke/100)*(1-((1+0/100)/(1+ke/100))**6)/(1-(1+0/100)/(1+ke/100))+e26*(1+0/100)**6*(70/100)/((ke-tg)/100)/(1+ke/100)**6",
+   "unit": "DKK",
+   "period": "2026",
+   "note": "Return wanted 8%, growth after 2032 2%.",
+   "dec": 0
+  },
+  "v50": {
+   "name": "Value with flat profit and half kept",
+   "f": "e26*(1+0/100)/(1+ke/100)*(1-((1+0/100)/(1+ke/100))**6)/(1-(1+0/100)/(1+ke/100))+e26*(1+0/100)**6*(50/100)/((ke-tg)/100)/(1+ke/100)**6",
+   "unit": "DKK",
+   "period": "2026",
+   "note": "Return wanted 8%, growth after 2032 2%.",
+   "dec": 0
+  },
+  "uo": {
+   "name": "US obesity drug sales",
+   "v": 39842,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "ud": {
+   "name": "US GLP-1 diabetes sales",
+   "v": 63359,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "ug": {
+   "name": "US GLP-1 sales, yearly rate",
+   "f": "(uo+ud)*4/3",
+   "unit": "DKK m",
+   "period": "2026",
+   "note": "Nine months times four thirds."
+  },
+  "ot": {
+   "name": "All other sales, yearly rate",
+   "f": "t9*4/3-ug",
+   "unit": "DKK m",
+   "period": "2026",
+   "note": "Nine months times four thirds."
+  },
+  "ao9": {
+   "name": "Adjusted operating profit",
+   "v": 97967,
+   "unit": "DKK m",
+   "period": "9M 2026",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "o25": {
+   "name": "Operating profit",
+   "v": 127658,
+   "unit": "DKK m",
+   "period": "2025",
+   "grade": "reported",
+   "src": "ar"
+  },
+  "o925": {
+   "name": "Operating profit",
+   "v": 95922,
+   "unit": "DKK m",
+   "period": "9M 2025",
+   "grade": "reported",
+   "src": "q3"
+  },
+  "eb": {
+   "name": "Operating profit, last four quarters",
+   "f": "ao9+o25-o925",
+   "unit": "DKK m",
+   "period": "Q4 2025 to Q3 2026",
+   "note": "2026 quarters adjusted, Q4 2025 as reported."
+  },
+  "one": {
+   "name": "One point of US price",
+   "f": "ug*0.01/1000",
+   "unit": "DKK bn",
+   "period": "2026"
+  },
+  "one_s": {
+   "name": "One point of US price, share of operating profit",
+   "f": "share(ug*0.01,eb)",
+   "unit": "%",
+   "period": "2026"
+  },
+  "be": {
+   "name": "Volume growth needed to offset a price fall of 15%",
+   "f": "15/(85-(100-gm))*100",
+   "unit": "%",
+   "period": "2027",
+   "note": "At the nine-month adjusted gross margin.",
+   "dec": 0
+  },
+  "sp0": {
+   "name": "Harder case, US GLP-1 price",
+   "v": -25,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "sv0": {
+   "name": "Harder case, US GLP-1 volume",
+   "v": 8,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "so0": {
+   "name": "Harder case, all other sales",
+   "v": -2,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "ss0": {
+   "name": "Harder case, total sales",
+   "f": "(ug*((1+sp0/100)*(1+sv0/100)-1)+ot*so0/100)/(ug+ot)*100",
+   "unit": "%",
+   "period": "2027"
+  },
+  "se0": {
+   "name": "Harder case, operating profit",
+   "f": "(ug*((1+sp0/100)*(1+sv0/100)-1)-ug*sv0/100*(1-gm/100)+ot*so0/100*gm/100)/eb*100",
+   "unit": "%",
+   "period": "2027"
+  },
+  "sp1": {
+   "name": "Middle case, US GLP-1 price",
+   "v": -15,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "sv1": {
+   "name": "Middle case, US GLP-1 volume",
+   "v": 18,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "so1": {
+   "name": "Middle case, all other sales",
+   "v": 2,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "ss1": {
+   "name": "Middle case, total sales",
+   "f": "(ug*((1+sp1/100)*(1+sv1/100)-1)+ot*so1/100)/(ug+ot)*100",
+   "unit": "%",
+   "period": "2027"
+  },
+  "se1": {
+   "name": "Middle case, operating profit",
+   "f": "(ug*((1+sp1/100)*(1+sv1/100)-1)-ug*sv1/100*(1-gm/100)+ot*so1/100*gm/100)/eb*100",
+   "unit": "%",
+   "period": "2027"
+  },
+  "sp2": {
+   "name": "Easier case, US GLP-1 price",
+   "v": -10,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "sv2": {
+   "name": "Easier case, US GLP-1 volume",
+   "v": 28,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "so2": {
+   "name": "Easier case, all other sales",
+   "v": 5,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "ss2": {
+   "name": "Easier case, total sales",
+   "f": "(ug*((1+sp2/100)*(1+sv2/100)-1)+ot*so2/100)/(ug+ot)*100",
+   "unit": "%",
+   "period": "2027"
+  },
+  "se2": {
+   "name": "Easier case, operating profit",
+   "f": "(ug*((1+sp2/100)*(1+sv2/100)-1)-ug*sv2/100*(1-gm/100)+ot*so2/100*gm/100)/eb*100",
+   "unit": "%",
+   "period": "2027"
+  },
+  "usr1": {
+   "name": "A dollar move of 5% on US sales",
+   "f": "us9*4/3*0.05/1000",
+   "unit": "DKK bn",
+   "period": "2026"
+  },
+  "fedlo": {
+   "name": "Fed policy range, low",
+   "v": 4.0,
+   "unit": "%",
+   "period": "2026-12-09",
+   "grade": "reported",
+   "src": "fed",
+   "dec": 2
+  },
+  "fedhi": {
+   "name": "Fed policy range, high",
+   "v": 4.25,
+   "unit": "%",
+   "period": "2026-12-09",
+   "grade": "reported",
+   "src": "fed",
+   "dec": 2
+  },
+  "bba": {
+   "name": "Average price paid in the buyback",
+   "v": 277.25,
+   "unit": "DKK",
+   "period": "2026-12-11",
+   "grade": "reported",
+   "src": "bb",
+   "dec": 2
+  },
+  "npy": {
+   "name": "Net profit",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    47757,
+    55525,
+    83683,
+    100988,
+    102434
+   ],
+   "unit": "DKK m",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "opy": {
+   "name": "Operating profit",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    58644,
+    74809,
+    102574,
+    128339,
+    127658
+   ],
+   "unit": "DKK m",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "sy": {
+   "name": "Sales",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    140800,
+    176954,
+    232261,
+    290403,
+    309064
+   ],
+   "unit": "DKK m",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "gmy": {
+   "name": "Gross margin",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    83.2,
+    83.9,
+    84.6,
+    84.7,
+    81.0
+   ],
+   "unit": "%",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "dpsy": {
+   "name": "Dividend per share",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    5.2,
+    6.2,
+    9.4,
+    11.4,
+    11.7
+   ],
+   "unit": "DKK",
+   "src": "ar",
+   "grade": "reported",
+   "dec": 2
+  },
+  "eqy": {
+   "name": "Equity",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    70746,
+    83486,
+    106561,
+    143486,
+    194047
+   ],
+   "unit": "DKK m",
+   "src": "ar",
+   "grade": "reported"
+  },
+  "five": {
+   "name": "Assumed dollar move",
+   "v": 5,
+   "unit": "%",
+   "period": "2027",
+   "grade": "estimate",
+   "note": "Our assumption.",
+   "dec": 0
+  },
+  "vol10": {
+   "name": "A tenth less US GLP-1 volume, effect on operating profit",
+   "f": "-ug*0.1*gm/100/eb*100",
+   "unit": "%",
+   "period": "2027"
+  },
+  "pill10": {
+   "name": "A tenth less sales per US pill prescription",
+   "f": "wp26*4*0.1/1000",
+   "unit": "DKK bn",
+   "period": "2026",
+   "note": "Third-quarter sales times four."
+  },
+  "jeu_s": {
+   "name": "Europe and Canada share of injected semaglutide",
+   "f": "share(j_eu,inj)",
+   "unit": "%",
+   "period": "9M 2026"
+  },
+  "t9_b": {
+   "name": "Adjusted sales",
+   "f": "t9/1000",
+   "unit": "DKK bn",
+   "dec": 0
+  },
+  "b_vol_b": {
+   "name": "More injection prescriptions",
+   "f": "b_vol/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "b_px_b": {
+   "name": "Less money per injection prescription",
+   "f": "b_px/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "wp26_b": {
+   "name": "US Wegovy pill sales",
+   "f": "wp26/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "tr25_b": {
+   "name": "Transformation costs a year earlier",
+   "f": "tr25/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "on26_b": {
+   "name": "One-time costs this year",
+   "f": "on26/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "m_un_b": {
+   "name": "Everything else, the running business",
+   "f": "m_un/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "rev340_b": {
+   "name": "US rebate provision released",
+   "f": "rev340/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "k2_b": {
+   "name": "Volume, price and mix together",
+   "f": "k2/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "ded_b": {
+   "name": "US and other rebates owed, due within a year",
+   "f": "ded/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "capex2021_b": {
+   "name": "Spending on plants and equipment",
+   "f": "capex[2021]/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "capex2025_b": {
+   "name": "Spending on plants and equipment",
+   "f": "capex[2025]/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "f9_b": {
+   "name": "Free cash flow",
+   "f": "f9/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "np9_b": {
+   "name": "Net profit",
+   "f": "np9/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "nd9_b": {
+   "name": "Net debt",
+   "f": "nd9/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  },
+  "eb_b": {
+   "name": "Operating profit, last four quarters",
+   "f": "eb/1000",
+   "unit": "DKK bn",
+   "dec": 1
+  }
+ },
+ "hero": {
+  "kicker": "Novo Nordisk, Nasdaq Copenhagen: NOVO B",
+  "headline": "Novo’s American Wegovy prescriptions roughly doubled, and the money rose by about a fifth",
+  "lead": [
+   "In the third quarter of 2026 American pharmacies filled about {{rx26}} Wegovy prescriptions, against roughly {{rx25}} a year before. Sales from them grew only {{w_g}}. A cheap new pill supplied most of the extra prescriptions, and each injection earned about a quarter less.",
+   "That trade explains most of the puzzle in these accounts. The company called the quarter a {{a_cer}} rise in operating profit, yet nearly all of that came from job-cut costs that hit the year before. The shares sit {{pk|abs}} below their peak, we think because buyers now expect more patients, lower prices and, in time, copies."
+  ],
+  "basis": "Results to 30 September 2026, IFRS, unaudited, in Danish kroner. “Adjusted” is the company’s own measure. Share price is the close of 22 December 2026.",
+  "chart": {
+   "type": "bar",
+   "title": "Twice the prescriptions, little more money",
+   "sub": "US Wegovy, injection and pill together, Q3 2025 = 100",
+   "keys": [
+    "Q3 2025",
+    "Q3 2026"
+   ],
+   "rows": [
+    {
+     "label": "Prescriptions",
+     "v": [
+      "hundred",
+      "ix_rx"
+     ]
+    },
+    {
+     "label": "Sales in kroner",
+     "v": [
+      "hundred",
+      "ix_s"
+     ]
+    },
+    {
+     "label": "Sales per prescription",
+     "v": [
+      "hundred",
+      "ix_p"
+     ]
+    }
+   ],
+   "note": "Last year’s count is a weekly run rate times 13, so treat it as approximate."
+  },
+  "figures": [
+   {
+    "label": "Share price",
+    "ref": "p",
+    "sub": "{{ytd}} in 2026",
+    "spark": "pm"
+   },
+   {
+    "label": "Market value",
+    "ref": "mcap",
+    "sub": "18 December 2026"
+   },
+   {
+    "label": "Price to 2026 earnings",
+    "ref": "pen",
+    "sub": "{{pe[2023]}} at the end of 2023"
+   },
+   {
+    "label": "Adjusted sales, nine months",
+    "ref": "t9_b",
+    "sub": "{{t9_c|+}} at constant currency"
+   },
+   {
+    "label": "Semaglutide share of sales",
+    "ref": "sema_s",
+    "sub": "One molecule, four brands"
+   },
+   {
+    "label": "US share of sales",
+    "ref": "us_s",
+    "sub": "Nine months 2026"
+   },
+   {
+    "label": "Lilly share of US prescriptions",
+    "ref": "lsh[Q3 2026]",
+    "sub": "Novo {{nsh}}"
+   },
+   {
+    "label": "Dividend yield",
+    "ref": "dy",
+    "sub": "Danish 10-year bond {{dk}}"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "company",
+   "nav": "The company",
+   "title": "Three quarters of the sales come from one molecule",
+   "lead": [
+    "Novo Nordisk makes medicines for diabetes, obesity and rare blood and hormone disorders. It earns money on the gap between what a dose costs to make and what an insurer or patient pays after discounts. Semaglutide, sold as Ozempic, Wegovy and Rybelsus, brings in {{sema_s}} of adjusted sales [[q3]]."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "split",
+      "title": "Ozempic is still the largest product, and insulin is now a side business",
+      "sub": "Adjusted sales, nine months 2026",
+      "whole": "t9",
+      "parts": [
+       {
+        "label": "Ozempic injection",
+        "ref": "oz"
+       },
+       {
+        "label": "Wegovy injection",
+        "ref": "wi"
+       },
+       {
+        "label": "Insulin",
+        "ref": "ins"
+       },
+       {
+        "label": "Ozempic pill, Rybelsus",
+        "ref": "ry"
+       },
+       {
+        "label": "Blood, endocrine",
+        "ref": "rare"
+       },
+       {
+        "label": "Wegovy pill",
+        "ref": "wp"
+       }
+      ],
+      "rest": "Older products"
+     }
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Growth ran above a quarter a year in 2023 and 2024. In 2026 the company first warned that adjusted sales would shrink by {{gf_hi|abs}} to {{gf_lo|abs}} [[guide]]. It has since raised that range three times, to between {{g_lo}} and {{g_hi|+}} [[q3]]. Europe and Canada are doing most of the growing."
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "column",
+       "title": "The boom years ended in 2025",
+       "sub": "Sales growth at constant exchange rates; 2026 is the middle of guidance",
+       "series": [
+        {
+         "ref": "cer"
+        }
+       ],
+       "highlight": [
+        "2026"
+       ]
+      },
+      {
+       "type": "bar",
+       "title": "Only Europe and Canada are growing fast",
+       "sub": "Adjusted sales growth at constant rates, nine months 2026",
+       "rows": [
+        {
+         "label": "Europe, Canada",
+         "v": "g_eu",
+         "highlight": false
+        },
+        {
+         "label": "Asia Pacific",
+         "v": "g_ap",
+         "highlight": false
+        },
+        {
+         "label": "Whole company",
+         "v": "g_all",
+         "highlight": false
+        },
+        {
+         "label": "United States",
+         "v": "g_us",
+         "highlight": true
+        },
+        {
+         "label": "China",
+         "v": "g_cn",
+         "highlight": false
+        },
+        {
+         "label": "Emerging markets",
+         "v": "g_em",
+         "highlight": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "ownership",
+     "title": "A foundation controls the votes with just over a quarter of the capital",
+     "text": "Bidders and activists cannot win a vote here, whatever the share price does. The foundation’s A shares are unlisted and cannot be sold [[arweb]].",
+     "chain": [
+      {
+       "role": "Charitable foundation",
+       "name": "Novo Nordisk Foundation",
+       "text": "Owns all of the holding company."
+      },
+      {
+       "role": "Holding company",
+       "name": "Novo Holdings A/S",
+       "stake": "own",
+       "text": "Of the capital, and {{votes}} of the votes."
+      },
+      {
+       "role": "Listed company",
+       "name": "Novo Nordisk A/S",
+       "text": "Chaired by Lars Rebien Sørensen and run by Maziar Mike Doustdar [[armsg]]."
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "Eighteen months that reset the company",
+     "items": [
+      {
+       "date": "2025-09",
+       "title": "Largest job cut in its history",
+       "text": "About {{jobs}} posts go, to save {{sav}} a year [[ar]]."
+      },
+      {
+       "date": "2025-11-06",
+       "title": "Price deal with the White House",
+       "text": "Lower US prices in return for Medicare access [[wh]].",
+       "big": true
+      },
+      {
+       "date": "2026-01-05",
+       "title": "Wegovy becomes a pill",
+       "text": "The first GLP-1 pill for obesity reaches US pharmacies [[q1]]."
+      },
+      {
+       "date": "2026-02-23",
+       "title": "CagriSema loses to tirzepatide",
+       "text": "REDEFINE 4 misses its goal three weeks after the sales warning [[red4]].",
+       "big": true
+      },
+      {
+       "date": "2026-04-28",
+       "title": "First generic in a G7 country",
+       "text": "Health Canada clears a semaglutide copy by Dr. Reddy’s [[hc]]."
+      },
+      {
+       "date": "2026-07-31",
+       "title": "Heart drug fails",
+       "text": "Ziltivekimab does not prevent heart attacks in ZEUS [[zeus]]."
+      },
+      {
+       "date": "2026-12-17",
+       "title": "CagriSema approved as Glemway",
+       "text": "The shares fell about {{gfall}} in New York the next morning [[glem]] [[drop]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "nav": "The drugs",
+   "title": "Novo’s best drug still takes off less weight than Lilly’s",
+   "lead": [
+    "GLP-1 is a hormone released by the gut after a meal. It prompts insulin release when blood glucose is high, restrains glucagon, slows stomach emptying and acts on appetite centres in the brain. Semaglutide imitates it, and a fatty side chain that clings to albumin stretches its action to a week."
+   ],
+   "blocks": [
+    {
+     "type": "prose",
+     "text": [
+      "Tirzepatide, which Lilly sells as Mounjaro and Zepbound, activates the receptors for both GLP-1 and a second gut hormone, GIP [[sur1]]. CagriSema takes another route. It pairs semaglutide with cagrilintide, a long-acting version of amylin, the satiety hormone that beta cells release together with insulin [[red1]]. Retatrutide adds glucagon-receptor activity to the tirzepatide pair [[tri1]].",
+      "Orforglipron, sold as Foundayo, is different chemistry: a small molecule and not a peptide [[attain]]. The gut does not digest it. The semaglutide pill is still a peptide, needs an absorption enhancer and must be taken fasting. At full obesity doses it uses about {{d_x|bare}} times as much active ingredient a week as the injection [[oasis]] [[step1]]."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "dumbbell",
+      "title": "Each added hormone has bought more weight loss",
+      "sub": "Mean loss of body weight against placebo, everyone counted whether or not they stayed on treatment",
+      "a_name": "Placebo group",
+      "b_name": "Drug group",
+      "rows": [
+       {
+        "label": "Orforglipron 36 mg pill, ATTAIN-1",
+        "a": "orf_p",
+        "b": "orf_d"
+       },
+       {
+        "label": "Semaglutide 25 mg pill, OASIS 4",
+        "a": "ose_p",
+        "b": "ose_d"
+       },
+       {
+        "label": "Semaglutide 2.4 mg, STEP 1",
+        "a": "sem_p",
+        "b": "sem_d"
+       },
+       {
+        "label": "CagriSema 2.4 mg, REDEFINE 1",
+        "a": "cag_p",
+        "b": "cag_d"
+       },
+       {
+        "label": "Tirzepatide 15 mg, SURMOUNT-1",
+        "a": "tir_p",
+        "b": "tir_d"
+       },
+       {
+        "label": "Retatrutide 12 mg, TRIUMPH-1",
+        "a": "ret_p",
+        "b": "ret_d"
+       }
+      ],
+      "note": "Separate trials of 64 to 80 weeks in people without diabetes. Compare the order, not the decimals. TRIUMPH-1 is a company release, not yet peer reviewed."
+     }
+    },
+    {
+     "type": "question",
+     "q": "Is Glemway, the new combination, good enough?",
+     "short": "It beats Novo’s own Wegovy clearly, but missed its goal against Lilly’s Zepbound.",
+     "text": [
+      "REDEFINE 4 put CagriSema against tirzepatide in {{r4n}} adults with obesity for {{r4w}} weeks. It was open-label, so everyone knew which drug they took. Counting everyone, weight fell {{h4c}} on CagriSema and {{h4t}} on tirzepatide. If all had stayed on treatment the figures would be {{r4ce}} and {{r4te}}. The trial aimed to show CagriSema was not meaningfully worse, and it did not [[red4]].",
+      "The later win in REIMAGINE 5 needs care. There CagriSema beat tirzepatide at 5 mg, the lowest maintenance dose, in people with type 2 diabetes [[q3]]. Novo has priced Glemway’s maintenance doses at {{l_glem}} a month, about a third below Zepbound [[glemp]]. We read that as a company competing on price because it cannot compete on efficacy. A trial at equal, top doses that CagriSema won would prove us wrong."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bar",
+      "title": "Tirzepatide won the two trials that used its top doses",
+      "sub": "Mean weight loss in head-to-head trials",
+      "keys": [
+       "Novo drug",
+       "Tirzepatide"
+      ],
+      "rows": [
+       {
+        "label": "REDEFINE 4: CagriSema",
+        "v": [
+         "h4c",
+         "h4t"
+        ]
+       },
+       {
+        "label": "SURMOUNT-5: semaglutide",
+        "v": [
+         "h5s",
+         "h5t"
+        ]
+       },
+       {
+        "label": "REIMAGINE 5: CagriSema",
+        "v": [
+         "hrc",
+         "hrt"
+        ]
+       }
+      ],
+      "note": "REIMAGINE 5 used 1.0 mg of each CagriSema part against tirzepatide 5 mg, in type 2 diabetes. Novo ran the first and third trials, Lilly the second."
+     }
+    },
+    {
+     "type": "note",
+     "text": [
+      "Weight is not the only thing that matters. In SELECT, semaglutide cut heart attacks, strokes and cardiovascular deaths in {{seln}} people with heart disease and excess weight but no diabetes, with a hazard ratio of {{hrs}} [[select]]. Glemway’s label carries that semaglutide finding, but the combination’s own effect on the heart has not been established [[glem]]. Gut side effects are common: {{gi_c}} on CagriSema in REDEFINE 1, and {{gi_o}} on the semaglutide pill against {{gi_p}} on placebo [[red1]] [[oasis]]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "nav": "Price and volume",
+   "title": "Novo is selling far more Wegovy for far less each",
+   "lead": [
+    "The United States is {{us_s}} of adjusted sales, and US adjusted sales fell {{g_us|abs}} over nine months at constant exchange rates [[q3]]. The company blames lower prices, partly made up by volume. Wegovy is the one product where its own numbers let us measure both."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did doubling prescriptions add only {{w_g}} to sales?",
+     "short": "The injection earned about {{si_g|abs}} less each time, which more than wiped out its extra volume. The pill supplied all the growth.",
+     "text": [
+      "Injection prescriptions rose about {{rxi_g}}. At last year’s takings, that would have added {{b_vol_b}}. Lower takings per prescription removed {{b_px_b|abs}}. The pill, which did not exist a year earlier, then brought in {{wp26_b}} [[q3]] [[q325]].",
+      "The count for 2025 is a weekly run rate of about {{wk25|bare}} thousand multiplied over the quarter, so the two injection steps are approximate. The company’s own weekly counts tell the same story: about {{wk26|bare}} thousand in mid-July 2026, up {{wk_g}} [[q2]]. Management put Wegovy’s net price fall at {{er_lo|bare}} to {{er_hi}}, a little worse than our figure [[call]]. Currency hardly mattered: growth was {{wcer}} at constant rates. If Novo published prescriptions by payment channel and the injection’s net price turned out flat, this account would fail."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bridge",
+      "title": "The pill rescued US Wegovy sales",
+      "sub": "Q3 2025 to Q3 2026, our split",
+      "start": {
+       "label": "Q3 2025",
+       "ref": "w25"
+      },
+      "steps": [
+       {
+        "label": "More injections",
+        "ref": "b_vol"
+       },
+       {
+        "label": "Less per injection",
+        "ref": "b_px"
+       },
+       {
+        "label": "New pill",
+        "ref": "wp26"
+       }
+      ],
+      "end": {
+       "label": "Q3 2026",
+       "ref": "w26"
+      },
+      "note": "Currency is inside the price step."
+     }
+    },
+    {
+     "type": "question",
+     "q": "What does Novo actually keep from a month of Wegovy?",
+     "short": "About {{ui}} for an injection prescription and {{up}} for a pill, against a list price of {{l_now}}.",
+     "text": [
+      "The list price is where the bargaining starts. Insurers’ middlemen, government programmes and discount cards take most of it back. The November 2025 deal set {{l_rx}} for people who pay themselves and {{l_med}} for Medicare [[wh]]. About {{selfpay}} of US injection prescriptions are now self-paid [[q3]].",
+      "Our figures divide sales by prescriptions, and some prescriptions cover more than one month. The true monthly amount is therefore somewhat lower. Even so, the Medicare price sits well below what an injection brings in today. More older patients will mean more volume at a thinner price."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bar",
+      "title": "What Novo keeps is already close to the government’s price",
+      "sub": "US dollars a month, or per prescription for the two “kept” bars",
+      "rows": [
+       {
+        "label": "List price in 2025",
+        "v": "l_now"
+       },
+       {
+        "label": "List price from 2027",
+        "v": "l_27"
+       },
+       {
+        "label": "Kept per injection",
+        "v": "ui",
+        "highlight": true
+       },
+       {
+        "label": "TrumpRx, injections",
+        "v": "l_rx"
+       },
+       {
+        "label": "Glemway, upkeep dose",
+        "v": "l_glem"
+       },
+       {
+        "label": "Medicare, negotiated",
+        "v": "l_mfp"
+       },
+       {
+        "label": "Medicare, White House deal",
+        "v": "l_med"
+       },
+       {
+        "label": "Kept per pill",
+        "v": "up",
+        "highlight": true
+       },
+       {
+        "label": "TrumpRx, starting pill",
+        "v": "l_pill"
+       }
+      ],
+      "note": "Kept amounts use the average dollar rate for the quarter, worked back from the company’s own averages. Sources call the Glemway price either the list or the cash price."
+     }
+    },
+    {
+     "type": "question",
+     "q": "Is the pill stealing from the injection?",
+     "short": "Not much so far. Both grew at once, though the pill earns less than half as much per prescription.",
+     "text": [
+      "If patients were simply switching, injection prescriptions would have fallen as the pill climbed from {{prx[Q1 2026]}} to {{prx[Q3 2026]}} a quarter. They rose instead. US injection sales dipped in spring and recovered in the third quarter.",
+      "The pill’s low takings reflect where patients are. Only a little over {{mgdose}} of its prescriptions are for the two higher doses, and the starting dose is the cheapest [[q3]]. Sales per prescription slipped after the launch quarter, partly because pharmacies stocked up first, and have since steadied. If patients climb the dose ladder, that number should rise. If they quit at low doses, it will not."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "stacked",
+       "title": "The pill is now over a quarter of US Wegovy sales",
+       "sub": "US sales by quarter",
+       "series": [
+        {
+         "ref": "ius",
+         "slot": 1
+        },
+        {
+         "ref": "pus",
+         "slot": 2
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "title": "Takings per pill prescription have steadied",
+       "sub": "US pill sales divided by prescriptions",
+       "series": [
+        {
+         "ref": "pps",
+         "slot": 2
+        }
+       ],
+       "under": {
+        "ref": "prx",
+        "name": "Prescriptions"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "profit",
+   "nav": "Profit",
+   "title": "A quarter that looked like {{a_cer}} growth was closer to flat",
+   "lead": [
+    "Novo’s headline numbers have rarely needed so much unpicking. Two unusual items move them: costs of the job cuts in 2025, and an old American rebate provision released in 2026."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Did operating profit really rise {{a_cer}}?",
+     "short": "Not in the ordinary business. Take one-time costs out of both years and the rise is about {{like_g}} in kroner, or {{like_c}} without currency.",
+     "text": [
+      "The third quarter of 2025 carried about {{tr25_b}} of redundancy and related costs. The company’s adjusted measure strips out impairments but leaves those costs in the comparison. A small base made growth look large, and Novo itself mentions the “favourable comparison base” [[q3]].",
+      "This year had one-time costs too, about {{on26_b}}, which also stay inside the adjusted figure. Removing both leaves the running business up {{m_un_b}}. The reported figure, after write-downs, fell. The two one-time amounts are rounded by the company, so the residual could be off by several hundred million kroner."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Three one-time items swamp the running business",
+      "sub": "Operating profit, Q3 2025 to Q3 2026, as reported",
+      "start": {
+       "label": "Q3 2025",
+       "ref": "o325"
+      },
+      "steps": [
+       {
+        "label": "2025 job cuts",
+        "ref": "m_tr"
+       },
+       {
+        "label": "New one-offs",
+        "ref": "m_on"
+       },
+       {
+        "label": "Running business",
+        "ref": "m_un"
+       },
+       {
+        "label": "Write-downs",
+        "ref": "m_im"
+       }
+      ],
+      "end": {
+       "label": "Q3 2026",
+       "ref": "o326"
+      }
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "line",
+       "title": "Adjusted profit has been flat all year",
+       "sub": "Operating profit by quarter",
+       "series": [
+        {
+         "ref": "oaq",
+         "slot": 1
+        },
+        {
+         "ref": "orq",
+         "muted": true
+        }
+       ],
+       "events": [
+        {
+         "x": "Q1 2026",
+         "label": "Rebate provision released"
+        }
+       ]
+      },
+      {
+       "type": "bar",
+       "title": "Failed drugs were most of the write-downs",
+       "sub": "Major impairments, nine months 2026",
+       "rows": [
+        {
+         "label": "Ziltivekimab",
+         "v": "i_z",
+         "highlight": true
+        },
+        {
+         "label": "Factory network",
+         "v": "i_m"
+        },
+        {
+         "label": "Monlunabant",
+         "v": "i_mo",
+         "highlight": true
+        },
+        {
+         "label": "Other pipeline",
+         "v": "i_o",
+         "highlight": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Ziltivekimab is worth a pause for a cardiology reader. It is an antibody against IL-6, tested on the idea that lowering inflammation lowers vascular risk. ZEUS gave it or placebo to over {{zn}} people with atherosclerotic disease, kidney disease and raised hsCRP. CRP fell as planned, yet the hazard ratio for major events was {{hrz}}, with an interval from {{zlo}} to {{zhi}} [[zeus]]. Moving the biomarker did not move the outcome."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Why do reported sales show {{r9_g}} growth when the business grew about {{t9_c|0}}?",
+     "short": "Novo released {{rev340_b}} set aside for American rebates. It was accounting income and brought in no cash.",
+     "text": [
+      "The 340B programme lets US hospitals that serve poorer patients buy drugs at a deep discount. Novo had set money aside for a dispute over those claims, and in the first quarter it reversed the provision [[q1]]. The filing says plainly that the reversal has no cash effect.",
+      "Without it, sales in kroner were almost unchanged, at {{t9_g|+}}. Volume, price and mix added {{k2_b}}, and currencies took nearly all of that back. The drag has since faded: in the third quarter, growth in kroner was faster than at constant rates."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "bridge",
+       "title": "One accounting release made the growth",
+       "sub": "Reported sales, nine months 2025 to nine months 2026",
+       "start": {
+        "label": "9M 2025",
+        "ref": "r925"
+       },
+       "steps": [
+        {
+         "label": "2025 release",
+         "ref": "k1"
+        },
+        {
+         "label": "Volume, price, mix",
+         "ref": "k2"
+        },
+        {
+         "label": "Currency",
+         "ref": "k3"
+        },
+        {
+         "label": "2026 release",
+         "ref": "k4"
+        }
+       ],
+       "end": {
+        "label": "9M 2026",
+        "ref": "r9"
+       }
+      },
+      {
+       "type": "grouped",
+       "title": "Currency changed from drag to help",
+       "sub": "Adjusted sales growth on a year earlier",
+       "series": [
+        {
+         "ref": "gc",
+         "slot": 1
+        },
+        {
+         "ref": "gd",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": [
+      "The full-year range implies a weaker finish. Working back from it, fourth-quarter sales would change by anything from {{q4lo}} to {{q4hi|+}} at constant rates. Management points to generous discount corrections of about DKK three billion in late 2025 that will not repeat, and to Canadian copies [[call]]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rivals",
+   "nav": "Against Lilly",
+   "title": "The same price deal hurt Novo and left Lilly growing",
+   "lead": [
+    "The easy explanation for Novo’s flat American sales is Washington. That story fails its first test, because Lilly signed a deal on the same day and grew."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "If prices fell for everyone, why did only Novo stall?",
+     "short": "Lilly’s US prices fell {{lp|abs}} while its volume rose {{lv}}. Novo’s volume did not grow enough to cover its cuts.",
+     "text": [
+      "Both companies agreed price cuts with the White House, announced on the same day [[wh]]. Lilly’s US sales still grew {{u_l}} in the third quarter, and Novo’s grew {{u_n}} at constant rates [[lly]] [[q3]]. So policy lowered the price of the whole class, but it does not explain the gap between the two.",
+      "The more likely cause is that doctors and patients prefer the stronger drug. SURMOUNT-5 showed tirzepatide ahead before the gap widened. Ozempic is where it hurts, with US sales down {{u_o|abs}}. Wegovy with its pill held up. A fall in Lilly’s share after Glemway arrives in January would count against this view."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "bar",
+       "title": "Lilly outgrew Novo in every matched pair",
+       "sub": "US sales growth, Q3 2026 on Q3 2025",
+       "rows": [
+        {
+         "label": "Zepbound",
+         "v": "u_z",
+         "highlight": false
+        },
+        {
+         "label": "Mounjaro",
+         "v": "u_m",
+         "highlight": false
+        },
+        {
+         "label": "All Lilly",
+         "v": "u_l",
+         "highlight": false
+        },
+        {
+         "label": "Wegovy franchise",
+         "v": "u_w",
+         "highlight": true
+        },
+        {
+         "label": "All Novo",
+         "v": "u_n",
+         "highlight": true
+        },
+        {
+         "label": "Ozempic injection",
+         "v": "u_o",
+         "highlight": true
+        }
+       ],
+       "note": "Novo is highlighted and at constant rates."
+      },
+      {
+       "type": "column",
+       "title": "Lilly takes over six in ten US prescriptions",
+       "sub": "Share of all US prescriptions for GLP-1 type drugs",
+       "series": [
+        {
+         "ref": "lsh",
+         "slot": 3
+        }
+       ],
+       "highlight": [
+        "Q3 2026"
+       ],
+       "note": "Lilly’s slides. Novo had almost all of the rest in Q3 2026."
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "The market itself is not the problem. US prescriptions for the class rose {{mkt}} in a year, so Lilly gained {{shd|abs}} of share inside a much larger market [[llys]]. The pill is the exception. Its sales were {{pillx}} those of Foundayo, helped by launching first.",
+      "The two companies describe the pill race differently. Novo claims about {{nbrx}} of new-to-brand pill prescriptions in the US [[q3]]. Lilly says its own pill ended the quarter with near {{fnb}} of patients starting treatment [[llys]]. Both cannot be right, so the definitions or the weeks must differ. Lilly is also ahead with older patients: {{llb|bare}} thousand Medicare Bridge prescriptions in September, against a Novo rate of roughly {{nvbm|bare}} thousand a month."
+     ]
+    },
+    {
+     "type": "compare",
+     "title": "The two makers side by side",
+     "entities": [
+      "Novo Nordisk",
+      "Eli Lilly"
+     ],
+     "focus": "Novo Nordisk",
+     "rows": [
+      {
+       "label": "US sales growth",
+       "basis": "Q3 2026",
+       "v": [
+        "u_n",
+        "u_l"
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Share of US prescriptions",
+       "basis": "Q3 2026",
+       "v": [
+        "nsh",
+        "lsh[Q3 2026]"
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Best weight loss on the market",
+       "basis": "Phase 3, everyone counted",
+       "v": [
+        "cag_d",
+        "tir_d"
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Obesity pill, weight loss",
+       "basis": "Phase 3, everyone counted",
+       "v": [
+        "ose_d",
+        "orf_d"
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Price to forecast earnings",
+       "basis": "December 2026",
+       "v": [
+        "pen",
+        "lpe"
+       ],
+       "best": "low"
+      }
+     ],
+     "note": "Trials were separate, with different lengths and patients."
+    }
+   ]
+  },
+  {
+   "id": "patents",
+   "nav": "Patents",
+   "title": "The American patent has six years left, but copies are already sold elsewhere",
+   "lead": [
+    "A drug patent gives a legal monopoly. When it ends, copies arrive and the price usually collapses. Semaglutide’s main patent ends on different dates around the world [[ar]]."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "China first, then Europe and Japan, then America",
+      "sub": "Years of main patent left at the end of 2026",
+      "rows": {
+       "labels": [
+        "Wegovy, Ozempic, Rybelsus",
+        "Tresiba (insulin)",
+        "Saxenda, Victoza"
+       ]
+      },
+      "cols": {
+       "labels": [
+        "United States",
+        "Europe",
+        "Japan",
+        "China"
+       ]
+      },
+      "cells": [
+       [
+        "p_us",
+        "p_eu",
+        "p_jp",
+        "p_cn"
+       ],
+       [
+        "t_us",
+        "t_eu",
+        "t_jp",
+        "p0"
+       ],
+       [
+        "p0",
+        "p0",
+        "p0",
+        "p0"
+       ]
+      ],
+      "note": "Europe is based on Germany. Zero means expired or expiring in 2026. Other patents and data protection may last longer."
+     },
+     "text": [
+      "The table comes from the 2025 annual report. Semaglutide expires in 2032 in the United States and 2031 in Germany and Japan. China’s patent ran out this year. Canada is missing from the company’s table, although generics have been approved there since April [[hc]]."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "How much of the business is exposed to copies today?",
+     "short": "China is only {{jcn_s}} of injected semaglutide sales. Canada matters more, but Novo does not publish its size.",
+     "text": [
+      "The United States is {{jus_s}} of injected semaglutide sales, and it is protected until 2032. That is why sales outside America still grew. Europe and Canada together rose {{g_eu}} in nine months, even with a Canadian generic on the market [[q3]].",
+      "Canada is the first real test of the cliff in a rich country. Novo says volumes there held broadly steady while realised prices fell [[q3]]. Health Canada notes that generics often cost {{gen_lo|bare}} to {{gen_hi}} less than the brand [[hc]]. The timing matters, since a full year of Canadian competition will only show in 2027."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "waffle",
+      "title": "Most of the semaglutide money is still behind a patent",
+      "sub": "Injected semaglutide sales, nine months 2026",
+      "whole": "inj",
+      "parts": [
+       {
+        "label": "United States, to 2032",
+        "ref": "j_us"
+       },
+       {
+        "label": "Europe and Canada",
+        "ref": "j_eu"
+       },
+       {
+        "label": "Emerging markets",
+        "ref": "j_em"
+       },
+       {
+        "label": "Asia Pacific",
+        "ref": "j_ap"
+       }
+      ],
+      "rest": "China, expired",
+      "unit_name": "squares",
+      "note": "Canada sits inside Europe and Canada. Pills are left out because they are not split by region."
+     }
+    }
+   ]
+  },
+  {
+   "id": "forces",
+   "nav": "Outside forces",
+   "title": "Washington sets the price, and the dollar sets what it is worth in Copenhagen",
+   "lead": [
+    "Two outside forces reach Novo’s profit directly. The first is American price policy, which works with a delay. The second is the dollar, because over half of sales are American and the krone is tied to the euro."
+   ],
+   "blocks": [
+    {
+     "type": "channels",
+     "title": "How policy and currency reach the accounts",
+     "items": [
+      {
+       "effect": "hurts",
+       "title": "The list price is cut in January",
+       "text": "From 2027 Wegovy and Ozempic will list at {{l_27}}, a cut of about {{cutw}} and {{cuto}}. Novo expects it to affect 2027 cash flow [[wac]] [[q3sec]]."
+      },
+      {
+       "effect": "mixed",
+       "title": "Medicare opens, at a low price",
+       "text": "Since July older Americans can get obesity drugs for {{copay}} a month through a “Bridge” scheme, now extended to the end of 2027 [[kffb]]."
+      },
+      {
+       "effect": "later",
+       "title": "Negotiated price for Medicare",
+       "text": "A separate price of {{l_mfp}} for semaglutide starts in January 2027 [[kff]]."
+      },
+      {
+       "effect": "helps",
+       "title": "A firmer dollar",
+       "text": "The Fed raised rates to {{fedlo|bare}}–{{fedhi}} in December [[fed]]. A dollar {{five}} stronger would add about {{usr1}} to a year’s sales, before hedges."
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Why would a lower list price hurt cash more than profit?",
+     "short": "Rebates are paid months after the sale. Novo owes {{ded_b}} of them, set against the old, higher price.",
+     "text": [
+      "When a wholesaler buys Wegovy, Novo collects something near the list price. It later pays rebates to insurers and government programmes. Until then the money sits with Novo. At the end of September these debts equalled {{dedq|bare}} quarters of US sales [[q3]].",
+      "Halving the list price shrinks tomorrow’s collections at once, while yesterday’s larger rebates still have to be paid. We think that is what Novo’s cash warning describes, although it gives no figure. For scale only, a quarter less rebate debt would use {{unwd}} of cash. The company expects free cash flow of DKK {{fl|bare}} to {{fh|bare}} billion for all of 2026."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bar",
+      "title": "Rebates owed are larger than all the borrowing",
+      "sub": "30 September 2026",
+      "rows": [
+       {
+        "label": "Rebates owed within a year",
+        "v": "ded",
+        "highlight": true
+       },
+       {
+        "label": "Borrowings",
+        "v": "bor"
+       },
+       {
+        "label": "Net debt",
+        "v": "nd9"
+       },
+       {
+        "label": "Cash at bank",
+        "v": "cash"
+       },
+       {
+        "label": "US sales, one quarter",
+        "v": "usq"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "nav": "Cash and returns",
+   "title": "The building boom is easing, and returns have more than halved",
+   "lead": [
+    "Novo spent heavily to end the shortages of 2023 and 2024. Yearly spending on plants went from {{capex2021_b}} to {{capex2025_b}} in four years [[ar]]. Then the shortage ended and prices fell."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "grouped",
+       "title": "Cash is recovering as building slows",
+       "sub": "2026 is company guidance",
+       "series": [
+        {
+         "ref": "capex",
+         "slot": 2
+        },
+        {
+         "ref": "fcf",
+         "slot": 1
+        }
+       ]
+      },
+      {
+       "type": "line",
+       "title": "Each krone invested earns far less than in 2023",
+       "sub": "Return on invested capital",
+       "series": [
+        {
+         "ref": "roic",
+         "slot": 1
+        }
+       ],
+       "panel2": {
+        "title": "Net cash or debt",
+        "series": [
+         {
+          "ref": "nd",
+          "slot": 3
+         }
+        ],
+        "kind": "column",
+        "zero": true
+       }
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Return on invested capital is operating profit after tax divided by the money tied up in the business. It fell from {{roic[2023]}} to {{roic[2025]}} in two years. That is still a high figure, and most companies would envy it. The fall says new factories were built for a scarce, dearly priced drug that is now plentiful.",
+      "Free cash flow in nine months was {{f9_b}}, close to net profit of {{np9_b}}, and net debt came down to {{nd9_b}} [[q3]]. The year will not end that well. Guidance of DKK {{fl|bare}} to {{fh|bare}} billion means {{q4f_hi|abs}} to {{q4f_lo|abs}} should flow out in the fourth quarter. We found no stated reason. Some earnings from 2026 will therefore not become cash this year."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "nav": "Valuation",
+   "title": "The share price already assumes profit stops growing",
+   "lead": [
+    "At {{p}}, the shares cost {{pen}} this year’s expected earnings. Lilly’s cost {{lpe}}. The gap is a judgement about what happens after semaglutide."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "line",
+      "title": "February 2026 did the most recent damage",
+      "sub": "Novo Nordisk B share, month-end price",
+      "series": [
+       {
+        "ref": "pm"
+       }
+      ],
+      "events": [
+       {
+        "x": "2024-06",
+        "label": "Month-end high"
+       },
+       {
+        "x": "2025-07",
+        "label": "Down over a quarter in a month"
+       },
+       {
+        "x": "2026-02",
+        "label": "Sales warning, REDEFINE 4"
+       }
+      ]
+     }
+    },
+    {
+     "type": "question",
+     "q": "Did the shares fall because profit fell?",
+     "short": "No. Expected earnings are {{eg}} higher than in 2023. Investors now pay about a third as much for each krone of them.",
+     "text": [
+      "At the end of 2023 a share cost {{pe[2023]}} that year’s earnings. Had that multiple held, higher earnings would have lifted the price by {{v_e}}. The multiple shrank instead and took off {{v_m|abs}}. In February alone the shares lost {{feb|abs}}, the month of the sales warning and the REDEFINE 4 result.",
+      "The rebate release does not explain that rise. Operating profit without it, over the last four quarters, is {{op_g}} above 2023.",
+      "A multiple is a forecast in disguise. A high one says profit will keep growing for many years. A low one says today’s profit may not last. Analysts already pencil in a small dip, from {{ni26}} of net profit this year to {{ni27}} next year [[ms]]. The buyback shows the board disagrees with the market, at an average {{bba}} a share so far [[bb]]."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "bridge",
+       "title": "The multiple did all the damage",
+       "sub": "Share price, end of 2023 to 22 December 2026",
+       "start": {
+        "label": "End 2023",
+        "ref": "pm[2023-12]"
+       },
+       "steps": [
+        {
+         "label": "Higher earnings",
+         "ref": "v_e"
+        },
+        {
+         "label": "Lower multiple",
+         "ref": "v_m"
+        }
+       ],
+       "end": {
+        "label": "22 Dec 2026",
+        "ref": "p"
+       }
+      },
+      {
+       "type": "column",
+       "title": "From growth price to value price",
+       "sub": "Year-end price over that year’s earnings; 2026 is today’s price over forecast earnings",
+       "series": [
+        {
+         "ref": "pe6"
+        }
+       ],
+       "highlight": [
+        "2026"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "bar",
+      "title": "Novo pays more than Danish government bonds, with more that can go wrong",
+      "sub": "Yearly income per hundred kroner or dollars invested",
+      "rows": [
+       {
+        "label": "Novo earnings yield",
+        "v": "ey",
+        "highlight": true
+       },
+       {
+        "label": "Novo dividend yield",
+        "v": "dy",
+        "highlight": true
+       },
+       {
+        "label": "Lilly earnings yield",
+        "v": "ley"
+       },
+       {
+        "label": "Danish 10-year bond",
+        "v": "dk"
+       }
+      ]
+     },
+     "text": [
+      "The earnings yield turns the multiple upside down: profit per share divided by price. Novo’s is well above the Danish bond. That premium is what investors demand for the risk that profit shrinks. The dividend alone beats the bond, but nobody guarantees it."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "Today’s price fits flat profit and a partial cliff",
+      "sub": "What a share would be worth, by profit growth to 2032 and profit kept afterwards",
+      "rows": {
+       "name": "Profit growth a year to 2032",
+       "values": [
+        -6,
+        -3,
+        0,
+        3,
+        6
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "cols": {
+       "name": "Profit kept after the US patent ends",
+       "values": [
+        30,
+        50,
+        70,
+        90
+       ],
+       "unit": "%"
+      },
+      "f": "e26*(1+row/100)/(1+ke/100)*(1-((1+row/100)/(1+ke/100))**6)/(1-(1+row/100)/(1+ke/100))+e26*(1+row/100)**6*(col/100)/((ke-tg)/100)/(1+ke/100)**6",
+      "unit": "DKK",
+      "dec": 0,
+      "base": [
+       0,
+       70
+      ],
+      "note": "Our simple model, not a price target. It assumes investors want 8% a year, all profit is paid out, and growth is 2% after 2032."
+     }
+    },
+    {
+     "type": "prose",
+     "text": [
+      "With flat profit to 2032 and seven tenths of it kept afterwards, a share would be worth about {{v70}}, near today’s price. Keep only half and it drops to {{v50}}. So for the price to be fair, Novo must hold profit for six years and then replace much of semaglutide with something new. That is neither a collapse nor a return to growth.",
+      "The model flatters Novo in one way. It treats all profit as cash, and this year much of it is not. Measured against the middle of the free cash flow forecast, the company costs {{pfcf}}, which leaves less room for disappointment."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "outlook",
+   "nav": "What next",
+   "title": "In America, each point of price costs more than a billion kroner",
+   "lead": [
+    "Next year is mostly a contest between American price and American volume. One point off the net price of Novo’s US GLP-1 drugs removes about {{one}}, or {{one_s}} of operating profit, because lower prices carry no saving in costs."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "chart": {
+      "type": "heatmap",
+      "title": "Volume must run well ahead of price just to stand still",
+      "sub": "Change in group operating profit from US GLP-1 drugs alone",
+      "diverging": true,
+      "rows": {
+       "name": "US volume",
+       "values": [
+        0,
+        10,
+        20,
+        30,
+        40
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "cols": {
+       "name": "US net price",
+       "values": [
+        -30,
+        -20,
+        -15,
+        -10,
+        0
+       ],
+       "unit": "%",
+       "sign": true
+      },
+      "f": "ug*((1+row/100)*(1+col/100)-1-row/100*(1-gm/100))/eb*100",
+      "unit": "%",
+      "dec": 0,
+      "base": [
+       20,
+       -15
+      ],
+      "note": "Our estimate. Volume bears production cost at the nine-month adjusted gross margin; other costs are held fixed."
+     }
+    },
+    {
+     "type": "scenario",
+     "title": "Three versions of 2027",
+     "sub": "Our assumptions, change on the 2026 yearly rate",
+     "cols": [
+      "Harder",
+      "Middle",
+      "Easier"
+     ],
+     "base": "Middle",
+     "rows": [
+      {
+       "label": "US GLP-1 net price",
+       "v": [
+        "sp0",
+        "sp1",
+        "sp2"
+       ]
+      },
+      {
+       "label": "US GLP-1 volume",
+       "v": [
+        "sv0",
+        "sv1",
+        "sv2"
+       ]
+      },
+      {
+       "label": "All other sales",
+       "v": [
+        "so0",
+        "so1",
+        "so2"
+       ]
+      },
+      {
+       "label": "Total sales",
+       "v": [
+        "ss0",
+        "ss1",
+        "ss2"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Operating profit",
+       "v": [
+        "se0",
+        "se1",
+        "se2"
+       ],
+       "bold": true
+      },
+      {
+       "label": "What it would look like",
+       "v": [
+        "text:Copies bite early",
+        "text:Volume matches price",
+        "text:Glemway wins share"
+       ]
+      }
+     ],
+     "assumptions": [
+      "The base is nine-month 2026 sales and a year’s operating profit of {{eb_b}}.",
+      "Extra volume bears production cost, and extra selling costs are ignored.",
+      "Exchange rates stay where they are."
+     ],
+     "note": "The middle case takes the upper end of the Ozempic price erosion that management described, {{oz_lo|bare}} to {{oz_hi}} a year."
+    },
+    {
+     "type": "prose",
+     "text": [
+      "A price fall like the middle case needs volume growth of about {{be}} to leave profit unchanged. US prescriptions for the whole class grew {{mkt}} in the past year, so that is possible. It requires Novo to stop losing share, however, which it has not yet done."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks and dates",
+   "title": "The largest dangers arrive in 2027, before the patent does",
+   "lead": [
+    "We rank these by likely damage times the odds. All can be watched from outside the company."
+   ],
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "US prices fall faster than volume grows",
+       "odds": "high",
+       "impact": "high",
+       "date": "2027-01-01",
+       "path": "New list prices, Medicare’s negotiated price and cash discounts all start or widen in January. Private insurers then ask for the same.",
+       "size": "Each extra point of price costs about {{one}} a year, or {{one_s}} of operating profit.",
+       "trigger": "US GLP-1 sales falling at constant rates for two quarters while prescriptions rise."
+      },
+      {
+       "title": "Lilly’s next drug widens the gap",
+       "odds": "medium",
+       "impact": "high",
+       "path": "People on retatrutide lost {{ret_d}} of their weight in TRIUMPH-1, against {{cag_d}} on CagriSema in REDEFINE 1. Doctors would move new patients to the stronger drug.",
+       "size": "A tenth less US volume would take roughly {{vol10|abs}} off operating profit.",
+       "trigger": "A US approval of retatrutide, or Lilly’s prescription share passing two thirds."
+      },
+      {
+       "title": "Rebate debts come due after the list-price cut",
+       "odds": "medium",
+       "impact": "medium",
+       "date": "2027",
+       "path": "Collections drop with the list price while older, larger rebates are still being paid.",
+       "size": "A quarter less rebate debt would use {{unwd}}, a large part of a normal year’s free cash flow.",
+       "trigger": "“Sales deductions” shrinking on the first-quarter balance sheet, with cash flow well below profit."
+      },
+      {
+       "title": "Canada becomes the pattern for Europe",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "Several copies compete, provinces switch patients over, and volumes no longer hold.",
+       "size": "We cannot size Canada, since Novo does not publish it. The Europe and Canada region is {{jeu_s}} of injected semaglutide sales.",
+       "trigger": "Growth in Europe and Canada dropping from high teens to single digits."
+      },
+      {
+       "title": "The pill stays a low-dose, low-price product",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "People try the cheapest dose, feel sick or lose interest, and stop. Foundayo takes the rest without the fasting rule.",
+       "size": "At today’s volume, each tenth off sales per pill costs about {{pill10}} a year in the US.",
+       "trigger": "The share of prescriptions at higher doses stuck near {{mgdose}}."
+      },
+      {
+       "title": "We are too gloomy: volume could win",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "This is the risk to our own argument. Guidance has been raised three times in 2026, and Medicare access is not yet six months old.",
+       "size": "In our easier case, operating profit would change by {{se2|+}} in 2027.",
+       "trigger": "Guidance for 2027 that includes sales growth at constant rates."
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "Dates that will settle some of this",
+     "items": [
+      {
+       "date": "2027-01-01",
+       "title": "New US list prices",
+       "text": "Wegovy and Ozempic reset to {{l_27}}. Watch whether insurers pass it on."
+      },
+      {
+       "when": "Early January 2027",
+       "title": "Glemway widely on sale",
+       "text": "Weekly prescriptions in the first two months will show whether a lower price can beat a stronger rival [[glem]]."
+      },
+      {
+       "when": "Early February 2027",
+       "title": "Full-year results and 2027 guidance",
+       "text": "The first forecast to include list prices, Canada and Glemway together."
+      },
+      {
+       "when": "First half of 2027",
+       "title": "ARTEMIS reads out",
+       "text": "Ziltivekimab after acute heart attack, its remaining cardiovascular chance [[zeus]]."
+      },
+      {
+       "when": "End of 2027",
+       "title": "Medicare Bridge ends",
+       "text": "Congress or Medicare must decide what follows [[kffb]]."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "title": "What we know and what we estimate",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "Sales, profit, write-downs and patents come from company filings.",
+        "CagriSema missed its goal against tirzepatide in REDEFINE 4.",
+        "One-time items explain nearly all of the third-quarter rise in adjusted profit."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "The Wegovy split between volume and price rests on rounded prescription counts.",
+        "Lilly’s stronger drug, more than policy, explains the gap between the two companies.",
+        "The list-price cut will squeeze 2027 cash before it affects profit much."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "Canadian sales and the actual price of generics there.",
+        "Whether pill patients will move up to higher, dearer doses.",
+        "Net price by payer, which neither company publishes."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Full tables",
+   "title": "Five years of accounts, and the terms used here",
+   "lead": [
+    "Figures come from the 2025 annual report and the 2026 quarterly reports [[ar]] [[q3]]."
+   ],
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Five years in numbers",
+     "sub": "DKK million unless shown",
+     "cols": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "rows": [
+      {
+       "label": "Sales",
+       "ref": "sy",
+       "bold": true
+      },
+      {
+       "label": "Growth, constant currency",
+       "ref": "cer"
+      },
+      {
+       "label": "Gross margin",
+       "ref": "gmy"
+      },
+      {
+       "label": "Operating profit",
+       "ref": "opy"
+      },
+      {
+       "label": "Net profit",
+       "ref": "npy"
+      },
+      {
+       "label": "Earnings per share",
+       "ref": "eps"
+      },
+      {
+       "label": "Dividend per share",
+       "ref": "dpsy"
+      },
+      {
+       "label": "Plants and equipment",
+       "ref": "capex"
+      },
+      {
+       "label": "Free cash flow",
+       "ref": "fcf"
+      },
+      {
+       "label": "Equity",
+       "ref": "eqy"
+      },
+      {
+       "label": "Net cash or debt",
+       "ref": "nd"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Quarter by quarter",
+     "sub": "DKK million",
+     "cols": [
+      "Q1 2025",
+      "Q2 2025",
+      "Q3 2025",
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+     ],
+     "rows": [
+      {
+       "label": "Sales, reported",
+       "ref": "srq"
+      },
+      {
+       "label": "Operating profit, reported",
+       "ref": "orq"
+      },
+      {
+       "label": "Operating profit, adjusted",
+       "ref": "oaq"
+      }
+     ],
+     "note": "Q1 2026 includes the rebate release. Q4 2025 is the full year less nine months."
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "Constant exchange rates",
+       "text": "Growth measured as if currencies had not moved since last year."
+      },
+      {
+       "term": "Net price",
+       "text": "What the maker keeps after rebates and discounts. It is far below the list price in America."
+      },
+      {
+       "term": "Impairment",
+       "text": "Writing down an asset, such as a drug in testing, once it is worth less than the books say. No cash leaves."
+      },
+      {
+       "term": "Incretin",
+       "text": "A gut hormone that raises insulin release after eating. GLP-1 and GIP are the two main ones."
+      },
+      {
+       "term": "Hazard ratio",
+       "text": "The event rate in the treated group relative to the control group over time. One means no difference."
+      },
+      {
+       "term": "Estimand",
+       "text": "The exact question a trial result answers, such as whether people who stopped the drug are counted."
+      },
+      {
+       "term": "Non-inferiority",
+       "text": "A trial goal of showing that a drug is not worse than another by more than a set margin."
+      },
+      {
+       "term": "340B",
+       "text": "A US programme that gives hospitals serving poorer patients large drug discounts."
+      },
+      {
+       "term": "Price to earnings",
+       "text": "Share price divided by yearly profit per share."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4604 @@
+{
+ "meta": {
+  "title": "CapitaLand Integrated Commercial Trust: growth by swapping buildings",
+  "instrument": "CapitaLand Integrated Commercial Trust (CICT)",
+  "ticker": "SGX: C38U",
+  "module": "reit",
+  "sector": "Property trust: malls and offices",
+  "country": "Singapore",
+  "currency": "SGD",
+  "as_of": "2026-12-23",
+  "search": "A close reading of Singapore's largest property trust after its first-half 2026 results and third-quarter update. It splits the higher payout into rent, interest and deals. It also tests what falling Singapore rates did, and what happens as they turn.",
+  "allow": [
+   "Asia Square Tower 2",
+   "290 Orchard Road"
+  ]
+ },
+ "sources": {
+  "fs": {
+   "title": "1H 2026 financial results, announcement",
+   "publisher": "CICT, via SGX",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/LIXLFILX9R2NT3Y5/900415_2%20CICT%201H%202026%20Financial%20Results.pdf",
+   "date": "2026-08-12",
+   "primary": true,
+   "short": "CICT 1H 2026 accounts"
+  },
+  "sl": {
+   "title": "1H 2026 results, presentation slides",
+   "publisher": "CICT, via SGX",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/LIXLFILX9R2NT3Y5/900416_3%20CICT%201H%202026%20Presentation%20Slides.pdf",
+   "date": "2026-08-12",
+   "primary": true,
+   "short": "CICT 1H 2026 slides"
+  },
+  "q3": {
+   "title": "3Q 2026 business updates",
+   "publisher": "CICT, via SGX",
+   "url": "https://links.sgx.com/FileOpen/CICT_3Q%202026%20Business%20Updates.ashx?App=Announcement&FileID=909664",
+   "date": "2026-10-29",
+   "primary": true,
+   "short": "CICT 3Q 2026 update"
+  },
+  "fy": {
+   "title": "FY 2025 financial results, presentation slides",
+   "publisher": "CICT, via SGX",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/KN5ZUWQ0VSM6WVM8/874339_1c_CICT_Slides_FY%202025%20Financial%20Results_Final.pdf",
+   "date": "2026-02-06",
+   "primary": true,
+   "short": "CICT FY 2025 slides"
+  },
+  "ar": {
+   "title": "Annual report 2024, five-year financial highlights",
+   "publisher": "CICT, via SGX",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/PUMURLKNP43EMT54/837145_2a_CICT%20AR%202024_Final.pdf",
+   "date": "2025",
+   "primary": true,
+   "short": "CICT annual report 2024"
+  },
+  "h25": {
+   "title": "CICT's 1H 2025 distribution per unit grows to 5.62 cents, news release",
+   "publisher": "CapitaLand",
+   "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2025/august/CICT-1H-2025.html",
+   "date": "2025-08",
+   "primary": true,
+   "short": "CICT 1H 2025 release"
+  },
+  "par": {
+   "title": "Proposed acquisition of 100% interest in Paragon, announcement",
+   "publisher": "CICT, via SGX",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/L2CX06861R1E3EDT/884702_CICT_Acquisition%20Announcement_Final.pdf",
+   "date": "2026-04-20",
+   "primary": true,
+   "short": "CICT Paragon announcement"
+  },
+  "deal": {
+   "title": "CICT to divest Asia Square Tower 2 and acquire Paragon, news release",
+   "publisher": "CapitaLand",
+   "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/april/cict-ast2-paragon.html",
+   "date": "2026-04-20",
+   "primary": true,
+   "short": "CICT deal release"
+  },
+  "bpp": {
+   "title": "Divestment of Bukit Panjang Plaza strata lots, announcement",
+   "publisher": "CICT, via SGX",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/JIMQ7ZC1TDQSR8D6/871975_CICT_Divestment%20of%20BPP%20Announcement.pdf",
+   "date": "2026-01-14",
+   "primary": true,
+   "short": "CICT Bukit Panjang sale"
+  },
+  "cs": {
+   "title": "CICT to acquire the remaining interest in CapitaSpring, news release",
+   "publisher": "CapitaLand",
+   "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2025/august/cict-to-acquire-the-remaining-55--interest-in-capitaspring-s-pre.html",
+   "date": "2025-08-05",
+   "primary": true,
+   "short": "CICT CapitaSpring release"
+  },
+  "pl25": {
+   "title": "Results of private placement, announcement",
+   "publisher": "CICT, via SGX",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/73CJ5DZNFMU1CV5B/854417_CICT%20-%20Results%20of%20Placement%20Announcement.pdf",
+   "date": "2025-08",
+   "primary": true,
+   "short": "CICT 2025 placement"
+  },
+  "agm": {
+   "title": "2026 annual meeting, notes",
+   "publisher": "The Fifth Person",
+   "url": "https://fifthperson.com/2026-capitaland-integrated-commercial-trust-agm/",
+   "date": "2026",
+   "primary": false,
+   "short": "The Fifth Person"
+  },
+  "ir": {
+   "title": "List of announcements",
+   "publisher": "CICT investor relations",
+   "url": "https://investor.cict.com.sg/newsroom.html/year/-1/print/1",
+   "date": "2026-12-21",
+   "primary": true,
+   "short": "CICT announcements"
+  },
+  "mas": {
+   "title": "Monetary policy statement, October 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/news/monetary-policy-statements/2026/mas-monetary-policy-statement-14oct26",
+   "date": "2026-10-14",
+   "primary": true,
+   "short": "MAS statement"
+  },
+  "mr": {
+   "title": "Macroeconomic Review, October 2026, chapter 1",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/macroeconomic-review/2026/oct/mroct26_chpt_1.pdf",
+   "date": "2026-10",
+   "primary": true,
+   "short": "MAS review"
+  },
+  "ura": {
+   "title": "Release of 3rd Quarter 2026 real estate statistics",
+   "publisher": "Urban Redevelopment Authority",
+   "url": "https://www.ura.gov.sg/news/media/pr26-73/",
+   "date": "2026-10",
+   "primary": true,
+   "short": "URA"
+  },
+  "fred": {
+   "title": "10-year Treasury constant maturity rate, monthly (GS10)",
+   "publisher": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/data/gs10",
+   "date": "2026-12",
+   "primary": true,
+   "short": "Federal Reserve"
+  },
+  "fed": {
+   "title": "FOMC statement, December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "primary": true,
+   "short": "Fed"
+  },
+  "sgs": {
+   "title": "Singapore government bond yields, built on MAS benchmark data",
+   "publisher": "Numbers.sg",
+   "url": "https://numbers.sg/rates/singapore-bonds/",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "MAS data via Numbers.sg",
+   "note": "Republishes MAS benchmark prices and yields"
+  },
+  "sora": {
+   "title": "SORA, built on MAS domestic interest rate data",
+   "publisher": "Numbers.sg",
+   "url": "https://numbers.sg/rates/sora/",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "MAS data via Numbers.sg",
+   "note": "Republishes MAS domestic interest rates"
+  },
+  "px": {
+   "title": "C38U price history",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/C38U.SI/history/",
+   "date": "2026-11-20",
+   "primary": false,
+   "short": "Yahoo Finance"
+  },
+  "bq": {
+   "title": "C38U quote page",
+   "publisher": "Beansprout",
+   "url": "https://growbeansprout.com/quote/C38U.SI",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "Beansprout"
+  },
+  "bp": {
+   "title": "CICT buys Paragon and sells Asia Square Tower 2",
+   "publisher": "Beansprout",
+   "url": "https://growbeansprout.com/cict-paragon-asia-square-2026",
+   "date": "2026-04",
+   "primary": false,
+   "short": "Beansprout"
+  },
+  "peer": {
+   "title": "Singapore REITs ahead of potential rate hikes, 3Q 2026 review",
+   "publisher": "Beansprout",
+   "url": "https://growbeansprout.com/singapore-reits-dividend-3q2026",
+   "date": "2026-12",
+   "primary": false,
+   "short": "Beansprout"
+  },
+  "fct": {
+   "title": "Frasers Centrepoint Trust FY26 results",
+   "publisher": "Phillip Securities",
+   "url": "https://www.poems.com.sg/market-journal/frasers-centrepoint-trust-fy26-results-record-dpu-buy-rating/",
+   "date": "2026-11-04",
+   "primary": false,
+   "short": "Phillip Securities"
+  },
+  "mp": {
+   "title": "Mapletree Pan Asia Commercial Trust Q2 26/27 summary",
+   "publisher": "Quartr",
+   "url": "https://quartr.com/events/mapletree-pan-asia-commercial-trust-n2iu-q2-26-27_FT88YVSB",
+   "date": "2026-10-30",
+   "primary": false,
+   "short": "Quartr"
+  },
+  "us": {
+   "title": "Markets wrap, 22 December 2026",
+   "publisher": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-22",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "CEO Economy"
+  }
+ },
+ "facts": {
+  "rev26": {
+   "name": "Gross revenue",
+   "v": 846.753,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "rev25": {
+   "name": "Gross revenue",
+   "v": 787.646,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "npi26": {
+   "name": "Net property income",
+   "v": 630.488,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "npi25": {
+   "name": "Net property income",
+   "v": 579.865,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "fin26": {
+   "name": "Finance costs",
+   "v": 149.811,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "fin25": {
+   "name": "Finance costs",
+   "v": 154.999,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "jv26": {
+   "name": "Distribution income from joint ventures",
+   "v": 16.748,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "jv25": {
+   "name": "Distribution income from joint ventures",
+   "v": 20.811,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "di26": {
+   "name": "Distributable income",
+   "v": 466.669,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "di25": {
+   "name": "Distributable income",
+   "v": 411.889,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "un26": {
+   "name": "Units used for the distribution",
+   "v": 7733.933,
+   "unit": "m",
+   "period": "1H 2026",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 0
+  },
+  "un25": {
+   "name": "Units used for the distribution",
+   "v": 7308.954,
+   "unit": "m",
+   "period": "1H 2025",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 0
+  },
+  "dpu26": {
+   "name": "Distribution per unit",
+   "v": 6.02,
+   "unit": "cents",
+   "period": "1H 2026",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 2
+  },
+  "dpu25": {
+   "name": "Distribution per unit",
+   "v": 5.62,
+   "unit": "cents",
+   "period": "1H 2025",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 2
+  },
+  "ie26": {
+   "name": "Interest expense",
+   "v": 123.712,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "ie25": {
+   "name": "Interest expense",
+   "v": 146.075,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "hg26": {
+   "name": "Cash flow hedges moved into finance costs",
+   "v": 21.333,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "hg25": {
+   "name": "Cash flow hedges moved into finance costs",
+   "v": 3.997,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "npi_g": {
+   "name": "Growth in net property income",
+   "f": "pct(npi26,npi25)",
+   "unit": "%"
+  },
+  "di_g": {
+   "name": "Growth in distributable income",
+   "f": "pct(di26,di25)",
+   "unit": "%"
+  },
+  "un_g": {
+   "name": "Growth in units",
+   "f": "pct(un26,un25)",
+   "unit": "%"
+  },
+  "dpu_g": {
+   "name": "Growth in distribution per unit",
+   "f": "pct(dpu26,dpu25)",
+   "unit": "%"
+  },
+  "b_npi": {
+   "name": "Extra net property income, per old unit",
+   "f": "(npi26-npi25)/un25*100",
+   "unit": "cents",
+   "dec": 2,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "b_fin": {
+   "name": "Lower finance costs, per old unit",
+   "f": "(fin25-fin26)/un25*100",
+   "unit": "cents",
+   "dec": 2,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "b_jv": {
+   "name": "Smaller joint-venture payouts, per old unit",
+   "f": "(jv26-jv25)/un25*100",
+   "unit": "cents",
+   "dec": 2,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "b_oth": {
+   "name": "Tax, fees and other items, per old unit",
+   "f": "(di26-di25-(npi26-npi25)-(fin25-fin26)-(jv26-jv25))/un25*100",
+   "unit": "cents",
+   "dec": 2,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "b_un": {
+   "name": "Sharing the pot among more units",
+   "f": "dpu26-dpu25-b_npi-b_fin-b_jv-b_oth",
+   "unit": "cents",
+   "dec": 2,
+   "period": "1H 2026 against 1H 2025",
+   "note": "The remainder, which also holds rounding. Computed directly from the unit counts it is the same to within a hundredth of a cent."
+  },
+  "b_un_a": {
+   "name": "Cost of the extra units",
+   "f": "abs(b_un)",
+   "unit": "cents",
+   "dec": 2,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "d_ie": {
+   "name": "Fall in interest expense",
+   "f": "ie26-ie25",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "d_hg": {
+   "name": "Rise in hedging cost",
+   "f": "hg26-hg25",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "d_fo": {
+   "name": "Other finance items",
+   "f": "(fin26-fin25)-d_ie-d_hg",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "hg_sh": {
+   "name": "Share of the interest saving eaten by hedges",
+   "f": "-d_hg/d_ie*100",
+   "unit": "%",
+   "dec": 0,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "q_off": {
+   "name": "Offices",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    90.9,
+    92.7,
+    98.2,
+    115.0,
+    118.8,
+    122.2,
+    111.8
+   ],
+   "unit": "SGD m",
+   "src": [
+    "sl",
+    "fy",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "First and fourth quarters are the published half-year, nine-month and full-year totals less the published quarters.",
+   "dec": 1
+  },
+  "q_id": {
+   "name": "Integrated developments",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    89.7,
+    87.8,
+    87.7,
+    88.7,
+    88.3,
+    90.6,
+    123.5
+   ],
+   "unit": "SGD m",
+   "src": [
+    "sl",
+    "fy",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "First and fourth quarters are the published half-year, nine-month and full-year totals less the published quarters.",
+   "dec": 1
+  },
+  "q_ret": {
+   "name": "Malls",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    110.9,
+    107.9,
+    108.4,
+    111.8,
+    107.3,
+    103.3,
+    99.6
+   ],
+   "unit": "SGD m",
+   "src": [
+    "sl",
+    "fy",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "First and fourth quarters are the published half-year, nine-month and full-year totals less the published quarters.",
+   "dec": 1
+  },
+  "q_npi": {
+   "name": "Net property income",
+   "f": "q_off+q_id+q_ret",
+   "unit": "SGD m",
+   "dec": 1
+  },
+  "r_off": {
+   "name": "Office revenue",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    119.0,
+    121.3,
+    131.3,
+    153.7,
+    154.4,
+    159.4,
+    151.4
+   ],
+   "unit": "SGD m",
+   "src": [
+    "sl",
+    "fy",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "First and fourth quarters are the published half-year, nine-month and full-year totals less the published quarters.",
+   "dec": 1
+  },
+  "r_id": {
+   "name": "Integrated development revenue",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    122.9,
+    120.7,
+    121.0,
+    121.5,
+    121.8,
+    119.3,
+    169.6
+   ],
+   "unit": "SGD m",
+   "src": [
+    "sl",
+    "fy",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "First and fourth quarters are the published half-year, nine-month and full-year totals less the published quarters.",
+   "dec": 1
+  },
+  "r_ret": {
+   "name": "Mall revenue",
+   "x": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    153.3,
+    150.4,
+    151.7,
+    152.4,
+    150.5,
+    141.3,
+    143.5
+   ],
+   "unit": "SGD m",
+   "src": [
+    "sl",
+    "fy",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "First and fourth quarters are the published half-year, nine-month and full-year totals less the published quarters.",
+   "dec": 1
+  },
+  "q_rev": {
+   "name": "Gross revenue",
+   "f": "r_off+r_id+r_ret",
+   "unit": "SGD m",
+   "dec": 1
+  },
+  "mgn": {
+   "name": "Share of revenue kept after property costs",
+   "f": "q_npi/q_rev*100",
+   "unit": "%"
+  },
+  "mg_ret": {
+   "name": "Malls",
+   "f": "q_ret/r_ret*100",
+   "unit": "%"
+  },
+  "mg_off": {
+   "name": "Offices",
+   "f": "q_off/r_off*100",
+   "unit": "%"
+  },
+  "so26": {
+   "name": "Office net property income",
+   "v": 241.0,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 1
+  },
+  "so25": {
+   "name": "Office net property income",
+   "v": 183.6,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 1
+  },
+  "si26": {
+   "name": "Integrated development net property income",
+   "v": 178.9,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 1
+  },
+  "si25": {
+   "name": "Integrated development net property income",
+   "v": 177.5,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 1
+  },
+  "sr26": {
+   "name": "Mall net property income",
+   "v": 210.6,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 1
+  },
+  "sr25": {
+   "name": "Mall net property income",
+   "v": 218.8,
+   "unit": "SGD m",
+   "period": "1H 2025",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 1
+  },
+  "g_off": {
+   "name": "Offices",
+   "f": "pct(so26,so25)",
+   "unit": "%"
+  },
+  "g_id": {
+   "name": "Integrated developments",
+   "f": "pct(si26,si25)",
+   "unit": "%"
+  },
+  "g_ret": {
+   "name": "Malls",
+   "f": "pct(sr26,sr25)",
+   "unit": "%"
+  },
+  "lfl25": {
+   "name": "Like-for-like growth in net property income",
+   "v": 2.5,
+   "unit": "%",
+   "period": "FY 2025",
+   "src": "fy",
+   "grade": "reported",
+   "note": "Adjusted by the manager for 21 Collyer Quay and CapitaSpring"
+  },
+  "id24": {
+   "name": "Integrated development net property income",
+   "v": 345.7,
+   "unit": "SGD m",
+   "period": "FY 2024",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 1
+  },
+  "id25": {
+   "name": "Integrated development net property income",
+   "v": 353.9,
+   "unit": "SGD m",
+   "period": "FY 2025",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 1
+  },
+  "id_gy": {
+   "name": "Growth in integrated development income",
+   "f": "pct(id25,id24)",
+   "unit": "%",
+   "period": "FY 2025"
+  },
+  "cs_v": {
+   "name": "CapitaSpring, agreed value",
+   "v": 1900,
+   "unit": "SGD m",
+   "period": "2025-08-05",
+   "src": "cs",
+   "grade": "reported"
+  },
+  "cs_y": {
+   "name": "CapitaSpring, income yield assumed",
+   "v": 4.2,
+   "unit": "%",
+   "period": "2025-08-05",
+   "src": "cs",
+   "grade": "estimate",
+   "note": "The manager said low four percent; we use this middle value"
+  },
+  "bp_v": {
+   "name": "Bukit Panjang Plaza, sale price",
+   "v": 428,
+   "unit": "SGD m",
+   "period": "2026-01-14",
+   "src": "bpp",
+   "grade": "reported"
+  },
+  "bp_y": {
+   "name": "Bukit Panjang Plaza, income yield assumed",
+   "v": 4.5,
+   "unit": "%",
+   "period": "2026-01-14",
+   "src": "bpp",
+   "grade": "estimate",
+   "note": "The manager said mid four percent"
+  },
+  "bp_val": {
+   "name": "Bukit Panjang Plaza, valuation",
+   "v": 389,
+   "unit": "SGD m",
+   "period": "2025-12-31",
+   "src": "bpp",
+   "grade": "reported"
+  },
+  "bp_prem": {
+   "name": "Bukit Panjang sale price above valuation",
+   "f": "pct(bp_v,bp_val)",
+   "unit": "%",
+   "period": "2026-01-14"
+  },
+  "w_cs": {
+   "name": "CapitaSpring joins",
+   "f": "cs_v*cs_y/100/2",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "Half a year"
+  },
+  "w_of": {
+   "name": "Frankfurt block and other offices",
+   "f": "so26-so25-w_cs",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "w_id": {
+   "name": "Integrated blocks",
+   "f": "si26-si25",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "w_bp": {
+   "name": "Bukit Panjang Plaza sold",
+   "f": "-bp_v*bp_y/100*4/12",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "March to June 2026"
+  },
+  "w_ml": {
+   "name": "Malls it kept",
+   "f": "sr26-sr25-w_bp",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "w_sh": {
+   "name": "Share of extra income from trades",
+   "f": "(w_cs+w_bp)/(npi26-npi25)*100",
+   "unit": "%",
+   "dec": 0,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "w_osh": {
+   "name": "CapitaSpring's share of the office rise",
+   "f": "w_cs/(so26-so25)*100",
+   "unit": "%",
+   "dec": 0,
+   "period": "1H 2026 against 1H 2025"
+  },
+  "cs_un": {
+   "name": "New units in August 2025",
+   "v": 284.361,
+   "unit": "m",
+   "period": "2025-08-14",
+   "src": "pl25",
+   "grade": "reported",
+   "dec": 0
+  },
+  "npi3": {
+   "name": "Net property income",
+   "v": 334.9,
+   "unit": "SGD m",
+   "period": "Q3 2026",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 1
+  },
+  "npi3b": {
+   "name": "Net property income a year earlier",
+   "v": 294.3,
+   "unit": "SGD m",
+   "period": "Q3 2025",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 1,
+   "note": "The segment figures on the same slide add to 294.4 because of rounding."
+  },
+  "npi3_g": {
+   "name": "Growth in net property income",
+   "v": 13.8,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "npi2": {
+   "name": "Net property income",
+   "v": 316.1,
+   "unit": "SGD m",
+   "period": "Q2 2026",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 1
+  },
+  "st_id": {
+   "name": "Integrated developments, now with Paragon",
+   "f": "q_id[Q3 2026]-q_id[Q2 2026]",
+   "unit": "SGD m",
+   "dec": 1
+  },
+  "st_off": {
+   "name": "Offices",
+   "f": "q_off[Q3 2026]-q_off[Q2 2026]",
+   "unit": "SGD m",
+   "dec": 1
+  },
+  "st_ret": {
+   "name": "Malls",
+   "f": "q_ret[Q3 2026]-q_ret[Q2 2026]",
+   "unit": "SGD m",
+   "dec": 1
+  },
+  "st_all": {
+   "name": "Rise in net property income on the quarter",
+   "f": "npi3-npi2",
+   "unit": "SGD m",
+   "dec": 1
+  },
+  "p_pr": {
+   "name": "Paragon, agreed value",
+   "v": 3900,
+   "unit": "SGD m",
+   "period": "2026-04-20",
+   "src": "par",
+   "grade": "reported"
+  },
+  "p_y": {
+   "name": "Paragon, income yield at the purchase price",
+   "v": 3.9,
+   "unit": "%",
+   "period": "2026-04-20",
+   "src": "par",
+   "grade": "reported",
+   "note": "Adjusted FY 2025 net property income"
+  },
+  "p_yr": {
+   "name": "Paragon shops",
+   "v": 4.1,
+   "unit": "%",
+   "period": "2026-04-20",
+   "src": "deal",
+   "grade": "reported"
+  },
+  "p_ym": {
+   "name": "Paragon medical suites and offices",
+   "v": 3.4,
+   "unit": "%",
+   "period": "2026-04-20",
+   "src": "deal",
+   "grade": "reported"
+  },
+  "a_pr": {
+   "name": "Asia Square Tower 2, sale price",
+   "v": 2476,
+   "unit": "SGD m",
+   "period": "2026-04-20",
+   "src": "deal",
+   "grade": "reported"
+  },
+  "a_y": {
+   "name": "Asia Square Tower 2, income yield at the sale price",
+   "v": 3.0,
+   "unit": "%",
+   "period": "2026-04-20",
+   "src": "deal",
+   "grade": "reported",
+   "note": "After tax, on FY 2025 net property income"
+  },
+  "a_val": {
+   "name": "Asia Square Tower 2, valuation",
+   "v": 2252,
+   "unit": "SGD m",
+   "period": "2025-12-31",
+   "src": "deal",
+   "grade": "reported"
+  },
+  "a_prem": {
+   "name": "Sale price above valuation",
+   "v": 9.9,
+   "unit": "%",
+   "period": "2026-04-20",
+   "src": "deal",
+   "grade": "reported"
+  },
+  "a_net": {
+   "name": "Asia Square Tower 2, net proceeds",
+   "v": 2450,
+   "unit": "SGD m",
+   "period": "2026-09-17",
+   "src": "q3",
+   "grade": "reported",
+   "note": "Approximate"
+  },
+  "p_cash": {
+   "name": "Cash outlay for Paragon",
+   "v": 3880,
+   "unit": "SGD m",
+   "period": "2026-04-20",
+   "src": "par",
+   "grade": "reported"
+  },
+  "pl": {
+   "name": "Private placement",
+   "v": 750,
+   "unit": "SGD m",
+   "period": "2026-04-21",
+   "src": "ir",
+   "grade": "reported",
+   "note": "Approximate"
+  },
+  "pl_px": {
+   "name": "Placement price",
+   "v": 2.3,
+   "unit": "SGD",
+   "period": "2026-04-21",
+   "src": "ir",
+   "grade": "reported",
+   "dec": 2
+  },
+  "pl_un": {
+   "name": "New units",
+   "v": 326.087,
+   "unit": "m",
+   "period": "2026-04-29",
+   "src": "ir",
+   "grade": "reported",
+   "dec": 0
+  },
+  "fee_un": {
+   "name": "Units for the acquisition fee, assumed",
+   "v": 16.3,
+   "unit": "m",
+   "period": "2026-04-20",
+   "src": "par",
+   "grade": "reported"
+  },
+  "fee": {
+   "name": "Acquisition fee paid to the manager",
+   "v": 39,
+   "unit": "SGD m",
+   "period": "2026-04-20",
+   "src": "par",
+   "grade": "reported"
+  },
+  "dpu25y": {
+   "name": "Distribution per unit",
+   "v": 11.58,
+   "unit": "cents",
+   "period": "FY 2025",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 2
+  },
+  "pf_dpu": {
+   "name": "Pro forma distribution per unit, both deals",
+   "v": 11.83,
+   "unit": "cents",
+   "period": "FY 2025",
+   "src": "par",
+   "grade": "reported",
+   "dec": 2
+  },
+  "pf_dpu_no": {
+   "name": "Pro forma distribution per unit, Paragon without the tower sale",
+   "v": 11.9,
+   "unit": "cents",
+   "period": "FY 2025",
+   "src": "par",
+   "grade": "reported",
+   "dec": 2
+  },
+  "pf_acc": {
+   "name": "Lift to distribution per unit, the manager's figure",
+   "v": 2.1,
+   "unit": "%",
+   "period": "FY 2025",
+   "src": "par",
+   "grade": "reported"
+  },
+  "pf_lev": {
+   "name": "Pro forma debt ratio, both deals",
+   "v": 39.2,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "par",
+   "grade": "reported"
+  },
+  "pf_lev_no": {
+   "name": "Pro forma debt ratio without the tower sale",
+   "v": 44.2,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "par",
+   "grade": "reported"
+  },
+  "lev_sv": {
+   "name": "Debt ratio saved by selling the tower",
+   "f": "pf_lev_no-pf_lev",
+   "unit": "pp"
+  },
+  "dpu_ct": {
+   "name": "Payout given up by selling the tower",
+   "f": "pf_dpu_no-pf_dpu",
+   "unit": "cents",
+   "dec": 2
+  },
+  "p_inc": {
+   "name": "Paragon's income in a year",
+   "f": "p_pr*p_y/100",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "A full year"
+  },
+  "p_q": {
+   "name": "Paragon's income in a quarter",
+   "f": "p_inc/4",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "A normal quarter"
+  },
+  "a_inc": {
+   "name": "The tower's income in a year",
+   "f": "a_pr*a_y/100",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "A full year"
+  },
+  "s_a": {
+   "name": "Lose the tower's income",
+   "f": "-a_inc",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "A full year"
+  },
+  "debt_new": {
+   "name": "Extra debt after the tower sale and the placement",
+   "f": "p_cash-a_net-pl",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "2026"
+  },
+  "gn1": {
+   "name": "Green notes due 2031, coupon",
+   "v": 2.18,
+   "unit": "%",
+   "period": "2026-03-10",
+   "src": "ir",
+   "grade": "reported",
+   "dec": 2
+  },
+  "gn2": {
+   "name": "Green notes due 2031, coupon",
+   "v": 2.646,
+   "unit": "%",
+   "period": "2026-09-08",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 2
+  },
+  "gn_d": {
+   "name": "Rise in coupon",
+   "f": "(gn2-gn1)*100",
+   "unit": "bp",
+   "period": "March to September 2026"
+  },
+  "s_i": {
+   "name": "Interest on the extra debt",
+   "f": "-debt_new*gn2/100",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "A full year"
+  },
+  "s_u": {
+   "name": "Usual payout on the new units",
+   "f": "-(pl_un+fee_un)*dpu25y/100",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "A full year"
+  },
+  "s_e": {
+   "name": "Left for everyone",
+   "f": "p_inc+s_a+s_i+s_u",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "A full year"
+  },
+  "un_jun": {
+   "name": "Units in issue",
+   "v": 7954.48,
+   "unit": "m",
+   "period": "2026-06-30",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 0
+  },
+  "s_pct": {
+   "name": "Our estimate of the lift to the payout",
+   "f": "s_e/(un_jun+fee_un)*100/dpu25y*100",
+   "unit": "%",
+   "period": "A full year"
+  },
+  "pl_y": {
+   "name": "Payout yield promised to placement buyers",
+   "f": "dpu25y/pl_px",
+   "unit": "%",
+   "period": "April 2026"
+  },
+  "aei": {
+   "name": "Possible cost of upgrading Paragon",
+   "v": 300,
+   "unit": "SGD m",
+   "period": "2026-04-20",
+   "src": "deal",
+   "grade": "reported",
+   "note": "The manager's words are S$300 million or more"
+  },
+  "tem": {
+   "name": "Temasek's deemed stake in CICT",
+   "v": 21.58,
+   "unit": "%",
+   "period": "2026-04-20",
+   "src": "par",
+   "grade": "reported",
+   "dec": 1
+  },
+  "cl_a": {
+   "name": "Tower income inside the third quarter",
+   "f": "a_inc/4*78/92",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "Q3 2026",
+   "note": "Assumes level income for the 78 of 92 days before the sale closed on 17 September. The yield basis is after tax and on 2025 income, so this is approximate."
+  },
+  "cl_n": {
+   "name": "Third-quarter income without the tower",
+   "f": "npi3-cl_a",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "Q3 2026"
+  },
+  "yc_p": {
+   "name": "Paragon joins",
+   "f": "p_inc/4",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "Q3 2026 against Q3 2025",
+   "note": "Assumes the purchase yield is earned evenly through the year"
+  },
+  "yc_c": {
+   "name": "CapitaSpring, full quarter",
+   "f": "cs_v*cs_y/100/4*56/92",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "Q3 2026 against Q3 2025",
+   "note": "Fully owned for 36 of 92 days in the 2025 quarter"
+  },
+  "yc_b": {
+   "name": "Bukit Panjang sold",
+   "f": "-bp_v*bp_y/100/4",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "Q3 2026 against Q3 2025"
+  },
+  "yc_a": {
+   "name": "Tower sold, last fortnight",
+   "f": "-a_inc/4*14/92",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "Q3 2026 against Q3 2025"
+  },
+  "yc_r": {
+   "name": "Everything else",
+   "f": "npi3-npi3b-yc_p-yc_c-yc_b-yc_a",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "Q3 2026 against Q3 2025",
+   "note": "A remainder. It includes the reopened Frankfurt block"
+  },
+  "id_q1": {
+   "name": "Integrated developments, first quarter on a year earlier",
+   "f": "pct(q_id[Q1 2026],q_id[Q1 2025])",
+   "unit": "%",
+   "period": "Q1 2026"
+  },
+  "id_q2": {
+   "name": "Integrated developments, second quarter on a year earlier",
+   "f": "pct(q_id[Q2 2026],q_id[Q2 2025])",
+   "unit": "%",
+   "period": "Q2 2026"
+  },
+  "w_lo": {
+   "name": "Same share if CapitaSpring earned 4.0%",
+   "f": "(cs_v*0.04/2+w_bp)/(npi26-npi25)*100",
+   "unit": "%",
+   "dec": 0,
+   "period": "1H 2026"
+  },
+  "w_hi": {
+   "name": "Same share if CapitaSpring earned 4.4%",
+   "f": "(cs_v*0.044/2+w_bp)/(npi26-npi25)*100",
+   "unit": "%",
+   "dec": 0,
+   "period": "1H 2026"
+  },
+  "ps_x": {
+   "name": "Cost of works at Plaza Singapura and The Atrium",
+   "v": 160,
+   "unit": "SGD m",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported",
+   "note": "Due to finish in the fourth quarter of 2028"
+  },
+  "cl_y": {
+   "name": "Annual pace of income without the tower",
+   "f": "cl_n*4",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "Q3 2026 times four"
+  },
+  "a_lost": {
+   "name": "Tower income lost in the last fortnight of the quarter",
+   "f": "a_inc/4*14/92",
+   "unit": "SGD m",
+   "dec": 0,
+   "period": "Q3 2026"
+  },
+  "rr_r": {
+   "name": "Malls",
+   "x": [
+    "1H 2025",
+    "1H 2026",
+    "9M 2026"
+   ],
+   "v": [
+    7.7,
+    4.0,
+    4.6
+   ],
+   "unit": "%",
+   "src": [
+    "h25",
+    "sl",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "Average rent of new leases against the leases they replace"
+  },
+  "rr_o": {
+   "name": "Offices",
+   "x": [
+    "1H 2025",
+    "1H 2026",
+    "9M 2026"
+   ],
+   "v": [
+    4.8,
+    6.5,
+    7.1
+   ],
+   "unit": "%",
+   "src": [
+    "h25",
+    "sl",
+    "q3"
+   ],
+   "grade": "reported",
+   "note": "Singapore offices. Average rent of new leases against the leases they replace"
+  },
+  "rr_y": {
+   "name": "What a mall lease renewal is worth a year",
+   "f": "((1+rr_r[9M 2026]/100)**(1/3)-1)*100",
+   "unit": "%",
+   "period": "9M 2026",
+   "note": "Assumes the previous lease ran three years, common for Singapore shops"
+  },
+  "oc_ra": {
+   "name": "Malls occupancy",
+   "v": 97.7,
+   "unit": "%",
+   "period": "2026-06-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "oc_rb": {
+   "name": "Malls occupancy",
+   "v": 97.3,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "oc_oa": {
+   "name": "Offices occupancy",
+   "v": 94.4,
+   "unit": "%",
+   "period": "2026-06-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "oc_ob": {
+   "name": "Offices occupancy",
+   "v": 95.4,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "oc_ia": {
+   "name": "Integrated developments occupancy",
+   "v": 95.5,
+   "unit": "%",
+   "period": "2026-06-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "oc_ib": {
+   "name": "Integrated developments occupancy",
+   "v": 96.4,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "oc_aa": {
+   "name": "Whole portfolio occupancy",
+   "v": 95.6,
+   "unit": "%",
+   "period": "2026-06-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "oc_ab": {
+   "name": "Whole portfolio occupancy",
+   "v": 96.1,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "ex_r": {
+   "name": "Shops",
+   "x": [
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031 on"
+   ],
+   "v": [
+    1.2,
+    19.0,
+    14.9,
+    15.2,
+    4.9,
+    3.8
+   ],
+   "unit": "%",
+   "src": "q3",
+   "grade": "reported",
+   "period": "2026-09-30",
+   "note": "Share of committed gross rent by year of expiry"
+  },
+  "ex_o": {
+   "name": "Offices",
+   "x": [
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031 on"
+   ],
+   "v": [
+    1.4,
+    7.1,
+    11.0,
+    7.1,
+    1.6,
+    8.6
+   ],
+   "unit": "%",
+   "src": "q3",
+   "grade": "reported",
+   "period": "2026-09-30"
+  },
+  "ex_h": {
+   "name": "Hotels",
+   "x": [
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031 on"
+   ],
+   "v": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    4.2
+   ],
+   "unit": "%",
+   "src": "q3",
+   "grade": "reported",
+   "period": "2026-09-30"
+  },
+  "ex28": {
+   "name": "Rent up for renewal in 2027 and 2028",
+   "f": "ex_r[2027]+ex_r[2028]+ex_o[2027]+ex_o[2028]",
+   "unit": "%",
+   "dec": 0,
+   "period": "2026-09-30"
+  },
+  "ts": {
+   "name": "Tenant sales per square foot",
+   "v": 2.1,
+   "unit": "%",
+   "period": "9M 2026",
+   "src": "q3",
+   "grade": "reported",
+   "note": "On a year earlier"
+  },
+  "t1": {
+   "name": "RC Hotels",
+   "v": 4.4,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t2": {
+   "name": "European Central Bank",
+   "v": 2.0,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t3": {
+   "name": "GIC",
+   "v": 1.6,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t4": {
+   "name": "Temasek",
+   "v": 1.5,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t5": {
+   "name": "BreadTalk",
+   "v": 1.3,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t6": {
+   "name": "NTUC Enterprise",
+   "v": 1.3,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t7": {
+   "name": "JPMorgan Chase",
+   "v": 1.1,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t8": {
+   "name": "The Work Project",
+   "v": 1.1,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t9": {
+   "name": "Cold Storage",
+   "v": 1.0,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t10": {
+   "name": "Prada",
+   "v": 1.0,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "t_all": {
+   "name": "Ten largest tenants",
+   "f": "t1+t2+t3+t4+t5+t6+t7+t8+t9+t10",
+   "unit": "%"
+  },
+  "cod": {
+   "name": "CICT's average cost of debt",
+   "x": [
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    3.6,
+    null,
+    3.4,
+    3.3,
+    3.2,
+    2.9,
+    2.9,
+    2.8
+   ],
+   "unit": "%",
+   "src": [
+    "fy",
+    "h25",
+    "sl",
+    "q3"
+   ],
+   "grade": "reported"
+  },
+  "so_q": {
+   "name": "Three-month SORA, quarter end",
+   "x": [
+    "Q4 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "v": [
+    3.03,
+    2.55,
+    2.05,
+    1.45,
+    1.19,
+    1.07,
+    1.08,
+    1.23
+   ],
+   "unit": "%",
+   "src": "sora",
+   "grade": "press",
+   "dec": 2,
+   "note": "MAS data republished by Numbers.sg"
+  },
+  "so_n": {
+   "name": "Three-month SORA",
+   "v": 1.5,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "sora",
+   "grade": "press",
+   "dec": 2
+  },
+  "so_lo": {
+   "name": "Three-month SORA, low for the year",
+   "v": 1.02,
+   "unit": "%",
+   "period": "2026-04-30",
+   "src": "sora",
+   "grade": "press",
+   "dec": 2
+  },
+  "so_fall": {
+   "name": "Fall in SORA",
+   "f": "so_q[Q4 2024]-so_q[Q3 2026]",
+   "unit": "pp",
+   "period": "End 2024 to September 2026"
+  },
+  "cod_fall": {
+   "name": "Fall in cost of debt",
+   "f": "cod[Q4 2024]-cod[Q3 2026]",
+   "unit": "pp",
+   "period": "End 2024 to September 2026"
+  },
+  "so_up": {
+   "name": "Rise in SORA from its low",
+   "f": "so_n-so_lo",
+   "unit": "pp",
+   "period": "April to December 2026",
+   "dec": 2
+  },
+  "debt": {
+   "name": "Total borrowings",
+   "v": 11.1,
+   "unit": "SGD bn",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "debt_t": {
+   "name": "Borrowings with share of joint ventures",
+   "v": 11.9,
+   "unit": "SGD bn",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "lev": {
+   "name": "Debt ratio",
+   "v": 39.7,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "fix": {
+   "name": "Share of debt at fixed rates",
+   "v": 76,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "fix_o": {
+   "name": "Share of debt at fixed rates",
+   "v": 81,
+   "unit": "%",
+   "period": "2025-06-30",
+   "src": "h25",
+   "grade": "reported"
+  },
+  "cap": {
+   "name": "Legal limit on debt",
+   "v": 50,
+   "unit": "%",
+   "period": "2026-04-20",
+   "src": "deal",
+   "grade": "reported"
+  },
+  "sens": {
+   "name": "Payout lost if rates rise one point",
+   "v": 0.33,
+   "unit": "cents",
+   "period": "2026-09-30",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 2,
+   "note": "A full year, floating-rate debt only"
+  },
+  "sens_all": {
+   "name": "Payout lost if all debt cost one point more",
+   "f": "debt*1000/100/un_jun*100",
+   "unit": "cents",
+   "dec": 2,
+   "period": "A full year",
+   "note": "Total borrowings on 30 September over units in issue on 30 June"
+  },
+  "lv": {
+   "name": "Debt ratio",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "Jun 2026",
+    "Sep 2026"
+   ],
+   "v": [
+    40.6,
+    37.2,
+    40.4,
+    39.9,
+    38.5,
+    38.6,
+    37.4,
+    39.7
+   ],
+   "unit": "%",
+   "src": [
+    "ar",
+    "fy",
+    "q3"
+   ],
+   "grade": "reported"
+  },
+  "dm": {
+   "name": "Debt falling due",
+   "x": [
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "v": [
+    2,
+    3,
+    18,
+    16,
+    15,
+    16,
+    15,
+    9,
+    4,
+    2
+   ],
+   "unit": "%",
+   "src": "q3",
+   "grade": "reported",
+   "period": "2026-09-30",
+   "note": "Includes CICT's share of joint-venture debt. Percentages are matched to years in the printed order."
+  },
+  "room": {
+   "name": "Fall in property values that would take the debt ratio to the limit",
+   "f": "(1-lev/cap)*100",
+   "unit": "%",
+   "period": "2026-09-30",
+   "note": "Debt unchanged and all assets falling together"
+  },
+  "fv": {
+   "name": "Fair value gain in the half",
+   "v": 222.261,
+   "unit": "SGD m",
+   "period": "1H 2026",
+   "src": "fs",
+   "grade": "reported",
+   "dec": 1
+  },
+  "fv_a": {
+   "name": "Gain on Asia Square Tower 2",
+   "f": "a_pr-a_val",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "1H 2026"
+  },
+  "fv_r": {
+   "name": "Everything else",
+   "f": "fv-fv_a",
+   "unit": "SGD m",
+   "dec": 1,
+   "period": "1H 2026"
+  },
+  "nav_a": {
+   "name": "Net asset value per unit, after the payout",
+   "v": 2.13,
+   "unit": "SGD",
+   "period": "2026-06-30",
+   "src": "sl",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr_rl": {
+   "name": "Singapore malls, lowest rate",
+   "v": 4.35,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr_rh": {
+   "name": "Singapore malls, highest rate",
+   "v": 6.2,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr_ol": {
+   "name": "Singapore offices, lowest rate",
+   "v": 3.15,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr_oh": {
+   "name": "Singapore offices, highest rate",
+   "v": 3.85,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr_gl": {
+   "name": "German offices, on exit, lowest rate",
+   "v": 4.65,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr_gh": {
+   "name": "German offices, on exit, highest rate",
+   "v": 5.35,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr_al": {
+   "name": "Australian offices, lowest rate",
+   "v": 6.63,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cr_ah": {
+   "name": "Australian offices, highest rate",
+   "v": 7.25,
+   "unit": "%",
+   "period": "2025-12-31",
+   "src": "fy",
+   "grade": "reported",
+   "dec": 2
+  },
+  "price": {
+   "name": "CICT unit price",
+   "x": [
+    "2025-09-30",
+    "2025-10-31",
+    "2025-11-28",
+    "2025-12-31",
+    "2026-01-30",
+    "2026-02-27",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-30",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-30",
+    "2026-10-30",
+    "2026-11-20",
+    "2026-12-22"
+   ],
+   "v": [
+    2.29,
+    2.37,
+    2.35,
+    2.39,
+    2.39,
+    2.45,
+    2.29,
+    2.36,
+    2.27,
+    2.37,
+    2.49,
+    2.37,
+    2.23,
+    2.28,
+    2.32,
+    2.26
+   ],
+   "unit": "SGD",
+   "src": [
+    "px",
+    "bq"
+   ],
+   "grade": "press",
+   "dec": 2,
+   "note": "Month-end closes. November is the 20th, the last date we could read."
+  },
+  "p_now": {
+   "name": "Unit price",
+   "v": 2.26,
+   "unit": "SGD",
+   "period": "2026-12-22",
+   "src": "bq",
+   "grade": "press",
+   "dec": 2
+  },
+  "p_res": {
+   "name": "Unit price the evening before the results",
+   "v": 2.51,
+   "unit": "SGD",
+   "period": "2026-08-11",
+   "src": "px",
+   "grade": "press",
+   "dec": 2
+  },
+  "p_ch": {
+   "name": "Change in the unit price this year",
+   "f": "pct(p_now,price[2025-12-31])",
+   "unit": "%",
+   "period": "2026 to 22 December"
+  },
+  "p_ch3": {
+   "name": "Change from July to September",
+   "f": "pct(price[2026-09-30],price[2026-07-31])",
+   "unit": "%",
+   "period": "31 July to 30 September 2026"
+  },
+  "sg10": {
+   "name": "Singapore 10-year yield",
+   "x": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    2.879,
+    3.042,
+    3.063,
+    3.331,
+    3.3,
+    3.221,
+    3.1,
+    2.77,
+    2.561,
+    2.812,
+    2.865,
+    2.814,
+    2.974,
+    2.853,
+    2.694,
+    2.564,
+    2.486,
+    2.294,
+    2.11,
+    1.929,
+    1.83,
+    1.851,
+    1.99,
+    2.247,
+    2.159,
+    1.987,
+    2.134,
+    2.105,
+    2.108,
+    2.059,
+    2.247,
+    2.318,
+    2.45,
+    2.385,
+    2.22
+   ],
+   "unit": "%",
+   "src": "sgs",
+   "grade": "press",
+   "dec": 2,
+   "note": "Monthly averages of MAS benchmark yields, republished by Numbers.sg"
+  },
+  "us10": {
+   "name": "US 10-year yield",
+   "x": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    4.06,
+    4.21,
+    4.21,
+    4.54,
+    4.48,
+    4.31,
+    4.25,
+    3.87,
+    3.72,
+    4.1,
+    4.36,
+    4.39,
+    4.63,
+    4.45,
+    4.28,
+    4.28,
+    4.42,
+    4.38,
+    4.39,
+    4.26,
+    4.12,
+    4.06,
+    4.09,
+    4.14,
+    4.21,
+    4.13,
+    4.25,
+    4.32,
+    4.48,
+    4.47,
+    4.6,
+    4.68,
+    4.99,
+    5.13,
+    4.97
+   ],
+   "unit": "%",
+   "src": "fred",
+   "grade": "reported",
+   "dec": 2
+  },
+  "gap_us": {
+   "name": "US yield above Singapore's",
+   "f": "us10-sg10",
+   "unit": "pp",
+   "dec": 1
+  },
+  "sg10s": {
+   "name": "Singapore 10-year yield",
+   "x": [
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    1.83,
+    1.851,
+    1.99,
+    2.247,
+    2.159,
+    1.987,
+    2.134,
+    2.105,
+    2.108,
+    2.059,
+    2.247,
+    2.318,
+    2.45,
+    2.385,
+    2.22
+   ],
+   "unit": "%",
+   "src": "sgs",
+   "grade": "press",
+   "dec": 2
+  },
+  "us10s": {
+   "name": "US 10-year yield",
+   "x": [
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    4.12,
+    4.06,
+    4.09,
+    4.14,
+    4.21,
+    4.13,
+    4.25,
+    4.32,
+    4.48,
+    4.47,
+    4.6,
+    4.68,
+    4.99,
+    5.13,
+    4.97
+   ],
+   "unit": "%",
+   "src": "fred",
+   "grade": "reported",
+   "dec": 2
+  },
+  "sg_n": {
+   "name": "Singapore 10-year yield",
+   "v": 2.2,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "sgs",
+   "grade": "press",
+   "dec": 2
+  },
+  "us_n": {
+   "name": "US 10-year yield",
+   "v": 5.02,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "us",
+   "grade": "press",
+   "dec": 2
+  },
+  "dpu_y": {
+   "name": "Distribution per unit",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    10.4,
+    10.58,
+    10.75,
+    10.88,
+    11.58,
+    11.98
+   ],
+   "unit": "cents",
+   "src": [
+    "ar",
+    "fy",
+    "fs"
+   ],
+   "grade": "reported",
+   "dec": 2,
+   "note": "2026 is the last two half-year payouts, 5.96 and 6.02 cents"
+  },
+  "px_y": {
+   "name": "Year-end unit price",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    2.04,
+    2.04,
+    2.06,
+    1.93,
+    2.39,
+    2.26
+   ],
+   "unit": "SGD",
+   "src": [
+    "ar",
+    "px",
+    "bq"
+   ],
+   "grade": "press",
+   "dec": 2,
+   "note": "For 2026: the last two half-year payouts, the price on 22 December and the December average bond yield so far."
+  },
+  "sg_d": {
+   "name": "Singapore 10-year yield, December average",
+   "x": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    1.643,
+    2.975,
+    2.812,
+    2.814,
+    2.247,
+    2.188
+   ],
+   "unit": "%",
+   "src": "sgs",
+   "grade": "press",
+   "dec": 2
+  },
+  "yld": {
+   "name": "CICT payout yield",
+   "f": "dpu_y/px_y",
+   "unit": "%",
+   "dec": 1,
+   "note": "For 2026: the last two half-year payouts, the price on 22 December and the December average bond yield so far."
+  },
+  "gap": {
+   "name": "Yield gap over the bond",
+   "f": "yld-sg_d",
+   "unit": "pp",
+   "dec": 1,
+   "note": "For 2026: the last two half-year payouts, the price on 22 December and the December average bond yield so far."
+  },
+  "gap_avg": {
+   "name": "Average yield gap, 2022 to 2025",
+   "f": "avg(gap[2022],gap[2023],gap[2024],gap[2025])",
+   "unit": "pp",
+   "dec": 1,
+   "period": "2022 to 2025"
+  },
+  "pnav": {
+   "name": "Price against net asset value",
+   "f": "p_now/nav_a",
+   "unit": "x",
+   "dec": 2,
+   "period": "22 December price, 30 June assets"
+  },
+  "fair": {
+   "name": "Price at the average gap",
+   "f": "dpu_y[2026]/(sg_n+gap_avg)",
+   "unit": "SGD",
+   "dec": 2,
+   "period": "2026-12-22"
+  },
+  "fair1": {
+   "name": "Price if bond yields rise a point and the gap holds",
+   "f": "dpu_y[2026]/(yld[2026]+1)",
+   "unit": "SGD",
+   "dec": 2,
+   "period": "2026-12-22"
+  },
+  "fair1_c": {
+   "name": "Fall in price if bond yields rise a point",
+   "f": "pct(fair1,p_now)",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "dpu_l": {
+   "name": "Distribution per unit",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    8.69,
+    10.4,
+    10.58,
+    10.75,
+    10.88,
+    11.58
+   ],
+   "unit": "cents",
+   "src": [
+    "ar",
+    "fy"
+   ],
+   "grade": "reported",
+   "dec": 2
+  },
+  "npi_l": {
+   "name": "Net property income",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    512.7,
+    951.1,
+    1043.3,
+    1115.9,
+    1153.5,
+    1189.7
+   ],
+   "unit": "SGD m",
+   "src": [
+    "ar",
+    "fy"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "di_l": {
+   "name": "Distributable income",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    369.4,
+    674.7,
+    702.4,
+    715.7,
+    752.2,
+    860.9
+   ],
+   "unit": "SGD m",
+   "src": [
+    "ar",
+    "fy"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "rv_l": {
+   "name": "Gross revenue",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    745.2,
+    1305.1,
+    1441.7,
+    1559.9,
+    1586.3,
+    1619.2
+   ],
+   "unit": "SGD m",
+   "src": [
+    "ar",
+    "fy"
+   ],
+   "grade": "reported",
+   "dec": 1
+  },
+  "lv_l": {
+   "name": "Debt ratio",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    40.6,
+    37.2,
+    40.4,
+    39.9,
+    38.5,
+    38.6
+   ],
+   "unit": "%",
+   "src": [
+    "ar",
+    "fy"
+   ],
+   "grade": "reported"
+  },
+  "cd_l": {
+   "name": "Average cost of debt",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    2.8,
+    2.3,
+    2.7,
+    3.4,
+    3.6,
+    3.2
+   ],
+   "unit": "%",
+   "src": [
+    "ar",
+    "fy"
+   ],
+   "grade": "reported"
+  },
+  "ic_l": {
+   "name": "Interest cover",
+   "x": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "v": [
+    3.8,
+    4.1,
+    3.7,
+    3.1,
+    3.1,
+    3.7
+   ],
+   "unit": "x",
+   "src": [
+    "ar",
+    "fy"
+   ],
+   "grade": "reported"
+  },
+  "sup_o": {
+   "name": "Central offices",
+   "x": [
+    "2026",
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "v": [
+    null,
+    604.8,
+    1928.5,
+    538.5
+   ],
+   "unit": "thousand sq ft",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "sup_r": {
+   "name": "Shops",
+   "x": [
+    "2026",
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "v": [
+    140.6,
+    575.9,
+    414.0,
+    602.2
+   ],
+   "unit": "thousand sq ft",
+   "src": "q3",
+   "grade": "reported",
+   "dec": 0
+  },
+  "dem_o": {
+   "name": "Average yearly demand for central offices",
+   "v": 0.4,
+   "unit": "million sq ft",
+   "period": "2016 to 2025",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "dem_ox": {
+   "name": "Average yearly demand for central offices",
+   "v": 400,
+   "unit": "thousand sq ft",
+   "period": "2016 to 2025",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "so28": {
+   "name": "Central office space due",
+   "v": 1.9,
+   "unit": "million sq ft",
+   "period": "2028",
+   "src": "q3",
+   "grade": "reported"
+  },
+  "vac": {
+   "name": "Core office vacancy",
+   "v": 3.3,
+   "unit": "%",
+   "period": "2026-06-30",
+   "src": "fs",
+   "grade": "reported"
+  },
+  "ura_r": {
+   "name": "Rise in shop rents",
+   "v": 0.7,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "ura",
+   "grade": "reported"
+  },
+  "ura_v": {
+   "name": "Empty shop space",
+   "v": 6.5,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "ura",
+   "grade": "reported"
+  },
+  "ura_d3": {
+   "name": "Change in occupied shop space",
+   "v": -21000,
+   "unit": "sq m",
+   "period": "Q3 2026",
+   "src": "ura",
+   "grade": "reported"
+  },
+  "ura_d2": {
+   "name": "Change in occupied shop space",
+   "v": -37000,
+   "unit": "sq m",
+   "period": "Q2 2026",
+   "src": "ura",
+   "grade": "reported"
+  },
+  "ura_d": {
+   "name": "Occupied shop space lost in two quarters",
+   "f": "abs(ura_d2+ura_d3)",
+   "unit": "sq m",
+   "period": "Q2 and Q3 2026"
+  },
+  "inf_a": {
+   "name": "Core inflation forecast, low end",
+   "v": 1.5,
+   "unit": "%",
+   "period": "2026",
+   "src": "mas",
+   "grade": "reported"
+  },
+  "inf_b": {
+   "name": "Core inflation forecast, high end",
+   "v": 2.0,
+   "unit": "%",
+   "period": "2026",
+   "src": "mas",
+   "grade": "reported"
+  },
+  "gdp": {
+   "name": "Growth in Singapore's economy",
+   "v": 5.4,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "mas",
+   "grade": "reported",
+   "note": "Advance estimate, on a year earlier"
+  },
+  "mx_i": {
+   "name": "Integrated developments",
+   "v": 37,
+   "unit": "%",
+   "period": "After both deals",
+   "src": "bp",
+   "grade": "press"
+  },
+  "mx_r": {
+   "name": "Malls",
+   "v": 32,
+   "unit": "%",
+   "period": "After both deals",
+   "src": "bp",
+   "grade": "press"
+  },
+  "mx_o": {
+   "name": "Offices",
+   "v": 31,
+   "unit": "%",
+   "period": "After both deals",
+   "src": "bp",
+   "grade": "press"
+  },
+  "pv_n": {
+   "name": "Property value after the deals",
+   "v": 28.7,
+   "unit": "SGD bn",
+   "period": "After both deals",
+   "src": "bp",
+   "grade": "press"
+  },
+  "hou": {
+   "name": "Cost of the Hougang Central mall",
+   "v": 1.1,
+   "unit": "SGD bn",
+   "period": "2026-06-30",
+   "src": "sl",
+   "grade": "reported",
+   "note": "Approximate"
+  },
+  "suntec_l": {
+   "name": "Suntec REIT, debt ratio",
+   "v": 43.0,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "suntec_d": {
+   "name": "Suntec REIT, cost of debt",
+   "v": 3.57,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "clar_l": {
+   "name": "CapitaLand Ascendas, debt ratio",
+   "v": 41.8,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "clar_d": {
+   "name": "CapitaLand Ascendas, cost of debt",
+   "v": 3.4,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "lreit_l": {
+   "name": "Lendlease REIT, debt ratio",
+   "v": 38.7,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "lreit_d": {
+   "name": "Lendlease REIT, cost of debt",
+   "v": 2.5,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "kdc_l": {
+   "name": "Keppel DC, debt ratio",
+   "v": 38.8,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "kdc_d": {
+   "name": "Keppel DC, cost of debt",
+   "v": 2.6,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "mlt_l": {
+   "name": "Mapletree Logistics, debt ratio",
+   "v": 37.5,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "mlt_d": {
+   "name": "Mapletree Logistics, cost of debt",
+   "v": 2.7,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "oue_l": {
+   "name": "OUE REIT, debt ratio",
+   "v": 42.1,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "oue_d": {
+   "name": "OUE REIT, cost of debt",
+   "v": 3.6,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "clas_l": {
+   "name": "CapitaLand Ascott, debt ratio",
+   "v": 37.1,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "clas_d": {
+   "name": "CapitaLand Ascott, cost of debt",
+   "v": 2.9,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "cdl_l": {
+   "name": "CDL Hospitality, debt ratio",
+   "v": 35.6,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "cdl_d": {
+   "name": "CDL Hospitality, cost of debt",
+   "v": 2.8,
+   "unit": "%",
+   "period": "3Q 2026",
+   "src": "peer",
+   "grade": "press"
+  },
+  "fct_d": {
+   "name": "Frasers Centrepoint, cost of debt",
+   "v": 3.1,
+   "unit": "%",
+   "period": "Q3 2026",
+   "src": "fct",
+   "grade": "press",
+   "note": "Its fourth financial quarter"
+  },
+  "fct_r": {
+   "name": "Frasers Centrepoint, rent on renewal",
+   "v": 6.6,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "fct",
+   "grade": "press"
+  },
+  "fct_u": {
+   "name": "Frasers Centrepoint, payout growth",
+   "v": 2.0,
+   "unit": "%",
+   "period": "Year to September 2026",
+   "src": "fct",
+   "grade": "press"
+  },
+  "mp_r": {
+   "name": "Mapletree Pan Asia, rent on renewal",
+   "v": 3.5,
+   "unit": "%",
+   "period": "April to September 2026",
+   "src": "mp",
+   "grade": "press"
+  },
+  "mp_u": {
+   "name": "Mapletree Pan Asia, payout growth",
+   "v": -3.0,
+   "unit": "%",
+   "period": "April to September 2026",
+   "src": "mp",
+   "grade": "press"
+  },
+  "mp_o": {
+   "name": "Mapletree Pan Asia, occupancy",
+   "v": 85.6,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "mp",
+   "grade": "press"
+  },
+  "r_npi": {
+   "name": "Payout change for one percent of income",
+   "f": "cl_y/100/un_jun*100",
+   "unit": "cents",
+   "dec": 2,
+   "period": "A full year"
+  },
+  "r_par": {
+   "name": "Income lost if Paragon earns a tenth less",
+   "f": "p_inc*0.1/un_jun*100",
+   "unit": "cents",
+   "dec": 2,
+   "period": "A full year"
+  },
+  "rk_off": {
+   "name": "Payout lost if office income falls a tenth",
+   "f": "q_off[Q3 2026]*4*0.1/un_jun*100",
+   "unit": "cents",
+   "dec": 2,
+   "period": "A full year",
+   "note": "Third-quarter office income times four"
+  },
+  "r_aei": {
+   "name": "Interest on a Paragon upgrade",
+   "f": "aei*gn2/100/un_jun*100",
+   "unit": "cents",
+   "dec": 2,
+   "period": "A full year",
+   "note": "Debt-funded at the September green note coupon; lost rent during the works is extra"
+  }
+ },
+ "hero": {
+  "kicker": "CapitaLand Integrated Commercial Trust, Singapore Exchange, C38U",
+  "headline": "The payout rose {{dpu_g}}. In the one group with no deals, income grew {{g_id}}",
+  "lead": [
+   "CICT owns malls, offices and mixed blocks, mostly in Singapore, and pays out nearly all the rent it collects. In the first half of 2026 each unit received {{dpu26}}, {{dpu_g}} more than a year earlier. About two thirds of the extra property income came from buying and selling buildings, and by the third quarter all of it did.",
+   "Most of the rest came from offices, helped by a refurbished block in Frankfurt that started earning rent again. Interest helped too, because Singapore rates fell hard and made the debt cheaper. Deals can be repeated only by doing more of them, and rates have started to rise.",
+   "Investors seem to have noticed. The units closed at {{p_now}} on 22 December, {{p_ch|abs}} lower than at the end of 2025."
+  ],
+  "basis": "Results for the six months to 30 June 2026 and the update for the quarter to 30 September 2026, both unaudited. Singapore dollars. Payouts are in Singapore cents per unit. Market prices and yields are closes on 22 December 2026.",
+  "chart": {
+   "type": "bar",
+   "title": "Growth came from offices, where the deals were",
+   "sub": "Change from first half 2025 to first half 2026",
+   "rows": [
+    {
+     "label": "Income from offices",
+     "v": "g_off"
+    },
+    {
+     "label": "Income from integrated blocks",
+     "v": "g_id",
+     "highlight": true
+    },
+    {
+     "label": "Income from malls",
+     "v": "g_ret"
+    },
+    {
+     "label": "All property income",
+     "v": "npi_g"
+    },
+    {
+     "label": "Money to distribute",
+     "v": "di_g"
+    },
+    {
+     "label": "Units sharing it",
+     "v": "un_g"
+    },
+    {
+     "label": "Payout per unit",
+     "v": "dpu_g",
+     "highlight": true
+    }
+   ],
+   "note": "Income means net property income: rent and other receipts less the cost of running the buildings. Offices gained CapitaSpring in August 2025, and malls lost Bukit Panjang Plaza in February 2026."
+  },
+  "figures": [
+   {
+    "label": "Unit price",
+    "ref": "p_now",
+    "sub": "{{p_ch|+}} in 2026",
+    "spark": "price"
+   },
+   {
+    "label": "Payout, first half",
+    "ref": "dpu26",
+    "sub": "{{dpu_g|+}} on a year earlier"
+   },
+   {
+    "label": "Payout yield",
+    "ref": "yld[2026]",
+    "sub": "Last two payouts over the price"
+   },
+   {
+    "label": "Gap over 10-year bond",
+    "ref": "gap[2026]",
+    "sub": "Average {{gap_avg}} in 2022 to 2025"
+   },
+   {
+    "label": "Property income, Q3",
+    "ref": "npi3",
+    "sub": "{{npi3_g|+}} on a year earlier",
+    "spark": "q_npi"
+   },
+   {
+    "label": "Debt ratio",
+    "ref": "lev",
+    "sub": "30 September; the legal limit is {{cap|0}}"
+   },
+   {
+    "label": "Average cost of debt",
+    "ref": "cod[Q3 2026]",
+    "sub": "{{cod[Q4 2024]}} at the end of 2024"
+   },
+   {
+    "label": "Price to net assets",
+    "ref": "pnav",
+    "sub": "Net assets at 30 June"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "what",
+   "nav": "The trust",
+   "title": "A landlord that must pay out its rent, so it grows by trading",
+   "lead": [
+    "A real estate investment trust, or REIT, collects rent, pays its costs and interest, and hands the rest to unitholders. Because it keeps so little cash, it buys buildings with new debt or new units. The number to follow is the payout per unit. Profit is a poor guide, because it swings with property valuations."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "text": [
+      "CICT sorts its buildings into three groups. Malls live on shoppers, offices on company tenants. Integrated developments put shops and offices or hotels on one site. Together they are worth about {{pv_n}} after the deals [[bp]], nearly all of it in Singapore."
+     ],
+     "chart": {
+      "type": "split",
+      "title": "Three roughly equal parts after the 2026 deals",
+      "sub": "Share of property value once both April deals are counted",
+      "parts": [
+       {
+        "label": "Integrated developments",
+        "ref": "mx_i",
+        "slot": 2
+       },
+       {
+        "label": "Malls",
+        "ref": "mx_r",
+        "slot": 3
+       },
+       {
+        "label": "Offices",
+        "ref": "mx_o",
+        "slot": 1
+       }
+      ]
+     }
+    },
+    {
+     "type": "chart",
+     "flip": true,
+     "text": [
+      "The payout has gone up each year since two sister trusts merged in 2020. From 2021 to 2024 it crept up, because interest costs ate the rent increases: the average cost of debt climbed from {{cd_l[2021]}} to {{cd_l[2024]}} [[ar]]. The jump came in 2025, when that cost turned down and CapitaSpring joined."
+     ],
+     "chart": {
+      "type": "column",
+      "title": "The payout has risen every year since the merger",
+      "sub": "Singapore cents per unit",
+      "series": [
+       {
+        "ref": "dpu_l"
+       }
+      ],
+      "highlight": [
+       "2025"
+      ],
+      "note": "The 2020 figure covers the year of the merger, so it is not a clean comparison."
+     }
+    },
+    {
+     "type": "timeline",
+     "title": "How it became this shape",
+     "items": [
+      {
+       "date": "2020-11",
+       "title": "Mall trust and office trust merge",
+       "text": "CapitaLand Mall Trust absorbed CapitaLand Commercial Trust and took the present name [[ar]]."
+      },
+      {
+       "date": "2025-08-26",
+       "title": "Full control of CapitaSpring",
+       "text": "CICT bought the rest of the office tower. Its income moved from a joint-venture line into property income [[q3]].",
+       "big": true
+      },
+      {
+       "date": "2026-02-27",
+       "title": "Bukit Panjang Plaza sold",
+       "text": "A suburban mall went at a yield in the middle of the four-percent range [[bpp]]."
+      },
+      {
+       "date": "2026-04-20",
+       "title": "The big swap announced",
+       "text": "Paragon bought for {{p_pr}}, Asia Square Tower 2 sold for {{a_pr}}, and {{pl}} of new units placed at {{pl_px}} [[deal]][[ir]].",
+       "big": true
+      },
+      {
+       "date": "2026-07-01",
+       "title": "Paragon arrives",
+       "text": "The Orchard Road mall and medical block starts to count [[q3]]."
+      },
+      {
+       "date": "2026-09-17",
+       "title": "Asia Square Tower 2 leaves",
+       "text": "For eleven weeks CICT had owned both [[q3]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "payout",
+   "nav": "The payout",
+   "title": "Extra rent added more than the new units took away",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "How did {{npi_g}} more income become {{dpu_g}} more per unit?",
+     "short": "Income added {{b_npi}} a unit and cheaper debt {{b_fin}}. New units took back {{b_un_a}}.",
+     "text": [
+      "The money available grew {{di_g}}, faster than property income, because finance costs fell at the same time. Then it was shared among {{un_g}} more units, so each unit gained about half as much [[fs]].",
+      "The extra units came in two waves. About {{cs_un}} were sold in August 2025, mostly to pay for CapitaSpring [[pl25]]. Another {{pl_un}} followed at the end of April 2026 to help pay for Paragon, which only arrived in July [[ir]]. So the first half carried two months of new units with none of Paragon's rent, a small drag that has since gone.",
+      "Joint-venture payouts shrank for a harmless reason: CapitaSpring used to sit there and now sits in property income. Part of the income growth is therefore a move between lines, which makes the underlying story weaker than {{npi_g}} suggests."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Where the extra {{dpu_g}} came from",
+      "sub": "Singapore cents per unit, first half 2025 to first half 2026",
+      "start": {
+       "label": "1H 2025",
+       "ref": "dpu25"
+      },
+      "steps": [
+       {
+        "label": "Property income",
+        "ref": "b_npi"
+       },
+       {
+        "label": "Lower finance costs",
+        "ref": "b_fin"
+       },
+       {
+        "label": "Joint ventures",
+        "ref": "b_jv"
+       },
+       {
+        "label": "Tax, fees, other",
+        "ref": "b_oth"
+       },
+       {
+        "label": "More units",
+        "ref": "b_un",
+        "note": "Includes rounding"
+       }
+      ],
+      "end": {
+       "label": "1H 2026",
+       "ref": "dpu26"
+      },
+      "note": "Each amount is divided by the 2025 unit count; the last step is the effect of the larger count."
+     }
+    },
+    {
+     "type": "question",
+     "q": "If you take the deals away, how fast is rent growing?",
+     "short": "Slowly. The one group with no purchase or sale grew {{g_id}}, which is below inflation, and the malls it kept probably earned a little less.",
+     "text": [
+      "CICT does not publish a like-for-like figure for the first half; for 2025 it was {{lfl25}} [[fy]]. The integrated developments make a natural test, because nothing in that group was bought or sold between January 2025 and June 2026. The group grew {{id_gy}} in 2025, then slowed to {{g_id}}. The central bank expects core inflation of {{inf_a}} to {{inf_b}} for 2026 [[mas]].",
+      "That looks odd beside the leasing news. New mall leases were signed {{rr_r[9M 2026]}} above the old ones, and offices {{rr_o[9M 2026]}} [[q3]]. The catch is time. A shop lease commonly runs three years, so {{rr_r[9M 2026]}} at renewal is worth about {{rr_y}} a year. Only part of the leases renew each year, and running costs rise on all of them.",
+      "Treat this as a rough gauge. The group is four Singapore sites plus half of one in Sydney, the office tower at Raffles City was being upgraded, and the half hides a turn: income fell {{id_q1|abs}} in the first quarter and rose {{id_q2}} in the second. A published like-for-like number well above two percent would prove this reading too harsh."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "line",
+       "title": "Integrated blocks were flat until Paragon joined",
+       "sub": "Net property income by quarter",
+       "series": [
+        {
+         "ref": "q_off",
+         "slot": 1
+        },
+        {
+         "ref": "q_id",
+         "slot": 2
+        },
+        {
+         "ref": "q_ret",
+         "slot": 3
+        }
+       ],
+       "events": [
+        {
+         "x": "2025-08-26",
+         "label": "CapitaSpring"
+        },
+        {
+         "x": "2026-07-01",
+         "label": "Paragon"
+        }
+       ]
+      },
+      {
+       "type": "grouped",
+       "title": "Rent rises on renewal: malls cooled, offices warmed",
+       "sub": "New lease against the lease it replaces, Singapore",
+       "series": [
+        {
+         "ref": "rr_r",
+         "slot": 3
+        },
+        {
+         "ref": "rr_o",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "text": [
+      "We tried to separate trades from everything else, using the yields the manager quoted for each deal. CapitaSpring alone explains about {{w_osh}} of the office rise [[cs]]. Another part is Gallileo in Frankfurt, let again after a long refurbishment, which the manager names as a contributor [[sl]].",
+      "On this estimate, trades supplied {{w_sh}} of the extra income, or anywhere from {{w_lo}} to {{w_hi}} if CapitaSpring's yield was a little lower or higher. The malls that stayed in the portfolio lost {{w_ml|abs}}, even though their new leases were signed at higher rents. The quoted yields are rounded, so that small fall is within the margin of error."
+     ],
+     "chart": {
+      "type": "bridge",
+      "title": "Buying CapitaSpring did most of the lifting",
+      "sub": "Net property income, first half 2025 to first half 2026, our split",
+      "start": {
+       "label": "1H 2025",
+       "ref": "npi25"
+      },
+      "steps": [
+       {
+        "label": "CapitaSpring joins",
+        "ref": "w_cs"
+       },
+       {
+        "label": "Gallileo, other offices",
+        "ref": "w_of"
+       },
+       {
+        "label": "Integrated blocks",
+        "ref": "w_id"
+       },
+       {
+        "label": "Bukit Panjang sold",
+        "ref": "w_bp"
+       },
+       {
+        "label": "Malls it kept",
+        "ref": "w_ml"
+       }
+      ],
+      "end": {
+       "label": "1H 2026",
+       "ref": "npi26"
+      },
+      "tol": 0.15,
+      "note": "Assumes CapitaSpring earns {{cs_y}} on its price and Bukit Panjang {{bp_y}}. The manager gave only 'low' and 'mid' four percent."
+     }
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Management told unitholders in April to expect mid-single-digit rent increases, because the high figures of recent years included a rebound from the pandemic [[agm]]. Shoppers' spending backs that up: tenant sales per square foot rose {{ts}} in nine months, less than rents on renewal [[q3]]. Rent cannot outrun sales for long without squeezing shops."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "third",
+   "nav": "Third quarter",
+   "title": "Paragon should have added about {{p_q}} a quarter; the total rose half that",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did income jump {{npi3_g}} on the year but only {{st_all}} on the quarter?",
+     "short": "Paragon arrived as offices and malls both slipped, and the tower sold in September was still counted for most of the period.",
+     "text": [
+      "Bought at a yield of {{p_y}}, Paragon should earn around {{p_q}} a quarter. The group it joined rose {{st_id}}. Meanwhile offices lost {{st_off|abs}} and malls {{st_ret|abs}} compared with the spring [[sl]][[q3]].",
+      "The tower sale explains little of the office drop. It closed on 17 September, so it cost the quarter only about {{a_lost}} by our estimate. The mall drop has no sale behind it at all. Mall revenue actually rose, so the damage was in costs.",
+      "The margin chart gives a partial answer. The spring quarter was unusually good and the summer one unusually poor. The third quarter was also the weakest of 2025, though by less. Seasonal costs may explain some of it. Building works may explain more: Lot One was being refurbished, and a {{ps_x}} upgrade of Plaza Singapura began in the same quarter Paragon arrived. The update gives no reason for the fall, so we leave this open."
+     ],
+     "sure": "open",
+     "charts": [
+      {
+       "type": "bridge",
+       "title": "Offices and malls gave back part of Paragon",
+       "sub": "Net property income, second to third quarter 2026",
+       "start": {
+        "label": "Q2 2026",
+        "ref": "npi2"
+       },
+       "steps": [
+        {
+         "label": "Integrated, with Paragon",
+         "ref": "st_id"
+        },
+        {
+         "label": "Offices",
+         "ref": "st_off"
+        },
+        {
+         "label": "Malls",
+         "ref": "st_ret"
+        }
+       ],
+       "end": {
+        "label": "Q3 2026",
+        "ref": "npi3"
+       },
+       "note": "The update does not say where Paragon is counted. The jump in integrated developments shows it is there."
+      },
+      {
+       "type": "line",
+       "title": "The share of rent kept fell in the third quarter",
+       "sub": "Net property income as a share of revenue",
+       "series": [
+        {
+         "ref": "mgn",
+         "name": "Whole trust"
+        },
+        {
+         "ref": "mg_ret",
+         "name": "Malls",
+         "slot": 3
+        },
+        {
+         "ref": "mg_off",
+         "name": "Offices",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "text": [
+      "The same test on the full year gives a blunt answer. Purchases and sales account for all of the {{npi3_g}} jump and slightly more. Everything the trust held in both quarters earned about {{yc_r|abs}} less in total, and that includes the Frankfurt block, which began paying rent only in late 2025 [[sl]].",
+      "The gap is small beside the guesses behind it, so read it as no growth, not as decline. For 2027, start from about {{cl_n}} a quarter. That is the third quarter without the tower's roughly {{cl_a}}."
+     ],
+     "chart": {
+      "type": "bridge",
+      "title": "Trades explain the whole third-quarter jump",
+      "sub": "Net property income, third quarter 2025 to third quarter 2026, our split",
+      "start": {
+       "label": "Q3 2025",
+       "ref": "npi3b"
+      },
+      "steps": [
+       {
+        "label": "Paragon joins",
+        "ref": "yc_p"
+       },
+       {
+        "label": "CapitaSpring, full quarter",
+        "ref": "yc_c"
+       },
+       {
+        "label": "Bukit Panjang sold",
+        "ref": "yc_b"
+       },
+       {
+        "label": "Tower sold in September",
+        "ref": "yc_a"
+       },
+       {
+        "label": "Everything else",
+        "ref": "yc_r"
+       }
+      ],
+      "end": {
+       "label": "Q3 2026",
+       "ref": "npi3"
+      },
+      "note": "Each building is assumed to earn its quoted yield evenly through the year."
+     }
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "nav": "The swap",
+   "title": "Selling a tower at {{a_y}} bought room to borrow, and the payout gain is small",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why sell one building at {{a_y}} and buy another at {{p_y}}?",
+     "short": "The higher yield lifts income. The sale itself mainly kept debt in check.",
+     "text": [
+      "The arithmetic looks generous at first: Paragon's yearly income is about twice the tower's. But Paragon cost far more, and the difference had to be raised. New unitholders expect the same payout as old ones, which works out at {{pl_y}} on the placement price. That money is dearer than anything Paragon earns.",
+      "By our estimate about {{s_e}} a year is left for everyone, or {{s_pct}} more per unit. The manager's own calculation gives {{pf_acc}}, so the two agree well.",
+      "The manager's figures also show the sale was not about income. Keeping the tower and borrowing instead would have paid {{pf_dpu_no}} a unit, against {{pf_dpu}} with the sale. It would also have taken the debt ratio to {{pf_lev_no}} [[par]]. CICT gave up {{dpu_ct}} of payout for {{lev_sv}} of borrowing room."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Of Paragon's income, about an eighth is new money for unitholders",
+      "sub": "Our estimate, a full year",
+      "start": {
+       "label": "Paragon's income",
+       "ref": "p_inc"
+      },
+      "steps": [
+       {
+        "label": "Tower's income lost",
+        "ref": "s_a"
+       },
+       {
+        "label": "Interest on extra debt",
+        "ref": "s_i"
+       },
+       {
+        "label": "Payout to new units",
+        "ref": "s_u"
+       }
+      ],
+      "end": {
+       "label": "Left for everyone",
+       "ref": "s_e"
+      },
+      "note": "Extra debt of about {{debt_new}} at the September green note coupon; new units at the 2025 payout."
+     }
+    },
+    {
+     "type": "chart",
+     "text": [
+      "Set the yields side by side and the logic of the year is clear. Offices in the best Singapore towers now sell on yields close to what CICT pays on its debt, so owning them with borrowed money earns little. Paragon's shops do better and its medical suites only slightly.",
+      "The price has a second cost that comes later. Paragon was last refurbished in 2009, and the manager has said a major upgrade could need {{aei}} or more [[deal]]. Shops close while the work is done."
+     ],
+     "chart": {
+      "type": "bar",
+      "title": "What each building earns against what money costs",
+      "sub": "Income as a share of price",
+      "rows": [
+       {
+        "label": "CICT payout at the placement price",
+        "v": "pl_y"
+       },
+       {
+        "label": "Paragon shops",
+        "v": "p_yr",
+        "highlight": true
+       },
+       {
+        "label": "Paragon, all",
+        "v": "p_y",
+        "highlight": true
+       },
+       {
+        "label": "Paragon medical and offices",
+        "v": "p_ym",
+        "highlight": true
+       },
+       {
+        "label": "Asia Square Tower 2, sold",
+        "v": "a_y"
+       },
+       {
+        "label": "CICT average debt",
+        "v": "cod[Q3 2026]"
+       },
+       {
+        "label": "CICT new five-year notes",
+        "v": "gn2"
+       }
+      ]
+     }
+    },
+    {
+     "type": "ownership",
+     "title": "The seller and the manager share a parent",
+     "text": [
+      "Paragon came from companies wholly owned by Temasek, the state investment company. Temasek is also CICT's largest holder and controls its manager. Unitholders had to approve the deal for that reason, and the price was set at the average of two outside valuations [[par]]. The manager earned a fee of {{fee}} in units for buying it."
+     ],
+     "chain": [
+      {
+       "role": "State investment company",
+       "name": "Temasek Holdings",
+       "stake": "tem",
+       "text": "Deemed interest in CICT's units in April 2026. Also owned Paragon."
+      },
+      {
+       "role": "Property fund manager",
+       "name": "CapitaLand Investment",
+       "text": "Controlled by Temasek, and owner of the trust's manager."
+      },
+      {
+       "role": "Listed trust",
+       "name": "CICT",
+       "text": "Pays its manager fees based on the size of its assets and on performance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "nav": "Interest",
+   "title": "Cheap Singapore money cut the interest bill, and that help is fading",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did a {{so_fall}} fall in rates lower CICT's cost of debt by only {{cod_fall}}?",
+     "short": "Most of its debt is fixed or hedged, so old rates wear off slowly.",
+     "text": [
+      "SORA is the overnight rate at which Singapore banks lend to each other, and most local loans are priced from it. The three-month version fell from {{so_q[Q4 2024]}} at the end of 2024 to {{so_q[Q3 2026]}} in September 2026. CICT's average cost went from {{cod[Q4 2024]}} to {{cod[Q3 2026]}}.",
+      "The accounts show where the rest went. Interest expense fell {{d_ie|abs}} in the half. But hedges bought when rates were high cost {{d_hg}} more, which ate {{hg_sh}} of the saving [[fs]]. As those contracts expire the benefit comes through late, which is why the average can still edge down after rates have turned.",
+      "This also cuts the other way. With {{fix}} fixed, a sudden jump in SORA would reach the payout slowly. That share was {{fix_o}} in June 2025, so CICT has chosen a little more exposure to short-term rates [[h25]]."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "line",
+       "title": "CICT's cost of debt trails the market down",
+       "sub": "Quarter-end values",
+       "series": [
+        {
+         "ref": "cod"
+        },
+        {
+         "ref": "so_q",
+         "name": "Three-month SORA",
+         "muted": true
+        }
+       ],
+       "note": "CICT published no first-quarter 2025 value in the documents we read."
+      },
+      {
+       "type": "bridge",
+       "title": "Hedges swallowed most of the interest saving",
+       "sub": "Finance costs, first half 2025 to first half 2026",
+       "start": {
+        "label": "1H 2025",
+        "ref": "fin25"
+       },
+       "steps": [
+        {
+         "label": "Interest expense",
+         "ref": "d_ie"
+        },
+        {
+         "label": "Hedges",
+         "ref": "d_hg"
+        },
+        {
+         "label": "Other",
+         "ref": "d_fo"
+        }
+       ],
+       "end": {
+        "label": "1H 2026",
+        "ref": "fin26"
+       }
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Is there more saving to come?",
+     "short": "Probably not much. New five-year money already costs nearly as much as the old.",
+     "text": [
+      "CICT gave us a clean measurement. In March it sold green notes due in 2031 at {{gn1}}. In September it sold more notes due the same year at {{gn2}}, about {{gn_d}} higher [[ir]][[q3]]. That is close to its average cost of {{cod[Q3 2026]}}. Three-month SORA has climbed {{so_up}} from its April low.",
+      "So the tailwind that helped every payout since 2025 is nearly used up. Few loans fall due before 2028, which protects the bill for a year or so. After that, about a sixth of the debt comes back to market each year. A return of new five-year notes to around two percent would prove us wrong."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "column",
+       "title": "The refinancing starts in earnest in 2028",
+       "sub": "Share of debt falling due",
+       "series": [
+        {
+         "ref": "dm"
+        }
+       ],
+       "highlight": [
+        "2028"
+       ]
+      },
+      {
+       "type": "line",
+       "title": "The debt ratio is back near its usual level",
+       "sub": "Debt as a share of property assets, year end unless named",
+       "series": [
+        {
+         "ref": "lv"
+        }
+       ],
+       "refs": [
+        {
+         "ref": "cap",
+         "label": "Legal limit"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "nav": "Outside forces",
+   "title": "Singapore's bond yields broke away from America's, to CICT's benefit",
+   "lead": [
+    "The US central bank raised rates again on 9 December [[fed]]. Ten-year US bonds yielded {{us_n}} on 22 December. In Singapore the same maturity paid {{sg_n}}, a little less than a year earlier."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "How can Singapore borrow at less than half the American rate?",
+     "short": "Its central bank steers the currency instead of an interest rate, and savers accept less to hold a currency they expect to rise.",
+     "text": [
+      "The Monetary Authority of Singapore lets the Singapore dollar strengthen along a managed path against its trading partners' currencies. It steepened that path slightly in July and kept it in October [[mas]]. Someone who expects the currency to gain will accept a lower yield in it.",
+      "The gap between the two bond yields widened from {{gap_us[2024-01]}} in January 2024 to {{gap_us[last]}} in November 2026. The authority itself notes that local rates still trade at a discount to US ones, yet also that rising global rates are passing through [[mr]]. The link is loose, not cut.",
+      "A gap this wide depends on people continuing to trust the currency's path. We can explain its direction, but not why it is this large."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "line",
+      "title": "Two bond markets went separate ways",
+      "sub": "Ten-year government yields, monthly average",
+      "series": [
+       {
+        "ref": "us10",
+        "name": "United States",
+        "muted": true
+       },
+       {
+        "ref": "sg10",
+        "name": "Singapore"
+       }
+      ],
+      "panel2": {
+       "title": "US yield less Singapore yield",
+       "series": [
+        {
+         "ref": "gap_us"
+        }
+       ],
+       "kind": "column"
+      }
+     }
+    },
+    {
+     "type": "question",
+     "q": "Then why are the units down {{p_ch|abs}} this year while the payout is up?",
+     "short": "They fell in August and September, as bond yields rose in both countries. Yields then eased in Singapore but hardly in America.",
+     "text": [
+      "The units lost {{p_ch3|abs}} between the July and September closes. Results came out on 12 August and were good, yet the units began sliding from {{p_res}} the evening before. Earnings are an unlikely cause. Singapore's 10-year yield did rise in those months, which fits the usual story that a higher safe yield makes rent cheques worth less.",
+      "The usual story then breaks down. By November the local yield had fallen back to where it was in July, and the units had recovered only part of the loss. US yields stayed near five percent. That suggests global investors price these units partly off American rates, even though CICT borrows in Singapore. The debt ratio also rose to {{lev}} at the same time, so we cannot separate the two."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "line",
+      "title": "The units dropped as both yields climbed, and only one came back down",
+      "sub": "Unit price, month-end closes",
+      "series": [
+       {
+        "ref": "price"
+       }
+      ],
+      "events": [
+       {
+        "x": "2026-04-20",
+        "label": "Deals"
+       },
+       {
+        "x": "2026-08-12",
+        "label": "Results"
+       }
+      ],
+      "panel2": {
+       "title": "Ten-year yields, monthly average",
+       "series": [
+        {
+         "ref": "us10s",
+         "name": "United States",
+         "muted": true
+        },
+        {
+         "ref": "sg10s",
+         "name": "Singapore",
+         "slot": 2
+        }
+       ]
+      },
+      "note": "November is the close on the 20th; December is the 22nd."
+     }
+    },
+    {
+     "type": "channels",
+     "title": "What the local economy adds and takes",
+     "items": [
+      {
+       "effect": "helps",
+       "title": "A fast economy fills offices",
+       "text": "Singapore grew {{gdp}} in the third quarter [[mas]]. Vacancy in the best core offices was {{vac}} in the summer, which the manager calls a record low [[fs]]."
+      },
+      {
+       "effect": "mixed",
+       "title": "Shop rents rise while shops empty",
+       "text": "Rents rose {{ura_r}} in the quarter. Yet tenants gave up {{ura_d}} over two quarters, and vacancy held at {{ura_v}} only because old space was removed [[ura]]."
+      },
+      {
+       "effect": "hurts",
+       "title": "Borrowing costs have turned",
+       "text": "Three-month SORA was {{so_n}} on 22 December, the highest of the past year [[sora]]."
+      },
+      {
+       "effect": "later",
+       "title": "New towers in 2028",
+       "text": "About {{so28}} of central offices is due that year. Demand has averaged {{dem_o}} a year over the past decade [[q3]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "nav": "Buildings",
+   "title": "Every cent of the half's property gain came from the tower it was selling",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Are the buildings themselves worth more?",
+     "short": "In the first half, no. The gain on the tower was slightly larger than the whole reported gain.",
+     "text": [
+      "CICT booked a fair value gain of {{fv}}. Raising Asia Square Tower 2 to its agreed sale price accounts for {{fv_a}}. Everything else, after spending on upgrades, came to {{fv_r}} [[fs]].",
+      "There is a reason beyond the market. Outside valuers look at the portfolio once a year, in December, and the June figures were the manager's own check. The real test is the valuation due with full-year results.",
+      "The tower fetched {{a_prem}} more than its valuation, and Bukit Panjang Plaza {{bp_prem}} more [[deal]][[bpp]]. Buyers are paying more than the books say. That is mild comfort about the rest, although sellers choose which buildings to sell."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "range",
+      "title": "The tower sold below the bottom of the office range",
+      "sub": "Income yields used by valuers, December 2025; the marker is the tower's sale yield",
+      "names": {
+       "lo": "Lowest used",
+       "hi": "Highest used",
+       "now": "Sale yield"
+      },
+      "rows": [
+       {
+        "label": "Singapore offices",
+        "lo": "cr_ol",
+        "hi": "cr_oh",
+        "now": "a_y"
+       },
+       {
+        "label": "Singapore malls",
+        "lo": "cr_rl",
+        "hi": "cr_rh"
+       },
+       {
+        "label": "German offices",
+        "lo": "cr_gl",
+        "hi": "cr_gh"
+       },
+       {
+        "label": "Australian offices",
+        "lo": "cr_al",
+        "hi": "cr_ah"
+       }
+      ],
+      "note": "A capitalisation rate is yearly income divided by value. A lower rate means a higher price. The sale yield is after tax, so the comparison is approximate."
+     }
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "stacked",
+       "title": "Over half of rent comes up for renewal in 2027 and 2028",
+       "sub": "Share of committed rent by year of expiry, 30 September 2026",
+       "series": [
+        {
+         "ref": "ex_r",
+         "slot": 3
+        },
+        {
+         "ref": "ex_o",
+         "slot": 1
+        },
+        {
+         "ref": "ex_h",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "type": "dumbbell",
+       "title": "Offices filled up over the summer; malls slipped",
+       "sub": "Committed occupancy",
+       "a_name": "June 2026",
+       "b_name": "September 2026",
+       "rows": [
+        {
+         "label": "Malls",
+         "a": "oc_ra",
+         "b": "oc_rb"
+        },
+        {
+         "label": "Offices",
+         "a": "oc_oa",
+         "b": "oc_ob"
+        },
+        {
+         "label": "Integrated developments",
+         "a": "oc_ia",
+         "b": "oc_ib"
+        },
+        {
+         "label": "Whole portfolio",
+         "a": "oc_aa",
+         "b": "oc_ab"
+        }
+       ],
+       "note": "September includes Paragon and, for the first time, the reopened space at Tampines Mall, so part of the mall slip is new space not yet let."
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Leases covering {{ex28}} of rent end in 2027 and 2028. That is a chance to catch up while offices are scarce, and a danger if they renew as the 2028 towers open. Office leases ending in 2028 are the ones to follow. No single tenant matters much: the ten largest together pay {{t_all}} of rent."
+     ]
+    },
+    {
+     "type": "chart",
+     "chart": {
+      "type": "grouped",
+      "title": "Office supply bunches in 2028",
+      "sub": "New space due, thousand square feet",
+      "series": [
+       {
+        "ref": "sup_o",
+        "slot": 1
+       },
+       {
+        "ref": "sup_r",
+        "slot": 3
+       }
+      ],
+      "note": "Average yearly demand for central offices was {{dem_ox}} from 2016 to 2025. Shops are islandwide. No new central office block was listed for the rest of 2026."
+     }
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "nav": "The price",
+   "title": "The units pay {{gap[2026]}} more than a government bond, a wide gap by recent standards",
+   "lead": [
+    "A payout yield is the yearly payout divided by the price. On the last two payouts CICT yields {{yld[2026]}}. What matters is the extra over a bond with no rent risk."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "text": [
+      "The gap averaged {{gap_avg}} at the ends of 2022 to 2025. At that average, today's payout and bond yield would imply about {{fair}} a unit. The present price therefore assumes that something gets worse: a stalled payout, or Singapore yields catching up with America's.",
+      "The same sum shows the danger. If the bond yield rose one point and the gap stayed put, the price would fall about {{fair1_c|abs}}, to {{fair1}}. A lower bond yield is doing much of the work here."
+     ],
+     "chart": {
+      "type": "line",
+      "title": "The extra yield is the widest since 2021",
+      "sub": "Year end; 2026 is 22 December",
+      "series": [
+       {
+        "ref": "yld",
+        "name": "CICT payout yield"
+       },
+       {
+        "ref": "sg_d",
+        "name": "Singapore 10-year bond",
+        "muted": true
+       }
+      ],
+      "panel2": {
+       "title": "Gap between them",
+       "series": [
+        {
+         "ref": "gap"
+        }
+       ],
+       "kind": "column"
+      }
+     }
+    },
+    {
+     "type": "chart",
+     "flip": true,
+     "text": [
+      "The units trade at {{pnav}} net assets, so buyers pay a small premium for the buildings. That premium matters for a trust that grows by issuing units. New units sold below net assets would water down everyone else.",
+      "On debt CICT sits in the cheaper half of the group shown here. Its single-A credit ratings help [[q3]]. Trusts with a higher debt ratio mostly pay more to borrow, which is the practical reason to have sold the tower."
+     ],
+     "chart": {
+      "type": "scatter",
+      "title": "Trusts that borrow more tend to pay more",
+      "sub": "Singapore-listed trusts, third quarter 2026",
+      "x_name": "Debt ratio",
+      "y_name": "Average cost of debt",
+      "points": [
+       {
+        "label": "CICT",
+        "x": "lev",
+        "y": "cod[Q3 2026]",
+        "highlight": true
+       },
+       {
+        "label": "Suntec REIT",
+        "x": "suntec_l",
+        "y": "suntec_d",
+        "highlight": false
+       },
+       {
+        "label": "CapitaLand Ascendas",
+        "x": "clar_l",
+        "y": "clar_d",
+        "highlight": false
+       },
+       {
+        "label": "Lendlease REIT",
+        "x": "lreit_l",
+        "y": "lreit_d",
+        "highlight": false
+       },
+       {
+        "label": "Keppel DC",
+        "x": "kdc_l",
+        "y": "kdc_d",
+        "highlight": false
+       },
+       {
+        "label": "Mapletree Logistics",
+        "x": "mlt_l",
+        "y": "mlt_d",
+        "highlight": false
+       },
+       {
+        "label": "OUE REIT",
+        "x": "oue_l",
+        "y": "oue_d",
+        "highlight": false
+       },
+       {
+        "label": "CapitaLand Ascott",
+        "x": "clas_l",
+        "y": "clas_d",
+        "highlight": false
+       },
+       {
+        "label": "CDL Hospitality",
+        "x": "cdl_l",
+        "y": "cdl_d",
+        "highlight": false
+       }
+      ],
+      "note": "Trusts differ in the currencies they borrow in, so compare with care."
+     }
+    },
+    {
+     "type": "compare",
+     "title": "CICT beside two trusts with large Singapore malls",
+     "entities": [
+      "CICT",
+      "Frasers Centrepoint",
+      "Mapletree Pan Asia"
+     ],
+     "focus": "CICT",
+     "rows": [
+      {
+       "label": "Rent on renewal, malls or all",
+       "basis": "latest reported period",
+       "v": [
+        "rr_r[9M 2026]",
+        "fct_r",
+        "mp_r"
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Payout growth",
+       "basis": "latest half or year",
+       "v": [
+        "dpu_g",
+        "fct_u",
+        "mp_u"
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Average cost of debt",
+       "basis": "latest quarter",
+       "v": [
+        "cod[Q3 2026]",
+        "fct_d",
+        null
+       ],
+       "best": "low"
+      },
+      {
+       "label": "Occupancy",
+       "basis": "30 September 2026",
+       "v": [
+        "oc_ab",
+        null,
+        "mp_o"
+       ],
+       "best": "high"
+      }
+     ],
+     "note": "Frasers Centrepoint owns suburban malls only, and got better rents than CICT did. CICT's faster payout came from deals and debt. Periods differ: nine months or a half for CICT, a year for Frasers, a half for Mapletree. Peer figures are from brokers and data sites."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "nav": "What could move it",
+   "title": "A half-point on debt undoes several points of rent growth",
+   "lead": [
+    "The payout from here depends on two things: how fast property income grows, and what the debt costs. The first grid starts from the third quarter without the tower. The second asks how far values could fall before the debt limit starts to bite."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "heatmap",
+       "title": "Change in yearly payout, cents per unit",
+       "sub": "Rows: income growth. Columns: change in average cost of all debt",
+       "rows": {
+        "name": "Property income",
+        "values": [
+         -2,
+         0,
+         2,
+         4
+        ],
+        "unit": "%",
+        "sign": true
+       },
+       "cols": {
+        "name": "Average cost of debt",
+        "values": [
+         -0.25,
+         0,
+         0.25,
+         0.5,
+         1
+        ],
+        "unit": "pp",
+        "sign": true,
+        "dec": 2
+       },
+       "f": "(cl_y*row/100-debt*1000*col/100)/un_jun*100",
+       "unit": "cents",
+       "dec": 2,
+       "diverging": true,
+       "base": [
+        1,
+        1
+       ],
+       "note": "Growth and rate changes are our assumptions. Uses income of {{cl_y}} a year, debt at 30 September and units at 30 June. Ignores tax, fees and new deals."
+      },
+      {
+       "type": "heatmap",
+       "title": "Debt ratio if values move and spending is borrowed",
+       "sub": "Rows: change in property values. Columns: extra borrowing, S$ billion",
+       "rows": {
+        "name": "Values",
+        "values": [
+         5,
+         0,
+         -5,
+         -10,
+         -15,
+         -20
+        ],
+        "unit": "%",
+        "sign": true
+       },
+       "cols": {
+        "name": "Extra borrowing",
+        "values": [
+         0,
+         0.5,
+         1,
+         1.5
+        ],
+        "unit": "SGD bn",
+        "dec": 1
+       },
+       "f": "100*(debt_t+col)/(debt_t/lev*100*(1+row/100)+col)",
+       "unit": "%",
+       "dec": 1,
+       "base": [
+        1,
+        0
+       ],
+       "low_is_good": true,
+       "note": "Value changes and borrowing are our assumptions. All assets are treated as property. The limit is {{cap|0}}."
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Two percent more income is worth about as much as a quarter-point on the debt is worth in reverse. The published sensitivity looks gentler, at {{sens}} for a full point, because it counts only floating debt. If every loan were repriced, a point would cost {{sens_all}}. That takes years, and the refinancing profile says it begins in 2028.",
+      "The debt limit is far away. Values would have to fall about {{room}} to reach it. The nearer constraint is appetite: a mall at Hougang costing about {{hou}} and a possible Paragon upgrade both need money [[sl]]."
+     ]
+    },
+    {
+     "type": "scenario",
+     "title": "Three ways 2027 could look",
+     "cols": [
+      "Rates catch up",
+      "Steady",
+      "Rates ease"
+     ],
+     "base": "Steady",
+     "rows": [
+      {
+       "label": "Three-month SORA",
+       "v": [
+        "text:Toward two and a half percent",
+        "text:Around one and a half percent",
+        "text:Back near one percent"
+       ]
+      },
+      {
+       "label": "New five-year notes",
+       "v": [
+        "text:Above three percent",
+        "text:Near the September level",
+        "text:Near the March level"
+       ]
+      },
+      {
+       "label": "Mall rents on renewal",
+       "v": [
+        "text:Low single digits",
+        "text:Mid single digits",
+        "text:Mid single digits"
+       ]
+      },
+      {
+       "label": "Payout per unit",
+       "v": [
+        "text:Flat or slightly lower",
+        "text:Up a little, from Paragon's full year",
+        "text:Up a little more"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Next deal",
+       "v": [
+        "text:Hard to fund",
+        "text:One more swap",
+        "text:Easier to fund with new units"
+       ]
+      }
+     ],
+     "assumptions": [
+      "No further large purchase or sale is included.",
+      "Fixed debt delays any change in rates, so the payout effects are smaller than the rate moves."
+     ],
+     "note": "These are illustrations, not forecasts by CICT."
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks",
+   "title": "The largest danger is Singapore's rate advantage closing",
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "Singapore yields follow America's up",
+       "odds": "medium",
+       "impact": "high",
+       "date": "2027",
+       "path": "The central bank eases the currency's rise, or investors stop paying for it. SORA and bond yields climb, new notes cost more, and the units must offer a higher yield.",
+       "size": "A one-point rise costs {{sens}} of payout at first. If the yield gap held, the price would fall about {{fair1_c|abs}}.",
+       "trigger": "The next five-year note priced above {{cod[Q3 2026]}}, or three-month SORA passing two percent."
+      },
+      {
+       "title": "The third-quarter margin was not a blip",
+       "odds": "medium",
+       "impact": "medium",
+       "date": "2027-02",
+       "path": "Running costs, works and weaker mall trading keep the share of rent that CICT retains near its third-quarter level.",
+       "size": "Each one percent of property income is worth {{r_npi}} a unit in a year.",
+       "trigger": "Mall income below {{q_ret[Q3 2026]}} again in the fourth quarter."
+      },
+      {
+       "title": "Office supply lands as leases end",
+       "odds": "medium",
+       "impact": "medium",
+       "date": "2028",
+       "path": "The 2028 towers compete for tenants whose leases end that year. Rent rises shrink, or space sits empty between tenants.",
+       "size": "A tenth off office income would cost {{rk_off}} a unit in a year.",
+       "trigger": "Pre-leasing at the new blocks, and CICT's office rent increases slipping below {{rr_o[1H 2025]}}."
+      },
+      {
+       "title": "Paragon needs its upgrade sooner than hoped",
+       "odds": "medium",
+       "impact": "low",
+       "path": "Shops close for works while the debt is already in place, as Plaza Singapura is now testing.",
+       "size": "Borrowing {{aei}} would cost about {{r_aei}} a unit in interest. A tenth less income costs another {{r_par}}.",
+       "trigger": "A works announcement, or leases at Paragon being signed for unusually short terms."
+      },
+      {
+       "title": "More deals with related sellers at thin yields",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "Growth depends on purchases, and the manager is paid for making them. A dearer deal funded with new units could shrink the payout per unit.",
+       "size": "Placement money cost {{pl_y}} in April, while Paragon earns {{p_y}}.",
+       "trigger": "A placement at a price below net assets of {{nav_a}} a unit."
+      },
+      {
+       "title": "We are too harsh on the old buildings",
+       "odds": "low",
+       "impact": "medium",
+       "path": "Works and lease timing hid real growth in integrated blocks. As space reopens, income rises without any deal.",
+       "size": "Growth of {{lfl25}}, as in 2025, would add about two and a half times {{r_npi}} a unit each year.",
+       "trigger": "A published like-for-like figure for 2026 above that of 2025."
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "What will settle some of this",
+     "items": [
+      {
+       "when": "Early February 2027, if last year's timing holds",
+       "title": "Full-year results and valuations",
+       "text": "Read three things: fourth-quarter mall income, the first quarter without the tower, and what valuers did to office rates."
+      },
+      {
+       "when": "January 2027",
+       "title": "Singapore's currency policy review",
+       "text": "A flatter path for the currency would point to higher local interest rates."
+      },
+      {
+       "when": "The next note sale",
+       "title": "The five-year coupon",
+       "text": "Compare it with {{gn1}} in March and {{gn2}} in September 2026."
+      },
+      {
+       "when": "Late April 2027",
+       "title": "First-quarter update",
+       "text": "Paragon will have three full quarters behind it, enough to judge its income against {{p_q}} a quarter."
+      },
+      {
+       "date": "2028",
+       "title": "A sixth of debt and a wave of offices together",
+       "text": "{{dm[2028]}} of borrowings mature in the same year that {{so28}} of central offices is due."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "title": "What is solid and what is not",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "The payout, the income by building type, debt and finance costs come from CICT's own filings.",
+        "The property gain in the half came from the tower.",
+        "The tower sale lowered the debt ratio and slightly lowered the pro forma payout."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "Underlying rent growth is slow. We infer this from the integrated group, since no like-for-like figure was published for 2026.",
+        "The benefit from falling rates is mostly spent. Two note sales and SORA point the same way.",
+        "The units fell in August and September mainly because of bond yields. The timing fits, but the debt ratio rose as well."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "We do not know why offices and malls both earned less in the third quarter than in the second.",
+        "Paragon's own income has not been published separately, so {{p_q}} a quarter is what the purchase yield implies.",
+        "The December month-end price is not known yet, and the bond yields come from a site that republishes official data."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Full tables",
+   "title": "Six years of figures, and each quarter by building type",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "The yearly record",
+     "sub": "Years to December. The 2020 merger makes the first column a poor comparison.",
+     "cols": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "rows": [
+      {
+       "label": "Gross revenue",
+       "ref": "rv_l"
+      },
+      {
+       "label": "Net property income",
+       "ref": "npi_l",
+       "bold": true
+      },
+      {
+       "label": "Distributable income",
+       "ref": "di_l"
+      },
+      {
+       "label": "Distribution per unit",
+       "ref": "dpu_l",
+       "bold": true
+      },
+      {
+       "label": "Debt ratio",
+       "ref": "lv_l"
+      },
+      {
+       "label": "Average cost of debt",
+       "ref": "cd_l"
+      },
+      {
+       "label": "Interest cover",
+       "ref": "ic_l"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Each quarter by building type",
+     "sub": "First and fourth quarters are found by subtraction",
+     "cols": [
+      "Q1 2025",
+      "Q2 2025",
+      "Q3 2025",
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+     ],
+     "rows": [
+      {
+       "label": "Net property income"
+      },
+      {
+       "label": "Offices",
+       "ref": "q_off"
+      },
+      {
+       "label": "Integrated developments",
+       "ref": "q_id"
+      },
+      {
+       "label": "Malls",
+       "ref": "q_ret"
+      },
+      {
+       "label": "Total",
+       "ref": "q_npi",
+       "bold": true
+      },
+      {
+       "label": "Total revenue",
+       "ref": "q_rev"
+      },
+      {
+       "label": "Share kept",
+       "ref": "mgn"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "First half in brief",
+     "cols": [
+      "1H 2025",
+      "1H 2026"
+     ],
+     "rows": [
+      {
+       "label": "Gross revenue",
+       "v": [
+        "rev25",
+        "rev26"
+       ]
+      },
+      {
+       "label": "Net property income",
+       "v": [
+        "npi25",
+        "npi26"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Finance costs",
+       "v": [
+        "fin25",
+        "fin26"
+       ]
+      },
+      {
+       "label": "Distributable income",
+       "v": [
+        "di25",
+        "di26"
+       ]
+      },
+      {
+       "label": "Units used",
+       "v": [
+        "un25",
+        "un26"
+       ]
+      },
+      {
+       "label": "Distribution per unit",
+       "v": [
+        "dpu25",
+        "dpu26"
+       ],
+       "bold": true
+      }
+     ]
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "Net property income",
+       "text": "Rent and other property receipts less the cost of running the buildings. Interest and trust fees come later."
+      },
+      {
+       "term": "Distributable income",
+       "text": "What is left to pay to unitholders after interest, fees and adjustments for items that are not cash."
+      },
+      {
+       "term": "Distribution per unit",
+       "text": "The payout each unit receives, in cents."
+      },
+      {
+       "term": "Capitalisation rate",
+       "text": "Yearly income divided by a building's value. If income is steady, a higher rate means a lower value."
+      },
+      {
+       "term": "Debt ratio",
+       "text": "Borrowings as a share of property assets, called aggregate leverage in the filings. Singapore law caps it."
+      },
+      {
+       "term": "Private placement",
+       "text": "New units sold quickly to large investors, usually a little below the market price."
+      },
+      {
+       "term": "SORA",
+       "text": "The Singapore Overnight Rate Average, the base for most local loans."
+      },
+      {
+       "term": "Hedge",
+       "text": "A contract that swaps a floating interest rate for a fixed one. It costs money when rates fall below the fixed rate."
+      },
+      {
+       "term": "Net asset value",
+       "text": "What the buildings are worth on paper, less debt, divided by the number of units."
+      },
+      {
+       "term": "Interest cover",
+       "text": "How many times over yearly earnings could pay the interest bill."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

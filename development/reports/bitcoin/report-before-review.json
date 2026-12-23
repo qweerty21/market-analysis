@@ -1,0 +1,4113 @@
+{
+ "meta": {
+  "title": "Bitcoin: the buyer that could not hold the price",
+  "instrument": "Bitcoin",
+  "ticker": "BTC/USD",
+  "module": "crypto_asset",
+  "sector": "Digital assets",
+  "country": "Global",
+  "currency": "USD",
+  "as_of": "2026-12-23",
+  "search": "Why bitcoin nearly halved in 2026 although one company bought more coins than were mined. The report splits the fall into phases, tests fund flows, interest rates and shares against the price, and looks at Strategy, miners, fees and the December cryptography scare.",
+  "allow": [
+   "1,000 squares",
+   "21,000 bitcoin",
+   "13F",
+   "5% yields",
+   "24:00 UTC"
+  ]
+ },
+ "sources": {
+  "cmc": {
+   "title": "Bitcoin price index, market value and derivatives data (daily closes, 24:00 UTC)",
+   "publisher": "CoinMarketCap",
+   "url": "https://coinmarketcap.com/currencies/bitcoin/",
+   "date": "2026-12-23",
+   "primary": true,
+   "short": "CoinMarketCap",
+   "note": "Read through its data connector. The index is its own calculation from exchange prices."
+  },
+  "cdc": {
+   "title": "BTC/USD daily candles",
+   "publisher": "Crypto.com Exchange",
+   "url": "https://crypto.com/exchange/trade/BTC_USD",
+   "date": "2026-12-23",
+   "primary": true,
+   "short": "Crypto.com Exchange",
+   "note": "Read through its data connector."
+  },
+  "s8k_dec21": {
+   "title": "Form 8-K: bitcoin, share sale and STRC repurchase update to 20 December 2026",
+   "publisher": "Strategy Inc, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
+   "date": "2026-12-21",
+   "primary": true,
+   "short": "Strategy 8-K"
+  },
+  "s8k_jan5": {
+   "title": "Form 8-K: bitcoin holdings at 31 December 2025",
+   "publisher": "Strategy Inc",
+   "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltd1697ee0df7f31c7/695bb32419f3d4640d94619b/form-8-k_01-05-2026.pdf",
+   "date": "2026-01-05",
+   "primary": true,
+   "short": "Strategy 8-K"
+  },
+  "s10q1": {
+   "title": "Form 10-Q, first quarter 2026",
+   "publisher": "Strategy Inc",
+   "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt11781e4b6d739a3d/69fba7b97890640b1d8143a2/form-10-q_05-06-2026.pdf",
+   "date": "2026-05-06",
+   "primary": true,
+   "short": "Strategy 10-Q"
+  },
+  "sdeck": {
+   "title": "Third quarter 2026 earnings presentation",
+   "publisher": "Strategy Inc",
+   "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt1fc85397a74a9d80/6ae3a94a885eb1131635ecd2/q3-2026-strategy-earnings-presentation.pdf",
+   "date": "2026-10-29",
+   "primary": true,
+   "short": "Strategy Q3 deck"
+  },
+  "s8k_list": {
+   "title": "Strategy Inc 8-K filings, May to December 2026 (listing with figures)",
+   "publisher": "StockTitan, from SEC filings",
+   "url": "https://www.stocktitan.net/sec-filings/MSTR/8-k.html",
+   "date": "2026-12-21",
+   "primary": false,
+   "short": "Strategy 8-Ks via StockTitan"
+  },
+  "ib_q1": {
+   "title": "iShares Bitcoin Trust ETF, Form 10-Q to 31 March 2026",
+   "publisher": "iShares, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001980994/000143774926015538/bit20260331_10q.htm",
+   "date": "2026-05",
+   "primary": true,
+   "short": "IBIT 10-Q"
+  },
+  "ib_q2": {
+   "title": "iShares Bitcoin Trust ETF, Form 10-Q to 30 June 2026",
+   "publisher": "iShares, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001980994/000143774926026004/bit20260630c_10q.htm",
+   "date": "2026-08",
+   "primary": true,
+   "short": "IBIT 10-Q"
+  },
+  "ib_q3": {
+   "title": "iShares Bitcoin Trust ETF, Form 10-Q to 30 September 2026",
+   "publisher": "iShares, SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001980994/000143774926035539/ibit20260930_10q.htm",
+   "date": "2026-11",
+   "primary": true,
+   "short": "IBIT 10-Q"
+  },
+  "etfh": {
+   "title": "Bitcoin ETF holdings by fund, 22 December 2026",
+   "publisher": "CryptoETF.today",
+   "url": "https://cryptoetf.today/en/bitcoin-etf-holdings",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "CryptoETF.today"
+  },
+  "flows": {
+   "title": "Bitcoin ETF flows by month",
+   "publisher": "Crypto Data API",
+   "url": "https://cryptodataapi.com/etf-flows/btc",
+   "date": "2026-12-21",
+   "primary": false,
+   "short": "Crypto Data API"
+  },
+  "tftc": {
+   "title": "Bitcoin ETF flows: monthly record",
+   "publisher": "TFTC",
+   "url": "https://www.tftc.io/bitcoin-etf-flows",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "TFTC"
+  },
+  "cq": {
+   "title": "Spot Bitcoin ETFs shed 86,000 BTC in 30 days, CryptoQuant data shows",
+   "publisher": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/spot-bitcoin-etfs-sell-86000-btc-30-days/",
+   "date": "2026-12-16",
+   "primary": false,
+   "short": "CryptoQuant via Crypto Briefing"
+  },
+  "cs13f": {
+   "title": "Wall Street bitcoin ETF holdings at a record before December (CoinShares report)",
+   "publisher": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-streets-bitcoin-etf-record-december-selloff-coinshares-report/cN5tmEAR9zx",
+   "date": "2026-12",
+   "primary": false,
+   "short": "CoinShares via Stocktwits"
+  },
+  "gn47": {
+   "title": "The Canary in the Coal Mine, Week On-chain 47",
+   "publisher": "Glassnode",
+   "url": "https://research.glassnode.com/the-week-onchain-week-47-2026/",
+   "date": "2026-11-24",
+   "primary": true,
+   "short": "Glassnode"
+  },
+  "gn49": {
+   "title": "A Crisis of Faith, Week On-chain 49",
+   "publisher": "Glassnode",
+   "url": "https://research.glassnode.com/the-week-onchain-week-49-2026/",
+   "date": "2026-12-08",
+   "primary": true,
+   "short": "Glassnode"
+  },
+  "gn50": {
+   "title": "The Price of Money, Week On-chain 50",
+   "publisher": "Glassnode",
+   "url": "https://research.glassnode.com/the-week-onchain-week-50-2026/",
+   "date": "2026-12-15",
+   "primary": true,
+   "short": "Glassnode"
+  },
+  "gn51": {
+   "title": "Holiday Range, Week On-chain 51",
+   "publisher": "Glassnode",
+   "url": "https://research.glassnode.com/the-week-onchain-week-51-2026/",
+   "date": "2026-12-22",
+   "primary": true,
+   "short": "Glassnode"
+  },
+  "gn41": {
+   "title": "Boxed In, Week On-chain 41",
+   "publisher": "Glassnode",
+   "url": "https://research.glassnode.com/the-week-onchain-week-41-2026/",
+   "date": "2026-10-14",
+   "primary": true,
+   "short": "Glassnode"
+  },
+  "fii10": {
+   "title": "10-year inflation-indexed Treasury yield, monthly average (FII10)",
+   "publisher": "Federal Reserve via FRED",
+   "url": "https://fred.stlouisfed.org/data/FII10",
+   "date": "2026-12",
+   "primary": true,
+   "short": "FRED"
+  },
+  "h15": {
+   "title": "H.15 Selected Interest Rates",
+   "publisher": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/releases/h15/",
+   "date": "2026-12-22",
+   "primary": true,
+   "short": "Fed H.15"
+  },
+  "fed12": {
+   "title": "FOMC statement, 9 December 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "primary": true,
+   "short": "Federal Reserve"
+  },
+  "fed09": {
+   "title": "FOMC statement, 16 September 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+   "date": "2026-09-16",
+   "primary": true,
+   "short": "Federal Reserve"
+  },
+  "fomc": {
+   "title": "FOMC meeting calendars",
+   "publisher": "Federal Reserve",
+   "url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "date": "2026-12",
+   "primary": true,
+   "short": "Federal Reserve"
+  },
+  "spx": {
+   "title": "S&P 500 in 2026: month-end closes",
+   "publisher": "History of Market",
+   "url": "https://historyofmarket.com/sp500/years/2026/",
+   "date": "2026-12-21",
+   "primary": false,
+   "short": "History of Market"
+  },
+  "wh": {
+   "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+   "publisher": "White House ONCD, NSA and CISA",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+   "date": "2026-12-02",
+   "primary": true,
+   "short": "ONCD, NSA, CISA"
+  },
+  "devs": {
+   "title": "Bitcoin developers identify three changes needed for quantum-resistant transactions",
+   "publisher": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+   "date": "2026-12-05",
+   "primary": false,
+   "short": "CryptoSlate"
+  },
+  "qexp": {
+   "title": "Nearly $300 billion of bitcoin exposed to quantum risk, Glassnode says",
+   "publisher": "ROIC.ai News",
+   "url": "https://www.roic.ai/news/nearly-300-billion-of-bitcoin-exposed-to-quantum-risk-glassnode-says-12-14-2026",
+   "date": "2026-12-14",
+   "primary": false,
+   "short": "Glassnode via ROIC.ai"
+  },
+  "lev": {
+   "title": "Bitcoin crashes to $42,000 as leveraged dip buyers get wiped",
+   "publisher": "Cryptonews",
+   "url": "https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/",
+   "date": "2026-12-04",
+   "primary": false,
+   "short": "Cryptonews"
+  },
+  "ve": {
+   "title": "What triggered bitcoin’s major selloff in February 2026?",
+   "publisher": "VanEck",
+   "url": "https://www.vaneck.com/cl/en/news-and-insights/blogs/digital-assets/matthew-sigel-what-triggered-bitcoins-major-selloff-in-february-2026/",
+   "date": "2026-02-05",
+   "primary": false,
+   "short": "VanEck"
+  },
+  "tar": {
+   "title": "Tariff threat triggers record $19 billion in crypto liquidations",
+   "publisher": "PYMNTS",
+   "url": "https://www.pymnts.com/cryptocurrency/2025/tariffs-trigger-record-19-billion-in-crypto-liquidations/",
+   "date": "2025-10",
+   "primary": false,
+   "short": "PYMNTS"
+  },
+  "jun": {
+   "title": "Spot bitcoin ETFs record worst month since debut",
+   "publisher": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-06-30-bitcoin-etf-worst-month-yet-406802",
+   "date": "2026-06-30",
+   "primary": false,
+   "short": "The Block"
+  },
+  "aug": {
+   "title": "Bitcoin’s Treasury-fueled rally carried past $78,000",
+   "publisher": "Coinburn",
+   "url": "https://coinburn.com/news/bitcoin-treasury-rally-past-78000",
+   "date": "2026-08",
+   "primary": false,
+   "short": "Coinburn"
+  },
+  "nov": {
+   "title": "Bitcoin falls to 12-week low as Jensen Huang exits Nvidia",
+   "publisher": "The Block",
+   "url": "https://theblock.co/news/markets/2026-11-12-bitcoin-12-week-low-jensen-huang-exit-nvidia-438992",
+   "date": "2026-11-12",
+   "primary": false,
+   "short": "The Block"
+  },
+  "msci": {
+   "title": "Strategy, Metaplanet exit MSCI indexes today",
+   "publisher": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/11/30/strategy-metaplanet-exit-msci-indexes-today-saylor-says-not-that-important/",
+   "date": "2026-11-30",
+   "primary": false,
+   "short": "Crypto Times"
+  },
+  "ccaf": {
+   "title": "Funding Bitcoin’s Future: Paying for Security as the Block Subsidy Fades",
+   "publisher": "Cambridge Centre for Alternative Finance",
+   "url": "https://www.jbs.cam.ac.uk/wp-content/uploads/2026/10/ccaf-2026-funding-bitcoins-future.pdf",
+   "date": "2026-10-20",
+   "primary": true,
+   "short": "Cambridge CCAF"
+  },
+  "fees": {
+   "title": "Why did bitcoin transaction fees fall to 912 BTC in 2026?",
+   "publisher": "KuCoin, citing Coin Metrics",
+   "url": "https://www.kucoin.com/blog/bitcoin-miner-transaction-fees-912-btc-2026-network-security",
+   "date": "2026-11-22",
+   "primary": false,
+   "short": "Coin Metrics via KuCoin"
+  },
+  "hp": {
+   "title": "Bitcoin’s mining difficulty drops 7.18%",
+   "publisher": "Bitcoin.com News",
+   "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
+   "date": "2026-12-12",
+   "primary": false,
+   "short": "Bitcoin.com News"
+  },
+  "diff": {
+   "title": "Bitcoin mining difficulty set for first yearly drop ever",
+   "publisher": "BSC News via CryptoNews.net",
+   "url": "https://cryptonews.net/news/mining/33919747/",
+   "date": "2026-12-18",
+   "primary": false,
+   "short": "BSCN from mempool.space"
+  },
+  "clsk": {
+   "title": "CleanSpark sells 7,442 bitcoin for $372 million",
+   "publisher": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
+   "date": "2026-12-17",
+   "primary": false,
+   "short": "Bitcoin Magazine"
+  },
+  "mara": {
+   "title": "MARA posts Q3 profit, sells 13,597 BTC to pay off loans",
+   "publisher": "The Block",
+   "url": "https://theblock.co/news/business/2026-11-09-mara-q3-earnings-net-profit-bitcoin-sale-ai-pivot-436950",
+   "date": "2026-11-09",
+   "primary": false,
+   "short": "The Block"
+  },
+  "bt": {
+   "title": "United States: bitcoin holdings by category",
+   "publisher": "BitcoinTreasuries.net",
+   "url": "https://bitcointreasuries.net/countries/united-states",
+   "date": "2026-12-21",
+   "primary": false,
+   "short": "BitcoinTreasuries.net"
+  },
+  "clar": {
+   "title": "Why the CLARITY Act died, vote by vote",
+   "publisher": "BSC News",
+   "url": "https://bsc.news/post/clarity-act-died-vote-by-vote",
+   "date": "2026-12-17",
+   "primary": false,
+   "short": "BSC News"
+  },
+  "opt": {
+   "title": "$9.9 billion in bitcoin options expire on Christmas morning",
+   "publisher": "The Bitcoin Radar",
+   "url": "https://thebitcoinradar.substack.com/p/99-billion-in-bitcoin-options-expire",
+   "date": "2026-12-22",
+   "primary": false,
+   "short": "The Bitcoin Radar"
+  }
+ },
+ "facts": {
+  "px": {
+   "name": "Bitcoin price, month end",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    87508.83,
+    78621.11,
+    66995.86,
+    68233.32,
+    76304.32,
+    73579.69,
+    58558.86,
+    62813.75,
+    78548.63,
+    83553.85,
+    77434.75,
+    59535.66,
+    47983.52
+   ],
+   "unit": "USD",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Close at 24:00 UTC. The December 2026 point is the 22 December close"
+  },
+  "mc": {
+   "name": "Bitcoin market value, month end",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    1747.516,
+    1571.159,
+    1339.861,
+    1365.323,
+    1527.85,
+    1474.3,
+    1174.201,
+    1260.292,
+    1576.92,
+    1678.681,
+    1556.847,
+    1197.696,
+    965.757
+   ],
+   "unit": "USD bn",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Price times all coins mined. December 2026 is 22 December"
+  },
+  "pxw": {
+   "name": "Bitcoin price, weekly close",
+   "x": [
+    "2026-01-04",
+    "2026-01-11",
+    "2026-01-18",
+    "2026-01-25",
+    "2026-02-01",
+    "2026-02-08",
+    "2026-02-15",
+    "2026-02-22",
+    "2026-03-01",
+    "2026-03-08",
+    "2026-03-15",
+    "2026-03-22",
+    "2026-03-29",
+    "2026-04-05",
+    "2026-04-12",
+    "2026-04-19",
+    "2026-04-26",
+    "2026-05-03",
+    "2026-05-10",
+    "2026-05-17",
+    "2026-05-24",
+    "2026-05-31",
+    "2026-06-07",
+    "2026-06-14",
+    "2026-06-21",
+    "2026-06-28",
+    "2026-07-05",
+    "2026-07-12",
+    "2026-07-19",
+    "2026-07-26",
+    "2026-08-02",
+    "2026-08-09",
+    "2026-08-16",
+    "2026-08-23",
+    "2026-08-30",
+    "2026-09-06",
+    "2026-09-13",
+    "2026-09-20",
+    "2026-09-27",
+    "2026-10-04",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-22"
+   ],
+   "v": [
+    91413.49,
+    90827.46,
+    93634.43,
+    86572.22,
+    76974.44,
+    70264.72,
+    68788.19,
+    67659.39,
+    65738.1,
+    65969.78,
+    72789.92,
+    67845.21,
+    65954.92,
+    68981.9,
+    70753.41,
+    73856.35,
+    78657.54,
+    78538.22,
+    82138.93,
+    77429.36,
+    76981.13,
+    73579.69,
+    63239.52,
+    65710.4,
+    63237.54,
+    59532.34,
+    63547.88,
+    63758.22,
+    64690.8,
+    65340.3,
+    63482.0,
+    64844.89,
+    62818.65,
+    77755.26,
+    77667.57,
+    80350.04,
+    76838.16,
+    81142.61,
+    84458.08,
+    86480.31,
+    83679.46,
+    82017.6,
+    80024.01,
+    78248.45,
+    74584.65,
+    65305.06,
+    61161.91,
+    59959.48,
+    46408.95,
+    47585.77,
+    46406.33,
+    47983.52
+   ],
+   "unit": "USD",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Sunday close, 24:00 UTC; the last point is Tuesday 22 December"
+  },
+  "pxd": {
+   "name": "Bitcoin price, daily close",
+   "x": [
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "v": [
+    64841.01,
+    64892.46,
+    63002.81,
+    61923.08,
+    58824.23,
+    60101.75,
+    61175.8,
+    61212.79,
+    59754.99,
+    60389.41,
+    60509.43,
+    59870.93,
+    59329.99,
+    59952.04,
+    59561.48,
+    59644.14,
+    58874.16,
+    52768.8,
+    45471.12,
+    43034.71,
+    46402.4,
+    47409.3,
+    47299.27,
+    50436.96,
+    46884.09,
+    46936.99,
+    47608.48,
+    47575.86,
+    45707.12,
+    44246.78,
+    43991.86,
+    44781.68,
+    45713.61,
+    47056.0,
+    46415.59,
+    45010.51,
+    47978.72
+   ],
+   "unit": "USD",
+   "src": "cdc",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Crypto.com Exchange, 24:00 UTC"
+  },
+  "pk": {
+   "name": "Bitcoin, record daily close",
+   "v": 124752.53,
+   "unit": "USD",
+   "period": "2025-10-06",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "ath": {
+   "name": "Bitcoin, highest price ever traded",
+   "v": 126198.07,
+   "unit": "USD",
+   "period": "2025-10-06",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "low": {
+   "name": "Bitcoin, lowest daily close of the fall",
+   "v": 43018.33,
+   "unit": "USD",
+   "period": "2026-12-05",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "now": {
+   "name": "Bitcoin price",
+   "f": "px[last]",
+   "unit": "USD",
+   "dec": 0,
+   "period": "2026-12-22",
+   "note": "Close at 24:00 UTC on 22 December"
+  },
+  "mcnow": {
+   "name": "Market value of all bitcoin",
+   "f": "mc[last]",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "ytd": {
+   "name": "Bitcoin, change in 2026",
+   "f": "pct(px[last],px[2025-12])",
+   "unit": "%",
+   "period": "2026 to 22 Dec"
+  },
+  "fromath": {
+   "name": "Fall from the highest price",
+   "f": "pct(px[last],ath)",
+   "unit": "%",
+   "period": "2026-12-22"
+  },
+  "mcloss": {
+   "name": "Market value lost in 2026",
+   "f": "mc[2025-12]-mc[last]",
+   "unit": "USD bn",
+   "dec": 0,
+   "period": "2026 to 22 Dec"
+  },
+  "ret": {
+   "name": "Bitcoin, monthly change",
+   "f": "yoy(px,1)",
+   "unit": "%",
+   "dec": 1
+  },
+  "supn": {
+   "name": "Bitcoins in existence",
+   "f": "mc[last]/px[last]*1000",
+   "unit": "m",
+   "dec": 2,
+   "period": "2026-12-22"
+  },
+  "mined": {
+   "name": "New bitcoin mined in 2026",
+   "f": "(mc[last]/px[last]-mc[2025-12]/px[2025-12])*1000000",
+   "unit": "k",
+   "dec": 0,
+   "period": "2026 to 22 Dec",
+   "note": "Change in coins in existence, from market value divided by price"
+  },
+  "d25": {
+   "name": "Bitcoin price at the end of 2025",
+   "f": "px[2025-12]",
+   "unit": "USD",
+   "dec": 0
+  },
+  "ph1": {
+   "name": "Tariff shock and unwinding",
+   "f": "px[2025-12]-pk",
+   "unit": "USD",
+   "dec": 0
+  },
+  "ph2": {
+   "name": "Borrowed bets unwound",
+   "f": "px[2026-02]-px[2025-12]",
+   "unit": "USD",
+   "dec": 0
+  },
+  "ph3": {
+   "name": "Spring recovery",
+   "f": "px[2026-04]-px[2026-02]",
+   "unit": "USD",
+   "dec": 0
+  },
+  "ph4": {
+   "name": "Fund buyers walk away",
+   "f": "px[2026-06]-px[2026-04]",
+   "unit": "USD",
+   "dec": 0
+  },
+  "ph5": {
+   "name": "Summer rally",
+   "f": "px[2026-09]-px[2026-06]",
+   "unit": "USD",
+   "dec": 0
+  },
+  "ph6": {
+   "name": "Rate rises and the AI scare",
+   "f": "px[2026-11]-px[2026-09]",
+   "unit": "USD",
+   "dec": 0
+  },
+  "ph7": {
+   "name": "Cryptography scare",
+   "f": "px[last]-px[2026-11]",
+   "unit": "USD",
+   "dec": 0
+  },
+  "pp1": {
+   "name": "Price change in the phase",
+   "f": "pct(px[2025-12],pk)",
+   "unit": "%",
+   "dec": 0
+  },
+  "pp2": {
+   "name": "Price change in the phase",
+   "f": "pct(px[2026-02],px[2025-12])",
+   "unit": "%",
+   "dec": 0
+  },
+  "pp3": {
+   "name": "Price change in the phase",
+   "f": "pct(px[2026-04],px[2026-02])",
+   "unit": "%",
+   "dec": 0
+  },
+  "pp4": {
+   "name": "Price change in the phase",
+   "f": "pct(px[2026-06],px[2026-04])",
+   "unit": "%",
+   "dec": 0
+  },
+  "pp5": {
+   "name": "Price change in the phase",
+   "f": "pct(px[2026-09],px[2026-06])",
+   "unit": "%",
+   "dec": 0
+  },
+  "pp6": {
+   "name": "Price change in the phase",
+   "f": "pct(px[2026-11],px[2026-09])",
+   "unit": "%",
+   "dec": 0
+  },
+  "pp7": {
+   "name": "Price change in the phase",
+   "f": "pct(px[last],px[2026-11])",
+   "unit": "%",
+   "dec": 0
+  },
+  "fl": {
+   "name": "Net flow into US spot bitcoin funds",
+   "x": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    1.46,
+    6.04,
+    4.64,
+    -0.3451,
+    2.07,
+    0.6665,
+    3.17,
+    -0.0922,
+    1.26,
+    5.35,
+    6.47,
+    4.57,
+    5.26,
+    -3.56,
+    -0.8012,
+    2.97,
+    5.25,
+    4.6,
+    6.01,
+    -0.7492,
+    3.51,
+    3.42,
+    -3.47,
+    -1.09,
+    -1.6,
+    -0.2066,
+    1.32,
+    2.02,
+    -2.41,
+    -4.51,
+    0.1728,
+    3.54,
+    2.65,
+    -0.5159,
+    -6.2,
+    -1.92
+   ],
+   "unit": "USD bn",
+   "src": [
+    "flows",
+    "tftc"
+   ],
+   "grade": "press",
+   "dec": 1,
+   "note": "December 2026 runs to 21 December"
+  },
+  "fl26": {
+   "name": "Net flow into US spot bitcoin funds, 2026",
+   "x": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    -1.6,
+    -0.2066,
+    1.32,
+    2.02,
+    -2.41,
+    -4.51,
+    0.1728,
+    3.54,
+    2.65,
+    -0.5159,
+    -6.2,
+    -1.92
+   ],
+   "unit": "USD bn",
+   "src": [
+    "flows",
+    "tftc"
+   ],
+   "grade": "press",
+   "dec": 1,
+   "note": "December 2026 runs to 21 December"
+  },
+  "flyr": {
+   "name": "Net flow into US spot bitcoin funds",
+   "x": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    35.25,
+    21.35,
+    -7.67
+   ],
+   "unit": "USD bn",
+   "src": "flows",
+   "grade": "press",
+   "dec": 1,
+   "note": "2026 to 21 December"
+  },
+  "outabs": {
+   "name": "Money withdrawn from the funds in 2026",
+   "f": "0-flyr[2026]",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "2026 to 21 Dec"
+  },
+  "ratio": {
+   "name": "Value lost for each dollar withdrawn",
+   "f": "mcloss/outabs",
+   "unit": "USD",
+   "dec": 0,
+   "period": "2026"
+  },
+  "f2": {
+   "name": "Fund flow, Jan to Feb",
+   "f": "fl26[2026-01]+fl26[2026-02]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "f3": {
+   "name": "Fund flow, Mar to Apr",
+   "f": "fl26[2026-03]+fl26[2026-04]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "f4": {
+   "name": "Fund flow, May to Jun",
+   "f": "fl26[2026-05]+fl26[2026-06]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "f5": {
+   "name": "Fund flow, Jul to Sep",
+   "f": "fl26[2026-07]+fl26[2026-08]+fl26[2026-09]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "f6": {
+   "name": "Fund flow, Oct to Nov",
+   "f": "fl26[2026-10]+fl26[2026-11]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "f7": {
+   "name": "Fund flow, Dec",
+   "f": "fl26[2026-12]*1",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "f1": {
+   "name": "Fund flow, Oct to Dec 2025",
+   "f": "fl[2025-10]+fl[2025-11]+fl[2025-12]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "spm": {
+   "name": "S&P 500, month end",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "v": [
+    6845.5,
+    6939.03,
+    6878.88,
+    6528.52,
+    7209.01,
+    7580.06,
+    7499.36,
+    7489.72,
+    7686.14,
+    7651.54,
+    7580.07,
+    7344.73,
+    7349.16
+   ],
+   "unit": "",
+   "src": "spx",
+   "grade": "press",
+   "dec": 0,
+   "note": "December 2026 is 21 December"
+  },
+  "spret": {
+   "name": "S&P 500, monthly change",
+   "f": "yoy(spm,1)",
+   "unit": "%"
+  },
+  "ry": {
+   "name": "10-year Treasury yield after expected inflation",
+   "x": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "v": [
+    1.9,
+    1.91,
+    1.82,
+    1.91,
+    1.94,
+    2.04,
+    2.18,
+    2.35,
+    2.4,
+    2.64,
+    2.78,
+    2.77
+   ],
+   "unit": "%",
+   "src": "fii10",
+   "grade": "reported",
+   "dec": 2,
+   "note": "Monthly average"
+  },
+  "ryd": {
+   "name": "Change in the inflation-adjusted yield",
+   "f": "diff(ry,1)",
+   "unit": "pp",
+   "dec": 2
+  },
+  "retn": {
+   "name": "Bitcoin, monthly change to November",
+   "f": "ret+ryd*0",
+   "unit": "%"
+  },
+  "cr_f": {
+   "name": "Link with fund flows",
+   "f": "sum((ret-avg(ret))*(fl26-avg(fl26)))/sqrt(sum((ret-avg(ret))**2)*sum((fl26-avg(fl26))**2))",
+   "unit": "",
+   "dec": 2,
+   "period": "Jan to Dec 2026",
+   "note": "Correlation of twelve monthly changes; 1 means they always move together, 0 no link"
+  },
+  "cr_s": {
+   "name": "Link with US shares",
+   "f": "sum((ret-avg(ret))*(spret-avg(spret)))/sqrt(sum((ret-avg(ret))**2)*sum((spret-avg(spret))**2))",
+   "unit": "",
+   "dec": 2,
+   "period": "Jan to Dec 2026",
+   "note": "Correlation of twelve monthly changes"
+  },
+  "cr_r": {
+   "name": "Link with inflation-adjusted yields",
+   "f": "sum((retn-avg(retn))*(ryd-avg(ryd)))/sqrt(sum((retn-avg(retn))**2)*sum((ryd-avg(ryd))**2))",
+   "unit": "",
+   "dec": 2,
+   "period": "Jan to Nov 2026",
+   "note": "Correlation of eleven monthly changes. A yield story needs a clearly negative number"
+  },
+  "slope": {
+   "name": "Price change that usually went with each USD 1bn of flow",
+   "f": "sum((ret-avg(ret))*(fl26-avg(fl26)))/sum((fl26-avg(fl26))**2)",
+   "unit": "%",
+   "dec": 1,
+   "period": "Jan to Dec 2026",
+   "note": "Straight-line fit on twelve months. It describes a link and proves no cause"
+  },
+  "decfit": {
+   "name": "December fall that flows alone would suggest",
+   "f": "avg(ret)+slope*(fl26[last]-avg(fl26))",
+   "unit": "%",
+   "dec": 0,
+   "period": "Dec 2026"
+  },
+  "decact": {
+   "name": "December fall so far",
+   "f": "ret[last]",
+   "unit": "%",
+   "dec": 0,
+   "period": "Dec 2026"
+  },
+  "bi": {
+   "name": "Bitcoin",
+   "f": "index(px)",
+   "unit": "",
+   "dec": 0
+  },
+  "si": {
+   "name": "S&P 500",
+   "f": "index(spm)",
+   "unit": "",
+   "dec": 0
+  },
+  "augsep": {
+   "name": "Bitcoin, end July to end September",
+   "f": "pct(px[2026-09],px[2026-07])",
+   "unit": "%",
+   "dec": 0
+  },
+  "novout": {
+   "name": "Withdrawn in November",
+   "f": "0-fl26[2026-11]",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "sh": {
+   "name": "Bitcoin held by Strategy",
+   "x": [
+    "2025-12-31",
+    "2026-03-31",
+    "2026-05-03",
+    "2026-05-31",
+    "2026-06-30",
+    "2026-07-05",
+    "2026-08-09",
+    "2026-08-30",
+    "2026-09-27",
+    "2026-11-01",
+    "2026-11-29",
+    "2026-12-20"
+   ],
+   "v": [
+    672.5,
+    762.099,
+    818.334,
+    843.706,
+    846.0,
+    843.775,
+    840.447,
+    845.05,
+    847.666,
+    849.327,
+    852.5,
+    855.0
+   ],
+   "unit": "k",
+   "src": [
+    "s8k_dec21",
+    "s8k_jan5",
+    "s10q1",
+    "s8k_list"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "Company filings"
+  },
+  "shn": {
+   "name": "Bitcoin held by Strategy",
+   "f": "sh[last]",
+   "unit": "k",
+   "dec": 0,
+   "period": "2026-12-20"
+  },
+  "sadd": {
+   "name": "Bitcoin added by Strategy in 2026",
+   "f": "sh[last]-sh[first]",
+   "unit": "k",
+   "dec": 0,
+   "period": "2026 to 20 Dec",
+   "note": "Net of coins it sold"
+  },
+  "saddearly": {
+   "name": "Added from January to May",
+   "f": "sh[2026-05-31]-sh[first]",
+   "unit": "k",
+   "dec": 0
+  },
+  "saddlate": {
+   "name": "Added since the end of May",
+   "f": "sh[last]-sh[2026-05-31]",
+   "unit": "k",
+   "dec": 0
+  },
+  "smult": {
+   "name": "Strategy’s net purchases against new coins",
+   "f": "sadd/mined",
+   "unit": "x",
+   "dec": 2
+  },
+  "sshare": {
+   "name": "Strategy’s share of all bitcoin",
+   "f": "sh[last]/supn/1000*100",
+   "unit": "%"
+  },
+  "savg": {
+   "name": "Strategy’s average cost per bitcoin",
+   "v": 75340,
+   "unit": "USD",
+   "period": "2026-12-20",
+   "src": "s8k_dec21",
+   "grade": "reported",
+   "dec": 0
+  },
+  "scost": {
+   "name": "Total paid for Strategy’s bitcoin",
+   "v": 64.42,
+   "unit": "USD bn",
+   "period": "2026-12-20",
+   "src": "s8k_dec21",
+   "grade": "reported",
+   "dec": 2
+  },
+  "scost0": {
+   "name": "Total paid for Strategy’s bitcoin",
+   "v": 50.44,
+   "unit": "USD bn",
+   "period": "2025-12-31",
+   "src": "s8k_jan5",
+   "grade": "reported",
+   "dec": 2
+  },
+  "sspent": {
+   "name": "Net amount Strategy put into bitcoin in 2026",
+   "f": "scost-scost0",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "2026 to 20 Dec"
+  },
+  "sval": {
+   "name": "Value of Strategy’s bitcoin",
+   "f": "sh[last]*now/1000000",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "sloss": {
+   "name": "Paper loss on Strategy’s bitcoin",
+   "f": "scost-sval",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "ssold": {
+   "name": "Bitcoin sold by Strategy",
+   "x": [
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "v": [
+    32,
+    1363,
+    3863,
+    1690
+   ],
+   "unit": "BTC",
+   "src": "s8k_list",
+   "grade": "press",
+   "note": "Sales reported in 8-Ks. July combines 2,225 and 1,638"
+  },
+  "ssoldt": {
+   "name": "Bitcoin sold by Strategy in 2026",
+   "f": "sum(ssold)",
+   "unit": "BTC",
+   "dec": 0,
+   "period": "May to Aug 2026"
+  },
+  "wbtc": {
+   "name": "Spent on bitcoin",
+   "x": [
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "v": [
+    65.5,
+    81.9,
+    33.4,
+    29.6,
+    71.5,
+    24.1,
+    23.8,
+    68.3
+   ],
+   "unit": "USD m",
+   "src": [
+    "s8k_list",
+    "s8k_dec21"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "Week ending on the date shown. The week to 8 November is 1,036 coins at USD 79,012"
+  },
+  "wstrc": {
+   "name": "Spent buying back STRC",
+   "x": [
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "v": [
+    208.2,
+    188.3,
+    228.1,
+    211.8,
+    227.1,
+    292.7,
+    307.2,
+    328.3
+   ],
+   "unit": "USD m",
+   "src": [
+    "s8k_list",
+    "s8k_dec21"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "Week ending on the date shown"
+  },
+  "wsh": {
+   "name": "STRC shares bought back",
+   "x": [
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "v": [
+    2.092035,
+    1.887464,
+    2.28251,
+    2.183747,
+    2.316243,
+    3.033157,
+    3.34181,
+    3.530104
+   ],
+   "unit": "m",
+   "src": [
+    "s8k_list",
+    "s8k_dec21"
+   ],
+   "grade": "reported",
+   "dec": 2
+  },
+  "w_b": {
+   "name": "Spent on bitcoin over eight weeks",
+   "f": "sum(wbtc)/1000",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "26 Oct to 20 Dec 2026"
+  },
+  "w_s": {
+   "name": "Spent buying back STRC over eight weeks",
+   "f": "sum(wstrc)/1000",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "26 Oct to 20 Dec 2026"
+  },
+  "atm": {
+   "name": "Raised by selling Strategy shares in a week",
+   "v": 629.5,
+   "unit": "USD m",
+   "period": "14 to 20 Dec 2026",
+   "src": "s8k_dec21",
+   "grade": "reported",
+   "dec": 1
+  },
+  "atmsh": {
+   "name": "Strategy shares sold in a week",
+   "v": 10.933462,
+   "unit": "m",
+   "period": "14 to 20 Dec 2026",
+   "src": "s8k_dec21",
+   "grade": "reported",
+   "dec": 1
+  },
+  "atm_b": {
+   "name": "Bitcoin",
+   "f": "wbtc[last]",
+   "unit": "USD m",
+   "dec": 0
+  },
+  "atm_s": {
+   "name": "STRC buyback",
+   "f": "wstrc[last]",
+   "unit": "USD m",
+   "dec": 0
+  },
+  "atmpx": {
+   "name": "Average price of the shares sold",
+   "f": "atm/atmsh",
+   "unit": "USD",
+   "dec": 0
+  },
+  "mstr_oct": {
+   "name": "Strategy share price",
+   "v": 146.01,
+   "unit": "USD",
+   "period": "2026-10-23",
+   "src": "sdeck",
+   "grade": "reported",
+   "dec": 0
+  },
+  "strcpx": {
+   "name": "Average price paid for STRC",
+   "f": "wstrc[last]/wsh[last]",
+   "unit": "USD",
+   "dec": 0,
+   "period": "14 to 20 Dec 2026"
+  },
+  "strcpx0": {
+   "name": "Average price paid for STRC",
+   "f": "wstrc[first]/wsh[first]",
+   "unit": "USD",
+   "dec": 0,
+   "period": "Week to 1 Nov 2026"
+  },
+  "strcr": {
+   "name": "STRC dividend rate",
+   "v": 12.0,
+   "unit": "%",
+   "period": "2026-10",
+   "src": "sdeck",
+   "grade": "reported",
+   "dec": 0
+  },
+  "res0": {
+   "name": "Strategy’s dollar reserve",
+   "v": 0.871,
+   "unit": "USD bn",
+   "period": "2026-05-25",
+   "src": "s8k_list",
+   "grade": "press",
+   "dec": 1
+  },
+  "res1": {
+   "name": "Strategy’s dollar reserve",
+   "v": 5.1,
+   "unit": "USD bn",
+   "period": "2026-08-30",
+   "src": "s8k_list",
+   "grade": "press",
+   "dec": 1
+  },
+  "res": {
+   "name": "Strategy’s dollar reserve",
+   "v": 3.66,
+   "unit": "USD bn",
+   "period": "2026-12-20",
+   "src": "s8k_dec21",
+   "grade": "reported",
+   "dec": 2
+  },
+  "cash": {
+   "name": "Strategy’s other dollar cash",
+   "v": 1.08,
+   "unit": "USD bn",
+   "period": "2026-12-20",
+   "src": "s8k_dec21",
+   "grade": "reported",
+   "dec": 2
+  },
+  "usd": {
+   "name": "Strategy’s dollars in hand",
+   "f": "res+cash",
+   "unit": "USD bn",
+   "dec": 1
+  },
+  "put": {
+   "name": "Convertible notes that holders can hand back",
+   "x": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "v": [
+    1010,
+    4904,
+    800
+   ],
+   "unit": "USD m",
+   "src": "sdeck",
+   "grade": "reported",
+   "dec": 0,
+   "note": "By first put date: September 2027; March, June and September 2028; June 2029"
+  },
+  "conv": {
+   "name": "Convertible notes outstanding",
+   "f": "sum(put)/1000",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "2026-10-23"
+  },
+  "pref": {
+   "name": "Preferred shares outstanding, face value",
+   "v": 13.347,
+   "unit": "USD bn",
+   "period": "2026-10-25",
+   "src": "sdeck",
+   "grade": "reported",
+   "dec": 1
+  },
+  "prefn": {
+   "name": "Preferred shares, face value after later buybacks",
+   "f": "pref-sum(wsh)*100/1000",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "2026-12-20",
+   "note": "Our estimate: October total less eight weeks of STRC repurchases at 100 dollars a share"
+  },
+  "claims": {
+   "name": "Debt and preferred claims on Strategy",
+   "f": "conv+prefn",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "2026-12-20"
+  },
+  "be": {
+   "name": "Bitcoin price at which Strategy’s coins and cash just cover its claims",
+   "f": "(claims-usd)/(sh[last]/1000)*1000",
+   "unit": "USD",
+   "dec": 0,
+   "note": "Our estimate. Claims less dollars in hand, divided by coins held"
+  },
+  "befall": {
+   "name": "Further fall needed to reach it",
+   "f": "pct(be,now)",
+   "unit": "%",
+   "dec": 0
+  },
+  "msci": {
+   "name": "Estimated index-fund selling of Strategy shares",
+   "v": 2.8,
+   "unit": "USD bn",
+   "period": "2026-11",
+   "src": "msci",
+   "grade": "press",
+   "dec": 1,
+   "note": "JPMorgan estimate made on an earlier MSCI proposal"
+  },
+  "ibh": {
+   "name": "Bitcoin held by the iShares fund",
+   "x": [
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026"
+   ],
+   "v": [
+    770.792,
+    783.744,
+    734.261,
+    801.033,
+    698.461
+   ],
+   "unit": "k",
+   "src": [
+    "ib_q1",
+    "ib_q2",
+    "ib_q3",
+    "etfh"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "Quarter ends from the fund’s filings; the last point is 22 December from CryptoETF.today"
+  },
+  "shq": {
+   "name": "Bitcoin held by Strategy",
+   "x": [
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026"
+   ],
+   "v": [
+    672.5,
+    762.099,
+    846.0,
+    847.666,
+    855.0
+   ],
+   "unit": "k",
+   "src": [
+    "s8k_jan5",
+    "s10q1",
+    "s8k_list",
+    "sdeck",
+    "s8k_dec21"
+   ],
+   "grade": "reported",
+   "dec": 0,
+   "note": "The last point is 20 December"
+  },
+  "dib": {
+   "name": "iShares fund",
+   "f": "diff(ibh,1)",
+   "unit": "k",
+   "dec": 0
+  },
+  "dsh": {
+   "name": "Strategy",
+   "f": "diff(shq,1)",
+   "unit": "k",
+   "dec": 0
+  },
+  "mq": {
+   "name": "Market value at quarter end",
+   "x": [
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026"
+   ],
+   "v": [
+    1747.516,
+    1365.323,
+    1174.201,
+    1678.681,
+    965.757
+   ],
+   "unit": "USD bn",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "pq": {
+   "name": "Price at quarter end",
+   "x": [
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026"
+   ],
+   "v": [
+    87508.83,
+    68233.32,
+    58558.86,
+    83553.85,
+    47983.52
+   ],
+   "unit": "USD",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "dmi": {
+   "name": "Newly mined",
+   "f": "diff(mq/pq*1000000,1)",
+   "unit": "k",
+   "dec": 0
+  },
+  "rq": {
+   "name": "Price change in the quarter",
+   "f": "yoy(pq,1)",
+   "unit": "%",
+   "dec": 0
+  },
+  "etf": {
+   "name": "Bitcoin held by US spot funds",
+   "v": 1147.369,
+   "unit": "k",
+   "period": "2026-12-22",
+   "src": "etfh",
+   "grade": "press",
+   "dec": 0
+  },
+  "cq12": {
+   "name": "Coins sold by US funds over twelve months",
+   "v": 130,
+   "unit": "k",
+   "period": "12 months to 16 Dec 2026",
+   "src": "cq",
+   "grade": "press",
+   "dec": 0,
+   "note": "Rounded in the source"
+  },
+  "marab": {
+   "name": "Bitcoin sold by MARA",
+   "v": 13.597,
+   "unit": "k",
+   "period": "After 30 Sep 2026",
+   "src": "mara",
+   "grade": "press",
+   "dec": 1
+  },
+  "clskb": {
+   "name": "Bitcoin sold by CleanSpark",
+   "v": 7.442,
+   "unit": "k",
+   "period": "30 Sep to 15 Dec 2026",
+   "src": "clsk",
+   "grade": "press",
+   "dec": 1
+  },
+  "h_adv": {
+   "name": "Investment advisers",
+   "v": 153,
+   "unit": "k",
+   "period": "2026-09-30",
+   "src": "cs13f",
+   "grade": "press",
+   "dec": 0
+  },
+  "h_bank": {
+   "name": "Banks",
+   "v": 51.9,
+   "unit": "k",
+   "period": "2026-09-30",
+   "src": "cs13f",
+   "grade": "press",
+   "dec": 0
+  },
+  "h_hf": {
+   "name": "Hedge funds",
+   "v": 45.4,
+   "unit": "k",
+   "period": "2026-09-30",
+   "src": "cs13f",
+   "grade": "press",
+   "dec": 0
+  },
+  "h_tot": {
+   "name": "All large US institutions",
+   "v": 330,
+   "unit": "k",
+   "period": "2026-09-30",
+   "src": "cs13f",
+   "grade": "press",
+   "dec": 0
+  },
+  "h_sh": {
+   "name": "Share of fund holdings held by large institutions",
+   "v": 26.5,
+   "unit": "%",
+   "period": "2026-09-30",
+   "src": "cs13f",
+   "grade": "press"
+  },
+  "h_oth": {
+   "name": "Other institutions",
+   "f": "h_tot-h_adv-h_bank-h_hf",
+   "unit": "k",
+   "dec": 0
+  },
+  "h_all": {
+   "name": "All coins in the funds",
+   "f": "h_tot/h_sh*100",
+   "unit": "k",
+   "dec": 0
+  },
+  "uspub": {
+   "name": "Bitcoin held by US listed companies",
+   "v": 1132.426,
+   "unit": "k",
+   "period": "2026-12-21",
+   "src": "bt",
+   "grade": "press",
+   "dec": 0
+  },
+  "othpub": {
+   "name": "Other US listed companies",
+   "f": "uspub-sh[last]",
+   "unit": "k",
+   "dec": 0
+  },
+  "usgov": {
+   "name": "Bitcoin held by the US government",
+   "v": 328.372,
+   "unit": "k",
+   "period": "2026-12-21",
+   "src": "bt",
+   "grade": "press",
+   "dec": 0
+  },
+  "sat": {
+   "name": "Coins thought to belong to Satoshi Nakamoto",
+   "v": 1100,
+   "unit": "k",
+   "period": "2026-12-14",
+   "src": "qexp",
+   "grade": "press",
+   "dec": 0,
+   "note": "An inference from early mining patterns"
+  },
+  "capm": {
+   "name": "Bitcoins that will ever exist",
+   "f": "cap/1000",
+   "unit": "m",
+   "dec": 0,
+   "period": "2026-12-22"
+  },
+  "satm": {
+   "name": "Coins thought to belong to Satoshi Nakamoto",
+   "f": "sat/1000",
+   "unit": "m",
+   "dec": 1,
+   "period": "2026-12-14"
+  },
+  "exqm": {
+   "name": "Coins whose public key is visible",
+   "f": "exq/1000",
+   "unit": "m",
+   "dec": 2,
+   "period": "2026-12-14"
+  },
+  "cap": {
+   "name": "Bitcoins that will ever exist",
+   "v": 21000,
+   "unit": "k",
+   "period": "2026-12-22",
+   "src": "ccaf",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Set in the software"
+  },
+  "unm": {
+   "name": "Not yet mined",
+   "f": "cap-supn*1000",
+   "unit": "k",
+   "dec": 0
+  },
+  "unmsh": {
+   "name": "Share not yet mined",
+   "f": "unm/cap*100",
+   "unit": "%",
+   "dec": 0
+  },
+  "big": {
+   "name": "Share of existing coins held by US funds and listed companies",
+   "f": "(etf+uspub)/supn/1000*100",
+   "unit": "%",
+   "dec": 0
+  },
+  "dvol": {
+   "name": "Bitcoin derivatives traded in 24 hours",
+   "v": 64.86,
+   "unit": "USD bn",
+   "period": "2026-12-23",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "oi": {
+   "name": "Open bets in crypto futures",
+   "x": [
+    "2025-12-24",
+    "2026-02-02",
+    "2026-03-15",
+    "2026-04-24",
+    "2026-06-04",
+    "2026-07-14",
+    "2026-08-24",
+    "2026-10-03",
+    "2026-11-13",
+    "2026-12-23"
+   ],
+   "v": [
+    790.02,
+    569.07,
+    375.66,
+    466.96,
+    427.95,
+    391.77,
+    468.36,
+    431.3,
+    340.31,
+    297.2
+   ],
+   "unit": "USD bn",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0,
+   "note": "All crypto assets, all exchanges covered by CoinMarketCap"
+  },
+  "oich": {
+   "name": "Fall in open bets",
+   "f": "pct(oi[last],oi[first])",
+   "unit": "%",
+   "dec": 0
+  },
+  "crash3": {
+   "name": "Fall from 2 to 5 December",
+   "f": "pct(pxd[2026-12-05],pxd[2026-12-02])",
+   "unit": "%",
+   "dec": 0
+  },
+  "old": {
+   "name": "Coins older than five years that moved",
+   "v": 401,
+   "unit": "k",
+   "period": "Crash week, Dec 2026",
+   "src": "gn49",
+   "grade": "reported",
+   "dec": 0
+  },
+  "oldin": {
+   "name": "Moved between wallets of the same owner",
+   "v": 345,
+   "unit": "k",
+   "period": "Crash week, Dec 2026",
+   "src": "gn49",
+   "grade": "reported",
+   "dec": 0
+  },
+  "oldneg": {
+   "name": "Same owner, new wallet",
+   "f": "0-oldin",
+   "unit": "k",
+   "dec": 0
+  },
+  "oldch": {
+   "name": "Changed owner",
+   "v": 56,
+   "unit": "k",
+   "period": "Crash week, Dec 2026",
+   "src": "gn49",
+   "grade": "reported",
+   "dec": 0
+  },
+  "midch": {
+   "name": "Coins six months to five years old that changed owner",
+   "v": 179,
+   "unit": "k",
+   "period": "Crash week, Dec 2026",
+   "src": "gn49",
+   "grade": "reported",
+   "dec": 0
+  },
+  "rl": {
+   "name": "Losses locked in over seven days",
+   "v": 16.4,
+   "unit": "USD bn",
+   "period": "Week to 6 Dec 2026",
+   "src": "gn49",
+   "grade": "reported",
+   "dec": 1
+  },
+  "oib": {
+   "name": "Rise in open futures bets, counted in coins, four days after the crash",
+   "v": 9,
+   "unit": "%",
+   "period": "2026-12-08",
+   "src": "gn49",
+   "grade": "reported",
+   "dec": 0
+  },
+  "oib_m": {
+   "name": "Usual change after the last six crashes",
+   "v": -16,
+   "unit": "%",
+   "period": "2021 to 2025",
+   "src": "gn49",
+   "grade": "reported",
+   "dec": 0
+  },
+  "lg0": {
+   "name": "Accounts betting on a rise, Tuesday",
+   "v": 69,
+   "unit": "%",
+   "period": "2026-12-01",
+   "src": "lev",
+   "grade": "press",
+   "dec": 0
+  },
+  "lg1": {
+   "name": "Accounts betting on a rise, Friday",
+   "v": 82,
+   "unit": "%",
+   "period": "2026-12-04",
+   "src": "lev",
+   "grade": "press",
+   "dec": 0
+  },
+  "exq": {
+   "name": "Coins whose public key is visible",
+   "v": 6350,
+   "unit": "k",
+   "period": "2026-12-14",
+   "src": "qexp",
+   "grade": "press",
+   "dec": 0
+  },
+  "exq_x": {
+   "name": "Held by exchanges",
+   "v": 1660,
+   "unit": "k",
+   "period": "2026-05",
+   "src": "qexp",
+   "grade": "press",
+   "dec": 0
+  },
+  "exq_o": {
+   "name": "Other exposed coins",
+   "f": "exq-exq_x-sat",
+   "unit": "k",
+   "dec": 0
+  },
+  "allk": {
+   "name": "All coins in existence",
+   "f": "supn*1000",
+   "unit": "k",
+   "dec": 0
+  },
+  "exqs": {
+   "name": "Share of coins exposed",
+   "f": "exq/allk*100",
+   "unit": "%",
+   "dec": 0
+  },
+  "rp": {
+   "name": "Average price paid for every coin",
+   "v": 51000,
+   "unit": "USD",
+   "period": "2026-12-15",
+   "src": "gn50",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Glassnode’s realized price: each coin valued when it last moved. Rounded in the source"
+  },
+  "sth": {
+   "name": "Average cost, coins bought within 155 days",
+   "v": 61000,
+   "unit": "USD",
+   "period": "2026-12-15",
+   "src": "gn50",
+   "grade": "reported",
+   "dec": 0
+  },
+  "lth": {
+   "name": "Average cost, older coins",
+   "v": 47000,
+   "unit": "USD",
+   "period": "2026-12-15",
+   "src": "gn50",
+   "grade": "reported",
+   "dec": 0
+  },
+  "etfc": {
+   "name": "Average cost, US fund investors",
+   "v": 81500,
+   "unit": "USD",
+   "period": "2026-10-13",
+   "src": "gn41",
+   "grade": "reported",
+   "dec": 0
+  },
+  "mvrv": {
+   "name": "Price against what holders paid",
+   "f": "now/rp",
+   "unit": "x",
+   "dec": 2
+  },
+  "under": {
+   "name": "Price below what holders paid",
+   "f": "pct(now,rp)",
+   "unit": "%",
+   "dec": 0
+  },
+  "b18": {
+   "name": "Bear-market low against average cost, deeper case",
+   "v": -30,
+   "unit": "%",
+   "period": "Last two bear markets",
+   "src": "gn50",
+   "grade": "reported",
+   "dec": 0
+  },
+  "b22": {
+   "name": "Bear-market low against average cost, milder case",
+   "v": -24,
+   "unit": "%",
+   "period": "Last two bear markets",
+   "src": "gn50",
+   "grade": "reported",
+   "dec": 0
+  },
+  "c13a": {
+   "name": "Peak close",
+   "v": 1151.17,
+   "unit": "USD",
+   "period": "2013-12-04",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "c13b": {
+   "name": "Low close",
+   "v": 178.1,
+   "unit": "USD",
+   "period": "2015-01-14",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "c13": {
+   "name": "Fall, 2013 to 2015",
+   "f": "pct(c13b,c13a)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2013 to 2015"
+  },
+  "c17a": {
+   "name": "Peak close",
+   "v": 19497.4,
+   "unit": "USD",
+   "period": "2017-12-16",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "c17b": {
+   "name": "Low close",
+   "v": 3236.76,
+   "unit": "USD",
+   "period": "2018-12-15",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "c17": {
+   "name": "Fall, 2017 to 2018",
+   "f": "pct(c17b,c17a)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2017 to 2018"
+  },
+  "c21a": {
+   "name": "Peak close",
+   "v": 67566.83,
+   "unit": "USD",
+   "period": "2021-11-08",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "c21b": {
+   "name": "Low close",
+   "v": 15787.28,
+   "unit": "USD",
+   "period": "2022-11-21",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 0
+  },
+  "c21": {
+   "name": "Fall, 2021 to 2022",
+   "f": "pct(c21b,c21a)",
+   "unit": "%",
+   "dec": 0,
+   "period": "2021 to 2022"
+  },
+  "c25": {
+   "name": "Fall, 2025 to 2026",
+   "f": "pct(low,pk)",
+   "unit": "%",
+   "dec": 0,
+   "period": "6 Oct 2025 to 5 Dec 2026"
+  },
+  "t3": {
+   "name": "3-month US Treasury yield",
+   "v": 4.45,
+   "unit": "%",
+   "period": "2026-12-21",
+   "src": "h15",
+   "grade": "reported",
+   "dec": 2
+  },
+  "t10": {
+   "name": "10-year US Treasury yield",
+   "v": 5.02,
+   "unit": "%",
+   "period": "2026-12-21",
+   "src": "h15",
+   "grade": "reported",
+   "dec": 2
+  },
+  "tr": {
+   "name": "10-year US yield after expected inflation",
+   "v": 2.87,
+   "unit": "%",
+   "period": "2026-12-21",
+   "src": "h15",
+   "grade": "reported",
+   "dec": 2
+  },
+  "ff": {
+   "name": "Federal funds rate, upper bound",
+   "v": 4.25,
+   "unit": "%",
+   "period": "2026-12-09",
+   "src": "fed12",
+   "grade": "reported",
+   "dec": 2
+  },
+  "ff0": {
+   "name": "Federal funds rate, lower bound",
+   "v": 4.0,
+   "unit": "%",
+   "period": "2026-12-09",
+   "src": "fed12",
+   "grade": "reported",
+   "dec": 2
+  },
+  "k_s": {
+   "name": "US shares (SPY)",
+   "x": [
+    "7 days",
+    "30 days",
+    "365 days"
+   ],
+   "v": [
+    0.698,
+    0.469,
+    -3e-06
+   ],
+   "unit": "",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 2,
+   "note": "Total crypto market value against SPY, five-minute changes, read 23 December 2026"
+  },
+  "k_g": {
+   "name": "Gold",
+   "x": [
+    "7 days",
+    "30 days",
+    "365 days"
+   ],
+   "v": [
+    -0.143,
+    -0.477,
+    0.416
+   ],
+   "unit": "",
+   "src": "cmc",
+   "grade": "reported",
+   "dec": 2,
+   "note": "Total crypto market value against spot gold"
+  },
+  "gold": {
+   "name": "Gold, change over one year",
+   "v": -19.2,
+   "unit": "%",
+   "period": "23 Dec 2025 to 23 Dec 2026",
+   "src": "cmc",
+   "grade": "reported"
+  },
+  "spy": {
+   "name": "S&P 500 fund, change over one year",
+   "v": 6.5,
+   "unit": "%",
+   "period": "23 Dec 2025 to 23 Dec 2026",
+   "src": "cmc",
+   "grade": "reported"
+  },
+  "btc1y": {
+   "name": "Bitcoin, change over one year",
+   "v": -45.9,
+   "unit": "%",
+   "period": "23 Dec 2025 to 23 Dec 2026",
+   "src": "cmc",
+   "grade": "reported"
+  },
+  "usdt": {
+   "name": "Fall in the two largest dollar tokens over 30 days",
+   "v": 4,
+   "unit": "USD bn",
+   "period": "2026-12-22",
+   "src": "gn51",
+   "grade": "reported",
+   "dec": 0
+  },
+  "n_up": {
+   "name": "Bitcoin’s gain on good Nasdaq days, share of the Nasdaq’s",
+   "v": 60,
+   "unit": "%",
+   "period": "2026-12-22",
+   "src": "gn51",
+   "grade": "reported",
+   "dec": 0
+  },
+  "rew": {
+   "name": "New bitcoin per block",
+   "v": 3.125,
+   "unit": "BTC",
+   "period": "2026-12-22",
+   "src": "ccaf",
+   "grade": "reported",
+   "dec": 3
+  },
+  "pday": {
+   "name": "New bitcoin per day",
+   "f": "rew*144",
+   "unit": "BTC",
+   "dec": 0,
+   "period": "2026-12-22",
+   "note": "At one block every ten minutes"
+  },
+  "secy": {
+   "name": "Yearly pay to miners at today’s price",
+   "f": "pday*now*365/1000000000",
+   "unit": "USD bn",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "infl": {
+   "name": "Yearly growth in the number of coins",
+   "f": "pday*365/(supn*1000000)*100",
+   "unit": "%",
+   "dec": 1,
+   "period": "2026-12-22"
+  },
+  "hpx": {
+   "name": "Miners’ daily income per unit of computing power",
+   "x": [
+    "2026-11-12",
+    "2026-12-12"
+   ],
+   "v": [
+    30.5,
+    22.67
+   ],
+   "unit": "USD",
+   "src": "hp",
+   "grade": "press",
+   "dec": 2,
+   "note": "Hashprice: dollars per petahash per second per day"
+  },
+  "hpn": {
+   "name": "Miners’ daily income per unit of computing power",
+   "f": "hpx[last]",
+   "unit": "USD",
+   "dec": 2,
+   "period": "2026-12-12"
+  },
+  "hpch": {
+   "name": "Change in that income in a month",
+   "f": "pct(hpx[last],hpx[first])",
+   "unit": "%",
+   "dec": 0
+  },
+  "df": {
+   "name": "Mining difficulty",
+   "x": [
+    "2025-10-29",
+    "2025-12-25",
+    "2026-06-14",
+    "2026-10-29",
+    "2026-12-12"
+   ],
+   "v": [
+    155.97,
+    148.26,
+    124.93,
+    148.36,
+    134.68
+   ],
+   "unit": "tn",
+   "src": [
+    "diff",
+    "hp"
+   ],
+   "grade": "press",
+   "dec": 1,
+   "note": "Selected dates only: records, lows and the latest resets"
+  },
+  "dfy": {
+   "name": "Difficulty, change in 2026",
+   "f": "pct(df[last],df[2025-12-25])",
+   "unit": "%",
+   "dec": 1
+  },
+  "kwh": {
+   "name": "Median power price paid by miners",
+   "v": 4.5,
+   "unit": "US cents",
+   "period": "2026 survey",
+   "src": "ccaf",
+   "grade": "reported",
+   "dec": 1,
+   "note": "Per kilowatt-hour"
+  },
+  "eff": {
+   "name": "Efficiency of a typical machine in the Cambridge study",
+   "v": 24,
+   "unit": "J/TH",
+   "period": "2026-10",
+   "src": "ccaf",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Joules per terahash; lower is better"
+  },
+  "mgn": {
+   "name": "Daily margin of that machine after power",
+   "f": "hpn-eff*24*kwh/100",
+   "unit": "USD",
+   "dec": 1,
+   "period": "2026-12-12",
+   "note": "Per petahash; ignores staff, rent, pool fees and the cost of the machine"
+  },
+  "fy": {
+   "name": "Fees paid by bitcoin users",
+   "x": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "v": [
+    15178,
+    1720,
+    912
+   ],
+   "unit": "BTC",
+   "src": "fees",
+   "grade": "press",
+   "dec": 0,
+   "note": "2026 runs to 17 November. Coin Metrics data"
+  },
+  "fsh": {
+   "name": "Fees as a share of miners’ income",
+   "v": 0.67,
+   "unit": "%",
+   "period": "90 days to 4 Oct 2026",
+   "src": "ccaf",
+   "grade": "reported",
+   "dec": 2
+  },
+  "subs": {
+   "name": "Miners’ yearly income from new coins",
+   "x": [
+    "Now",
+    "After 2028",
+    "After 2032",
+    "After 2036"
+   ],
+   "v": [
+    11.93,
+    5.96,
+    2.98,
+    1.49
+   ],
+   "unit": "USD bn",
+   "src": "ccaf",
+   "grade": "reported",
+   "dec": 1,
+   "note": "At the 2026 average price of USD 73,180 used by the Cambridge study"
+  },
+  "avgfee": {
+   "name": "Fee per payment needed to replace new coins",
+   "v": 76,
+   "unit": "USD",
+   "period": "2026-10",
+   "src": "ccaf",
+   "grade": "reported",
+   "dec": 0,
+   "note": "Cambridge estimate at 3,000 payments per block and a price of USD 73,180"
+  },
+  "optn": {
+   "name": "Options expiring on 25 December",
+   "v": 9.9,
+   "unit": "USD bn",
+   "period": "2026-12-22",
+   "src": "opt",
+   "grade": "press",
+   "dec": 1
+  },
+  "s1": {
+   "name": "Price",
+   "f": "rp*(1+b18/100)",
+   "unit": "USD",
+   "dec": 0,
+   "note": "Average cost less the deeper past shortfall"
+  },
+  "s2": {
+   "name": "Price",
+   "f": "now*1",
+   "unit": "USD",
+   "dec": 0
+  },
+  "s3": {
+   "name": "Price",
+   "f": "rp*1",
+   "unit": "USD",
+   "dec": 0
+  },
+  "s4": {
+   "name": "Price",
+   "f": "etfc*1",
+   "unit": "USD",
+   "dec": 0
+  },
+  "sc1": {
+   "name": "Change from 22 December",
+   "f": "pct(s1,now)",
+   "unit": "%",
+   "dec": 0
+  },
+  "sm1": {
+   "name": "Market value",
+   "f": "s1*supn/1000",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "sk1": {
+   "name": "Strategy’s coins and dollars, as a multiple of its claims",
+   "f": "(sh[last]*s1/1000000+usd)/claims",
+   "unit": "x",
+   "dec": 1
+  },
+  "sr1": {
+   "name": "Value of new coins per day",
+   "f": "pday*s1/1000000",
+   "unit": "USD m",
+   "dec": 1
+  },
+  "sh1": {
+   "name": "Margin of the typical mining machine per petahash per day",
+   "f": "hpn*s1/now-eff*24*kwh/100",
+   "unit": "USD",
+   "dec": 0
+  },
+  "sc2": {
+   "name": "Change from 22 December",
+   "f": "pct(s2,now)",
+   "unit": "%",
+   "dec": 0
+  },
+  "sm2": {
+   "name": "Market value",
+   "f": "s2*supn/1000",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "sk2": {
+   "name": "Strategy’s coins and dollars, as a multiple of its claims",
+   "f": "(sh[last]*s2/1000000+usd)/claims",
+   "unit": "x",
+   "dec": 1
+  },
+  "sr2": {
+   "name": "Value of new coins per day",
+   "f": "pday*s2/1000000",
+   "unit": "USD m",
+   "dec": 1
+  },
+  "sh2": {
+   "name": "Margin of the typical mining machine per petahash per day",
+   "f": "hpn*s2/now-eff*24*kwh/100",
+   "unit": "USD",
+   "dec": 0
+  },
+  "sc3": {
+   "name": "Change from 22 December",
+   "f": "pct(s3,now)",
+   "unit": "%",
+   "dec": 0
+  },
+  "sm3": {
+   "name": "Market value",
+   "f": "s3*supn/1000",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "sk3": {
+   "name": "Strategy’s coins and dollars, as a multiple of its claims",
+   "f": "(sh[last]*s3/1000000+usd)/claims",
+   "unit": "x",
+   "dec": 1
+  },
+  "sr3": {
+   "name": "Value of new coins per day",
+   "f": "pday*s3/1000000",
+   "unit": "USD m",
+   "dec": 1
+  },
+  "sh3": {
+   "name": "Margin of the typical mining machine per petahash per day",
+   "f": "hpn*s3/now-eff*24*kwh/100",
+   "unit": "USD",
+   "dec": 0
+  },
+  "sc4": {
+   "name": "Change from 22 December",
+   "f": "pct(s4,now)",
+   "unit": "%",
+   "dec": 0
+  },
+  "sm4": {
+   "name": "Market value",
+   "f": "s4*supn/1000",
+   "unit": "USD bn",
+   "dec": 0
+  },
+  "sk4": {
+   "name": "Strategy’s coins and dollars, as a multiple of its claims",
+   "f": "(sh[last]*s4/1000000+usd)/claims",
+   "unit": "x",
+   "dec": 1
+  },
+  "sr4": {
+   "name": "Value of new coins per day",
+   "f": "pday*s4/1000000",
+   "unit": "USD m",
+   "dec": 1
+  },
+  "sh4": {
+   "name": "Margin of the typical mining machine per petahash per day",
+   "f": "hpn*s4/now-eff*24*kwh/100",
+   "unit": "USD",
+   "dec": 0
+  }
+ },
+ "hero": {
+  "kicker": "Bitcoin in US dollars (BTC/USD)",
+  "headline": "One company bought more bitcoin than the world mined in 2026, and the price still fell {{ytd|abs0}}",
+  "lead": [
+   "Strategy, a listed software company turned bitcoin hoarder, added {{sadd}} coins this year. All the miners on earth produced {{mined}}. If scarcity alone set the price, bitcoin should have risen.",
+   "It fell from {{d25}} to {{now}} instead. The price moved with a different group, people who own bitcoin through ordinary US funds. In every month they put money in it rose, and in every month they took money out it fell. Then in December a warning about the mathematics behind digital signatures took away over a quarter in three days."
+  ],
+  "basis": "Bitcoin trades all day, every day. Prices are the 24:00 UTC close on 22 December 2026 unless a date is given. Fund flows run to 21 December and Strategy’s figures to 20 December.",
+  "chart": {
+   "type": "line",
+   "title": "Strategy kept its hoard while the price sank",
+   "sub": "Weekly close, USD, 2026",
+   "series": [
+    {
+     "ref": "pxw",
+     "name": "Bitcoin price"
+    }
+   ],
+   "events": [
+    {
+     "x": "2026-02-05",
+     "label": "Borrowed bets unwind"
+    },
+    {
+     "x": "2026-08-19",
+     "label": "US Treasury buyback news"
+    },
+    {
+     "x": "2026-12-02",
+     "label": "Cryptography warning"
+    }
+   ],
+   "panel2": {
+    "title": "Bitcoin held by Strategy, thousand coins",
+    "series": [
+     {
+      "ref": "sh",
+      "name": "Strategy"
+     }
+    ],
+    "kind": "line"
+   }
+  },
+  "figures": [
+   {
+    "label": "Bitcoin price",
+    "ref": "now",
+    "sub": "{{ytd}} this year",
+    "spark": "pxw"
+   },
+   {
+    "label": "From the highest price",
+    "ref": "fromath",
+    "sub": "{{ath}} on 6 October 2025"
+   },
+   {
+    "label": "Value of all bitcoin",
+    "ref": "mcnow",
+    "sub": "{{mcloss}} less than at the end of 2025"
+   },
+   {
+    "label": "Taken out of US funds",
+    "ref": "outabs",
+    "sub": "The first year of net withdrawals"
+   },
+   {
+    "label": "Bought by Strategy",
+    "ref": "sadd",
+    "sub": "Its average cost is {{savg}}",
+    "spark": "sh"
+   },
+   {
+    "label": "Newly mined",
+    "ref": "mined",
+    "sub": "In 2026 so far"
+   },
+   {
+    "label": "Average price all holders paid",
+    "ref": "rp",
+    "sub": "The market is {{under|abs}} below it"
+   },
+   {
+    "label": "3-month US Treasury yield",
+    "ref": "t3",
+    "sub": "Bitcoin pays no interest"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "what",
+   "nav": "What it is",
+   "title": "A fixed supply of coins with nothing underneath but demand",
+   "lead": [
+    "Bitcoin is a public list of who owns which coin, kept by thousands of computers. No company stands behind it. It pays no interest, dividend or rent, so a holder gains only if somebody later pays more. People hold it as a store of value outside governments, as a bet, or, less often, to move money."
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "text": [
+      "The software caps supply at {{capm}} coins. Only {{unmsh}} of that is still to come, and new coins now add {{infl}} a year. That is why news about supply rarely moves the price.",
+      "US funds and US listed companies together hold about {{big}} of the coins that exist. Satoshi Nakamoto, the unknown inventor, is thought to own a further {{satm}} coins that have never moved [[qexp]]. The large grey area is everyone else: exchanges’ customers, individuals, foreign companies, other governments, and coins whose passwords are lost. Nobody can count that last group."
+     ],
+     "chart": {
+      "type": "waffle",
+      "title": "Most coins sit with holders nobody can name",
+      "sub": "Each of the 1,000 squares is 21,000 bitcoin",
+      "whole": "cap",
+      "parts": [
+       {
+        "label": "US spot funds",
+        "ref": "etf"
+       },
+       {
+        "label": "Strategy",
+        "ref": "shn"
+       },
+       {
+        "label": "Other US listed companies",
+        "ref": "othpub"
+       },
+       {
+        "label": "US government",
+        "ref": "usgov"
+       },
+       {
+        "label": "Probably Satoshi",
+        "ref": "sat"
+       },
+       {
+        "label": "Not yet mined",
+        "ref": "unm"
+       }
+      ],
+      "rest": "Everyone else, and lost coins",
+      "unit_name": "squares"
+     }
+    },
+    {
+     "type": "timeline",
+     "title": "Fifteen months from record to scare",
+     "items": [
+      {
+       "date": "2025-10-06",
+       "title": "The record",
+       "text": "Bitcoin trades at {{ath}}. Four days later a US tariff threat against China sets off the largest wave of forced selling crypto had seen [[tar]]."
+      },
+      {
+       "date": "2026-05-31",
+       "title": "Strategy’s buying nearly stops",
+       "text": "It holds {{sh[2026-05-31]}} coins, having added {{saddearly}} since January."
+      },
+      {
+       "date": "2026-08-19",
+       "title": "A rally out of nowhere",
+       "text": "The US Treasury says it will buy back more long-dated debt, and traders betting against bitcoin are squeezed out [[aug]]."
+      },
+      {
+       "date": "2026-09-16",
+       "title": "US rates go up",
+       "text": "The Federal Reserve raises rates [[fed09]] and does so again on 9 December [[fed12]]."
+      },
+      {
+       "date": "2026-12-02",
+       "title": "The cryptography warning",
+       "text": "US security agencies urge faster upgrades to encryption, while saying there is no immediate and widespread threat [[wh]].",
+       "big": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "nav": "The fall",
+   "title": "Five falls and two rallies, with fund money moving the same way each time",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "How did {{pk|0}} become {{now|0}}?",
+     "short": "In seven moves: five falls and two rallies, each with its own setting.",
+     "text": [
+      "The first {{ph1|abs}} went in late 2025, after tariff news hit traders who had borrowed heavily. In early 2026 more of those borrowed positions were closed, which VanEck called a rapid unwind and not one single shock [[ve]]. May and June brought heavy fund withdrawals, with analysts blaming high rates and money moving into the SpaceX share sale [[jun]].",
+      "Autumn took back the entire summer rally. The Fed was raising rates, technology shares slid, and Nvidia’s chief executive resigned on 12 November [[nov]], only to return within two weeks [[gn47]]. December’s drop came from inside crypto. The labels are ours: they name the main event of each period and do not prove it caused the whole move."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "bridge",
+      "title": "Two rallies, five falls",
+      "sub": "USD per bitcoin, closing prices",
+      "start": {
+       "label": "6 Oct 2025",
+       "ref": "pk"
+      },
+      "steps": [
+       {
+        "label": "Tariff shock, Oct to Dec",
+        "ref": "ph1"
+       },
+       {
+        "label": "Borrowed bets unwound, Jan to Feb",
+        "ref": "ph2"
+       },
+       {
+        "label": "Spring recovery",
+        "ref": "ph3"
+       },
+       {
+        "label": "Fund withdrawals, May to Jun",
+        "ref": "ph4"
+       },
+       {
+        "label": "Summer rally",
+        "ref": "ph5"
+       },
+       {
+        "label": "Rates and AI scare, Oct to Nov",
+        "ref": "ph6"
+       },
+       {
+        "label": "Cryptography scare, Dec",
+        "ref": "ph7"
+       }
+      ],
+      "end": {
+       "label": "22 Dec 2026",
+       "ref": "now"
+      }
+     }
+    },
+    {
+     "type": "table",
+     "title": "The seven swings with fund flows beside them",
+     "sub": "Fund flows cover whole calendar months",
+     "cols": [
+      "Price change",
+      "Fund flow"
+     ],
+     "collapsed": false,
+     "rows": [
+      {
+       "label": "October to December 2025",
+       "v": [
+        "pp1",
+        "f1"
+       ]
+      },
+      {
+       "label": "January to February 2026",
+       "v": [
+        "pp2",
+        "f2"
+       ]
+      },
+      {
+       "label": "March to April",
+       "v": [
+        "pp3",
+        "f3"
+       ]
+      },
+      {
+       "label": "May to June",
+       "v": [
+        "pp4",
+        "f4"
+       ]
+      },
+      {
+       "label": "July to September",
+       "v": [
+        "pp5",
+        "f5"
+       ]
+      },
+      {
+       "label": "October to November",
+       "v": [
+        "pp6",
+        "f6"
+       ]
+      },
+      {
+       "label": "December to date",
+       "v": [
+        "pp7",
+        "f7"
+       ]
+      }
+     ],
+     "note": "The first row’s price change starts at the 6 October record, while its flow covers all of October."
+    },
+    {
+     "type": "question",
+     "q": "Do fund flows really move the price?",
+     "short": "They move together closely. Which one leads is not settled.",
+     "text": [
+      "US spot funds hold real bitcoin and issue shares on the stock exchange. When investors sell the shares, the fund sells coins. In every month of 2026 the two had the same sign. The link between their sizes was {{cr_f}} on a scale where one is perfect. For US shares it was {{cr_s}}.",
+      "Each billion dollars of flow went with a price move of about {{slope}}. That describes a pattern. It is far too large to be the push of the money itself, since {{outabs}} left the funds while {{mcloss}} of market value vanished. Investors also sell because the price is falling, so part of the link runs backwards. In coins, the funds sold about {{cq12}} coins over twelve months [[cq]], fewer than Strategy bought."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "scatter",
+       "title": "Good months for funds were good months for bitcoin",
+       "sub": "Each dot is a month of 2026",
+       "x_name": "Net flow into US funds, USD bn",
+       "y_name": "Price change in the month",
+       "zero": true,
+       "points": [
+        {
+         "label": "Jan",
+         "x": "fl26[2026-01]",
+         "y": "ret[2026-01]",
+         "highlight": false
+        },
+        {
+         "label": "Feb",
+         "x": "fl26[2026-02]",
+         "y": "ret[2026-02]",
+         "highlight": false
+        },
+        {
+         "label": "Mar",
+         "x": "fl26[2026-03]",
+         "y": "ret[2026-03]",
+         "highlight": false
+        },
+        {
+         "label": "Apr",
+         "x": "fl26[2026-04]",
+         "y": "ret[2026-04]",
+         "highlight": false
+        },
+        {
+         "label": "May",
+         "x": "fl26[2026-05]",
+         "y": "ret[2026-05]",
+         "highlight": false
+        },
+        {
+         "label": "Jun",
+         "x": "fl26[2026-06]",
+         "y": "ret[2026-06]",
+         "highlight": false
+        },
+        {
+         "label": "Jul",
+         "x": "fl26[2026-07]",
+         "y": "ret[2026-07]",
+         "highlight": false
+        },
+        {
+         "label": "Aug",
+         "x": "fl26[2026-08]",
+         "y": "ret[2026-08]",
+         "highlight": false
+        },
+        {
+         "label": "Sep",
+         "x": "fl26[2026-09]",
+         "y": "ret[2026-09]",
+         "highlight": false
+        },
+        {
+         "label": "Oct",
+         "x": "fl26[2026-10]",
+         "y": "ret[2026-10]",
+         "highlight": false
+        },
+        {
+         "label": "Nov",
+         "x": "fl26[2026-11]",
+         "y": "ret[2026-11]",
+         "highlight": true
+        },
+        {
+         "label": "Dec",
+         "x": "fl26[2026-12]",
+         "y": "ret[2026-12]",
+         "highlight": true
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "title": "After two years of buying, fund investors turned sellers",
+       "sub": "Net flow into US spot bitcoin funds by month, USD bn",
+       "series": [
+        {
+         "ref": "fl"
+        }
+       ],
+       "highlight": [
+        "2026-06",
+        "2026-11"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Market value explains the odd arithmetic. It multiplies the last traded price by every coin, including those that have not moved for ten years. When a few sellers accept a lower price, all {{supn}} coins are marked down with them. In 2026 about {{ratio}} of value disappeared for each dollar withdrawn from the funds."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "nav": "Strategy",
+   "title": "The biggest buyer had all but stopped months before the crash",
+   "lead": [
+    "Strategy sells its own shares and high-yield preferred shares, and buys bitcoin with the proceeds. It holds {{shn}} coins, or {{sshare}} of the total, bought at an average of {{savg}}. At the current price that is a paper loss of about {{sloss}}."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did so much buying fail to hold the price up?",
+     "short": "The buying was early, and it followed its own timetable.",
+     "text": [
+      "In three of this year’s four quarters the price went the same way as the coins held by the iShares fund, the largest in the US. The first quarter was the exception. Strategy bought in all four, and the price fell in three. It bought {{dsh[Q2 2026]}} coins in the second quarter and the price fell {{rq[Q2 2026]|abs}}. It added only {{dsh[Q3 2026]}} in the third and the price rose {{rq[Q3 2026]|abs}}.",
+      "Of this year’s net purchases, {{saddearly}} coins came by the end of May and just {{saddlate}} since. From June it built up a dollar reserve instead, which grew from {{res0}} in May to {{res1}} by the end of August [[s8k_list]]. A buyer that has nearly stopped cannot support a price. Even at full speed it was a small part of trading: {{sspent}} over the year, against {{dvol}} of bitcoin futures and similar contracts changing hands in a single day in late December."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "grouped",
+       "title": "Strategy bought every quarter while the big fund came and went",
+       "sub": "Change in bitcoin held during each quarter of 2026, thousand coins",
+       "series": [
+        {
+         "ref": "dsh",
+         "name": "Strategy"
+        },
+        {
+         "ref": "dib",
+         "name": "iShares fund"
+        },
+        {
+         "ref": "dmi",
+         "name": "Newly mined",
+         "muted": true
+        }
+       ],
+       "note": "The fourth quarter runs to 20 to 22 December."
+      },
+      {
+       "type": "column",
+       "title": "Bitcoin’s price change in the same quarters",
+       "sub": "Per cent",
+       "series": [
+        {
+         "ref": "rq"
+        }
+       ],
+       "highlight": [
+        "Q3 2026"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Where does Strategy’s money go now?",
+     "short": "Mostly into propping up its own preferred shares.",
+     "text": [
+      "One of its preferred shares, STRC, is designed to trade near a hundred dollars and pays {{strcr}} a year. If it slips, investors doubt the model. Over eight weeks the company spent {{w_s}} buying STRC back and {{w_b}} on bitcoin. The average price it paid for STRC still slid from {{strcpx0}} to {{strcpx}}.",
+      "It pays for this by selling ordinary shares. In the week to 20 December it raised {{atm}} at about {{atmpx}} each [[s8k_dec21]], against a share price of {{mstr_oct}} in October. MSCI had also dropped the company from its indexes at the end of November, which JPMorgan, judging an earlier draft of the rule, thought could force {{msci}} of selling [[msci]]."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "grouped",
+       "title": "Buybacks take several times what bitcoin gets",
+       "sub": "USD m, week ending",
+       "series": [
+        {
+         "ref": "wstrc",
+         "name": "STRC buybacks"
+        },
+        {
+         "ref": "wbtc",
+         "name": "Bitcoin purchases"
+        }
+       ]
+      },
+      {
+       "type": "split",
+       "title": "Half of last week’s new money bought back STRC",
+       "sub": "Use of USD raised by selling ordinary shares, 14 to 20 December",
+       "whole": "atm",
+       "parts": [
+        {
+         "label": "STRC buyback",
+         "ref": "atm_s"
+        },
+        {
+         "label": "Bitcoin",
+         "ref": "atm_b"
+        }
+       ],
+       "rest": "Kept as cash"
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Will Strategy be forced to sell?",
+     "short": "Not soon, on its published figures.",
+     "text": [
+      "The common fear is a margin call: price falls, lender seizes coins. The convertible notes in its filings work differently. Holders can demand their money back only on set dates, starting in September 2027 [[sdeck]]. The company also has {{usd}} in dollars to cover dividends and interest.",
+      "We estimate that bitcoin would have to drop to about {{be}}, a further {{befall|abs}}, before its coins and cash no longer covered its debt and preferred shares. It did sell {{ssoldt}} between May and August by choice, partly to buy back STRC [[s8k_list]], so “never sells” is no longer true. We would be wrong if share sales dried up, because the dollar reserve would then drain."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "column",
+      "title": "The first real repayment test is in 2027, the big one in 2028",
+      "sub": "Convertible notes by the first year holders can ask for cash, USD m",
+      "series": [
+       {
+        "ref": "put"
+       }
+      ],
+      "highlight": [
+       "2028"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "december",
+   "nav": "December",
+   "title": "December’s crash was about trust in the code",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Why did it fall {{crash3|abs}} in three days?",
+     "short": "A warning about cryptography met a crowd of borrowed bets.",
+     "text": [
+      "On 2 December three US agencies said new AI models had made advances with implications for cryptography, and asked everyone to upgrade faster [[wh]]. Bitcoin ownership rests on digital signatures. If those could be forged, coins could be stolen. The statement saw no immediate and widespread threat, but it did not name the systems affected [[gn49]].",
+      "Traders then made it worse. On Binance the share of accounts betting on a rise went from {{lg0}} on Tuesday to {{lg1}} by Friday as people borrowed to buy the dip [[lev]]. When the price kept falling, exchanges closed those bets automatically. Shares barely moved in those days, and ether fell less than bitcoin [[gn49]], which argues against rates as the cause."
+     ],
+     "sure": "likely",
+     "chart": {
+      "type": "line",
+      "title": "Three days broke a floor that had held since 2024",
+      "sub": "Daily close, USD, Crypto.com Exchange",
+      "series": [
+       {
+        "ref": "pxd",
+        "name": "Bitcoin"
+       }
+      ],
+      "events": [
+       {
+        "x": "2026-12-02",
+        "label": "Agencies’ statement"
+       },
+       {
+        "x": "2026-12-09",
+        "label": "Fed raises rates"
+       }
+      ],
+      "refs": [
+       {
+        "ref": "rp",
+        "label": "Average cost of all coins"
+       }
+      ]
+     }
+    },
+    {
+     "type": "prose",
+     "text": [
+      "A rough check supports that reading. Given the {{fl26[last]|abs}} that left the funds in December, this year’s pattern would point to a fall of about {{decfit|abs}}. The price is down {{decact|abs}}. The gap is our crude estimate of what the scare added, and it rests on only twelve months."
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Did the oldest holders panic?",
+     "short": "They moved coins, but few of them sold.",
+     "text": [
+      "Glassnode, which tracks coins on the public ledger, counted {{old}} coins held for over five years moving in the crash week. Most of that was owners shifting coins to safer addresses, mostly Binance reorganising its storage. Only {{oldch}} changed hands. Among coins held between six months and five years, {{midch}} did.",
+      "The sellers were mainly people who bought between late 2024 and late 2025, at higher prices. Holders of all ages locked in {{rl}} of losses in seven days, the largest dollar amount on record, though smaller than past panics relative to the market [[gn49]]."
+     ],
+     "sure": "firm",
+     "chart": {
+      "type": "bridge",
+      "title": "Most old coins that moved stayed with the same owner",
+      "sub": "Coins older than five years, thousand BTC, crash week",
+      "start": {
+       "label": "Moved",
+       "ref": "old"
+      },
+      "steps": [
+       {
+        "label": "Same owner, new wallet",
+        "ref": "oldneg"
+       }
+      ],
+      "end": {
+       "label": "Changed owner",
+       "ref": "oldch"
+      }
+     }
+    },
+    {
+     "type": "chart",
+     "flip": true,
+     "text": [
+      "About {{exqs}} of coins sit at addresses where the public key is already visible, the piece a future quantum computer would need [[qexp]]. Exchanges can move theirs in days. The coins thought to be Satoshi’s cannot be moved by anyone else, and whether to freeze them is a political fight with no referee.",
+      "Nine leading developers have promised draft proposals for new signatures by the end of January 2027 [[devs]]. They gave no date for switching them on."
+     ],
+     "chart": {
+      "type": "split",
+      "title": "A third of all bitcoin has its public key on show",
+      "sub": "Share of coins in existence",
+      "whole": "allk",
+      "parts": [
+       {
+        "label": "Exchanges",
+        "ref": "exq_x"
+       },
+       {
+        "label": "Probably Satoshi",
+        "ref": "sat"
+       },
+       {
+        "label": "Other exposed coins",
+        "ref": "exq_o"
+       }
+      ],
+      "rest": "Not exposed"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outside",
+   "nav": "Rates and shares",
+   "title": "Higher rates hurt, yet they cannot explain the timing",
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Is this simply what 5% yields do to an asset that pays nothing?",
+     "short": "Partly at best. Bitcoin’s best months came while yields were climbing.",
+     "text": [
+      "A US Treasury bill pays {{t3}} and the 10-year bond {{t10}}. After expected inflation the 10-year yield is {{tr}}. Giving that up to hold bitcoin costs more than it did a year ago, and Glassnode calls the rising price of money the main pressure on the coin [[gn50]].",
+      "The dates fit poorly, though. From July to September the inflation-adjusted yield rose from {{ry[2026-07]}} to {{ry[2026-09]}}, and bitcoin gained {{augsep}} between the end of July and the end of September. A rates story needs the two to move in opposite directions month by month. This year the link was {{cr_r|+}}, which has the wrong sign."
+     ],
+     "sure": "open",
+     "chart": {
+      "type": "line",
+      "title": "Bitcoin rallied straight through the summer rise in yields",
+      "sub": "Month-end price, USD",
+      "series": [
+       {
+        "ref": "px",
+        "name": "Bitcoin"
+       }
+      ],
+      "bands": [
+       {
+        "from": "2026-07",
+        "to": "2026-09",
+        "label": "Both rise"
+       }
+      ],
+      "panel2": {
+       "title": "10-year US yield after expected inflation, monthly average",
+       "series": [
+        {
+         "ref": "ry",
+         "name": "Real yield"
+        }
+       ],
+       "kind": "line"
+      }
+     }
+    },
+    {
+     "type": "prose",
+     "text": [
+      "Shares give a similar warning against simple stories. Over the year as a whole they went one way and bitcoin the other. In shorter windows the two can look tightly tied."
+     ]
+    },
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "line",
+       "title": "US shares ended higher and bitcoin nearly halved",
+       "sub": "End of 2025 = 100",
+       "series": [
+        {
+         "ref": "bi",
+         "name": "Bitcoin"
+        },
+        {
+         "ref": "si",
+         "name": "S&P 500",
+         "muted": true
+        }
+       ]
+      },
+      {
+       "type": "grouped",
+       "title": "The tie to shares depends on the window you choose",
+       "sub": "Correlation of the total crypto market with each asset, to 23 December",
+       "series": [
+        {
+         "ref": "k_s",
+         "name": "US shares"
+        },
+        {
+         "ref": "k_g",
+         "name": "Gold"
+        }
+       ],
+       "note": "One means moving in step, zero no link, minus one opposite. Based on five-minute changes."
+      }
+     ]
+    },
+    {
+     "type": "channels",
+     "title": "Ways the outside world reaches the price",
+     "items": [
+      {
+       "effect": "hurts",
+       "title": "Cash pays well",
+       "text": "Bills at {{t3}} give savers a safe rival to a coin with no yield."
+      },
+      {
+       "effect": "mixed",
+       "title": "Technology shares",
+       "text": "On bad days bitcoin fell about as much as the Nasdaq, and on good days it rose about {{n_up}} as much [[gn51]]."
+      },
+      {
+       "effect": "hurts",
+       "title": "Fewer dollars inside crypto",
+       "text": "The two largest dollar tokens shrank by about {{usdt}} in a month [[gn51]]. They are the cash of crypto markets."
+      },
+      {
+       "effect": "later",
+       "title": "US law",
+       "text": "A bill to set market rules failed a Senate vote on 15 September and lapses on 3 January 2027 unless passed [[clar]]."
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "text": [
+      "Open bets in crypto futures shrank by {{oich|abs}} in a year, measured in dollars. Part of that is simply the lower price. Counted in bitcoin, open bets were {{oib}} higher four days after December’s crash, whereas in the past six crashes the middle case was a fall of {{oib_m|abs}} [[gn49]]. The borrowed money that magnified the fall had not left."
+     ],
+     "chart": {
+      "type": "line",
+      "title": "The betting pool in crypto has shrunk by well over half",
+      "sub": "Open futures positions, all crypto assets, USD bn",
+      "series": [
+       {
+        "ref": "oi",
+        "name": "Open positions"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "miners",
+   "nav": "Miners and fees",
+   "title": "Miners earn less, and users pay almost nothing to be protected",
+   "lead": [
+    "Miners run the machines that secure the ledger. They are paid in new coins, {{rew}} for each block, plus the fees users attach to payments. In April 2024 the number of new coins was halved, as the software does roughly every four years."
+   ],
+   "blocks": [
+    {
+     "type": "question",
+     "q": "Can miners live on this price?",
+     "short": "Those with old machines or dear power cannot.",
+     "text": [
+      "Income for a fixed amount of computing power fell {{hpch|abs}} in a month to {{hpn}} a day. Cambridge researchers report that the median miner pays {{kwh}} for a unit of electricity [[ccaf]]. On our arithmetic a machine of {{eff}} makes {{mgn}} a day per petahash at that price, a loss even before staff and rent.",
+      "Some machines have been switched off, so difficulty, the software’s measure of competition, is down {{dfy|abs}} this year. It is on course for its first fall over a calendar year [[diff]]. Listed miners sell coins and turn to data centres: MARA sold {{marab}} coins after September [[mara]] and CleanSpark {{clskb}} [[clsk]]."
+     ],
+     "sure": "likely",
+     "charts": [
+      {
+       "type": "heatmap",
+       "title": "Only efficient machines with cheap power still earn",
+       "sub": "Daily margin after electricity, USD per petahash, at December’s income",
+       "rows": {
+        "name": "Machine, joules per terahash",
+        "values": [
+         15,
+         18,
+         21,
+         24,
+         30
+        ]
+       },
+       "cols": {
+        "name": "Power price, US cents per kWh",
+        "values": [
+         3,
+         4,
+         5,
+         6,
+         7
+        ]
+       },
+       "f": "hpn - row*24*col/100",
+       "unit": "USD",
+       "dec": 0,
+       "diverging": true,
+       "mid": 0,
+       "note": "Our model. Rows and columns are assumptions. It leaves out staff, rent, pool fees and the price of the machine."
+      },
+      {
+       "type": "column",
+       "title": "Difficulty is on course for its first yearly fall",
+       "sub": "Trillion, on selected dates",
+       "rows": [
+        {
+         "label": "Oct 2025 record",
+         "v": "df[2025-10-29]"
+        },
+        {
+         "label": "End 2025",
+         "v": "df[2025-12-25]"
+        },
+        {
+         "label": "June low",
+         "v": "df[2026-06-14]"
+        },
+        {
+         "label": "Late Oct",
+         "v": "df[2026-10-29]"
+        },
+        {
+         "label": "12 Dec",
+         "v": "df[2026-12-12]",
+         "highlight": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "What happens when the new coins run out?",
+     "short": "The network must live on fees, and today they cover under one per cent.",
+     "text": [
+      "Users paid {{fy[2024]}} in fees in 2024 and {{fy[2025]}} in 2025. Fees made up {{fsh}} of miners’ income in the three months to early October [[ccaf]]. New coins pay for the rest, worth about {{secy}} a year at the current price, and their number halves again around 2028.",
+      "Security here means the cost of outvoting honest miners. If miners are paid less, attacking gets cheaper unless the price or fees rise. Cambridge puts the average fee needed to replace new coins at about {{avgfee}} per payment. This is a slow problem, and we have seen no evidence that it drove this year’s price."
+     ],
+     "sure": "firm",
+     "charts": [
+      {
+       "type": "column",
+       "title": "Users’ fees have dried up",
+       "sub": "BTC a year; 2026 to 17 November",
+       "series": [
+        {
+         "ref": "fy"
+        }
+       ],
+       "highlight": [
+        "2026"
+       ]
+      },
+      {
+       "type": "column",
+       "title": "Pay to miners halves on a fixed timetable",
+       "sub": "Yearly value of new coins at the 2026 average price, USD bn",
+       "series": [
+        {
+         "ref": "subs"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "nav": "The price",
+   "title": "Below what holders paid, though earlier busts went deeper",
+   "lead": [
+    "Bitcoin has no profit to value it by. The nearest substitute is what its owners paid. Glassnode adds up each coin at the price when it last moved and gets an average of {{rp}} [[gn50]]. The market stands at {{mvrv}} that figure."
+   ],
+   "blocks": [
+    {
+     "type": "charts",
+     "items": [
+      {
+       "type": "bar",
+       "title": "Fund investors and Strategy are deepest under water",
+       "sub": "Average cost by group, USD per bitcoin",
+       "rows": [
+        {
+         "label": "US fund investors (Oct)",
+         "v": "etfc"
+        },
+        {
+         "label": "Strategy",
+         "v": "savg"
+        },
+        {
+         "label": "Bought within 155 days",
+         "v": "sth"
+        },
+        {
+         "label": "All coins",
+         "v": "rp"
+        },
+        {
+         "label": "Older coins",
+         "v": "lth"
+        }
+       ],
+       "refs": [
+        {
+         "ref": "now",
+         "label": "Price now"
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "title": "Each great fall has been a little smaller",
+       "sub": "From highest to lowest daily close",
+       "rows": [
+        {
+         "label": "2013 to 2015",
+         "v": "c13"
+        },
+        {
+         "label": "2017 to 2018",
+         "v": "c17"
+        },
+        {
+         "label": "2021 to 2022",
+         "v": "c21"
+        },
+        {
+         "label": "2025 to 2026",
+         "v": "c25",
+         "highlight": true
+        }
+       ],
+       "note": "The latest low is the 5 December close. It may not be the last."
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "q": "Is it cheap?",
+     "short": "Cheaper than what holders paid, but not at the depth where past falls ended.",
+     "text": [
+      "The last two bear markets went {{b18|abs}} and {{b22|abs}} below the average cost of all coins [[gn50]]. It closed {{under|abs}} below on 22 December. Two cycles, both before funds existed, make a yardstick and no rule.",
+      "For the current price to be fair, two things need to hold. New buyers must accept a coin with no income while cash pays {{t3}}, and they must trust that its signatures can be replaced in time. Gold, the older asset without a yield, also fell over the past year, by {{gold|abs}}."
+     ],
+     "sure": "open"
+    },
+    {
+     "type": "compare",
+     "title": "Bitcoin beside the alternatives",
+     "entities": [
+      "Bitcoin",
+      "Gold",
+      "US shares",
+      "3-month Treasury"
+     ],
+     "focus": "Bitcoin",
+     "rows": [
+      {
+       "label": "Change over one year",
+       "basis": "to 23 December 2026",
+       "v": [
+        "btc1y",
+        "gold",
+        "spy",
+        null
+       ],
+       "best": "high"
+      },
+      {
+       "label": "Yearly income",
+       "basis": "before tax",
+       "v": [
+        "text:None",
+        "text:None",
+        "text:Dividends",
+        "t3"
+       ]
+      },
+      {
+       "label": "What gives it value",
+       "v": [
+        "text:Belief that others will want it",
+        "text:Scarcity, jewellery, central banks",
+        "text:Company profits",
+        "text:US government promise"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "text": [
+      "Big institutions still own a minority of the fund shares. They held {{h_sh}} at the end of September, a record at the time, and advisers were the largest group among them [[cs13f]]. The rest belongs to smaller investors. Filings for the end of December, due by mid-February, will show who left."
+     ],
+     "chart": {
+      "type": "split",
+      "title": "Three quarters of fund holdings belong to small investors and others",
+      "sub": "Bitcoin in US funds at 30 September 2026",
+      "whole": "h_all",
+      "parts": [
+       {
+        "label": "Investment advisers",
+        "ref": "h_adv"
+       },
+       {
+        "label": "Banks",
+        "ref": "h_bank"
+       },
+       {
+        "label": "Hedge funds",
+        "ref": "h_hf"
+       },
+       {
+        "label": "Other institutions",
+        "ref": "h_oth"
+       }
+      ],
+      "rest": "Not reported by large institutions"
+     }
+    }
+   ]
+  },
+  {
+   "id": "paths",
+   "nav": "Scenarios",
+   "title": "What a few price levels would mean for those who depend on it",
+   "blocks": [
+    {
+     "type": "scenario",
+     "title": "Four prices and their consequences",
+     "sub": "Reference points from past behaviour. None is a forecast",
+     "cols": [
+      "Past-bust depth",
+      "Today",
+      "Average holder breaks even",
+      "Average fund buyer breaks even"
+     ],
+     "base": "Today",
+     "rows": [
+      {
+       "label": "Price",
+       "v": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+       ],
+       "bold": true
+      },
+      {
+       "label": "Change from today",
+       "v": [
+        "sc1",
+        "sc2",
+        "sc3",
+        "sc4"
+       ]
+      },
+      {
+       "label": "Value of all bitcoin",
+       "v": [
+        "sm1",
+        "sm2",
+        "sm3",
+        "sm4"
+       ]
+      },
+      {
+       "label": "Strategy’s assets against its claims",
+       "v": [
+        "sk1",
+        "sk2",
+        "sk3",
+        "sk4"
+       ]
+      },
+      {
+       "label": "New coins per day",
+       "v": [
+        "sr1",
+        "sr2",
+        "sr3",
+        "sr4"
+       ]
+      },
+      {
+       "label": "Typical miner’s margin per petahash",
+       "v": [
+        "sh1",
+        "sh2",
+        "sh3",
+        "sh4"
+       ]
+      }
+     ],
+     "assumptions": [
+      "The first column takes the average cost of {{rp}} and applies the deeper of the two shortfalls Glassnode cites, {{b18}}.",
+      "Strategy keeps {{shn}} coins, {{usd}} in dollars and about {{claims}} of debt and preferred shares.",
+      "Mining competition stays at mid-December’s level. In reality machines would switch off or on and soften the change."
+     ],
+     "note": "Strategy’s claims are our estimate from its October presentation less later buybacks."
+    },
+    {
+     "type": "columns",
+     "title": "Two honest readings of the same facts",
+     "cols": [
+      {
+       "title": "Reasons the worst may be past",
+       "items": [
+        "The oldest holders kept their coins through the scare.",
+        "The price is already below the average cost of all coins, as at earlier turning points.",
+        "Strategy has dollars in hand and no note that can be handed back before September 2027."
+       ]
+      },
+      {
+       "title": "Reasons to doubt it",
+       "items": [
+        "Fund investors were still withdrawing in the week of 21 December.",
+        "Open bets counted in bitcoin did not fall after the crash.",
+        "The signature upgrade has no launch date."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks",
+   "title": "The code worries us most, and fund selling is the likeliest trouble",
+   "blocks": [
+    {
+     "type": "risks",
+     "items": [
+      {
+       "title": "A named weakness in bitcoin’s signatures",
+       "odds": "low",
+       "impact": "high",
+       "path": "Researchers publish an attack that works on the type of key bitcoin uses, before a replacement exists. Exposed coins could be stolen and trust would go first.",
+       "size": "About {{exqm}} coins, {{exqs}} of the total, have visible keys [[qexp]]. The mere hint in December cost {{crash3|abs}} in three days.",
+       "trigger": "A paper or agency notice that names elliptic-curve keys, or late January passing with no draft from the developers.",
+       "date": "2027-01-31"
+      },
+      {
+       "title": "Fund investors keep leaving",
+       "odds": "high",
+       "impact": "medium",
+       "path": "Holders with an average cost near {{etfc}} give up, the funds sell coins, and the lower price brings more withdrawals.",
+       "size": "At this year’s pattern, another month like November, with {{novout}} withdrawn, would go with a fall of roughly a quarter.",
+       "trigger": "Weekly net outflows that stay negative through January."
+      },
+      {
+       "title": "Strategy’s share sales dry up",
+       "odds": "medium",
+       "impact": "high",
+       "path": "Its share price falls further, new shares raise less, and it uses the dollar reserve or sells bitcoin to pay dividends and support STRC.",
+       "size": "It holds {{sshare}} of all coins. Eight weeks of STRC support cost {{w_s}}, against {{usd}} of dollars in hand.",
+       "trigger": "A Monday filing that shows bitcoin sold or the reserve falling quickly.",
+       "date": "2027-09-15"
+      },
+      {
+       "title": "More rate rises than expected",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "Inflation stays high, the Fed raises again, and cash pays more while technology shares fall.",
+       "size": "We cannot size it. The usual rule would be a fall in price as yields rise, yet this year’s link was {{cr_r|+}}.",
+       "trigger": "The meeting on 26 and 27 January 2027 [[fomc]].",
+       "date": "2027-01-27"
+      },
+      {
+       "title": "Our own reading is wrong",
+       "odds": "medium",
+       "impact": "medium",
+       "path": "Flows and price may both follow something we have not measured, such as large private sellers or a general loss of interest.",
+       "size": "The link of {{cr_f}} rests on twelve monthly points, so a couple of odd months would weaken it a good deal.",
+       "trigger": "Two months in which funds take in money and the price still falls."
+      }
+     ]
+    },
+    {
+     "type": "watch",
+     "title": "What comes next on the calendar",
+     "items": [
+      {
+       "date": "2026-12-25",
+       "title": "Options expiry",
+       "text": "About {{optn}} of bitcoin options run out at 08:00 UTC [[opt]]. Thin holiday trading can exaggerate moves."
+      },
+      {
+       "date": "2027-01-03",
+       "title": "The US Congress ends",
+       "text": "The market-rules bill dies if it has not passed [[clar]]."
+      },
+      {
+       "date": "2027-01-27",
+       "title": "Federal Reserve decision",
+       "text": "The policy range is now {{ff0|bare}} to {{ff}}."
+      },
+      {
+       "date": "2027-01-31",
+       "title": "Draft of new signatures",
+       "text": "The developers’ own target. A delay would matter more than the details."
+      },
+      {
+       "when": "Mid-February 2027",
+       "title": "Large investors report holdings",
+       "text": "The first look at which institutions sold in the fourth quarter."
+      },
+      {
+       "date": "2027-09-15",
+       "title": "First date Strategy’s note holders can ask for cash",
+       "text": "They can hand back {{put[2027]}} of notes [[sdeck]]."
+      }
+     ]
+    },
+    {
+     "type": "sure",
+     "groups": [
+      {
+       "level": "firm",
+       "items": [
+        "Strategy’s coins, costs and cash, and the iShares fund’s quarter-end holdings, come from regulatory filings.",
+        "Strategy’s net purchases beat new supply in 2026, about {{smult}} as much."
+       ]
+      },
+      {
+       "level": "likely",
+       "items": [
+        "Fund flows and the price moved together this year. How much of that is cause is our judgement.",
+        "December’s crash began with the cryptography warning and was magnified by borrowed bets."
+       ]
+      },
+      {
+       "level": "open",
+       "items": [
+        "How much rates mattered. The monthly data do not show it.",
+        "Who sold off the public record: private holders and exchanges’ customers do not report.",
+        "Fund flows, fees, hashprice and difficulty come from data sites and the press, since we found no official table. Sites also disagree on the total value held by the funds, so we use coin counts."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "nav": "Tables",
+   "title": "The monthly record behind the argument",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Month by month",
+     "sub": "Month-end price and market value; December to 22 December, flows to 21 December",
+     "cols": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+     ],
+     "rows": [
+      {
+       "label": "Bitcoin price, USD",
+       "ref": "px",
+       "bold": true
+      },
+      {
+       "label": "Change in the month",
+       "ref": "ret"
+      },
+      {
+       "label": "Market value, USD bn",
+       "ref": "mc"
+      },
+      {
+       "label": "Fund flow, USD bn",
+       "ref": "fl26"
+      },
+      {
+       "label": "S&P 500, change",
+       "ref": "spret"
+      },
+      {
+       "label": "10-year real yield",
+       "ref": "ry"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Who added coins, by quarter",
+     "sub": "Thousand BTC",
+     "cols": [
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026",
+      "Q4 2026"
+     ],
+     "rows": [
+      {
+       "label": "Strategy",
+       "ref": "dsh"
+      },
+      {
+       "label": "iShares fund",
+       "ref": "dib"
+      },
+      {
+       "label": "Newly mined",
+       "ref": "dmi"
+      },
+      {
+       "label": "Price change",
+       "ref": "rq"
+      }
+     ]
+    },
+    {
+     "type": "glossary",
+     "items": [
+      {
+       "term": "Spot fund (ETF)",
+       "text": "A fund traded on the stock exchange that owns actual bitcoin."
+      },
+      {
+       "term": "Net flow",
+       "text": "Money put into the funds less money taken out."
+      },
+      {
+       "term": "Market value",
+       "text": "The latest price multiplied by every coin that exists."
+      },
+      {
+       "term": "Correlation",
+       "text": "How closely two things move together, from minus one to one. It says nothing about cause."
+      },
+      {
+       "term": "Average cost, or realized price",
+       "text": "The average price at which every coin last moved."
+      },
+      {
+       "term": "Halving",
+       "text": "The programmed cut in new coins, roughly every four years."
+      },
+      {
+       "term": "Hashprice",
+       "text": "What miners earn per day for a fixed amount of computing power."
+      },
+      {
+       "term": "Difficulty",
+       "text": "How hard the software makes mining, reset about every two weeks to match the machines switched on."
+      },
+      {
+       "term": "Preferred share",
+       "text": "A share that pays a set dividend ahead of ordinary shares and usually has no vote."
+      },
+      {
+       "term": "Convertible note",
+       "text": "A loan that can be swapped for the borrower’s shares."
+      },
+      {
+       "term": "Public key",
+       "text": "The visible half of a pair of numbers that proves who owns a coin. The other half must stay secret."
+      },
+      {
+       "term": "Real yield",
+       "text": "Interest left after subtracting expected inflation."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
