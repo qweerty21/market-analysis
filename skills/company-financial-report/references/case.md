@@ -1,0 +1,48 @@
+# Settle the argument before writing
+
+A report goes wrong in the thinking, not in the typing. In the tests of December 2026 nearly every figure was right, and yet pages said that food "more than made up for" a loss it didn't cover, blamed an attack for costs the company had explained otherwise, and called a target higher that was lower. Once a page exists, such faults get a footnote instead of a cure. So the argument is written, attacked and repaired first, in two files, and the page is made from what is left. The build asks for both.
+
+## 1. Write `case.md`
+
+Start with the reader's question in their words, and the answer in one sentence. Then give the three to six claims that the answer needs. Fewer claims, each settled, beat many half-settled ones: every extra claim is one more place to be wrong. For each claim:
+
+```markdown
+## C1 Clothing, not food, still carries the damage
+Answer: one sentence with its figures (fact ids in brackets).
+Covers: the move is X; the causes named here explain Y; Z is unexplained.
+Reasons given: every reason the company, agency or court gives for this line, including mistakes it admits and reasons that don't suit the claim. Document and place. Used, or why not.
+Rivals: at least two other explanations. For each, what the figures would look like if it were true, and what they do look like.
+Holds from: the claim on two other start dates, a second measure and the full year, each with its result.
+Direction: is the gap or effect growing or shrinking since the last period? Is our estimate more likely too low or too high?
+Against: the strongest single fact against it.
+Grade: firm, likely or open.
+```
+
+End with two lists. **Reader's next questions** holds what somebody would ask after the answer, each answered in a line or marked unknown. **Unused** holds every collected fact that weakens a claim and isn't in one, with the reason.
+
+How to choose:
+
+- **The headline is the strongest claim that survives, not the most surprising one that might.** If a claim holds only from one start date, on one measure or without a season, it isn't the headline. State it at the strength of its weakest link.
+- **A cause needs a rival that lost.** If you can't say what would look different under the rival, the grade is `open` and the page says that the cause isn't known.
+- **A list of where isn't a why.** "Central costs rose most" says where the money went. The why is what the company bought with it.
+- **Compare with what would have happened anyway,** built from the record: last year's growth, the market, peers. If a unit fell and recovered inside the period, take the halves apart.
+- **Same thing on both sides:** period, season, date, coverage, tax, one-offs, definition of profit. If you can't show that, give no ratio.
+- **Every number that answers the question itself,** such as the sales lost, the fall over a year or the people affected, stands in the answer and not in a table.
+
+## 2. Have it attacked
+
+Give it to a new subagent, on the strongest model you may choose (Opus at high effort when this was written), because this step decides how good the report is. It may open web pages:
+
+> Read `<skill>/references/challenge.md` and follow it. The reader asked: "[their words]". Folder: `<folder>`, with `case.md` and the collected facts. Report date: [date]. Open at most 10 pages. Write `<folder>/challenge.md` and reply with its first lines.
+
+Don't defend the case in the prompt. Without subagents, put the case aside, read `challenge.md` and do it yourself: reopen the two documents the case rests on most and read them only for what speaks against you.
+
+## 3. Repair it
+
+Answer each finding in `challenge.md`, on a line of its own below it that starts with `Settled:`. Say what you changed in the case, or give the figure that shows the finding is wrong. "Noted" and "mentioned on the page" aren't answers. If a finding is right:
+
+- It hits the headline or an answer: change that sentence. A caveat below a wrong sentence leaves it wrong.
+- It shows a missing cause or figure: put it into the claim, collect it if you must, and work out the shares again.
+- It can't be decided from public sources: lower the grade and say what would decide it.
+
+If the headline or half of the claims changed, have the new case attacked once more. Then write the page from `case.md` alone. A sentence that isn't backed by a claim there doesn't go on the page. If you find something new while writing, put it into the case first.

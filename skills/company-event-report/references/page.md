@@ -18,6 +18,8 @@ node "<skill>/scripts/build.mjs" data.js report.html
 
 If the facts were collected into a `pool.json`, add it as a third argument. Every fact and source the page uses is then taken from it by id, so don't copy those into `data.js`; its `facts` holds only calculated facts and your own assumptions, and its `sources` only what the pool lacks.
 
+The folder of `data.js` also holds `case.md` and `challenge.md`, with each finding settled (`references/case.md`). The build stops without them.
+
 Without Node, copy the template and replace the sample `R`, the `<title>` and the search description by hand. The opened page shows the same checks in a red box. If `assets/` is missing, the skill was installed incompletely: say so, and give the report as a plain document instead of rebuilding the engine.
 
 **Every number lives once, in `facts`.** Text, charts and tables refer to it by id, so a figure can't differ between two places.
@@ -44,6 +46,8 @@ claims:[['food made up for most of the drop',(F)=>F.food_ch>-F.cloth_ch/2],
 
 The function gets the facts and the helpers `low(series)` and `high(series)`. When it comes out false, the sentence is wrong, so change the sentence. Don't look for a synonym that gets past the check.
 
+**Hero.** `sure` (firm, likely or open) grades the headline, and `but` gives the best argument against it in one or two sentences with its figure, so that nobody has to dig for it. The headline has at most 105 characters and one finding. `figs` has four to six entries `[label, fact, note]`: the label names the subject and the note the period, so that `+2.0%` never stands alone. `basis` is one line.
+
 **One year.** `hero.year` is the id of the change over the last twelve months in the price, rate or index, or a sentence on why there is none. Kinds `market` and `full` need it. A key figure measured from the lowest or highest point of the year says so in its label.
 
 **Returns.** `hero.returns` is `{price:'px_g',total:'tr_g',paid:['div']}`: the price change, the return over the same dates with every payment added, and the payments themselves. For something that pays nothing, or a page not about a price, write a sentence saying so instead. Pages of kind `results` and `event` may leave it out, unless they discuss how the share did.
@@ -52,7 +56,9 @@ The function gets the facts and the helpers `low(series)` and `high(series)`. Wh
 
 **Left out.** Helpers flag facts that cut against the obvious story. Each flagged one is used on the page or answered in `R.left`, as `{own_f3:'why it is not on the page, or where it is dealt with'}`. This is for you and isn't printed.
 
-**Blocks** (`t`): `q` for a question (`sure` is firm, likely or open, and `against` is one or two sentences with the strongest evidence against the answer, shown beside the grade; a firm answer needs a figure or a source there), `text`, `chart` for words beside a chart, `figs` for charts side by side, `table`, `risks` (risk, path, size, sign, odds, damage), `dates`, `sure`, `gloss`, `owners`. Any block takes `fold:'All holders above 1%'`, which closes it behind that line until the reader opens it; use it for long lists. A table row is a label with one series, or a label with one reference per column, where `text:…` holds words. `cols` leaves out the label column, and for a row with one series it lists that series' keys. `'nim|1'` in a cell sets its decimals. Use `dates` for the turning points too. `owners` draws who holds whom: `{t:'owners',title:'…',of:'The company',items:[[name,share ref or null,note,[the owners above it, same shape]]]}`. The last owner in each chain needs a source mark in its note, or is named `Not disclosed`.
+**Length.** The build counts what a reader meets without opening a fold, and refuses more than the kind allows. When it does, drop the weakest question or chart whole instead of trimming every sentence. The order of a page is the order of importance.
+
+**Blocks** (`t`): `q` for a question (the page shows `q` small above and `short`, the answer, as the heading, so write `short` as one full sentence that can stand alone, with its figure; `text` then adds the reasoning and doesn't repeat it; at most two charts; `sure` is firm, likely or open, and `against` is one or two sentences with the strongest evidence against the answer, shown beside the grade; a firm answer needs a figure or a source there), `text`, `chart` for words beside a chart, `figs` for charts side by side, `table`, `risks` (risk, path, size, sign, odds, damage), `dates`, `sure`, `gloss`, `owners`. A section that opens with a question can go without `title`, because the answer is its heading. Use a title when it joins several questions. Any block takes `fold:'All holders above 1%'`, which closes it behind that line until the reader opens it; use it for long lists. A table row is a label with one series, or a label with one reference per column, where `text:…` holds words. `cols` leaves out the label column, and for a row with one series it lists that series' keys. `'nim|1'` in a cell sets its decimals. Use `dates` for the turning points too. `sure` is seldom needed, since every answer carries its grade. `owners` draws who holds whom: `{t:'owners',title:'…',of:'The company',items:[[name,share ref or null,note,[the owners above it, same shape]]]}`. The last owner in each chain needs a source mark in its note, or is named `Not disclosed`.
 
 **Charts** (`type`), all with `title`, `sub` (unit, period, basis) and optional `note`:
 
@@ -61,13 +67,13 @@ The function gets the facts and the helpers `low(series)` and `high(series)`. Wh
 | `line` | change over time | `series:[[id,name]]`, `events:[[key,label]]` |
 | `col` | amounts by period | `series`, `stack:true` |
 | `bar` | ranking or comparison | `rows:[[label,ref,…]]`, `names` when a row has several |
-| `bridge` | why a total changed, or what adds up to it | `start` (`0` when the first bar is itself a part), `steps`, `end`, which must sum, or `tol` |
+| `bridge` | why a total changed, or what adds up to it | `start` (`0` when the first bar is itself a part), `steps`, `end`, which must sum, or `tol`; `names:['Adds to the cost','Lowers it']` when more is worse |
 | `dots` | before and after | `rows:[[label,refA,refB]]`, `names` |
 | `scatter` | peers on two measures, ours first | `points:[[label,x,y]]`, `xn`, `yn` |
 | `heat` | two assumptions at once | `rows`, `cols`, `f:(r,c,F)=>…`, `u`, `mid`, `base`, `hu`, `lowgood`, `abs:true` if the axes are levels, not changes |
 | `split` | parts of a whole | `parts:[[label,ref]]` |
 
-One unit per chart, and six series or parts at most. To compare a cause with its effect, put two line charts with the same dates in one block's `charts`, one above the other.
+One unit per chart, and six series or parts at most. Label in the title or sub the thing the chart is about, so that its point can be read off without the text. A chart that repeats a table beside it goes. To compare a cause with its effect, put two line charts with the same dates in one block's `charts`, one above the other.
 
 ## Before handing over
 
@@ -79,6 +85,6 @@ One unit per chart, and six series or parts at most. To compare a cause with its
 
    Without a pool, the build adds `notes.md` from the folder of `data.js`. Without subagents, do the same reading yourself from `report.txt`, not from memory. In tests this step found what the build had passed: a headline that held only from one start month, a "more than made up for" that wasn't, and facts already collected that contradicted the page.
 4. **Settle every finding** against the figures: fix it, or know why it is wrong. If one touches the headline, change the headline, not the small print. Then build again. One round is enough, unless the headline or a whole question is new: then have that text read once more.
-5. **Look at the page** if you can take a picture of it, wide and at phone width. Then read only the headline, section titles and short answers. They should tell the whole story, and answer what the user asked.
+5. **Look at the page** if you can take a picture of it, wide and at phone width. Look for text that is cut, labels that collide, a chart whose point isn't visible, and a figure without its subject. Then read only the headline, the answers and the titles. They should tell the whole story, in order, and answer what the user asked.
 
 Deliver it as an interactive page in whatever way this session offers, such as a private artifact, or otherwise as the HTML file. In the chat give the main finding in two or three sentences, the link, and what is still uncertain or was checked only lightly. Leave sharing to the user.

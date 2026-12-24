@@ -11,7 +11,8 @@ Read the whole file once. Then go through these, each time with the figures in f
 5. **One-offs, both ways.** Was a one-time gain removed and a one-time cost left in, or the reverse, also inside a forecast? Turn each piece of guidance into the same full-year figure as the page's own estimate and compare.
 6. **Estimates.** Is the range built from the record, or a round plus and minus? Which way is the estimate more likely wrong, and does the page say so? Is the worst case milder than something the page itself calls possible?
 7. **Certainty.** Is the top of the page surer than the answer below it? Does a "why" get a cause, or only a description of where? Is an effect that is getting worse described as not yet getting better?
-8. **Holes for the reader.** The question they asked and the page doesn't answer, a term or label that nobody explains, a percentage without its subject or start date, a number that answers the question and sits only in a folded table, a chart or block that doesn't serve the question, a remark about how the work was done.
+8. **Repetition.** A sentence, chart or figure that tells the reader what they have already read.
+9. **Holes for the reader.** The question they asked and the page doesn't answer, a term or label that nobody explains, a percentage without its subject or start date, a number that answers the question and sits only in a folded table, a chart or block that doesn't serve the question, a remark about how the work was done.
 
 Hand back at most twelve findings, worst first, one to three lines each:
 

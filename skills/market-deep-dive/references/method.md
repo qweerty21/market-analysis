@@ -1,6 +1,6 @@
 # Method: explaining, checking and writing
 
-Read this before collecting facts, and again before writing.
+Read this before collecting facts.
 
 ## Opening pages
 
@@ -23,17 +23,17 @@ Opening web pages is usually the slowest part. A finished report cites 25 to 45 
 - **List the reasons the subject itself gives**, for each large piece, including the mistakes it admits. Test them, but don't write that the cause isn't stated while the filing names one. Keep the source's strength: "may have" stays "may have".
 - **Say how sure you are**, and what evidence would prove you wrong. Management's explanation is a claim, so attribute it. Never state a cause the company didn't give as if it had.
 
-## Attack your own answers before writing
+## Before you write
 
-List the headline and each answer you plan to give. For each, look for the best evidence against it: in its own sources, in the newest data, and in one search for the opposite claim ("copper shortage" if you say surplus). Do that search before you write `data.js`, because it can turn the story round.
-
-**Then go through everything you collected and haven't planned to use.** In all four test reports of December 2026, a fact that damaged the story was already in the writer's own files or in a document the page cited: the target that was lower than the page's forecast, the reason for a cost that the page called unexplained, the price fall in another country. So before you write "we found no reason", "none stated" or "no sign of", search your files and those documents for it. Work out how much of the move your causes explain. Then change the answer, lower its grade, or keep it and print the objection in `against`. Run the four tests in `R.tests` now, while the answers can still change:
+The argument is settled in `references/case.md`: written down, attacked by somebody else, repaired. While you write it, run the tests that the page prints later as `R.tests`:
 
 - `basis`: do the figures you compare share a period, a tax treatment and annualising? A sale price after tax over nine months of profit can't be set beside a full-year multiple.
 - `rest`: where a part-year figure meets a full-year forecast, what must the remaining months bring, and is that believable?
-- `second`: does the headline survive another measure, contract, peer or start date? Test one period earlier and later, and the full year. If it fails on one of them, it is the wrong headline, and a remark in small print doesn't mend it.
+- `second`: does the headline survive another measure, contract, peer or start date? If it fails on one of them, it is the wrong headline.
 - `oneoff` (companies): which one-time gains and costs sit in each period and in the forecast? Take out both kinds or neither, and say which.
 - `omitted`: what is the strongest figure in your own sources that disagrees with the page and isn't on it?
+
+Before you write "we found no reason", "none stated" or "no sign of", search your files and the cited documents for it, with the words it would use: provision, impairment, overdue, range, mistake, delay.
 
 ## Risks
 
@@ -75,7 +75,7 @@ Settle the accounting rules, fiscal year end, reporting currency, foreign owners
 
 ## Writing
 
-Use plain sentences, mostly under 25 words, in paragraphs under 80. Explain a term once, in passing. Causes and consequences belong inside the sentences, so write no "Why:", "What happened", "What it means next" or "Key takeaway" labels and no bold lead-ins. Write "probably" or "our estimate" where you interpret. Chart titles say what the chart shows. Leave out drama, sales words and any advice to buy or sell.
+Use plain sentences, mostly under 25 words, in paragraphs under 80. Explain a term once, in passing. Causes and consequences belong inside the sentences, so write no "Why:", "What happened", "What it means next" or "Key takeaway" labels and no bold lead-ins. Write "probably" or "our estimate" where you interpret. Chart titles say what the chart shows. Leave out drama, sales words and any advice to buy or sell. Say each thing once: a finding in a heading isn't repeated in the first sentence below it. Round estimates to what they are worth ("about £80m", not "£81.8m"), and keep the digits a source prints.
 
 > Weak: Net profit rose 4.9%. **Why:** higher interest income. **What it means:** watch margins.
 >

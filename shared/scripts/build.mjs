@@ -10,8 +10,17 @@ let data=fs.readFileSync(src,'utf8').trim();
 if(!/^\s*const R\s*=/m.test(data))stop('data.js must contain: const R={...};');
 if(/<\/script/i.test(data))stop('data.js must not contain a closing script tag');
 let meta;
-try{meta=vm.runInNewContext(data+'\n;({title:R.title,search:R.search,left:R.left,facts:Object.keys(R.facts||{}),sources:Object.keys(R.sources||{})})',{},{filename:src,timeout:5000})}catch(e){stop(String(e.stack).split('\n').slice(0,4).join('\n'))}
+try{meta=vm.runInNewContext(data+'\n;({title:R.title,search:R.search,sample:R.sample,left:R.left,facts:Object.keys(R.facts||{}),sources:Object.keys(R.sources||{})})',{},{filename:src,timeout:5000})}catch(e){stop(String(e.stack).split('\n').slice(0,4).join('\n'))}
 for(const k of ['title','search'])if(!meta[k])stop(`R.${k} is missing`);
+// The argument is settled before the page is written: case.md holds it, challenge.md what an opponent found, with an answer to each finding.
+const home=path.dirname(path.resolve(src)),has=f=>fs.existsSync(path.join(home,f))&&fs.readFileSync(path.join(home,f),'utf8').trim();
+if(!meta.sample){
+  if(!has('case.md'))stop('case.md is missing beside '+src+'. Settle the argument first, as in references/case.md');
+  const c=has('challenge.md');if(!c)stop('challenge.md is missing beside '+src+'. Have the case attacked first, as in references/case.md');
+  const F=[...c.matchAll(/^#{2,3} *(F\d+)\b[\s\S]*?(?=^#{1,3} |(?![\s\S]))/gm)],mute=F.filter(m=>!/^Settled: *\S+( +\S+){4,}/m.test(m[0])).map(m=>m[1]);
+  if(!F.length&&!/^No findings/m.test(c))stop('challenge.md has no findings headed "## F1", and no line "No findings"');
+  if(mute.length)stop(`challenge.md: ${mute.join(', ')} not answered. Under each finding write "Settled: " and what you changed, or the figure that shows it is wrong`);
+}
 let extra='',spare='';
 if(poolFile){
   const pool=JSON.parse(fs.readFileSync(poolFile,'utf8')),alias=pool.alias||{};
@@ -43,7 +52,7 @@ fs.writeFileSync(js,[...page.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m
 const r=spawnSync(process.execPath,[js],{encoding:'utf8'});
 fs.rmSync(dir,{recursive:true});
 const [log,text]=r.stdout.split('=====TEXT\n');process.stdout.write(log);
-if(!poolFile){const n=path.join(path.dirname(path.resolve(src)),'notes.md');if(fs.existsSync(n))spare='\n\n===== NOTES FROM COLLECTING =====\n'+fs.readFileSync(n,'utf8')}
+if(!poolFile){const n=path.join(home,'notes.md');if(fs.existsSync(n))spare='\n\n===== NOTES FROM COLLECTING =====\n'+fs.readFileSync(n,'utf8')}
 if(text){
   // The page as plain text, then what was collected and left out: read it through before handing over.
   const f=out.replace(/\.html?$/,'')+'.txt';fs.writeFileSync(f,text+spare);console.log(`Page text${spare?' and the collected facts that are not on it':''}: ${f}`)}
