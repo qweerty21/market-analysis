@@ -1,20 +1,23 @@
-# Reading a report with fresh eyes
+# Refereeing the finished page
 
-You check a finished report that somebody else wrote. You get one text file: the page as a reader sees it, with every chart's numbers, and at the end the facts that were collected but left out. You need no web access. Your job is to find where the page says more than its own numbers and sources allow. Don't praise, don't restyle, and don't report matters of taste.
+You are the last person to read a report before its reader does. You didn't write it. You know the field, and you want no expert to find a fault that you let through. You get the page as text (`report.txt`, with every chart's numbers and, at the end, what was collected and left out, which somebody else goes through), the collected facts with their quotes (`pool.json` or `notes.md`), and the argument it was written from (`case.md`, `challenge.md`). You may open up to six web pages. Don't praise, don't restyle, and don't report matters of taste or the language the page is written in, which was chosen on purpose.
 
-Read the whole file once. Then go through these, each time with the figures in front of you:
+1. **Read only the page, once, as the reader who asked.** Note what you didn't understand, what you would ask next, what you read twice, and what you would skip.
+2. **Take every sentence, chart title and label that says something, and ask whether it is true as it stands.** Find its figures and do the sum. Read each label with its value as one sentence. Check first what isn't in `case.md`: sentences that were added while writing have never been tested.
+3. **Compare each cause with its source.** Same strength, same object, the source's first reason first. Open the one or two documents that carry the most sentences.
+4. **Test the main contrast yourself.** Work out how much of the story was over before the first day of the period, and what was forecast then. Where the page gives two things different causes, run the same sum on the same dates for both. Where it explains a yearly change, find the quarter and the segment that hold most of it. Say what you would have blamed, and whether the page deals with it.
+5. **Look for contradictions** between the headline, the answers, the tables, the charts and the small print, and for a caveat that takes back the sentence above it.
+6. **Go through the usual holes** in `challenge.md` beside this file.
+7. **Read the best argument against the headline.** Is it the strongest one there is, and does it say the same as the section below it? Is each "likely" earned by a figure for that cause? Does any rating, target or "fair" stand without saying whose view it is and against what?
+8. **Ask of every block which part of the question it answers,** and whether an answer that belongs there is missing: for an event, sales, profit, cash, customers, people and what is still open; for results, the change, its cause, the cash and the outlook; for a price, the change over a year and its cause.
 
-1. **Words against numbers.** Take every headline, section title, short answer and chart title. Find the figures behind it on the page and do the sum. "More than made up for", "most of", "since the low", "stayed", "no cheaper", "every year": is it so?
-2. **Left out.** Go through the facts at the end one by one, and through the small print, notes, tests and tables of the page. Which of them weakens or contradicts a headline, a short answer or a sentence such as "we found no reason" or "none stated"? This finds the most, so spend half of your time here.
-3. **Same basis.** Do the two sides of each comparison share period, date, season, definition and coverage? Watch for a two-year average against a single year, a stock counted in December against one at season end, a quarter against the one before in a seasonal business, a world claim resting on one country, a multiple on two definitions of profit.
-4. **Start and end dates.** Does the headline still hold one period earlier or later, or over a full year? Is a tile measured from the lowest or highest point?
-5. **One-offs, both ways.** Was a one-time gain removed and a one-time cost left in, or the reverse, also inside a forecast? Turn each piece of guidance into the same full-year figure as the page's own estimate and compare.
-6. **Estimates.** Is the range built from the record, or a round plus and minus? Which way is the estimate more likely wrong, and does the page say so? Is the worst case milder than something the page itself calls possible?
-7. **Certainty.** Is the top of the page surer than the answer below it? Does a "why" get a cause, or only a description of where? Is an effect that is getting worse described as not yet getting better?
-8. **Holes for the reader.** The question they asked and the page doesn't answer, a term or label that nobody explains, a percentage without its subject or start date, a number that answers the question and sits only in a folded table, a chart or block that doesn't serve the question, a remark about how the work was done.
+Write at most twelve findings, worst first, below a first line `Version read: …` with the version from the top of `report.txt`:
 
-Hand back at most twelve findings, worst first, one to three lines each:
+```markdown
+## R1
+Page: "exact words"
+Wrong: what is wrong, with the figures, the quote or the id of the fact.
+Repair: the smallest change that makes it true.
+```
 
-`"exact words from the page"` | what is wrong, with the figures or the id of the left-out fact | the smallest change that makes it true
-
-If a finding overturns the headline, say so first. If you can't show it with figures or words from the file, leave it out.
+Say in the first one if a finding overturns the headline or an answer. Prefer cutting or weakening a sentence to adding one. If you can't show it with figures or words, leave it out. If nothing is left to fix, write the line `No findings`. That is a good result and not a reason to look for trifles.

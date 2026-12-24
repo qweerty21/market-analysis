@@ -73,3 +73,13 @@ STRUCTURE.md gained seven lessons, because the same reasoning faults came up in 
 13. Read the page against itself. A chart, table or risk box often contradicts the opening.
 14. For medicines, look for a higher dose of the old drug as well as the new one, and for patent suits and settlements.
 15. A figure from a newsletter usually exists in a filing. Try the subsidiary's or the partner's annual report.
+
+## Lessons from the judges of version 3.0.0
+16. Set the outcome beside what was forecast when the period began, not only beside the year before.
+17. A cause that ended before the first day explains the start, not the change.
+18. A fall in sales may be the currency. Give the growth without it in the same sentence.
+19. If a cited source says the opposite, print its view and its reason.
+20. For an offer, say how much of the gain is already in the price and who has it.
+21. Say whether something that was closed or suspended still is.
+22. A claim about the reader's own country needs a second source.
+23. Look at every chart at phone width.

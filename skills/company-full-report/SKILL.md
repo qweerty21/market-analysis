@@ -15,11 +15,11 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 
 1. **Read** `references/method.md`, `references/helpers.md`, `references/company-types.md` and `references/ownership.md`.
 2. **Fix the basis**, then brief the helpers.
-3. **Find the puzzle** while they collect: two things that don't seem to fit, such as sales up and profit down, or a strong business and a cheap share. It becomes the headline.
+3. **Find the puzzle** while they collect: two things that don't seem to fit, such as sales up and profit down, or a strong business and a cheap share. It is your first idea for the headline, and it has to survive step 6.
 4. **Take over the facts**, settle conflicts and reopen the key sources.
 5. **Split the big moves**, find dated evidence, and test the obvious story.
-6. **Attack your own answers** with the four tests in `references/method.md`, while they can still change.
-7. **Write the page** by `references/page.md` with `kind:'full'`, the prose last. Then check, have it read with fresh eyes, look and fix.
+6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
+7. **Write the page** from the case by `references/page.md` with `kind:'full'`, the prose last. Then check, have it read by others, look and fix, until the build with `--final` prints READY.
 
 ## Helpers
 
@@ -36,19 +36,19 @@ Start all four together. Choose the competitors yourself from the candidates, th
 
 ## The page
 
-From the outside in, but the conclusion comes first. Merge or rename freely: each section title states what you found, so no two reports share headings.
+From the outside in, but the conclusion comes first. Merge or rename freely. Titles state what you found.
 
-1. **Hero:** the most surprising true thing in one sentence, three to five sentences of lead, one chart that shows it, six to ten key figures, dates and basis.
-2. **What it is and how it earns money**, with a picture of the parts and three to six dated turning points.
-3. **The economy around it.** Only the forces that move this company. Each is tied to a line of its accounts, with a size: "a rupiah 5% weaker adds about … to cost". If you can't tie it to a line, leave it out.
-4. **The industry and its rivals.** Size, growth, who has the power to set prices, and where this company stands. A table of five to eight similar companies: direct competitors first, then listed peers at home, then in the region, each with a short reason why it is comparable and the same measures, period and currency (`is:'peers'`). Say which rival is the better business and why.
-5. **Who runs it and who owns it** (`owners` block, `is:'board'`, `is:'holders'`), as in `references/ownership.md`.
-6. **The questions behind the numbers.** The core: five to eight questions a sharp reader would ask, each with a short answer, the reasoning and a chart. At least one has a bridge. Use `references/company-types.md`.
-7. **What the price already assumes:** valuation against its own history, its peers and the local government bond, and what must be true for today's price to be fair. Say in one sentence whether it looks cheap, fair or dear against those, and what that rests on. Both sides of a multiple use the same kind of profit: last twelve months against last twelve months. Show how the share did over a year, beside its index. For a private company, say that there is no price, and stop at what similar companies are worth.
-8. **How it could go, risks, dates to watch, and how sure we are.** A heatmap or scenario table with its assumptions printed (`is:'cases'`).
-9. **Year-by-year tables and a glossary**, closed with `fold`. Sources and the list of every number are automatic.
+1. **Hero:** the answer to their question in one sentence of at most 105 characters, a lead of two or three sentences, how sure that is and the best argument against it (`sure`, `but`), one chart that shows it, four to six key figures, and one line on dates and basis.
+   For a listed company the lead says whether the share looks cheap, fair or dear, and against what.
+2. **What it is and how it earns money**, with a picture of the parts and what changed them. Three to six dated turning points.
+3. **The questions behind the numbers.** The core: three to five questions a sharp reader would ask, each with the answer, the reasoning and a chart. At least one has a bridge. Forces from the economy belong inside these answers, tied to a line of the accounts with a size. Use `references/company-types.md`.
+4. **The rivals:** five to eight similar companies on the same three or four measures, period and currency (`is:'peers'`), direct competitors first, and one paragraph on which is the better business and why. Why each is comparable goes behind `fold`.
+5. **Who runs it and who owns it**, as in `references/ownership.md`: an `owners` block up to the ultimate owner, and in sight what matters for control: family ties, linked directors, recent sales by insiders. The full tables of directors and commissioners (`is:'board'`) and of holders down to 1% (`is:'holders'`) are complete and behind `fold`.
+6. **What the price already assumes:** the multiple against its own history, its rivals and the local government bond, and what must be true for today's price to be fair. Both sides of a multiple use the same kind of profit. The share over a year or more beside its index, in a chart. For a private company, say that there is no price, and stop at what similar companies are worth.
+7. **How it could go and what to watch:** a scenario table or heatmap with its assumptions printed (`is:'cases'`), in which one case rests on your own normal year (`R.normal`) and the lowest covers the lowest target or forecast in circulation; two to four risks; dates.
+8. **Year-by-year tables**, behind `fold`.
 
-Aim for 16 to 26 charts of at least six types and 1,800 to 2,600 words of prose, as the build counts them. Fewer good ones beat padding. Long lists (small holders, profiles, old events) go behind `fold`, so the main line can be read in ten minutes.
+The build refuses more than 1,300 words, 10 charts and 5 questions in sight. That is on purpose: a reader has about nine minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
 
 ## Before handing over
 

@@ -1,6 +1,6 @@
 # Method: explaining, checking and writing
 
-Read this before collecting facts, and again before writing.
+Read this before collecting facts.
 
 ## Opening pages
 
@@ -8,8 +8,9 @@ Opening web pages is usually the slowest part. A finished report cites 25 to 45 
 
 - **Take what doesn't count first:** connected data tools, and files the shell can download. A price history is one data call or one file, never a page per date. Some sites refuse downloads, among them IDX and Bank Indonesia. Don't try to get around that: open the page with the web tool, or ask the user to attach the PDF.
 - **Choose from the search results** before opening. Go to the filing or the data table, not to three articles about it.
+- **Note what you read only in part.** Give such a source `'part'` as its sixth value. The page may then say that the part with the notes couldn't be opened, and never that the document doesn't say something.
 - **Long documents may be cut.** A page reader can stop at a fixed length (120,000 characters when tested in December 2026), which in a bilingual filing is before the notes on segments, costs and debt. Its offset doesn't get past that. Look for a presentation, a separate notes file, a prospectus or a shorter filing that has the rows, or ask the user to attach the PDF.
-- **Filings at the US SEC** can be read note by note. In the folder of the filing (`…/Archives/edgar/data/<company>/<number>/`), `FilingSummary.xml` lists short pages `R2.htm`, `R3.htm` and so on, one for each statement and note: debt, commitments and lawsuits, tax, segments. Open those instead of the long document, and never write that a note couldn't be read before trying. Management's discussion and the auditor's report aren't among them.
+- **Filings at the US SEC** can be read note by note. In the folder of the filing (`…/Archives/edgar/data/<company>/<number>/`), `FilingSummary.xml` lists short pages `R2.htm`, `R3.htm` and so on, one for each statement and note: debt, commitments and lawsuits, tax, segments. Open those instead of the long document, and never write that a note couldn't be read before trying. Management's discussion and the auditor's report aren't among them: for the reasons, open the results letter and a PDF copy of the filing.
 - **When a price tool refuses** (TradingView has a daily quota), try the next connected one, such as Wolfram, which has share prices and exchange rates. Then the exchange's or central bank's own table, then a dated news report of the close. Data sites often serve a copy that is months old, so look at its date.
 - **Open once and ask for everything:** every row you may need from that document, with its period, unit and basis. Ask for `label | value | value`, digits as printed. The page tool often refuses to copy a table word for word, but it does this. Save the rows with the full address and date in `notes.md`, and work from there.
 - **When refused, don't wait and don't retry in a loop.** Go on with searches, arithmetic, charts and prose, and try again once at the end. If it is still refused, finish the report and name on the page the figures that were read only once.
@@ -21,23 +22,26 @@ Opening web pages is usually the slowest part. A finished report cites 25 to 45 
 - **Tie the largest pieces to events, with dates**, from the body that published them: the policy move, the price index, the tariff, the competitor's cut. For example, a bank's margin thins because the central bank cut and loans reprice before deposits do.
 - **Test the obvious story.** Did the cause come first, by a plausible lag? Did peers with the same exposure move too? The usual explanation often starts after the move it is meant to explain. When it fails, say so, because that is often the best paragraph on the page.
 - **List the reasons the subject itself gives**, for each large piece, including the mistakes it admits. Test them, but don't write that the cause isn't stated while the filing names one. Keep the source's strength: "may have" stays "may have".
+- **Split a yearly change by quarter and segment before you name its cause.** The cause belongs to the quarter that holds most of the change. If the quarter a year ago was itself far above its neighbours, part of the fall is that high base, and an average over unequal quarters hides it.
 - **Say how sure you are**, and what evidence would prove you wrong. Management's explanation is a claim, so attribute it. Never state a cause the company didn't give as if it had.
 
-## Attack your own answers before writing
+## Before you write
 
-List the headline and each answer you plan to give. For each, look for the best evidence against it: in its own sources, in the newest data, and in one search for the opposite claim ("copper shortage" if you say surplus). Do that search before you write `data.js`, because it can turn the story round.
-
-**Then go through everything you collected and haven't planned to use.** In all four test reports of December 2026, a fact that damaged the story was already in the writer's own files or in a document the page cited: the target that was lower than the page's forecast, the reason for a cost that the page called unexplained, the price fall in another country. So before you write "we found no reason", "none stated" or "no sign of", search your files and those documents for it. Work out how much of the move your causes explain. Then change the answer, lower its grade, or keep it and print the objection in `against`. Run the four tests in `R.tests` now, while the answers can still change:
+The argument is settled in `references/case.md`: written down, attacked by somebody else, repaired. While you write it, run the tests that the page prints later as `R.tests`:
 
 - `basis`: do the figures you compare share a period, a tax treatment and annualising? A sale price after tax over nine months of profit can't be set beside a full-year multiple.
 - `rest`: where a part-year figure meets a full-year forecast, what must the remaining months bring, and is that believable?
-- `second`: does the headline survive another measure, contract, peer or start date? Test one period earlier and later, and the full year. If it fails on one of them, it is the wrong headline, and a remark in small print doesn't mend it.
+- `second`: does the headline survive another measure, contract, peer or start date? If it fails on one of them, it is the wrong headline.
 - `oneoff` (companies): which one-time gains and costs sit in each period and in the forecast? Take out both kinds or neither, and say which.
 - `omitted`: what is the strongest figure in your own sources that disagrees with the page and isn't on it?
 
+Before the page is done, open your newest price source once more. Each reason it gives for the last move is on the page, or in the case with the reason why not.
+
+Before you write "we found no reason", "none stated" or "no sign of", search your files and the cited documents for it, with the words it would use: provision, impairment, overdue, range, mistake, delay.
+
 ## Risks
 
-Look forward. Each risk has a path (event, what changes, which line or price moves), a size (what one point or a tenth does to profit or price) and a sign the reader could see for themselves, dated if possible. Give two to six, ranked by damage times odds, and none that could be pasted into another report. Include one risk to your own main conclusion.
+Look forward. Each risk has a path (event, what changes, which line or price moves), a size (what one point or a tenth does to profit or price) and a sign the reader could see for themselves, dated if possible. Give two to six, ranked by damage times odds, and none that could be pasted into another report. Include one risk to your own main conclusion. Say for each risk where it stands today, from a source of the last month: not begun, under way or over. A reader must not take an event that is already happening for a possible one. The odds are those of the damage, and need a reason. A low case is worse than your own forecast, or it is no low case. For a supply risk name the largest producer first. If the odds of the cause and of the damage differ, say both.
 
 ## Getting it right
 
@@ -45,6 +49,7 @@ These come from errors found when twelve finished reports were checked. Every on
 
 **Before collecting**
 - Compare like with like: group or parent, reported or adjusted, average or period end, calendar or fiscal year, running total or single quarter, before or after minorities, restated or original, adjusted for splits. Record the basis in the fact's `note`.
+- All inputs of one calculation have the same date. Look for the missing day before you settle for the day before, and never print the wrong day in a label.
 - Prices, yields and rates are the last close before the report date, and so is the change in the headline. If the headline compares monthly averages, it names the month. Name the kind of price: list, cash, negotiated and realised prices differ. Keep one basis per page, or say where it changes.
 - Take exchange rates from the filing. If units are unclear, use shares of a total instead of growth rates. Use auction or market prices over proxies.
 - A figure quoted in a newsletter usually exists in a filing. Go and get it.
@@ -59,6 +64,7 @@ These come from errors found when twelve finished reports were checked. Every on
 - **Strong words:** "stopped", "gone", "all" and "only" need a quantity, not only a price. If a source says "record", so must you.
 - **Both sides:** if a sold business or a one-off comes out of this year, take it out of last year too. The same goes for any adjusted figure.
 - **Order of a split:** price times volume gives different pieces depending on the order. Average both orders, as the template's sample does.
+- **One weak source:** a target or figure that comes from one local site or a spoken remark doesn't carry a heading or a scenario by itself. Find a second source, or name it in `R.weak` with what rests on it, and say "hopes for" if that is what was said.
 - **Soft inputs:** print the result for a low and a high value of the softest input. If a tenth more or less breaks the headline, soften the headline.
 - **One-offs:** look for releases, write-downs and index weighting before praising a multiple or a growth rate.
 - **News of the day:** search the date of a sudden move before blaming mood or positioning.
@@ -75,7 +81,7 @@ Settle the accounting rules, fiscal year end, reporting currency, foreign owners
 
 ## Writing
 
-Use plain sentences, mostly under 25 words, in paragraphs under 80. Explain a term once, in passing. Causes and consequences belong inside the sentences, so write no "Why:", "What happened", "What it means next" or "Key takeaway" labels and no bold lead-ins. Write "probably" or "our estimate" where you interpret. Chart titles say what the chart shows. Leave out drama, sales words and any advice to buy or sell.
+Use plain sentences, mostly under 25 words, in paragraphs under 80. Explain a term once, in passing. Causes and consequences belong inside the sentences, so write no "Why:", "What happened", "What it means next" or "Key takeaway" labels and no bold lead-ins. Write "probably" or "our estimate" where you interpret. Chart titles say what the chart shows. Leave out drama, sales words and any advice to buy or sell. Say each thing once: a finding in a heading isn't repeated in the first sentence below it. Round estimates to what they are worth ("about £80m", not "£81.8m"), and keep the digits a source prints.
 
 > Weak: Net profit rose 4.9%. **Why:** higher interest income. **What it means:** watch margins.
 >

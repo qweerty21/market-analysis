@@ -1,11 +1,12 @@
 // Checks, merges and looks up collected facts.
 //   node facts.mjs check facts.json              every fact complete, and its value found in its quote
 //   node facts.mjs merge pool.json a.json b.json joins the files, reports conflicts
+//   node facts.mjs merge pool.json pool.json c.json adds to an earlier pool (name it first)
 //   node facts.mjs list pool.json [word]         one line per fact and item
 //   node facts.mjs show pool.json id [id ...]    full entry with quote and source
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
 const [cmd,file,...rest]=process.argv.slice(2),stop=m=>{console.error(m);process.exit(1)};
-const KIND=['person','holder','event','claim','peer'],GRADE=['reported','press','market','estimate'];
+const KIND=['person','holder','event','claim','reason','peer'],GRADE=['reported','press','market','estimate'];
 const read=f=>{try{return JSON.parse(fs.readFileSync(f,'utf8'))}catch(e){stop(`${f}: ${e.message}`)}};
 // The page's own lists of sites that republish data, and of words about the work, so both checks agree.
 let AGG=null,LEFT=null;try{const t=fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)),'../assets/template.html'),'utf8');AGG=new RegExp(t.match(/const AGG=\/(.+?)\/,isP=/)[1]);LEFT=new RegExp(t.match(/,LEFT=\/(.+?)\/i;/)[1],'i')}catch{}
@@ -18,7 +19,7 @@ function inQuote(v,q){if(v===0)return /\b0|nil|none|nihil|zero|[-–—]/i.test(
 
 // known: sources of files merged earlier, which a later file may cite by id.
 function check(d,name,known={}){const P=[],bad=(w,m)=>P.push(`${name} ${w}: ${m}`),S=d.sources||{},used=new Set;
-  for(const [k,s] of Object.entries(S)){const [t,p,u,dt,pr]=Array.isArray(s)?s:[];let U=null;try{U=new URL(u)}catch{}
+  for(const [k,s] of Object.entries(S)){const [t,p,u,dt,pr,cut]=Array.isArray(s)?s:[];if(cut!==undefined&&cut!=='part')bad('sources.'+k,"the sixth value can only be 'part': the document was read only in part");let U=null;try{U=new URL(u)}catch{}
     if(!t||!p)bad('sources.'+k,'needs a title and a publisher');
     if(U?.protocol!=='https:')bad('sources.'+k,'needs a full https address');else{if(U.pathname==='/'&&!U.search)bad('sources.'+k,'links to a home page; link the document');if(pr===true&&AGG?.test(U.hostname))bad('sources.'+k,`${U.hostname} republishes data, so it is not primary`)}
     if(!isDate(dt))bad('sources.'+k,'date must be YYYY-MM-DD');if(typeof pr!=='boolean')bad('sources.'+k,'fifth value must be true (primary) or false')}
@@ -41,7 +42,7 @@ else if(cmd==='merge'){if(!file||!rest.length)stop('usage: node facts.mjs merge 
   const out={sources:{},facts:{},items:[]},P=[],C=[],byUrl={},alias={},seen={},same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),
    // 706 and 705.7 are one figure, rounded
    dp=x=>(String(x).split('.')[1]||'').length,near=(a,b)=>same(a,b)||[].concat(a).length===[].concat(b).length&&[].concat(a).every((x,i)=>{const y=[].concat(b)[i],d=Math.min(dp(x),dp(y));return typeof x==='number'&&typeof y==='number'&&(d>0||Math.min(Math.abs(x),Math.abs(y))>=100)?Math.abs(x-y)<=.501*10**-d:x===y});
-  for(const f of rest){if(path.resolve(f)===path.resolve(file))continue;const d=read(f),n=path.basename(f),map={};P.push(...check(d,n,Object.fromEntries(Object.entries(alias).map(([k,id])=>[k,out.sources[id]]))));
+  for(const f of rest){if(path.resolve(f)===path.resolve(file)&&f!==rest[0])continue;const d=read(f),n=path.basename(f),map={};P.push(...check(d,n,Object.fromEntries(Object.entries(alias).map(([k,id])=>[k,out.sources[id]]))));
     for(const [k,s] of Object.entries(d.sources||{})){if(!Array.isArray(s))continue;const u=s[2];if(byUrl[u]){map[k]=byUrl[u];const o=out.sources[byUrl[u]];if(o[4]!==s[4]){C.push(`source ${u}: called primary in one file and not in another; taken as not primary`);o[4]=false}}else{let id=k,i=2;while(out.sources[id])id=k+'_'+i++;map[k]=byUrl[u]=id;out.sources[id]=[...s]}}
     // A later file may cite a source by the id any earlier file gave it, also when that id was merged into another.
     for(const k in map)alias[k]??=map[k];const to=x=>map[x]||alias[x]||x,re=s=>Array.isArray(s)?[...new Set(s.map(to))]:to(s);

@@ -9,10 +9,13 @@ Each skill uses only the files in its own folder under `skills/`. Files that sev
 | When a skill starts by itself | `description` at the top of its `SKILL.md` |
 | The order of work, the sections of a report, which helpers it uses | its `SKILL.md` |
 | How the data file and page blocks work | `shared/references/page.md` |
-| How it explains a move, treats risks, checks accuracy, opens pages and writes | `shared/references/method.md` |
+| How the argument is settled before the page is written | `shared/references/case.md` |
+| How a second agent attacks that argument | `shared/references/challenge.md` |
+| How it treats risks, checks accuracy, opens pages and writes | `shared/references/method.md` |
 | How the main chat briefs helpers and takes over their facts | `shared/references/helpers.md` |
 | What a helper does and hands back | `shared/references/collector.md` |
-| What the fresh reader looks for before hand-over | `shared/references/review.md` |
+| What the referee of the finished page looks for | `shared/references/review.md` |
+| How the collected facts left off the page are gone through | `shared/references/sweep.md` |
 | Rules for banks, insurers, REITs and other companies | `shared/references/company-types.md` |
 | Rules for bonds, currencies, crypto and so on | `skills/market-deep-dive/SKILL.md` |
 | How owners, UBO and insiders are traced | `shared/references/ownership.md` |
@@ -35,7 +38,7 @@ You can also give Claude this folder and say, for example: "Read `development/FI
 **The page template.** Build the sample report that sits inside the template. From the repository's top folder:
 
 ```bash
-sed -n '/===== REPORT/,/^<\/script>/p' skills/market-deep-dive/assets/template.html | sed '$d' > data.js
+sed -n '/===== REPORT/,/^<\/script>/p' skills/market-deep-dive/assets/template.html | sed '1d;$d' > data.js
 node skills/market-deep-dive/scripts/build.mjs data.js report.html
 ```
 
@@ -68,3 +71,4 @@ If you installed the plugin, also raise `version` in `.claude-plugin/plugin.json
 | 24 December 2026 | 1.2.1. A section on opening pages: a budget of about 40, one full read per document, notes to work from, and no waiting when refused. Not yet tried in a run |
 | 24 December 2026 | 2.0.0. Split into four skills. Three are for companies, with helper agents that hand over facts as checked files. `market-deep-dive` keeps everything that isn't a company. Shared files moved to `shared/`. Tests in `test-runs/2026-12-24-company-skills.md` |
 | 24 December 2026 | 2.1.0. Four fresh test runs (`test-runs/2026-12-24-fresh-start.md`). The build checks comparisons made in words (`R.claims`), the headline on a second start date, one-offs, the one-year change and leftover work notes. Helpers flag facts that cut against the story. A fresh reader checks the page text before hand-over. SEC filings are read note by note |
+| 24 December 2026 | 3.0.0. The argument is written first (`case.md`), attacked by a second agent (`challenge.md`) and repaired, and the page is made from it. Two referees read the page, and the build refuses to finish without their files. Prices are told month by month. Forecasts stand beside the same latest price. New checks: titles and counter-arguments that contradict each other, talk about our own work, causes and sources older than the move, printed sums that don't add up, source marks on the sentence they prove. Charts with long units work on a phone. Scores levelled off at 7 to 8, reasoning 6 to 7 (`test-runs/2026-12-24-version-3.md`) |

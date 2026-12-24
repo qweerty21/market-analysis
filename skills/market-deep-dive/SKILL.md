@@ -15,31 +15,32 @@ Keep this folder whole: `scripts/` and `assets/` make the page, and `references/
 
 First read `references/method.md`: how to spend page opens, explain a number, size a risk, avoid the usual errors and write.
 
-1. **Find the puzzle.** Get the latest results or data and look for two numbers that don't seem to fit together: sales up and profit down, record profit and a falling share price, a rate cut and a rising yield. That tension becomes the headline, and everything on the page serves it.
-2. **Collect facts from primary sources** (filings, the exchange, the central bank, the statistics office, the issuer). Use connected market data tools if there are any, and open the documents themselves. Search snippets are not sources.
-3. **Split the big moves** into pieces that add up.
+1. **Find the puzzle.** Get the latest results or data and look for two numbers that don't seem to fit together: sales up and profit down, record profit and a falling share price, a rate cut and a rising yield. That tension is your first idea for the headline, and it has to survive step 5.
+2. **Collect facts from primary sources** (filings, the exchange, the central bank, the statistics office, the issuer). Use connected market data tools if there are any, and open the documents themselves. Search snippets are not sources. Save them as `references/collector.md` says, in `facts.json` with an exact quote each, the reasons that sources give as items, and run `node "<skill>/scripts/facts.mjs" merge pool.json facts.json`. The page takes its numbers from `pool.json`, and the readers in step 7 hold everything in it against the page. If you can start subagents, two may collect for you, one the prices and quantities and one the reasons and events.
+3. **Split the big moves** into pieces that add up, and find the months that hold most of each.
 4. **Find dated evidence** for the largest pieces, then test the obvious story.
-5. **Attack your own answers before writing**, with the four tests in `references/method.md`, while the answers can still change.
-6. **Write the report's data file** for the page template, choosing charts as you go. Write the prose last.
-7. **Check, have it read with fresh eyes, look, fix.** `references/page.md` has the data format, the charts, the build command and the checks before handing over.
+5. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
+6. **Write the page** from the case, as a data file for the template, choosing charts as you go. Write the prose last.
+7. **Check, have it read by others, look, fix**, until the build with `--final` prints READY. `references/page.md` has the data format, the charts, the build command and the checks before handing over.
 
 If data are missing, say so on the page. A gap that is named is fine, and an invented number ruins the rest.
 
 ## The page
 
-Merge or rename freely. Each section title states what you found ("Volume did the work and price undid most of it"), so no two reports share headings.
+Merge or rename freely. Titles state what you found ("Volume did the work and price undid most of it"), so no two reports share headings.
 
-1. **Hero:** the most surprising true thing in one sentence, three to five sentences of lead, one chart that shows the tension, six to ten key figures, and the dates and basis used. If the user's own country or currency matters, give the figure in it here.
-2. **What it is and how it makes or loses money.** Short, with a picture of the parts and three to six dated turning points.
-3. **The questions behind the numbers.** This is the core: five to nine questions a sharp reader would ask, each with a one or two sentence answer, the reasoning and a chart. At least one has a bridge.
-4. **The outside forces:** rates, currency, policy, competition or flows, but only those that move this instrument. Show each beside the thing it moves, on the same dates.
-5. **Sections for the kind of instrument** (below).
-6. **What the price already assumes:** valuation against its own history, its peers and the safe local alternative, such as a government bond. Say what has to be true for today's price to be fair.
-7. **How it could go:** a heatmap or scenario table with its assumptions printed.
-8. **Risks, dates to watch, and how sure we are.**
-9. **Year-by-year tables and a glossary.** The source list and the table of every number are automatic.
+1. **Hero:** the answer to their question in one sentence of at most 105 characters, a lead of two or three sentences, one sentence on what comes next (`next`), how sure the headline is and the best argument against it (`sure`, `but`), one chart that shows it, four to six key figures, and one line on dates and basis.
+   The lead says in passing what the thing is and, if it comes in kinds, which kind the reader is likely to meet (arabica in the café, robusta in instant coffee).
+   The figures include the latest close and the change over a year up to that close. If the user's own country or currency matters, give the figure in it here.
+2. **The questions behind the numbers.** This is the core: three to five questions a sharp reader would ask, each with the answer, the reasoning and a chart. The first gives the main cause with its size and tells the path of the price over the year (`is:'path'`), month by month where it moved much, with the reasons that a source gives for those months. Use a bridge where parts add up. Rates, currency, policy, flows and competition belong inside these answers, shown beside the thing they move, on the same dates.
+3. **What the kind of instrument needs** (below), as far as it bears on the answer.
+4. **What the price already assumes:** against its own history, its peers and the safe local alternative, and what has to be true for today's price to be fair, with a figure.
+5. **How it could go and what to watch:** where the market and named houses see the price (`is:'views'`), a heatmap or scenario table with its assumptions printed, two to four risks with a size, and the dates ahead. A probability always names its period.
+6. **Year-by-year tables**, behind `fold`. The source list and the table of every number are automatic.
 
-Aim for 16 to 26 charts of at least six types and 1,500 to 2,200 words of prose, as the build counts them. Fewer good ones beat padding. A chart earns its place by answering a question, and the sentence next to it says what to look at.
+The build refuses more than 950 words, 8 charts and 4 questions in sight. That is on purpose: a reader has about six minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
+
+A chart earns its place by answering a question, and the sentence next to it says what to look at.
 
 ## By kind of instrument
 
