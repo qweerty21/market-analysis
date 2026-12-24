@@ -83,3 +83,10 @@ STRUCTURE.md gained seven lessons, because the same reasoning faults came up in 
 21. Say whether something that was closed or suspended still is.
 22. A claim about the reader's own country needs a second source.
 23. Look at every chart at phone width.
+
+## Lessons from the judges of version 3.1.0
+24. Before writing that a move has no known cause, search the news of its worst day, twice.
+25. If a source names three causes in one sentence, the page names three, or says why not.
+26. A bad case never stands without its base case.
+27. On futures, check a long comparison on one fixed contract.
+28. Link the dated edition, not the address that always shows the newest one.

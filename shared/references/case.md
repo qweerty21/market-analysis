@@ -8,7 +8,8 @@ Reports lost most points for reasoning because the story was chosen early and th
 
 ```markdown
 ## Moves
-- 13 to 20 Nov 2026, 13,545 to 12,237, -9.7%: cause and the id of the report of those days, or "cause not known"
+- 13 to 20 Nov 2026, 13,545 to 12,237, -9.7%: cause and the id of the report of those days
+- 24 to 31 Jul 2026, 96.78 to 87.93, -9.1%: cause not known. Searched: "oil settles 27 July 2026", "Brent falls 31 July 2026"
 
 ## Against
 - id_of_fact: what it says, and which easy story it spoils
@@ -18,7 +19,7 @@ Reports lost most points for reasoning because the story was chosen early and th
 2. Another. Hurt most by … Chosen, because it survives it with this wording.
 ```
 
-- **Moves** come from `node "<skill>/scripts/facts.mjs" moves pool.json <id> <first day> <last day>`: the largest moves of the price by day or week, or of profit or sales by quarter. Explain each before you explain the total. Look for the report of those very days in the pool. If there is none, write "cause not known"; the page says so too, which is better than a cause borrowed from another month. A cause that wasn't there in the week of the largest move isn't the main cause. For a company also name the segment and the line that hold most of the change.
+- **Moves** come from `node "<skill>/scripts/facts.mjs" moves pool.json <id> <first day> <last day>`: the largest moves of the price by day or week, or of profit or sales by quarter. Explain each before you explain the total. Look for the report of those very days in the pool. If there is none, search the web for the thing and the date of the worst day in it, twice in different words: a large move nearly always has a headline of that day. (On one Brent page three moves stood as "no reason found", and three judges each found all of them with one search.) Only after that write "cause not known" with the queries, as above; the page says so too, which is better than a cause borrowed from another month. A cause that wasn't there in the week of the largest move isn't the main cause. For a company also name the segment and the line that hold most of the change.
 - **Against** holds the three to six strongest facts in the pool against the story everybody would tell first, strongest first, whatever headline you will choose. Look at the flags, at the sources' own conclusions, at figures a source calls a record, and at places: "no shortage" in the world may be a shortage in Shanghai. If a source gives a figure for something you want to call unmeasured, it goes here.
 - **Headlines tried** has at least three that differ in what they say and not only in words. Take the one that survives its worst fact. If none does, weaken the best one until it does, or say what isn't known.
 - **The first fact under Against stands beside the headline**, in `hero.but` or the lead, with its figure. Once the headline is chosen, put the fact that hurts this one most at the top of the list. The build checks that. If the headline sounds wrong next to it, the headline is too strong.
