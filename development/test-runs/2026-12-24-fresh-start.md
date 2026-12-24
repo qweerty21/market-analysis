@@ -21,7 +21,7 @@ The key figures that the judges traced matched the filings, and almost every cal
 - **Estimates were tidier than the evidence:** a round plus and minus 5% after a year of 16% growth, and a worst case milder than something the page called possible.
 - **Work notes were printed,** such as "not exact: page tool rendering" beside correct figures.
 - **Notes to US accounts were called unreadable,** though the SEC has a short page for each.
-- **All four pages were in English for requests in Indonesian,** as the skills say. Every judge counted that as a fault. Not changed: it is the user's choice.
+- **All four pages were in English for requests in Indonesian,** as the skills say. Every judge counted that as a fault. The user has since chosen English unless asked otherwise, so later judges should not mark it down.
 
 ## What changed (2.1.0)
 
