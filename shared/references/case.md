@@ -21,7 +21,7 @@ Reports lost most points for reasoning because the story was chosen early and th
 - **Moves** come from `node "<skill>/scripts/facts.mjs" moves pool.json <id> <first day> <last day>`: the largest moves of the price by day or week, or of profit or sales by quarter. Explain each before you explain the total. Look for the report of those very days in the pool. If there is none, write "cause not known"; the page says so too, which is better than a cause borrowed from another month. A cause that wasn't there in the week of the largest move isn't the main cause. For a company also name the segment and the line that hold most of the change.
 - **Against** holds the three to six strongest facts in the pool against the story everybody would tell first, strongest first, whatever headline you will choose. Look at the flags, at the sources' own conclusions, at figures a source calls a record, and at places: "no shortage" in the world may be a shortage in Shanghai. If a source gives a figure for something you want to call unmeasured, it goes here.
 - **Headlines tried** has at least three that differ in what they say and not only in words. Take the one that survives its worst fact. If none does, weaken the best one until it does, or say what isn't known.
-- **The first fact under Against stands beside the headline**, in `hero.but` or the lead, with its figure, whatever the headline is. The build checks that. If the headline sounds wrong next to it, the headline is too strong.
+- **The first fact under Against stands beside the headline**, in `hero.but` or the lead, with its figure. Once the headline is chosen, put the fact that hurts this one most at the top of the list. The build checks that. If the headline sounds wrong next to it, the headline is too strong.
 
 ## 2. Write the claims
 
@@ -33,7 +33,7 @@ Answer: one sentence with its figures (fact ids in brackets).
 Covers: the move is X; the causes named here explain Y; Z is unexplained.
 Where in time: the move split by quarter (or month) and by segment. Name the one that holds most of it, and say if the period before was itself unusual.
 Reasons given: every reason the company, agency or court gives for this line, including mistakes it admits and reasons that don't suit the claim. Document and place, and which dates that document covers. Used, or why not.
-Its own answer: what the company or agency itself answers to this question, in a sentence, and what tests that answer.
+Its own answer: what the company, or for a market the agency whose figures the claim uses, itself answers to this question, in a sentence, and what tests that answer.
 Rivals: at least two other explanations. For each, what the figures would look like if it were true, and what they do look like.
 Twins: whatever else moved over the same dates and gets another cause on the page (the other grade, segment, rival, currency). The same test on the same dates for both, with both results.
 Holds from: the claim on two other start dates, a second measure and the full year, each with its result.
