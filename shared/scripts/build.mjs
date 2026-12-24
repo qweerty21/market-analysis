@@ -60,16 +60,24 @@ const r=spawnSync(process.execPath,[js],{encoding:'utf8'});
 fs.rmSync(dir,{recursive:true});
 const [log,text]=r.stdout.split('=====TEXT\n');process.stdout.write(log);
 if(!poolFile){const n=path.join(home,'notes.md');if(fs.existsSync(n))spare='\n\n===== NOTES FROM COLLECTING =====\n'+fs.readFileSync(n,'utf8')}
+const saved=v=>path.join(home,'versions',v+'.txt');
 if(text){
   // The page as plain text, then what was collected and left out: read it through before handing over.
-  const f=out.replace(/\.html?$/,'')+'.txt';const v=crypto.createHash('sha256').update(text).digest('hex').slice(0,8);fs.writeFileSync(f,`Version ${v}\n\n`+text+spare);console.log(`Page text${spare?' and the collected facts that are not on it':''}: ${f}`)}
+  const f=out.replace(/\.html?$/,'')+'.txt';const v=crypto.createHash('sha256').update(text).digest('hex').slice(0,8);fs.writeFileSync(f,`Version ${v}\n\n`+text+spare);
+  // Every version is kept, so that the last build can see which sentences a reader has had before them.
+  if(!meta.sample){fs.mkdirSync(path.join(home,'versions'),{recursive:true});fs.writeFileSync(saved(v),text)}
+  console.log(`Page text${spare?' and the collected facts that are not on it':''}: ${f}`)}
 if(r.stderr)process.stderr.write(r.stderr.split('\n').slice(0,12).join('\n')+'\n');
 if(final&&!meta.sample){
   // The page is ready when two referees have read it, everything collected was held against it, and each finding has an answer.
   const N=[],settled=(f,re)=>{const t=has(f);if(!t){N.push(`${f} is missing: ${re}`);return''}const F=[...t.matchAll(/^## *([RS]\d+)\b[\s\S]*?(?=^## |(?![\s\S]))/gm)];if(!F.length&&!/^No findings/m.test(t))N.push(`${f} has no findings headed "## R1", and no line "No findings"`);const m=F.filter(x=>!/^Settled: *\S+( +\S+){4,}/m.test(x[0])).map(x=>x[1]);if(m.length)N.push(`${f}: ${m.join(', ')} not answered with a line "Settled: …"`);return t};
   const a=settled('review-1.md','have the page refereed, as in references/page.md'),b=settled('review-2.md','the second referee reads the repaired page; it was skipped'),ver=t=>/version\b[^\n]{0,20}?\b([0-9a-f]{8})\b/i.exec(t)?.[1];
   if(a&&b){if(!ver(a)||!ver(b))N.push('each review names the version it read, from the top of report.txt');else if(ver(a)===ver(b)&&/^## *R\d/m.test(a))N.push('both referees read the same version; the second one reads the repaired page')}
-  settled('review-3.md','the sentences written after the second reading have been read by nobody');
+  // The delivered page may have lost sentences since the last reading, or got back ones read earlier. Anything else is new and needs a reader.
+  const R3=[a,b,settled('review-3.md','the sentences written after the second reading have been read by nobody')];for(let n=4;has(`review-${n}.md`);n++)R3.push(settled(`review-${n}.md`,''));
+  if(R3.every(Boolean)&&text){const cut=t=>t.split('\n').flatMap(l=>l.split(/(?<=[.?!])\s+/)).map(s=>s.replace(/\s+/g,' ').trim()).filter(Boolean),read=new Set;
+    R3.forEach((t,i)=>{const v=ver(t);if(!v||!fs.existsSync(saved(v)))N.push(`review-${i+1}.md: ${v?`version ${v} was never built here`:'names no version'}; copy the one at the top of report.txt that was read`);else cut(fs.readFileSync(saved(v),'utf8')).forEach(s=>read.add(s))});
+    const fresh=[...new Set(cut(text))].filter(s=>!read.has(s));if(!N.length&&fresh.length)N.push(`${fresh.length} lines on the page were written after the last reading. Cut them, restore the old ones, or have a new reader check them and write review-${R3.length+1}.md:\n`+fresh.slice(0,8).map(s=>'  '+(s.length>160?s.slice(0,160)+'…':s)).join('\n'))}
   if(poolFile){const t=has('sweep.md')||'';if(!t)N.push('sweep.md is missing: have everything collected held against the page, as in references/sweep.md');else{const L=Object.fromEntries(t.split('\n').map(l=>/^\W*(\w+)\s*\|\s*(used|nothing|adds|weakens|contradicts)\b(.*)$/i.exec(l)).filter(Boolean).map(m=>[m[1],m])),no=todo.filter(i=>!L[i]);if(no.length)N.push(`sweep.md: no line for ${no.slice(0,12).join(', ')}${no.length>12?` and ${no.length-12} more`:''}`);const un=Object.values(L).filter(m=>/adds|weakens|contradicts/i.test(m[2])&&!/Settled: *\S+( +\S+){3,}/.test(m[3])).map(m=>m[1]);if(un.length)N.push(`sweep.md: ${un.slice(0,12).join(', ')} not answered with "Settled: …" on its line`)}}
   if(r.status||N.length){console.log((N.length?N.join('\n')+'\n':'')+'NOT READY');process.exit(1)}
   console.log('READY');
