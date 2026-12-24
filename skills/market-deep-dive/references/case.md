@@ -2,9 +2,31 @@
 
 A report goes wrong in the thinking, not in the typing. In the tests of December 2026 nearly every figure was right, and yet pages said that food "more than made up for" a loss it didn't cover, blamed an attack for costs the company had explained otherwise, and called a target higher that was lower. Once a page exists, such faults get a footnote instead of a cure. So the argument is written, attacked and repaired first, in two files, and the page is made from what is left. The build asks for both.
 
-## 1. Write `case.md`
+## 1. Read everything, then choose the headline
 
-Start with the reader's question in their words, and the answer in one sentence. Then give the three to six claims that the answer needs, the headline as `C1`. Parts that a kind of report must have but the answer doesn't turn on, such as owners or cases, get two or three lines under **Also on the page** instead of a claim. Fewer claims, each settled, beat many half-settled ones: every extra claim is one more place to be wrong. For each claim:
+Reports lost most points for reasoning because the story was chosen early and the facts that didn't fit were left out, although they lay in the folder. All three judges of one copper report named the same week, half of the whole fall, that the page didn't explain. So no headline is written down, not even as an idea, before the pool is complete and you have read it to its end: `facts.mjs list pool.json`, flagged facts first. Then start `case.md` with the reader's question in their words and these three parts, in this order. The build asks for them.
+
+```markdown
+## Moves
+- 13 to 20 Nov 2026, 13,545 to 12,237, -9.7%: cause and the id of the report of those days
+- 24 to 31 Jul 2026, 96.78 to 87.93, -9.1%: cause not known. Searched: "oil settles 27 July 2026", "Brent falls 31 July 2026"
+
+## Against
+- id_of_fact: what it says, and which easy story it spoils
+
+## Headlines tried
+1. A headline. Hurt most by id_of_fact, because … Dropped.
+2. Another. Hurt most by … Chosen, because it survives it with this wording.
+```
+
+- **Moves** come from `node "<skill>/scripts/facts.mjs" moves pool.json <id> <first day> <last day>`: the largest moves of the price by day or week, or of profit or sales by quarter. Explain each before you explain the total. Look for the report of those very days in the pool. If there is none, search the web for the thing and the date of the worst day in it, twice in different words: a large move nearly always has a headline of that day. (On one Brent page three moves stood as "no reason found", and three judges each found all of them with one search.) Only after that write "cause not known" with the queries, as above; the page says so too, which is better than a cause borrowed from another month. A cause that wasn't there in the week of the largest move isn't the main cause. For a company also name the segment and the line that hold most of the change.
+- **Against** holds the three to six strongest facts in the pool against the story everybody would tell first, strongest first, whatever headline you will choose. Look at the flags, at the sources' own conclusions, at figures a source calls a record, and at places: "no shortage" in the world may be a shortage in Shanghai. If a source gives a figure for something you want to call unmeasured, it goes here.
+- **Headlines tried** has at least three that differ in what they say and not only in words. Take the one that survives its worst fact. If none does, weaken the best one until it does, or say what isn't known.
+- **The first fact under Against stands beside the headline**, in `hero.but` or the lead, with its figure. Once the headline is chosen, put the fact that hurts this one most at the top of the list. The build checks that. If the headline sounds wrong next to it, the headline is too strong.
+
+## 2. Write the claims
+
+Below that comes the answer in one sentence. Then give the three to six claims that the answer needs, the headline as `C1`. Parts that a kind of report must have but the answer doesn't turn on, such as owners or cases, get two or three lines under **Also on the page** instead of a claim. Fewer claims, each settled, beat many half-settled ones: every extra claim is one more place to be wrong. For each claim:
 
 ```markdown
 ## C1 Clothing, not food, still carries the damage
@@ -12,7 +34,7 @@ Answer: one sentence with its figures (fact ids in brackets).
 Covers: the move is X; the causes named here explain Y; Z is unexplained.
 Where in time: the move split by quarter (or month) and by segment. Name the one that holds most of it, and say if the period before was itself unusual.
 Reasons given: every reason the company, agency or court gives for this line, including mistakes it admits and reasons that don't suit the claim. Document and place, and which dates that document covers. Used, or why not.
-Its own answer: what the company or agency itself answers to this question, in a sentence, and what tests that answer.
+Its own answer: what the company, or for a market the agency whose figures the claim uses, itself answers to this question, in a sentence, and what tests that answer.
 Rivals: at least two other explanations. For each, what the figures would look like if it were true, and what they do look like.
 Twins: whatever else moved over the same dates and gets another cause on the page (the other grade, segment, rival, currency). The same test on the same dates for both, with both results.
 Holds from: the claim on two other start dates, a second measure and the full year, each with its result.
@@ -40,6 +62,7 @@ How to choose:
 - **"The year before was unusual" needs the period before that.** Set the half-years and the full years side by side, not the one quarter that fits.
 - **A figure offered as evidence needs the same figure a year earlier.** Bills swell at every year-end; a calm September proves nothing if they always swell in December.
 - **Tell a price as a path.** List every month with a large move, for each kind, and collect the monthly report for each of them before you write. For each give the change, for every kind or rival at once, and the reasons that a source gives for those very months, or "no report read". That path is the answer. It can't mislead, because it claims nothing that the sources don't. A split of the fall into "undone" and "new", or "by June" and "after", claims more, and in the tests it was wrong three times out of three.
+- **Every change has a start and an end, and one sentence has one start.** Write both dates and the thing it is measured against beside each change in the claim. A forecast is measured from the latest price of the same thing. If the forecaster started from an older price, the claim says so.
 - **A contrast has to hold on a grid.** Before "A did this while B did that" goes into a title, compute it for three starts and three ends around yours. If it flips once, or "most" stops being most, the two did the same, and the page says so.
 - **Name what a share is a share of.** "87% of the fall undid the jump" isn't "87% of the jump is undone". Compute the sentence as it stands: gave back means peak less now, over peak less start.
 - **The answer explains the headline's own move,** from the same first day to the same last day.
@@ -60,11 +83,11 @@ How to choose:
 - **For an offer or a deal, say what is left:** offer over the last price, who has the gain, and since which day.
 - **What was closed, halted or suspended needs its state today,** with the day it ended if it did. A legal clause keeps its "until" and "unless".
 - **"Only", "never" and "always" are tested over the whole series,** and "latest" means observed, not expected.
-- **A claim about the reader's own country needs a second source.** They will spot a wrong one at once. One report said that Indonesia had held pump prices; only the subsidised ones were.
+- **A claim about the reader's own country needs a second source.** They will spot a wrong one at once.
 - **Futures: the same delivery month on both dates,** and either month-ends or averages all the way through.
 - **Every number that answers the question itself,** such as the sales lost, the fall over a year or the people affected, stands in the answer and not in a table.
 
-## 2. Have it attacked
+## 3. Have it attacked
 
 Give it to a new subagent, on the strongest model you may choose (Opus at high effort when this was written), because this step decides how good the report is. It may open web pages:
 
@@ -72,10 +95,11 @@ Give it to a new subagent, on the strongest model you may choose (Opus at high e
 
 Don't defend the case in the prompt. Without subagents, put the case aside, read `challenge.md` and do it yourself: reopen the two documents the case rests on most and read them only for what speaks against you.
 
-## 3. Repair it
+## 4. Repair it
 
 Answer each finding in `challenge.md`, on a line of its own below it that starts with `Settled:`. Say what you changed in the case, or give the figure that shows the finding is wrong. "Noted" and "mentioned on the page" aren't answers. If a finding is right:
 
+- It shows a sentence to be false: cut it, or say less. Only a missing cause, figure or caveat is a reason to add one.
 - It hits the headline or an answer: change that sentence. A caveat below a wrong sentence leaves it wrong, and so does printing the opponent's figure beside yours. If you can't show why your method beats theirs, neither number leads.
 - It shows a missing cause or figure: put it into the claim, collect it if you must, and work out the shares again.
 - It can't be decided from public sources: lower the grade and say what would decide it.

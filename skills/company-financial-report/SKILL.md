@@ -16,9 +16,9 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 1. **Read** `references/method.md`, `references/helpers.md` and `references/company-types.md`.
 2. **Fix the basis.** Use the newest period filed unless they name one, and say if it is unaudited. Compare with the same period last year and with the quarter before. For a running total, take the newest quarter out and look at it alone.
 3. **Brief the helpers**, and read the notes to the accounts yourself.
-4. **Find the puzzle:** the two numbers that don't fit together. It is your first idea for the headline, and it has to survive step 6.
-5. **Take over the facts, split the changes** into pieces that add up, and test the reasons given.
-6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
+4. **Take over the facts and read the whole pool**, flagged ones first. No headline before that, not even as an idea: a story chosen early hides the facts that don't fit it.
+5. **List the largest moves** by quarter, segment and line (`facts.mjs moves pool.json`), split them into pieces that add up, and test the reasons given. Write down what speaks against the easy story. Two numbers that don't fit together are often the best question of the page.
+6. **Choose the headline and settle the argument** by `references/case.md`: at least three headlines, each against its worst fact. Write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
 7. **Write the page** from the case by `references/page.md` with `kind:'results'`, the prose last. Then check, have it read by others, look and fix, until the build with `--final` prints READY.
 
 ## Helpers
@@ -42,7 +42,7 @@ Merge or rename freely. Titles state what you found.
 6. **What to watch in the next report:** two to four risks with a size, what the rest of the year must bring to meet guidance, and what changed inside the guidance since last time.
 7. **Tables** for the periods, behind `fold`.
 
-The build refuses more than 850 words, 7 charts and 4 questions in sight. That is on purpose: a reader has about six minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
+The build refuses more than 1,000 words, 7 charts and 4 questions in sight. A reader has about seven minutes, and each extra claim is one more that can be wrong. The words above 850 are there for context, not for another claim: the dates of a change, what it is measured against, and the caveat that changes how a figure is read stand in sight beside it, never only behind `fold`. Don't fill the page up to the limit. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
 
 Add valuation only if they ask, or as one line in the lead.
 

@@ -31,8 +31,8 @@ The full list for each report, with old text, new text and source addresses, is 
 
 ## What is still weak
 
-- **Reasoning.** It is the lowest score in nearly every test, 6 to 7 out of 10 with version 3.0.0. Rules and checks catch the faults they were written for, and a new judge finds a different one. See `test-runs/2026-12-24-version-3.md`.
-- **No financial report has been made from zero with version 3.0.0.** The other three skills share its guides and template.
+- **Reasoning.** It is the lowest score in nearly every test, 6 to 7 out of 10 with version 3.0.0 and 6 with 3.1.0. Rules and checks catch the faults they were written for, and a new judge finds a different one. See `test-runs/2026-12-24-version-3.1.md`.
+- **No financial report has been made from zero since version 3.0.0, and 3.1.0 was tried on one market report only.** All four skills share the guides and the template.
 - **Sourcing:** the bond report (62% of its sourced figures have no original source) and the Nikkei report (47%) are the weakest.
 - **Only lightly checked:** Telkom's US inquiry and share price, peer comparisons for HDFC and CapitaLand, HDFC's governance, Novo's accounts, gold mining costs, and the Nikkei's yen and bank sections.
 - **Never found:** HDFC's September presentation and Pillar 3 report, whether Telkom's tax appeal was filed, and Paragon mall's own income at CapitaLand.
