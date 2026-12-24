@@ -48,11 +48,13 @@ claims:[['food made up for most of the drop',(F)=>F.food_ch>-F.cloth_ch/2],
 
 The function gets the facts and the helpers `low(series)` and `high(series)`. When it comes out false, the sentence is wrong, so change the sentence. Don't look for a synonym that gets past the check.
 
-**Hero.** `sure` (firm, likely or open) grades the headline, and `but` gives the best argument against it in one or two sentences with its figure, so that nobody has to dig for it. The headline has at most 105 characters and one finding. `figs` has four to six entries `[label, fact, note]`: the label names the subject and the note the period, so that `+2.0%` never stands alone. `basis` is one line.
+**Hero.** `sure` (firm, likely or open) grades the headline, and `but` gives the best argument against it in one or two sentences with its figure, so that nobody has to dig for it. The headline has at most 105 characters and one finding. `next` is one sentence on what comes next and what could change it. `figs` has four to six entries `[label, fact, note]`: the label names the subject and the note the period, so that `+2.0%` never stands alone. `basis` is one line.
 
 **One year.** `hero.year` is the id of the change over the last twelve months in the price, rate or index, with `hero.span:['2025-12-22','2026-12-22']` for its two dates, or a sentence on why there is none. A change since the end of last year isn't one over a year. Kinds `market` and `full` need it. A key figure measured from the lowest or highest point of the year says so in its label.
 
-**Returns.** `hero.returns` is `{price:'px_g',total:'tr_g',paid:['div']}`: the price change, the return over the same dates with every payment added, and the payments themselves. For something that pays nothing, or a page not about a price, write a sentence saying so instead. Pages of kind `results` and `event` may leave it out, unless they discuss how the share did.
+**Returns.** `hero.returns` is `{price:'px_g',total:'tr_g',paid:['div']}`: the price change, the return over the same dates with every payment added, and the payments themselves. For something that pays nothing, or a page not about a price, write a sentence saying so instead; it isn't printed. Pages of kind `results` and `event` may leave it out, unless they discuss how the share did.
+
+**The path.** For `market`, the block marked `is:'path'` shows how the price got here: one row for each stretch between turning points, the change of each kind, and the reasons a source gives for those months. Put a grouped bar chart of the same changes beside the answer.
 
 **Tests.** `R.tests` is `{basis, rest, second, omitted}`, and for a company also `oneoff`: one or two sentences each on what you tested and found, with the figures. The page prints them. `second` is `['sentence', F=>…]`, where the function is the headline's own claim on another start date, measure or contract. If it is false, the headline depends on the date you picked, and the build refuses it: write a headline that holds on both.
 
@@ -96,14 +98,15 @@ One unit per chart, and six series or parts at most. Label in the title or sub t
    > Read `<skill>/references/sweep.md` and follow it. Folder: `<folder>`, the page is `report.txt`, the collected facts are `pool.json`. Write `<folder>/sweep.md`.
 
    Without subagents, do both readings yourself, one after the other, from the files and not from memory.
-4. **Settle every finding** against the figures, with a line `Settled: …` below it (in `sweep.md` at the end of its line): what you changed, or the figure that shows it is wrong. Repair by cutting, weakening or replacing. A new claim at this point has been tested by nobody, so don't add one that the finding doesn't ask for. If one touches the headline or an answer, change that sentence, not the small print, and then its counter-argument and section too, so that they still say the same.
-   Build again and have the new version refereed once more by another new subagent (`review-2.md`), who isn't told about the first round. Settle that one too, and stop. The second reading isn't optional: in the tests it was skipped twice, and both pages went out with a misleading sentence. Then
+4. **Settle every finding** against the figures, with a line `Settled: …` below it (in `sweep.md` at the end of its line): what you changed, or the figure that shows it is wrong. Repair by cutting first, then weakening, and replacing last. Every replacement in the tests brought a new fault with it about once in three times. A new claim at this point has been tested by nobody, so don't add one that the finding doesn't ask for. If one touches the headline or an answer, change that sentence, not the small print, and then its counter-argument and section too, so that they still say the same.
+   Build again and have the new version refereed once more by another new subagent (`review-2.md`), who isn't told about the first round. Settle that one too. The second reading isn't optional: in the tests it was skipped twice, and both pages went out with a misleading sentence.
+5. **Have the last repairs read.** A sentence written after the last reading has been read by nobody, and in a test the worst fault of the page was one of those. So give a new subagent `report.txt`, `pool.json` and the list of sentences, titles and labels you wrote or changed since the version in `review-2.md`, with one task: is each true as it stands, by the page's own figures and the quotes, and does anything else on the page contradict it? It writes `review-3.md`, first line `Version read: …`, findings as before. Cut or restore what it finds wrong instead of rewriting it, and check any new wording against the figures yourself. Then
 
    ```bash
    node "<skill>/scripts/build.mjs" data.js report.html pool.json --final
    ```
 
-   has to print READY. It checks that both readings took place, that everything collected has a line in `sweep.md`, and that every finding is settled.
-5. **Look at the page** if you can take a picture of it, wide and at phone width. Look for text that is cut, labels that collide, a chart whose point isn't visible, and a figure without its subject. Then read only the headline, the answers and the titles. They should tell the whole story, in order, and answer what the user asked.
+   has to print READY. It checks that the readings took place, that everything collected has a line in `sweep.md`, and that every finding is settled.
+6. **Look at the page** if you can take a picture of it, wide and at phone width. Look for text that is cut, labels that collide, a chart whose point isn't visible, and a figure without its subject. Then read only the headline, the answers and the titles. They should tell the whole story, in order, and answer what the user asked.
 
 Deliver it as an interactive page in whatever way this session offers, such as a private artifact, or otherwise as the HTML file. In the chat give the main finding in two or three sentences, the link, and what is still uncertain or was checked only lightly. Leave sharing to the user.

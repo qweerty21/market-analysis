@@ -31,6 +31,10 @@ How to choose:
 - **Lead with what was reported.** A headline made of reported figures can only be wrong about its meaning. Your own estimate goes into a headline or an answer only if it has one obvious method. If another fair method moves it by more than a tenth, give the range, or say it with reported figures and keep the estimate for the text.
 - **Make few figures of your own.** Each adjusted total, implied value, floor or share that you construct has to say what is in it and what isn't, needs a check against a different method or source (the same sum over another period isn't one), and will be the first thing an expert attacks. Drop those that the answer can do without.
 - **A cause needs a rival that lost.** If you can't say what would look different under the rival, the grade is `open` and the page says that the cause isn't known.
+- **Tell a price as a path.** Cut the period at its turning points. For each stretch give the change, for every kind or rival at once, and the reasons that a source gives for those very months, or "no report read". That path is the answer. It can't mislead, because it claims nothing that the sources don't. A split of the fall into "undone" and "new", or "by June" and "after", claims more, and in the tests it was wrong three times out of three.
+- **A contrast has to hold on a grid.** Before "A did this while B did that" goes into a title, compute it for three starts and three ends around yours. If it flips once, or "most" stops being most, the two did the same, and the page says so.
+- **Name what a share is a share of.** "87% of the fall undid the jump" isn't "87% of the jump is undone". Compute the sentence as it stands: gave back means peak less now, over peak less start.
+- **The answer explains the headline's own move,** from the same first day to the same last day.
 - **Two things with two causes pass the same test.** In a test of December 2026 arabica was measured from its November peak and robusta from December. So arabica "gave back a jump" and robusta "met a bigger crop". From one date, both had given back about the same jump, and the contrast on which the page stood was gone. If the test gives both the same result, they get the same cause.
 - **The cause has to be as old as the move.** A report from August can't explain a rise that came mostly in September to November. Find the document that covers those months, or say for which part the cause is known.
 - **A source counts with its whole position.** If a broker's figure speaks against weak demand while the broker itself blames weak demand, both go in one sentence. "Growth of A is 20 points above growth of B" says nothing about the sign of either.
@@ -40,6 +44,8 @@ How to choose:
 - **A list of where isn't a why.** "Central costs rose most" says where the money went. The why is what the company bought with it.
 - **Compare with what would have happened anyway,** built from the record: last year's growth, the market, peers. If a unit fell and recovered inside the period, take the halves apart.
 - **Same thing on both sides:** period, season, date, coverage, tax, one-offs, definition of profit. If you can't show that, give no ratio.
+- **Every cause in the headline is defined and shown in a section,** and nothing on the page speaks against it. Attribute it if a source gave it and you couldn't test it: "the coffee organization names bigger crops first" is firm, "because of bigger crops" is not.
+- **Keep the source's weight.** A frost it calls minor doesn't stand beside the tariff it puts first.
 - **Fair, cheap and dear need a yardstick** in the same sentence: against its own past, its rivals, a bond, with the figure.
 - **Every number that answers the question itself,** such as the sales lost, the fall over a year or the people affected, stands in the answer and not in a table.
 

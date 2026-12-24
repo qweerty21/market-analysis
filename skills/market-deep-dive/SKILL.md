@@ -29,10 +29,10 @@ If data are missing, say so on the page. A gap that is named is fine, and an inv
 
 Merge or rename freely. Titles state what you found ("Volume did the work and price undid most of it"), so no two reports share headings.
 
-1. **Hero:** the answer to their question in one sentence of at most 105 characters, a lead of two or three sentences, how sure that is and the best argument against it (`sure`, `but`), one chart that shows it, four to six key figures, and one line on dates and basis.
+1. **Hero:** the answer to their question in one sentence of at most 105 characters, a lead of two or three sentences, one sentence on what comes next (`next`), how sure the headline is and the best argument against it (`sure`, `but`), one chart that shows it, four to six key figures, and one line on dates and basis.
    The lead says in passing what the thing is and, if it comes in kinds, which kind the reader is likely to meet (arabica in the café, robusta in instant coffee).
    The figures include the latest close and the change over a year up to that close. If the user's own country or currency matters, give the figure in it here.
-2. **The questions behind the numbers.** This is the core: three to five questions a sharp reader would ask, each with the answer, the reasoning and a chart. At least one has a bridge. Rates, currency, policy, flows and competition belong inside these answers, shown beside the thing they move, on the same dates.
+2. **The questions behind the numbers.** This is the core: three to five questions a sharp reader would ask, each with the answer, the reasoning and a chart. The first tells the path of the price over the year (`is:'path'`), stretch by stretch, with the reasons that a source gives for those months. Use a bridge where parts add up. Rates, currency, policy, flows and competition belong inside these answers, shown beside the thing they move, on the same dates.
 3. **What the kind of instrument needs** (below), as far as it bears on the answer.
 4. **What the price already assumes:** against its own history, its peers and the safe local alternative, and what has to be true for today's price to be fair, with a figure.
 5. **How it could go and what to watch:** a heatmap or scenario table with its assumptions printed, two to four risks with a size, and the dates ahead. A probability always names its period.

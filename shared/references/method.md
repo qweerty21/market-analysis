@@ -41,7 +41,7 @@ Before you write "we found no reason", "none stated" or "no sign of", search you
 
 ## Risks
 
-Look forward. Each risk has a path (event, what changes, which line or price moves), a size (what one point or a tenth does to profit or price) and a sign the reader could see for themselves, dated if possible. Give two to six, ranked by damage times odds, and none that could be pasted into another report. Include one risk to your own main conclusion.
+Look forward. Each risk has a path (event, what changes, which line or price moves), a size (what one point or a tenth does to profit or price) and a sign the reader could see for themselves, dated if possible. Give two to six, ranked by damage times odds, and none that could be pasted into another report. Include one risk to your own main conclusion. For a supply risk name the largest producer first. If the odds of the cause and of the damage differ, say both.
 
 ## Getting it right
 
@@ -49,6 +49,7 @@ These come from errors found when twelve finished reports were checked. Every on
 
 **Before collecting**
 - Compare like with like: group or parent, reported or adjusted, average or period end, calendar or fiscal year, running total or single quarter, before or after minorities, restated or original, adjusted for splits. Record the basis in the fact's `note`.
+- All inputs of one calculation have the same date. Look for the missing day before you settle for the day before, and never print the wrong day in a label.
 - Prices, yields and rates are the last close before the report date, and so is the change in the headline. If the headline compares monthly averages, it names the month. Name the kind of price: list, cash, negotiated and realised prices differ. Keep one basis per page, or say where it changes.
 - Take exchange rates from the filing. If units are unclear, use shares of a total instead of growth rates. Use auction or market prices over proxies.
 - A figure quoted in a newsletter usually exists in a filing. Go and get it.
