@@ -10,13 +10,18 @@ Start with the reader's question in their words, and the answer in one sentence.
 ## C1 Clothing, not food, still carries the damage
 Answer: one sentence with its figures (fact ids in brackets).
 Covers: the move is X; the causes named here explain Y; Z is unexplained.
-Reasons given: every reason the company, agency or court gives for this line, including mistakes it admits and reasons that don't suit the claim. Document and place. Used, or why not.
+Where in time: the move split by quarter (or month) and by segment. Name the one that holds most of it, and say if the period before was itself unusual.
+Reasons given: every reason the company, agency or court gives for this line, including mistakes it admits and reasons that don't suit the claim. Document and place, and which dates that document covers. Used, or why not.
+Its own answer: what the company or agency itself answers to this question, in a sentence, and what tests that answer.
 Rivals: at least two other explanations. For each, what the figures would look like if it were true, and what they do look like.
+Twins: whatever else moved over the same dates and gets another cause on the page (the other grade, segment, rival, currency). The same test on the same dates for both, with both results.
 Holds from: the claim on two other start dates, a second measure and the full year, each with its result.
 Direction: is the gap or effect growing or shrinking since the last period? Is our estimate more likely too low or too high?
 Against: the strongest single fact against it.
 Grade: firm, likely or open.
 ```
+
+The build refuses a claim that lacks one of these lines. If one really doesn't apply, say why in a few words ("Twins: none, the page explains only one move").
 
 End with two lists. **Reader's next questions** holds what somebody would ask after the answer, each answered in a line or marked unknown. **Unused** holds every collected fact that weakens a claim and isn't in one, with the reason.
 
@@ -26,9 +31,16 @@ How to choose:
 - **Lead with what was reported.** A headline made of reported figures can only be wrong about its meaning. Your own estimate goes into a headline or an answer only if it has one obvious method. If another fair method moves it by more than a tenth, give the range, or say it with reported figures and keep the estimate for the text.
 - **Make few figures of your own.** Each adjusted total, implied value, floor or share that you construct has to say what is in it and what isn't, needs a check against a different method or source (the same sum over another period isn't one), and will be the first thing an expert attacks. Drop those that the answer can do without.
 - **A cause needs a rival that lost.** If you can't say what would look different under the rival, the grade is `open` and the page says that the cause isn't known.
+- **Two things with two causes pass the same test.** In a test of December 2026 arabica was measured from its November peak and robusta from December. So arabica "gave back a jump" and robusta "met a bigger crop". From one date, both had given back about the same jump, and the contrast on which the page stood was gone. If the test gives both the same result, they get the same cause.
+- **The cause has to be as old as the move.** A report from August can't explain a rise that came mostly in September to November. Find the document that covers those months, or say for which part the cause is known.
+- **A source counts with its whole position.** If a broker's figure speaks against weak demand while the broker itself blames weak demand, both go in one sentence. "Growth of A is 20 points above growth of B" says nothing about the sign of either.
+- **"Mostly" needs a measure of that cause.** Showing that herbal sales explain the lost profit doesn't show that full warehouses explain the lost sales. If nobody has measured the cause, the headline says what fell and the text says what the company blames.
+- **Take the published result over your own ratio.** If the source prints the surplus after a smaller crop, use that. Never divide one year's flow by another year's balance, or last year's forecast by this year's revised base.
+- **The scenarios rest on a normal year.** Decide what this company or crop earns or yields in an ordinary year, and why. One case is built on it. A case that puts today's multiple on this year's profit returns today's price and says nothing.
 - **A list of where isn't a why.** "Central costs rose most" says where the money went. The why is what the company bought with it.
 - **Compare with what would have happened anyway,** built from the record: last year's growth, the market, peers. If a unit fell and recovered inside the period, take the halves apart.
 - **Same thing on both sides:** period, season, date, coverage, tax, one-offs, definition of profit. If you can't show that, give no ratio.
+- **Fair, cheap and dear need a yardstick** in the same sentence: against its own past, its rivals, a bond, with the figure.
 - **Every number that answers the question itself,** such as the sales lost, the fall over a year or the people affected, stands in the answer and not in a table.
 
 ## 2. Have it attacked

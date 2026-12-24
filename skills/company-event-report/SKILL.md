@@ -19,7 +19,7 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 4. **Build the before and after.** Start from the last accounts before the event and change only what the event changes.
 5. **Take over the facts** and test the official reason. Look for what the announcement leaves out: price against value, conditions, side agreements, who votes, who gains.
 6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
-7. **Write the page** from the case by `references/page.md` with `kind:'event'`, the prose last. Then check, have it refereed, look and fix. Search once more for news from the last days before handing over, because events move.
+7. **Write the page** from the case by `references/page.md` with `kind:'event'`, the prose last. Then check, have it read by others, look and fix, until the build with `--final` prints READY. Search once more for news from the last days before handing over, because events move.
 
 ## Helpers
 
@@ -43,7 +43,7 @@ Merge or rename freely. Titles state what you found.
 7. **What is still open** (`is:'cases'`): each open matter of the event itself, such as a fine, claims, insurance, an approval or the rest of the recovery, with what it could cost or bring at best and at worst, and the first sign of it. Use the bounds your sources give. A forecast of the whole company's profit belongs here only if the event decides it.
 8. **What to watch:** the dates still ahead.
 
-The build refuses more than 850 words, 6 charts and 4 questions in sight. That is on purpose: a reader has about five minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
+The build refuses more than 800 words, 6 charts and 4 questions in sight. That is on purpose: a reader has about five minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
 
 ## By kind of event
 

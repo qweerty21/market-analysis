@@ -19,7 +19,7 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 4. **Find the puzzle:** the two numbers that don't fit together. It is your first idea for the headline, and it has to survive step 6.
 5. **Take over the facts, split the changes** into pieces that add up, and test the reasons given.
 6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
-7. **Write the page** from the case by `references/page.md` with `kind:'results'`, the prose last. Then check, have it refereed, look and fix.
+7. **Write the page** from the case by `references/page.md` with `kind:'results'`, the prose last. Then check, have it read by others, look and fix, until the build with `--final` prints READY.
 
 ## Helpers
 
@@ -42,7 +42,7 @@ Merge or rename freely. Titles state what you found.
 6. **What to watch in the next report:** two to four risks with a size, what the rest of the year must bring to meet guidance, and what changed inside the guidance since last time.
 7. **Tables** for the periods, behind `fold`.
 
-The build refuses more than 950 words, 8 charts and 4 questions in sight. That is on purpose: a reader has about six minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
+The build refuses more than 850 words, 7 charts and 4 questions in sight. That is on purpose: a reader has about six minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
 
 Add valuation only if they ask, or as one line in the lead.
 

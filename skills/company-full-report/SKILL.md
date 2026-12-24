@@ -19,7 +19,7 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 4. **Take over the facts**, settle conflicts and reopen the key sources.
 5. **Split the big moves**, find dated evidence, and test the obvious story.
 6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
-7. **Write the page** from the case by `references/page.md` with `kind:'full'`, the prose last. Then check, have it refereed, look and fix.
+7. **Write the page** from the case by `references/page.md` with `kind:'full'`, the prose last. Then check, have it read by others, look and fix, until the build with `--final` prints READY.
 
 ## Helpers
 
@@ -45,10 +45,10 @@ From the outside in, but the conclusion comes first. Merge or rename freely. Tit
 4. **The rivals:** five to eight similar companies on the same three or four measures, period and currency (`is:'peers'`), direct competitors first, and one paragraph on which is the better business and why. Why each is comparable goes behind `fold`.
 5. **Who runs it and who owns it**, as in `references/ownership.md`: an `owners` block up to the ultimate owner, and in sight what matters for control: family ties, linked directors, recent sales by insiders. The full tables of directors and commissioners (`is:'board'`) and of holders down to 1% (`is:'holders'`) are complete and behind `fold`.
 6. **What the price already assumes:** the multiple against its own history, its rivals and the local government bond, and what must be true for today's price to be fair. Both sides of a multiple use the same kind of profit. The share over a year or more beside its index, in a chart. For a private company, say that there is no price, and stop at what similar companies are worth.
-7. **How it could go and what to watch:** a scenario table or heatmap with its assumptions printed (`is:'cases'`), in which the lowest case covers the lowest target or forecast in circulation; two to four risks; dates.
+7. **How it could go and what to watch:** a scenario table or heatmap with its assumptions printed (`is:'cases'`), in which one case rests on your own normal year (`R.normal`) and the lowest covers the lowest target or forecast in circulation; two to four risks; dates.
 8. **Year-by-year tables**, behind `fold`.
 
-The build refuses more than 1,500 words, 12 charts and 6 questions in sight. That is on purpose: a reader has about ten minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
+The build refuses more than 1,300 words, 10 charts and 5 questions in sight. That is on purpose: a reader has about nine minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
 
 ## Before handing over
 

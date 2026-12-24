@@ -8,6 +8,7 @@ Opening web pages is usually the slowest part. A finished report cites 25 to 45 
 
 - **Take what doesn't count first:** connected data tools, and files the shell can download. A price history is one data call or one file, never a page per date. Some sites refuse downloads, among them IDX and Bank Indonesia. Don't try to get around that: open the page with the web tool, or ask the user to attach the PDF.
 - **Choose from the search results** before opening. Go to the filing or the data table, not to three articles about it.
+- **Note what you read only in part.** Give such a source `'part'` as its sixth value. The page may then say that the part with the notes couldn't be opened, and never that the document doesn't say something.
 - **Long documents may be cut.** A page reader can stop at a fixed length (120,000 characters when tested in December 2026), which in a bilingual filing is before the notes on segments, costs and debt. Its offset doesn't get past that. Look for a presentation, a separate notes file, a prospectus or a shorter filing that has the rows, or ask the user to attach the PDF.
 - **Filings at the US SEC** can be read note by note. In the folder of the filing (`…/Archives/edgar/data/<company>/<number>/`), `FilingSummary.xml` lists short pages `R2.htm`, `R3.htm` and so on, one for each statement and note: debt, commitments and lawsuits, tax, segments. Open those instead of the long document, and never write that a note couldn't be read before trying. Management's discussion and the auditor's report aren't among them: for the reasons, open the results letter and a PDF copy of the filing.
 - **When a price tool refuses** (TradingView has a daily quota), try the next connected one, such as Wolfram, which has share prices and exchange rates. Then the exchange's or central bank's own table, then a dated news report of the close. Data sites often serve a copy that is months old, so look at its date.
@@ -21,6 +22,7 @@ Opening web pages is usually the slowest part. A finished report cites 25 to 45 
 - **Tie the largest pieces to events, with dates**, from the body that published them: the policy move, the price index, the tariff, the competitor's cut. For example, a bank's margin thins because the central bank cut and loans reprice before deposits do.
 - **Test the obvious story.** Did the cause come first, by a plausible lag? Did peers with the same exposure move too? The usual explanation often starts after the move it is meant to explain. When it fails, say so, because that is often the best paragraph on the page.
 - **List the reasons the subject itself gives**, for each large piece, including the mistakes it admits. Test them, but don't write that the cause isn't stated while the filing names one. Keep the source's strength: "may have" stays "may have".
+- **Split a yearly change by quarter and segment before you name its cause.** The cause belongs to the quarter that holds most of the change. If the quarter a year ago was itself far above its neighbours, part of the fall is that high base, and an average over unequal quarters hides it.
 - **Say how sure you are**, and what evidence would prove you wrong. Management's explanation is a claim, so attribute it. Never state a cause the company didn't give as if it had.
 
 ## Before you write
@@ -32,6 +34,8 @@ The argument is settled in `references/case.md`: written down, attacked by someb
 - `second`: does the headline survive another measure, contract, peer or start date? If it fails on one of them, it is the wrong headline.
 - `oneoff` (companies): which one-time gains and costs sit in each period and in the forecast? Take out both kinds or neither, and say which.
 - `omitted`: what is the strongest figure in your own sources that disagrees with the page and isn't on it?
+
+Before the page is done, open your newest price source once more. Each reason it gives for the last move is on the page, or in the case with the reason why not.
 
 Before you write "we found no reason", "none stated" or "no sign of", search your files and the cited documents for it, with the words it would use: provision, impairment, overdue, range, mistake, delay.
 
@@ -59,6 +63,7 @@ These come from errors found when twelve finished reports were checked. Every on
 - **Strong words:** "stopped", "gone", "all" and "only" need a quantity, not only a price. If a source says "record", so must you.
 - **Both sides:** if a sold business or a one-off comes out of this year, take it out of last year too. The same goes for any adjusted figure.
 - **Order of a split:** price times volume gives different pieces depending on the order. Average both orders, as the template's sample does.
+- **One weak source:** a target or figure that comes from one local site or a spoken remark doesn't carry a heading or a scenario by itself. Find a second source, or name it in `R.weak` with what rests on it, and say "hopes for" if that is what was said.
 - **Soft inputs:** print the result for a low and a high value of the softest input. If a tenth more or less breaks the headline, soften the headline.
 - **One-offs:** look for releases, write-downs and index weighting before praising a multiple or a growth rate.
 - **News of the day:** search the date of a sudden move before blaming mood or positioning.

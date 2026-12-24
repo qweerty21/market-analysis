@@ -19,7 +19,7 @@ function inQuote(v,q){if(v===0)return /\b0|nil|none|nihil|zero|[-–—]/i.test(
 
 // known: sources of files merged earlier, which a later file may cite by id.
 function check(d,name,known={}){const P=[],bad=(w,m)=>P.push(`${name} ${w}: ${m}`),S=d.sources||{},used=new Set;
-  for(const [k,s] of Object.entries(S)){const [t,p,u,dt,pr]=Array.isArray(s)?s:[];let U=null;try{U=new URL(u)}catch{}
+  for(const [k,s] of Object.entries(S)){const [t,p,u,dt,pr,cut]=Array.isArray(s)?s:[];if(cut!==undefined&&cut!=='part')bad('sources.'+k,"the sixth value can only be 'part': the document was read only in part");let U=null;try{U=new URL(u)}catch{}
     if(!t||!p)bad('sources.'+k,'needs a title and a publisher');
     if(U?.protocol!=='https:')bad('sources.'+k,'needs a full https address');else{if(U.pathname==='/'&&!U.search)bad('sources.'+k,'links to a home page; link the document');if(pr===true&&AGG?.test(U.hostname))bad('sources.'+k,`${U.hostname} republishes data, so it is not primary`)}
     if(!isDate(dt))bad('sources.'+k,'date must be YYYY-MM-DD');if(typeof pr!=='boolean')bad('sources.'+k,'fifth value must be true (primary) or false')}
