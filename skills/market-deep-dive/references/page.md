@@ -54,7 +54,9 @@ The function gets the facts and the helpers `low(series)` and `high(series)`. Wh
 
 **Returns.** `hero.returns` is `{price:'px_g',total:'tr_g',paid:['div']}`: the price change, the return over the same dates with every payment added, and the payments themselves. For something that pays nothing, or a page not about a price, write a sentence saying so instead; it isn't printed. Pages of kind `results` and `event` may leave it out, unless they discuss how the share did.
 
-**The path.** For `market`, the block marked `is:'path'` shows how the price got here: one row for each stretch between turning points, the change of each kind, and the reasons a source gives for those months. Put a grouped bar chart of the same changes beside the answer.
+**The path.** For `market`, the block marked `is:'path'` shows how the price got here: one row for every month (or stretch) with a large move, the change of each kind, and the reasons a source gives for those very months. The same numbers don't need a chart as well.
+
+**Where others see the price.** For `market`, the block marked `is:'views'` answers "what is ahead" with a price: what the market itself pays for later delivery (the futures curve, forward rate or implied yield) and at least two dated forecasts by named houses, each beside the price it started from. Say which way they point in the title of that section and in `hero.next`.
 
 **Tests.** `R.tests` is `{basis, rest, second, omitted}`, and for a company also `oneoff`: one or two sentences each on what you tested and found, with the figures. The page prints them. `second` is `['sentence', F=>…]`, where the function is the headline's own claim on another start date, measure or contract. If it is false, the headline depends on the date you picked, and the build refuses it: write a headline that holds on both.
 
