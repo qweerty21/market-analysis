@@ -41,7 +41,7 @@ Before you write "we found no reason", "none stated" or "no sign of", search you
 
 ## Risks
 
-Look forward. Each risk has a path (event, what changes, which line or price moves), a size (what one point or a tenth does to profit or price) and a sign the reader could see for themselves, dated if possible. Give two to six, ranked by damage times odds, and none that could be pasted into another report. Include one risk to your own main conclusion. For a supply risk name the largest producer first. If the odds of the cause and of the damage differ, say both.
+Look forward. Each risk has a path (event, what changes, which line or price moves), a size (what one point or a tenth does to profit or price) and a sign the reader could see for themselves, dated if possible. Give two to six, ranked by damage times odds, and none that could be pasted into another report. Include one risk to your own main conclusion. Say for each risk where it stands today, from a source of the last month: not begun, under way or over. A reader must not take an event that is already happening for a possible one. The odds are those of the damage, and need a reason. A low case is worse than your own forecast, or it is no low case. For a supply risk name the largest producer first. If the odds of the cause and of the damage differ, say both.
 
 ## Getting it right
 
