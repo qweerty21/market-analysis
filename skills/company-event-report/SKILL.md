@@ -17,8 +17,8 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 2. **Pin down the event:** what exactly, who is involved, the stage it has reached (rumour, announced, signed, approved, completed, or alleged, charged, ruled, under appeal), and the last filing before it. If several events fit, take the largest recent one and say so.
 3. **Brief the helpers**, and read the main document yourself from start to end: the disclosure, circular, prospectus, court paper or ruling.
 4. **Build the before and after.** Start from the last accounts before the event and change only what the event changes.
-5. **Take over the facts** and test the official reason. Look for what the announcement leaves out: price against value, conditions, side agreements, who votes, who gains.
-6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
+5. **Take over the facts and read the whole pool**, flagged ones first, before any headline: a story chosen early hides the facts that don't fit it. List the largest moves of the lines that the event hit (`facts.mjs moves pool.json`), and test the official reason. Look for what the announcement leaves out: price against value, conditions, side agreements, who votes, who gains.
+6. **Choose the headline and settle the argument** by `references/case.md`: at least three headlines, each against its worst fact. Write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
 7. **Write the page** from the case by `references/page.md` with `kind:'event'`, the prose last. Then check, have it read by others, look and fix, until the build with `--final` prints READY. Search once more for news from the last days before handing over, because events move.
 
 ## Helpers
@@ -43,7 +43,7 @@ Merge or rename freely. Titles state what you found.
 7. **What is still open** (`is:'cases'`): each open matter of the event itself, such as a fine, claims, insurance, an approval or the rest of the recovery, with what it could cost or bring at best and at worst, and the first sign of it. Use the bounds your sources give. A forecast of the whole company's profit belongs here only if the event decides it.
 8. **What to watch:** the dates still ahead.
 
-The build refuses more than 800 words, 6 charts and 4 questions in sight. That is on purpose: a reader has about five minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
+The build refuses more than 950 words, 6 charts and 4 questions in sight. A reader has about six minutes, and each extra claim is one more that can be wrong. The words above 800 are there for context, not for another claim: the dates of a change, what it is measured against, and the caveat that changes how a figure is read stand in sight beside it, never only behind `fold`. Don't fill the page up to the limit. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
 
 ## By kind of event
 

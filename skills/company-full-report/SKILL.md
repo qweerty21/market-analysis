@@ -15,10 +15,10 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 
 1. **Read** `references/method.md`, `references/helpers.md`, `references/company-types.md` and `references/ownership.md`.
 2. **Fix the basis**, then brief the helpers.
-3. **Find the puzzle** while they collect: two things that don't seem to fit, such as sales up and profit down, or a strong business and a cheap share. It is your first idea for the headline, and it has to survive step 6.
-4. **Take over the facts**, settle conflicts and reopen the key sources.
-5. **Split the big moves**, find dated evidence, and test the obvious story.
-6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
+3. **Take over the facts**, settle conflicts and reopen the key sources. While the helpers collect, note questions and no headline: a story chosen early hides the facts that don't fit it.
+4. **Read the whole pool**, flagged facts first. Write down what speaks against the easy story. Two things that don't seem to fit, such as sales up and profit down, are often the best question of the page.
+5. **List the largest moves** (`facts.mjs moves pool.json`), split them, find dated evidence for each, and test the obvious story.
+6. **Choose the headline and settle the argument** by `references/case.md`: at least three headlines, each against its worst fact. Write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
 7. **Write the page** from the case by `references/page.md` with `kind:'full'`, the prose last. Then check, have it read by others, look and fix, until the build with `--final` prints READY.
 
 ## Helpers
@@ -48,7 +48,7 @@ From the outside in, but the conclusion comes first. Merge or rename freely. Tit
 7. **How it could go and what to watch:** a scenario table or heatmap with its assumptions printed (`is:'cases'`), in which one case rests on your own normal year (`R.normal`) and the lowest covers the lowest target or forecast in circulation; two to four risks; dates.
 8. **Year-by-year tables**, behind `fold`.
 
-The build refuses more than 1,300 words, 10 charts and 5 questions in sight. That is on purpose: a reader has about nine minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
+The build refuses more than 1,500 words, 10 charts and 5 questions in sight. A reader has about ten minutes, and each extra claim is one more that can be wrong. The words above 1,300 are there for context, not for another claim: the dates of a change, what it is measured against, and the caveat that changes how a figure is read stand in sight beside it, never only behind `fold`. Don't fill the page up to the limit. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
 
 ## Before handing over
 

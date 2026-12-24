@@ -15,11 +15,11 @@ Keep this folder whole: `scripts/` and `assets/` make the page, and `references/
 
 First read `references/method.md`: how to spend page opens, explain a number, size a risk, avoid the usual errors and write.
 
-1. **Find the puzzle.** Get the latest results or data and look for two numbers that don't seem to fit together: sales up and profit down, record profit and a falling share price, a rate cut and a rising yield. That tension is your first idea for the headline, and it has to survive step 5.
-2. **Collect facts from primary sources** (filings, the exchange, the central bank, the statistics office, the issuer). Use connected market data tools if there are any, and open the documents themselves. Search snippets are not sources. Save them as `references/collector.md` says, in `facts.json` with an exact quote each, the reasons that sources give as items, and run `node "<skill>/scripts/facts.mjs" merge pool.json facts.json`. The page takes its numbers from `pool.json`, and the readers in step 7 hold everything in it against the page. If you can start subagents, two may collect for you, one the prices and quantities and one the reasons and events.
-3. **Split the big moves** into pieces that add up, and find the months that hold most of each.
-4. **Find dated evidence** for the largest pieces, then test the obvious story.
-5. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
+1. **Plan the questions**, not the answer: what moved, when, by how much, who says why, and what speaks against them. Don't note a headline yet, not even as an idea. A story chosen early hides the facts that don't fit it.
+2. **Collect facts from primary sources** (filings, the exchange, the central bank, the statistics office, the issuer). Use connected market data tools if there are any, and open the documents themselves. Search snippets are not sources. Save them as `references/collector.md` says, in `facts.json` with an exact quote each, the reasons that sources give as items, the price by day or week for the whole year, and run `node "<skill>/scripts/facts.mjs" merge pool.json facts.json`. The page takes its numbers from `pool.json`, and the readers in step 7 hold everything in it against the page. If you can start subagents, two may collect for you, one the prices and quantities and one the reasons and events.
+3. **Read the whole pool**, flagged facts first, then list the largest moves (`facts.mjs moves pool.json`). Give each its dated cause or "not known", and split the change over the year into pieces that add up.
+4. **Write down what speaks against** the story everybody tells first, strongest first. Two numbers that don't seem to fit together, such as a rate cut and a rising yield, are often the best question of the page.
+5. **Choose the headline and settle the argument** by `references/case.md`: at least three headlines, each against its worst fact. Write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
 6. **Write the page** from the case, as a data file for the template, choosing charts as you go. Write the prose last.
 7. **Check, have it read by others, look, fix**, until the build with `--final` prints READY. `references/page.md` has the data format, the charts, the build command and the checks before handing over.
 
@@ -38,7 +38,7 @@ Merge or rename freely. Titles state what you found ("Volume did the work and pr
 5. **How it could go and what to watch:** where the market and named houses see the price (`is:'views'`), a heatmap or scenario table with its assumptions printed, two to four risks with a size, and the dates ahead. A probability always names its period.
 6. **Year-by-year tables**, behind `fold`. The source list and the table of every number are automatic.
 
-The build refuses more than 950 words, 8 charts and 4 questions in sight. That is on purpose: a reader has about six minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
+The build refuses more than 1,150 words, 8 charts and 4 questions in sight. A reader has about seven minutes, and each extra claim is one more that can be wrong. The words above 950 are there for context, not for another claim: the dates of a change, what it is measured against, and the caveat that changes how a figure is read stand in sight beside it, never only behind `fold`. Don't fill the page up to the limit. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
 
 A chart earns its place by answering a question, and the sentence next to it says what to look at.
 
