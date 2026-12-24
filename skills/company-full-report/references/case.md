@@ -55,6 +55,13 @@ How to choose:
 - **Every cause in the headline is defined and shown in a section,** and nothing on the page speaks against it. Attribute it if a source gave it and you couldn't test it: "the coffee organization names bigger crops first" is firm, "because of bigger crops" is not.
 - **Keep the source's weight.** A frost it calls minor doesn't stand beside the tariff it puts first.
 - **Fair, cheap and dear need a yardstick** in the same sentence: against its own past, its rivals, a bond, with the figure.
+- **A change in sales needs its organic part.** If the source gives growth without currency and purchases, the sentence carries it. LVMH's sales "fell" 3% and grew 2% without currency, and only the first was on the page.
+- **Show the opposing view that your own sources hold.** If a cited headline or expert contradicts an answer, `against` states that view and its reason. Quote nobody without the "because".
+- **For an offer or a deal, say what is left:** offer over the last price, who has the gain, and since which day.
+- **What was closed, halted or suspended needs its state today,** with the day it ended if it did. A legal clause keeps its "until" and "unless".
+- **"Only", "never" and "always" are tested over the whole series,** and "latest" means observed, not expected.
+- **A claim about the reader's own country needs a second source.** They will spot a wrong one at once. One report said that Indonesia had held pump prices; only the subsidised ones were.
+- **Futures: the same delivery month on both dates,** and either month-ends or averages all the way through.
 - **Every number that answers the question itself,** such as the sales lost, the fall over a year or the people affected, stands in the answer and not in a table.
 
 ## 2. Have it attacked

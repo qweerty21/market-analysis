@@ -109,6 +109,6 @@ One unit per chart, and six series or parts at most. Label in the title or sub t
    ```
 
    has to print READY. It checks that the readings took place, that everything collected has a line in `sweep.md`, and that every finding is settled.
-6. **Look at the page** if you can take a picture of it, wide and at phone width. Look for text that is cut, labels that collide, a chart whose point isn't visible, and a figure without its subject. Then read only the headline, the answers and the titles. They should tell the whole story, in order, and answer what the user asked.
+6. **Look at the page** if you can take a picture of it, wide and at phone width, every chart at both. Look for text that is cut, labels that collide, a chart whose point isn't visible, and a figure without its subject. Then read only the headline, the answers and the titles. They should tell the whole story, in order, and answer what the user asked.
 
 Deliver it as an interactive page in whatever way this session offers, such as a private artifact, or otherwise as the HTML file. In the chat give the main finding in two or three sentences, the link, and what is still uncertain or was checked only lightly. Leave sharing to the user.

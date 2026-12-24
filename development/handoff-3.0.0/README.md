@@ -1,6 +1,6 @@
 # Handoff: raising the four skills to 9 out of 10
 
-State on 24 December 2026, 14:00 WIB. Version 3.0.0 is a draft on this branch (`claude.code/project-thread-nqecxm`). There is no pull request yet.
+**Finished on 24 December 2026.** This is the note as it stood at 14:00 WIB, kept for the record. The later scores, below the aim of 9, are in [`../test-runs/2026-12-24-version-3.md`](../test-runs/2026-12-24-version-3.md). The new judgements are in `judgements/`: `coffee-3.md` to `coffee-6.md`, `sido-muncul-2.md`, `brent.md` and `lvmh.md`.
 
 ## Goal and rules
 - Each of the four skills should score 9 out of 10 on accuracy, reasoning, sourcing and page.
