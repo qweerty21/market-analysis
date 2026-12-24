@@ -3,7 +3,7 @@
 //   node shared/sync.mjs --check  only report differences, exit 1 if there are any
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
 const here=path.dirname(fileURLToPath(import.meta.url)),skills=path.join(here,'../skills'),only=process.argv.includes('--check');
-const page=['assets/template.html','scripts/build.mjs','references/method.md','references/page.md'],
+const page=['assets/template.html','scripts/build.mjs','references/method.md','references/page.md','references/review.md'],
  team=[...page,'scripts/facts.mjs','references/helpers.md','references/collector.md','references/company-types.md'],
  USE={'market-deep-dive':page,'company-full-report':[...team,'references/ownership.md'],'company-financial-report':team,'company-event-report':[...team,'references/ownership.md']};
 let n=0;const say=(f,m)=>{n++;console.log(m+' '+path.relative(path.join(here,'..'),f))};

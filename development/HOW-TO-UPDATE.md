@@ -12,6 +12,7 @@ Each skill uses only the files in its own folder under `skills/`. Files that sev
 | How it explains a move, treats risks, checks accuracy, opens pages and writes | `shared/references/method.md` |
 | How the main chat briefs helpers and takes over their facts | `shared/references/helpers.md` |
 | What a helper does and hands back | `shared/references/collector.md` |
+| What the fresh reader looks for before hand-over | `shared/references/review.md` |
 | Rules for banks, insurers, REITs and other companies | `shared/references/company-types.md` |
 | Rules for bonds, currencies, crypto and so on | `skills/market-deep-dive/SKILL.md` |
 | How owners, UBO and insiders are traced | `shared/references/ownership.md` |
@@ -66,3 +67,4 @@ If you installed the plugin, also raise `version` in `.claude-plugin/plugin.json
 | 24 December 2026 | 1.2.0. Each question must print the best evidence against its answer (`against`), a page must show price change with total return (`hero.returns`), and four tests must be filled in (`R.tests`). The first two were in the second round of test runs (`test-runs/2026-12-24.md`); the four tests came out of it and have not been run |
 | 24 December 2026 | 1.2.1. A section on opening pages: a budget of about 40, one full read per document, notes to work from, and no waiting when refused. Not yet tried in a run |
 | 24 December 2026 | 2.0.0. Split into four skills. Three are for companies, with helper agents that hand over facts as checked files. `market-deep-dive` keeps everything that isn't a company. Shared files moved to `shared/`. Tests in `test-runs/2026-12-24-company-skills.md` |
+| 24 December 2026 | 2.1.0. Four fresh test runs (`test-runs/2026-12-24-fresh-start.md`). The build checks comparisons made in words (`R.claims`), the headline on a second start date, one-offs, the one-year change and leftover work notes. Helpers flag facts that cut against the story. A fresh reader checks the page text before hand-over. SEC filings are read note by note |

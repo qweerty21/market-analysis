@@ -19,7 +19,7 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 4. **Find the puzzle:** the two numbers that don't fit together. It becomes the headline.
 5. **Take over the facts, split the changes** into pieces that add up, and test the reasons given.
 6. **Attack your own answers** with the four tests in `references/method.md`, while they can still change.
-7. **Write the page** by `references/page.md` with `kind:'results'`, the prose last. Then check, look and fix.
+7. **Write the page** by `references/page.md` with `kind:'results'`, the prose last. Then check, have it read with fresh eyes, look and fix.
 
 ## Helpers
 
@@ -27,7 +27,7 @@ Data collection is split among two helpers, and the main chat does the thinking.
 
 | Helper | Collects |
 |---|---|
-| `fin` Statements | Three years and the last eight quarters of the income statement, balance sheet and cash flow; segments, volumes and prices; the notes on debt, receivables, inventory, related parties, one-offs, tax, commitments and later events; the auditor's opinion |
+| `fin` Statements | Three years and the last eight quarters of the income statement, balance sheet (also the one a year ago) and cash flow; segments, volumes and prices; the notes on debt, receivables, inventory, related parties, one-offs, tax, commitments and later events; the auditor's opinion |
 | `ctx` Context | What management said caused the results (presentation, call, discussion), guidance and forecasts with their dates and authors, dated outside causes such as rates, currency, input prices and tariffs, the same key measures at two or three peers for the same period, dividends with ex dates, share price and its reaction |
 
 ## The page
@@ -35,15 +35,15 @@ Data collection is split among two helpers, and the main chat does the thinking.
 Merge or rename freely. Each section title states what you found.
 
 1. **Hero:** the finding in one sentence, a short lead, one chart that shows the tension, six to ten key figures with their change, and the basis.
-2. **What changed**, against last year and last quarter, in one table: sales, gross profit, operating profit, net profit, cash from operations, capital spending, net debt. Mark the one-offs (`is:'change'`).
+2. **What changed**, against last year and last quarter, in one table: sales, gross profit, operating profit, net profit, cash from operations, capital spending, net debt. Mark the one-offs (`is:'change'`), costs as well as gains.
 3. **Why it changed.** Three to six questions, each with a short answer, the reasoning and a chart. A bridge for sales and one for profit. State the leftover that nobody explains.
 4. **Is the profit real?** (`is:'cash'`) Profit against operating cash over several years, receivables and inventory days against sales, one-offs, capitalised costs, changes in accounting policy, tax rate, dealings with related parties. For a bank or insurer, cash flow says little: test provisions against bad loans, recoveries, trading gains and reserve releases instead.
 5. **Can it pay its debts?** (`is:'debt'`) Net debt, interest cover, maturities by year against cash and free cash flow, currency and floating share, covenants if disclosed. For a bank or insurer use bad loans, coverage, funding and capital or solvency instead.
 6. **Red flags and good signs** (`is:'flags'`), each with the number, where it stands in the accounts and how serious it is. If a usual check came out clean, say so: "none found" is useful when the reader sees what was checked.
-7. **What to watch in the next report:** two to four risks with a size, the dates, what the rest of the year must bring to meet guidance, and how sure we are.
+7. **What to watch in the next report:** two to four risks with a size, the dates, what the rest of the year must bring to meet guidance, what changed inside the guidance since last time, and how sure we are.
 8. **Tables** for the periods, closed with `fold`, and a short glossary.
 
-Aim for 10 to 18 charts and 1,500 to 2,800 words. Add valuation only if they ask, or as one line in the lead.
+Aim for 10 to 16 charts and 1,000 to 1,600 words of prose, as the build counts them. Add valuation only if they ask, or as one line in the lead.
 
 Checks for red flags: sales growing faster than cash collected; receivables or inventory growing faster than sales; profit carried by gains on sales, revaluation or tax; capitalised interest or development costs rising; provisions falling while risk rises; short-term debt above cash; new or larger dealings with related parties; auditor changed, opinion qualified or an emphasis on going concern; late filing or restated figures; dividends paid from borrowing. A flag is a reason to look, so give the harmless explanation too and don't call it fraud.
 

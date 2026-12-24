@@ -9,7 +9,7 @@ The result is one page that a curious reader with little finance background can 
 
 Write in English unless asked otherwise. If they want something short, answer in the chat with the same care and skip the page.
 
-Keep this folder whole: `scripts/` and `assets/` make the page, and `references/` holds two parts of this guide. If they are missing, say that the skill is installed incompletely and give the report as a plain document.
+Keep this folder whole: `scripts/` and `assets/` make the page, and `references/` holds the parts of this guide. If they are missing, say that the skill is installed incompletely and give the report as a plain document.
 
 ## Work in this order
 
@@ -21,7 +21,7 @@ First read `references/method.md`: how to spend page opens, explain a number, si
 4. **Find dated evidence** for the largest pieces, then test the obvious story.
 5. **Attack your own answers before writing**, with the four tests in `references/method.md`, while the answers can still change.
 6. **Write the report's data file** for the page template, choosing charts as you go. Write the prose last.
-7. **Check, look, fix.** `references/page.md` has the data format, the charts, the build command and the checks before handing over.
+7. **Check, have it read with fresh eyes, look, fix.** `references/page.md` has the data format, the charts, the build command and the checks before handing over.
 
 If data are missing, say so on the page. A gap that is named is fine, and an invented number ruins the rest.
 
@@ -29,7 +29,7 @@ If data are missing, say so on the page. A gap that is named is fine, and an inv
 
 Merge or rename freely. Each section title states what you found ("Volume did the work and price undid most of it"), so no two reports share headings.
 
-1. **Hero:** the most surprising true thing in one sentence, three to five sentences of lead, one chart that shows the tension, six to ten key figures, and the dates and basis used.
+1. **Hero:** the most surprising true thing in one sentence, three to five sentences of lead, one chart that shows the tension, six to ten key figures, and the dates and basis used. If the user's own country or currency matters, give the figure in it here.
 2. **What it is and how it makes or loses money.** Short, with a picture of the parts and three to six dated turning points.
 3. **The questions behind the numbers.** This is the core: five to nine questions a sharp reader would ask, each with a one or two sentence answer, the reasoning and a chart. At least one has a bridge.
 4. **The outside forces:** rates, currency, policy, competition or flows, but only those that move this instrument. Show each beside the thing it moves, on the same dates.
@@ -39,7 +39,7 @@ Merge or rename freely. Each section title states what you found ("Volume did th
 8. **Risks, dates to watch, and how sure we are.**
 9. **Year-by-year tables and a glossary.** The source list and the table of every number are automatic.
 
-Aim for 18 to 30 charts of at least six types and 2,500 to 4,500 words. Fewer good ones beat padding. A chart earns its place by answering a question, and the sentence next to it says what to look at.
+Aim for 16 to 26 charts of at least six types and 1,500 to 2,200 words of prose, as the build counts them. Fewer good ones beat padding. A chart earns its place by answering a question, and the sentence next to it says what to look at.
 
 ## By kind of instrument
 
