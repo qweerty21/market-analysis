@@ -12,6 +12,20 @@ Read `case.md`, then the collected facts (`pool.json`, or `notes.md`), including
 6. **Push the estimates.** Which way are they more likely wrong? Is the worst case milder than something the sources call possible?
 7. **Ask as the reader.** Which part of their question is not answered with a figure? Which claim doesn't serve it and can go?
 
+**Usual holes.** Check each one, because they recur:
+
+- A yearly part whose halves have opposite signs, so that later growth pays for the damage.
+- Something bought, sold, consolidated or reclassified between the two dates, taken out of one comparison and not out of another.
+- The cause that the source names first, missing or toned down, or its object changed (it says sales and profit, the case says sales).
+- "At most", "floor" and "ceiling" that rest on an unstated assumption.
+- A warning without the company's own guidance on the same measure. A risk that the forecast already contains.
+- "Timing" accepted as a reason without comparing what the forecast implied for the next period before and after.
+- A driver worth more than a fifth of the move, or the most direct effect of the event, left out of the list of drivers.
+- A split in shares of sales that forgets fixed costs: lost sales raise every cost line.
+- A one-off taken out of one period and left in the period beside it.
+- An input called unknown in one sentence and used as known in the next. Try both cases.
+- Two estimates side by side on different bases, before and after insurance or tax.
+
 Write `challenge.md` in the same folder, worst first, at most ten findings, each in this form:
 
 ```markdown

@@ -31,7 +31,7 @@ You collect facts for a report that someone else writes. Find each fact in the b
 }
 ```
 
-- `sources`: title, publisher, https address of the document itself (no home page), the date it was published (if it shows none, the day you read it, with "undated" in the title), and `true` only if the publisher produced the figure. A site that republishes a filing is `false`.
+- `sources`: title as the publisher prints it with its period (nothing about how you found it), publisher, https address of the document itself (no home page), the date it was published (if it shows none, the day you read it, with "undated" in the title), and `true` only if the publisher produced the figure. A site that republishes a filing is `false`.
 - `facts` are numbers. `n` name, `v` value as printed or only rescaled, `u` unit as `before|after`, `p` period or date, `s` source id (a list if several), `q` the exact words or table row with the number in it, in the original language. If the page tool gave the row in its own layout or translated it, add `"exact": false`. `note` is printed for the reader: basis and definition only. Page numbers, doubts and anything about how you found it go in `memo`. A series has `x` and `v` of equal length, and `q` holds the row or a list of quotes. Period keys look like `2025`, `2025-09`, `2025-09-17`, `Q3 2025` or `9M 2026`.
 - `g`: `reported` (read in an original), `press` (someone else's account), `market` (closing price, yield or exchange rate from a data service), `estimate` (a named forecaster's).
 - `items` are facts in words. `kind` is person, holder, event, peer, reason or claim. A claim is what somebody says, so name who.

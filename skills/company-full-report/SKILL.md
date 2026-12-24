@@ -19,7 +19,7 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 4. **Take over the facts**, settle conflicts and reopen the key sources.
 5. **Split the big moves**, find dated evidence, and test the obvious story.
 6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
-7. **Write the page** from the case by `references/page.md` with `kind:'full'`, the prose last. Then check, have it read with fresh eyes, look and fix.
+7. **Write the page** from the case by `references/page.md` with `kind:'full'`, the prose last. Then check, have it refereed, look and fix.
 
 ## Helpers
 

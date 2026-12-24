@@ -4,7 +4,7 @@ A report goes wrong in the thinking, not in the typing. In the tests of December
 
 ## 1. Write `case.md`
 
-Start with the reader's question in their words, and the answer in one sentence. Then give the three to six claims that the answer needs. Fewer claims, each settled, beat many half-settled ones: every extra claim is one more place to be wrong. For each claim:
+Start with the reader's question in their words, and the answer in one sentence. Then give the three to six claims that the answer needs, the headline as `C1`. Parts that a kind of report must have but the answer doesn't turn on, such as owners or cases, get two or three lines under **Also on the page** instead of a claim. Fewer claims, each settled, beat many half-settled ones: every extra claim is one more place to be wrong. For each claim:
 
 ```markdown
 ## C1 Clothing, not food, still carries the damage
@@ -23,6 +23,8 @@ End with two lists. **Reader's next questions** holds what somebody would ask af
 How to choose:
 
 - **The headline is the strongest claim that survives, not the most surprising one that might.** If a claim holds only from one start date, on one measure or without a season, it isn't the headline. State it at the strength of its weakest link.
+- **Lead with what was reported.** A headline made of reported figures can only be wrong about its meaning. Your own estimate goes into a headline or an answer only if it has one obvious method. If another fair method moves it by more than a tenth, give the range, or say it with reported figures and keep the estimate for the text.
+- **Make few figures of your own.** Each adjusted total, implied value, floor or share that you construct has to say what is in it and what isn't, needs a check against a different method or source (the same sum over another period isn't one), and will be the first thing an expert attacks. Drop those that the answer can do without.
 - **A cause needs a rival that lost.** If you can't say what would look different under the rival, the grade is `open` and the page says that the cause isn't known.
 - **A list of where isn't a why.** "Central costs rose most" says where the money went. The why is what the company bought with it.
 - **Compare with what would have happened anyway,** built from the record: last year's growth, the market, peers. If a unit fell and recovered inside the period, take the halves apart.
@@ -41,8 +43,8 @@ Don't defend the case in the prompt. Without subagents, put the case aside, read
 
 Answer each finding in `challenge.md`, on a line of its own below it that starts with `Settled:`. Say what you changed in the case, or give the figure that shows the finding is wrong. "Noted" and "mentioned on the page" aren't answers. If a finding is right:
 
-- It hits the headline or an answer: change that sentence. A caveat below a wrong sentence leaves it wrong.
+- It hits the headline or an answer: change that sentence. A caveat below a wrong sentence leaves it wrong, and so does printing the opponent's figure beside yours. If you can't show why your method beats theirs, neither number leads.
 - It shows a missing cause or figure: put it into the claim, collect it if you must, and work out the shares again.
 - It can't be decided from public sources: lower the grade and say what would decide it.
 
-If the headline or half of the claims changed, have the new case attacked once more. Then write the page from `case.md` alone. A sentence that isn't backed by a claim there doesn't go on the page. If you find something new while writing, put it into the case first.
+If the headline or half of the answers now say something else (softer wording or a corrected figure doesn't count), have the new case attacked once more. Then write the page from `case.md` alone. A sentence that isn't backed by a claim there doesn't go on the page. If you find something new while writing, put it into the case first.

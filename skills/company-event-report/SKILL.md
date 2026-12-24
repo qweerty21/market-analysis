@@ -19,7 +19,7 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 4. **Build the before and after.** Start from the last accounts before the event and change only what the event changes.
 5. **Take over the facts** and test the official reason. Look for what the announcement leaves out: price against value, conditions, side agreements, who votes, who gains.
 6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
-7. **Write the page** from the case by `references/page.md` with `kind:'event'`, the prose last. Then check, have it read with fresh eyes, look and fix. Search once more for news from the last days before handing over, because events move.
+7. **Write the page** from the case by `references/page.md` with `kind:'event'`, the prose last. Then check, have it refereed, look and fix. Search once more for news from the last days before handing over, because events move.
 
 ## Helpers
 
@@ -36,11 +36,11 @@ Merge or rename freely. Titles state what you found.
 
 1. **Hero:** the answer to their question in one sentence of at most 105 characters, a lead of two or three sentences, how sure that is and the best argument against it (`sure`, `but`), one chart that shows it, four to six key figures, and one line on dates and basis.
 2. **What happened:** a `dates` block with the five to nine steps that matter, each with its source, and the terms in plain words. For stolen data, an accident or a product fault, say what exactly was hit and what wasn't.
-3. **What it does to the finances** (`is:'impact'`): one sentence each on sales, profit and cash, and on customers or staff if they were hit, each with its size. A bridge from before to after, and a short table for the rest. Split one-time effects from lasting ones and cash from book entries. The estimate is built from the record, with a low and a high value and the side on which it is more likely wrong. If a part fell and recovered inside the period, show the halves.
-4. **Is it over, and what else is to blame?** Whether the gap to the old level is closing or growing, period by period, and the other causes that the company names for the same lines.
+3. **What it does to the company** (`is:'impact'`): one sentence each on sales, profit, cash including what the event itself cost in cash, and customers or market share, each with its reported size or "not published". A chart of the period that was hit against the same period before, and a short table for the rest. Split one-time effects from lasting ones and cash from book entries. If a part fell and recovered inside the period, show the halves. A total cost is your own estimate, so it comes after the reported figures, with its method, a low and a high value, and what is left out.
+4. **Is it over, and what else is to blame?** Whether the gap to the old level is closing or growing, period by period, the reason the company names first, and the other causes it names for the same lines.
 5. **What it does to the structure** (`is:'control'`): owners, control, board and business before and after, as far as the event changed them. If it left them as they were, two sentences do, without charts or lists.
 6. **What the market did**, if there is a share: against its index around the key dates, with the reason for the end date you chose. A small move can mean that it was expected.
-7. **How it could go** (`is:'cases'`): best, middle and worst case in one table, with what must happen, the effect in money, and the first sign of it. If a number is missing, such as how many people are affected, use the bounds your sources give.
+7. **What is still open** (`is:'cases'`): each open matter of the event itself, such as a fine, claims, insurance, an approval or the rest of the recovery, with what it could cost or bring at best and at worst, and the first sign of it. Use the bounds your sources give. A forecast of the whole company's profit belongs here only if the event decides it.
 8. **What to watch:** the dates still ahead.
 
 The build refuses more than 850 words, 6 charts and 4 questions in sight. That is on purpose: a reader has about five minutes, and each extra claim is one more that can be wrong. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.

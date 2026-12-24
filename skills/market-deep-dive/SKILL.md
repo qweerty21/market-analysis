@@ -21,7 +21,7 @@ First read `references/method.md`: how to spend page opens, explain a number, si
 4. **Find dated evidence** for the largest pieces, then test the obvious story.
 5. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
 6. **Write the page** from the case, as a data file for the template, choosing charts as you go. Write the prose last.
-7. **Check, have it read with fresh eyes, look, fix.** `references/page.md` has the data format, the charts, the build command and the checks before handing over.
+7. **Check, have it refereed, look, fix.** `references/page.md` has the data format, the charts, the build command and the checks before handing over.
 
 If data are missing, say so on the page. A gap that is named is fine, and an invented number ruins the rest.
 

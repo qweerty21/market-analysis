@@ -28,7 +28,7 @@ if(poolFile){
   for(const [gone,kept] of Object.entries(alias))if(!meta.sources.includes(gone)&&!pool.sources[gone])data=data.replaceAll(`[[${gone}]]`,`[[${kept}]]`);
   const own=new Set(meta.facts),ownS=new Set(meta.sources),facts={},sources={};
   const named=id=>new RegExp(`\\{\\{${id}\\b|F\\.${id}\\b|(['"\`])${id}(\\[[^\\]]*\\])?(\\|\\w+)?\\1`).test(data);
-  for(const [id,f] of Object.entries(pool.facts||{})){if(!named(id))continue;if(own.has(id))stop(`"${id}" is in both data.js and ${poolFile}; keep the pool's and remove yours`);const {q,odd,memo,exact,flag,...rest}=f;facts[id]=rest}
+  for(const [id,f] of Object.entries(pool.facts||{})){if(!named(id))continue;if(own.has(id))stop(`"${id}" is in both data.js and ${poolFile}; keep the pool's and remove yours`);const {q,odd,memo,exact,flag,...rest}=f;facts[id]=exact===false||!q||odd?rest:{...rest,q}}
   const want=new Set(Object.values(facts).flatMap(f=>f.s||[]));
   for(const [id,s] of Object.entries(pool.sources||{}))if(!ownS.has(id)&&(want.has(id)||[id,...Object.keys(alias).filter(k=>alias[k]===id)].some(named)||data.includes(`[[${id}]]`)))sources[id]=s;
   const show=f=>Array.isArray(f.v)?f.x.map((x,i)=>x+': '+f.v[i]).join(', '):f.v+' ('+f.p+')',who=f=>[].concat(f.s||[]).map(s=>pool.sources[s]?.[1]||s).join('; '),L=meta.left||{};

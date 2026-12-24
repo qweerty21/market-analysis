@@ -19,7 +19,7 @@ Keep this folder whole. `scripts/` and `assets/` make the page, and `references/
 4. **Find the puzzle:** the two numbers that don't fit together. It is your first idea for the headline, and it has to survive step 6.
 5. **Take over the facts, split the changes** into pieces that add up, and test the reasons given.
 6. **Settle the argument** by `references/case.md`: write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
-7. **Write the page** from the case by `references/page.md` with `kind:'results'`, the prose last. Then check, have it read with fresh eyes, look and fix.
+7. **Write the page** from the case by `references/page.md` with `kind:'results'`, the prose last. Then check, have it refereed, look and fix.
 
 ## Helpers
 
