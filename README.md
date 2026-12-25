@@ -1,6 +1,6 @@
 # Market analysis
 
-Four Claude skills that research a company or a market and build an interactive, chart-heavy report page. They explain why the numbers moved, tie them to market conditions and size the risks ahead.
+Four Claude skills that research a company or a market and build an interactive report page around your question. They explain why the numbers moved and size the risks ahead.
 
 | Skill | Use it for | Ask, for example |
 |---|---|---|
@@ -9,15 +9,15 @@ Four Claude skills that research a company or a market and build an interactive,
 | `company-event-report` | One extraordinary event, such as a takeover, lawsuit, default or sale, and what it does to the accounts and the ownership | "impact of Unilever Indonesia selling its food business" |
 | `market-deep-dive` | Gold and other commodities, currencies, bonds, crypto, indexes and funds | "deep dive on gold" |
 
-Helper agents collect the facts. The main chat settles the argument, has it attacked by a second agent, writes the page and has it read twice before you get it. Run the main chat on Opus at high effort. Without helpers the skills still work, only slower.
+One chat researches and writes the page freely, without a template. A second agent then fact-checks it once, tries every control and fixes what is wrong. Run the main chat on Opus at high effort.
 
-**How good they are:** in blind tests of versions 3.0.0 and 3.1.0 the reports scored 7 to 8 out of 10 for accuracy, 6 to 7 for reasoning, 7 to 7.5 for sourcing and 5.5 to 7.5 for the page. The figures are nearly always right. Read the explanations of *why* with more care. All scores are in the test records for [3.0.0](development/test-runs/2026-12-24-version-3.md) and [3.1.0](development/test-runs/2026-12-24-version-3.1.md).
+**Why it works this way (version 4):** in a blind test of version 3.1.0 against Claude with no skill, judges preferred the page written without the skill both times, although the skill's figures were more accurate and it used about 17 times the tokens. Version 4 keeps the fact-check and drops the template, the helpers and the staged writing. It has been tested on far fewer subjects than version 3.
 
 ## What's inside
 
 | Path | What it is |
 |---|---|
-| `skills/` | The four skills. Each folder works alone and holds the guide (`SKILL.md`), more guide pages (`references/`), the page template (`assets/`) and the scripts (`scripts/`). Keep a folder whole. |
+| `skills/` | The four skills. Each folder works alone and holds the guide (`SKILL.md`), more guide pages (`references/`) and a script that the fact-checker runs (`scripts/`). Keep a folder whole. |
 | `shared/` | The master copies of the files the skills have in common. Edit them here, then run `node shared/sync.mjs`. |
 | `.claude-plugin/` | Two small files that let Claude Code install this repository as a plugin. |
 | `examples/` | Finished test reports, as web pages. From version 3.0.0: `coffee-2026-12.html`, `brent-2026-12.html` and `lvmh-holding-merger-2026.html`. From version 2: `bbca-results-9m-2026.html`. The other ten are from the first version. Download one and open it in a browser. |
@@ -30,6 +30,8 @@ Helper agents collect the facts. The main chat settles the argument, has it atta
 | `development/reports/<name>/` | For each of the first ten reports: the data after the review, the data before it, the writer's own check, and the full review with old and new claims and sources. |
 | `development/briefs/` | The instructions given to the writers and to the reviewer. |
 | `development/format/` | The original toolkit: the report outline, the data format, the page renderer and the checker. |
+
+The `development/` notes up to 3.1 describe the older, heavier skills. Version 3.1.0 is commit `ff0b1ad`.
 
 ## Install
 

@@ -7,53 +7,18 @@ Each skill uses only the files in its own folder under `skills/`. Files that sev
 | You want to change | File |
 |---|---|
 | When a skill starts by itself | `description` at the top of its `SKILL.md` |
-| The order of work, the sections of a report, which helpers it uses | its `SKILL.md` |
-| How the data file and page blocks work | `shared/references/page.md` |
-| How the argument is settled before the page is written | `shared/references/case.md` |
-| How a second agent attacks that argument | `shared/references/challenge.md` |
-| How it treats risks, checks accuracy, opens pages and writes | `shared/references/method.md` |
-| How the main chat briefs helpers and takes over their facts | `shared/references/helpers.md` |
-| What a helper does and hands back | `shared/references/collector.md` |
-| What the referee of the finished page looks for | `shared/references/review.md` |
-| How the collected facts left off the page are gone through | `shared/references/sweep.md` |
-| Rules for banks, insurers, REITs and other companies | `shared/references/company-types.md` |
-| Rules for bonds, currencies, crypto and so on | `skills/market-deep-dive/SKILL.md` |
+| What a kind of report must hold | its `SKILL.md` |
+| How to research, write and lay out a page | `shared/references/guide.md` |
+| What the fact-checker does | `shared/references/checker.md` |
+| What the checker's script prints | `shared/scripts/states.mjs` |
+| Banks, insurers, REITs and other companies | `shared/references/company-types.md` |
 | How owners, UBO and insiders are traced | `shared/references/ownership.md` |
-| Colors, layout, chart drawing and the page's own checks, with the parts each kind of report must have | `shared/assets/template.html` |
-| How the page is put together | `shared/scripts/build.mjs` |
-| How collected facts are checked and merged | `shared/scripts/facts.mjs` |
 
-## A good way to improve it
-
-1. Run a skill on a new subject.
-2. Have a second, independent agent check the report against its sources. `briefs/reviewer-brief.md` shows how that was done.
-3. Ask what rule would have prevented each error. Add it to "Getting it right" in `method.md` only if it would help other subjects too.
-4. Prefer rewording a rule to adding another. A long skill gets followed less closely.
-5. Write down what changed and why in the table below.
-
-You can also give Claude this folder and say, for example: "Read `development/FIX-LOG.md` and the reviews, then improve the rules for banks."
+Keep the guide short. Version 3 grew a rule for every error it made and ended up writing worse pages than no skill at all. Before adding a rule, ask whether the fact-check would catch the error anyway.
 
 ## Test a change
 
-**The page template.** Build the sample report that sits inside the template. From the repository's top folder:
-
-```bash
-sed -n '/===== REPORT/,/^<\/script>/p' skills/market-deep-dive/assets/template.html | sed '1d;$d' > data.js
-node skills/market-deep-dive/scripts/build.mjs data.js report.html
-```
-
-It should print PASS. Then break something in `data.js`, such as a source address, and see that it is refused. Open the page and look at it, wide and on a phone.
-
-**The original toolkit**, from the `development` folder:
-
-```bash
-python3 format/check.py reports/gold/report.json
-python3 format/render.py reports/gold/report.json gold.html
-```
-
-All ten reports pass this check, both before and after the review. So a PASS means the page is sound, not that its claims are true. The errors in `FIX-LOG.md` were all found by opening the sources.
-
-**The writing and reasoning.** Ask for one of the ten subjects again and compare the result with its `review.md`. Does the new report repeat an error that was fixed?
+Run a skill and a plain Claude on the same request, with new agents, and have judges who don't know which is which score accuracy, reasoning, sourcing and page. One run is weak evidence.
 
 ## Put the change to use
 
