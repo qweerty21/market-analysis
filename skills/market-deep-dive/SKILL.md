@@ -5,53 +5,29 @@ description: Researches one market instrument that is not a company and builds a
 
 # Market deep dive
 
-The result is one page that a curious reader with little finance background can look through and come away knowing why the numbers are what they are. They learn by looking and keep asking "why is growth only that much?". So the value is in the explanation. A page that only reports numbers has failed, however tidy it is.
+For a curious reader with little finance background, who wants to know why the numbers are what they are and where they could go. A page that only reports numbers has failed.
 
 Write in English unless asked otherwise. If they want something short, answer in the chat with the same care and skip the page.
 
-Keep this folder whole: `scripts/` and `assets/` make the page, and `references/` holds the parts of this guide. If they are missing, say that the skill is installed incompletely and give the report as a plain document.
+1. Read `references/guide.md`.
+2. Research what the thing is, who makes and who needs it, the long history as well as this year, the move everyone is asking about and its causes, and what is expected.
+3. Write `report.html` around the questions a sharp reader would ask, then the one fact-check in the guide.
 
-## Work in this order
+The subject is the whole instrument, not one exchange's price of one grade: say which price you show and what it leaves out. By kind, cover what bears on the answer:
 
-First read `references/method.md`: how to spend page opens, explain a number, size a risk, avoid the usual errors and write.
+- **Commodity:** supply and demand, who grows or mines it and who uses it, stocks against use, ten years or more of price, costs, policy, weather, futures curve.
+- **Currency pair:** what a rise means, interest gap, current account and flows, reserves and intervention, real exchange rate, the dollar's part against the country's.
+- **Bond:** the exact issue, yield split into policy path and premium, curve, holders, issuance, fiscal picture, price loss per point of yield.
+- **Crypto asset:** who needs it, supply and unlocks, concentration, fees and use, fund flows, funding rates, regulation, custody.
+- **Index or ETF:** rules and weights, top holdings, return split into earnings, dividends, multiple and currency, breadth, valuation; fees and tracking for an ETF.
 
-1. **Plan the questions**, not the answer: what moved, when, by how much, who says why, and what speaks against them. Don't note a headline yet, not even as an idea. A story chosen early hides the facts that don't fit it.
-2. **Collect facts from primary sources** (filings, the exchange, the central bank, the statistics office, the issuer). Use connected market data tools if there are any, and open the documents themselves. Search snippets are not sources. Save them as `references/collector.md` says, in `facts.json` with an exact quote each, the reasons that sources give as items, the price by day or week for the whole year, and run `node "<skill>/scripts/facts.mjs" merge pool.json facts.json`. The page takes its numbers from `pool.json`, and the readers in step 7 hold everything in it against the page. If you can start subagents, two may collect for you, one the prices and quantities and one the reasons and events.
-3. **Read the whole pool**, flagged facts first, then list the largest moves (`facts.mjs moves pool.json`). Give each its dated cause or "not known", and split the change over the year into pieces that add up.
-4. **Write down what speaks against** the story everybody tells first, strongest first. Two numbers that don't seem to fit together, such as a rate cut and a rising yield, are often the best question of the page.
-5. **Choose the headline and settle the argument** by `references/case.md`: at least three headlines, each against its worst fact. Write `case.md`, have a new subagent attack it with the documents open, and repair it. This step decides how good the report is, so don't shorten it.
-6. **Write the page** from the case, as a data file for the template, choosing charts as you go. Write the prose last.
-7. **Check, have it read by others, look, fix**, until the build with `--final` prints READY. `references/page.md` has the data format, the charts, the build command and the checks before handing over.
+Then: what today's price already assumes, scenarios with their assumptions shown, the risks and dates ahead.
 
-If data are missing, say so on the page. A gap that is named is fine, and an invented number ruins the rest.
+The lead does the analysis, writing and design, best on Opus at high effort. A skill can't switch the main chat's model, so go on with what you have. Keep this folder whole.
 
-## The page
+## Helpers
 
-Merge or rename freely. Titles state what you found ("Volume did the work and price undid most of it"), so no two reports share headings.
-
-1. **Hero:** the answer to their question in one sentence of at most 105 characters, a lead of two or three sentences, one sentence on what comes next (`next`), how sure the headline is and the best argument against it (`sure`, `but`), one chart that shows it, four to six key figures, and one line on dates and basis.
-   The lead says in passing what the thing is and, if it comes in kinds, which kind the reader is likely to meet (arabica in the café, robusta in instant coffee).
-   The figures include the latest close and the change over a year up to that close. If the user's own country or currency matters, give the figure in it here.
-2. **The questions behind the numbers.** This is the core: three to five questions a sharp reader would ask, each with the answer, the reasoning and a chart. The first gives the main cause with its size and tells the path of the price over the year (`is:'path'`), month by month where it moved much, with the reasons that a source gives for those months. Use a bridge where parts add up. Rates, currency, policy, flows and competition belong inside these answers, shown beside the thing they move, on the same dates.
-3. **What the kind of instrument needs** (below), as far as it bears on the answer.
-4. **What the price already assumes:** against its own history, its peers and the safe local alternative, and what has to be true for today's price to be fair, with a figure.
-5. **How it could go and what to watch:** where the market and named houses see the price (`is:'views'`), a heatmap or scenario table with its assumptions printed, two to four risks with a size, and the dates ahead. A probability always names its period.
-6. **Year-by-year tables**, behind `fold`. The source list and the table of every number are automatic.
-
-The build refuses more than 1,150 words, 8 charts and 4 questions in sight. A reader has about seven minutes, and each extra claim is one more that can be wrong. The words above 950 are there for context, not for another claim: the dates of a change, what it is measured against, and the caveat that changes how a figure is read stand in sight beside it, never only behind `fold`. Don't fill the page up to the limit. What only backs things up goes behind `fold` or away. Every block answers part of the question. One that ends in "no link found" goes.
-
-A chart earns its place by answering a question, and the sentence next to it says what to look at.
-
-## By kind of instrument
-
-**Bond.** Name the exact issue. Yield as expected policy rate plus term premium, or real yield plus inflation, plus credit and currency parts. Curve now and a year ago, holders, issuance and auction demand, deficit, interest bill against revenue, price loss per point of yield, hedged return for a foreigner. For a corporate bond add spread, interest cover, seniority, covenants and recovery.
-
-**Currency pair.** Say what a rise means. Interest gap, current account and its funding, portfolio flows, reserves and intervention, real exchange rate, terms of trade, positioning. Compare with a basket of peers to separate the dollar's part from the country's.
-
-**Commodity.** Grade, contract and unit. Supply and demand by year, stocks and days of cover, producers and buyers, cost of the dearest producers, futures curve and roll cost, spare capacity, policy, weather. For gold add real rates, the dollar, central banks and funds.
-
-**Crypto asset.** Who needs to hold it, supply schedule and unlocks, concentration, fees and activity apart from paid-for volume, fund flows, futures funding, yield after new issuance, its link with shares and real rates, regulation, custody and code failures. Times in UTC.
-
-**Index or ETF.** Rules and weights, top holdings, return split into earnings, dividends, multiple and currency, contribution by holding, breadth, valuation against history and bonds, flows. For an ETF add fee, tracking gap, tax, liquidity and premium to asset value.
-
-A corporate bond belongs here when the question is about the bond. If it is about the issuer, one of the company skills fits better.
+| Helper | Collects |
+|---|---|
+| `data` Figures | Prices by day or week for a year and by year further back, supply, demand, stocks, holdings or flows, what the market and named houses expect |
+| `why` Causes | The reasons and events behind each large move, policy, weather or regulation, the strongest case against the usual story, dates ahead |
