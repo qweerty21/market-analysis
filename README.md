@@ -11,7 +11,7 @@ Four Claude skills that research a company or a market and build an interactive 
 
 One chat researches and writes the page freely, without a template. A second agent then fact-checks it once, tries every control and fixes what is wrong. Run the main chat on Opus at high effort.
 
-**Why it works this way (version 4):** in a blind test of version 3.1.0 against Claude with no skill, judges preferred the page written without the skill both times, although the skill's figures were more accurate and it used about 17 times the tokens. Version 4 keeps the fact-check and drops the template, the helpers and the staged writing. It has been tested on far fewer subjects than version 3.
+**Why it works this way (version 4):** in a blind test of version 3.1.0 against Claude with no skill, judges preferred the page written without the skill both times, although the skill's figures were more accurate and it used about 17 times the tokens. Version 4 keeps the fact-check and drops the template, the helpers and the staged writing. So far it has had [one test](development/test-runs/2026-12-25-version-4.md), on one company's results, where two blind judges ranked it first. It has been tested on far fewer subjects than version 3.
 
 ## What's inside
 
