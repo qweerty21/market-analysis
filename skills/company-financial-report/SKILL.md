@@ -21,4 +21,11 @@ A reader of results expects, whatever the layout:
 - cash against profit, debt, one-offs and anything that looks wrong;
 - the outlook and what would change it.
 
-Do the research and writing yourself, in one go. The work is best on Opus at high effort; a skill can't switch the main chat's model, so go on with what you have. Keep this folder whole.
+The lead does the analysis, writing and design, best on Opus at high effort. A skill can't switch the main chat's model, so go on with what you have. Keep this folder whole.
+
+## Helpers
+
+| Helper | Collects |
+|---|---|
+| `fin` Statements | Three years and the last eight quarters of the statements, segments, volumes and prices, the notes on debt, receivables, inventory, one-offs, tax and commitments |
+| `ctx` Context | What management says caused the results, guidance, analyst consensus, outside causes with dates, peers, the share price and its reaction |

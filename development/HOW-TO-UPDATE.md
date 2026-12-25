@@ -9,6 +9,7 @@ Each skill uses only the files in its own folder under `skills/`. Files that sev
 | When a skill starts by itself | `description` at the top of its `SKILL.md` |
 | What a kind of report must hold | its `SKILL.md` |
 | How to research, write and lay out a page | `shared/references/guide.md` |
+| What the helpers do and hand back | `shared/references/collector.md` |
 | What the fact-checker does | `shared/references/checker.md` |
 | What the checker's script prints | `shared/scripts/states.mjs` |
 | Banks, insurers, REITs and other companies | `shared/references/company-types.md` |

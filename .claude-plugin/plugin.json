@@ -1,6 +1,6 @@
 {
   "name": "market-analysis",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "description": "Four research skills that build interactive reports: a full company report, a company's financial results, an extraordinary event and its impact, and a deep dive on gold, currencies, bonds, crypto or indexes.",
   "author": { "name": "qweerty21" },
   "keywords": ["markets", "stocks", "research", "reports", "charts"]

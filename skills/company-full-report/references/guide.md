@@ -2,11 +2,21 @@
 
 Write the way you would for a sharp friend who asked you this question: decide what they most need to know, say it first, and build the page around it. This guide holds what tests showed you might otherwise miss. It is not a form to fill in.
 
-## Research
+## Research with helpers
 
-Find the primary documents (filing, results release, exchange, central bank, statistics office, issuer) and open them. A search snippet is not a source. Use connected market data tools for prices. Keep short notes as you go, `notes.md`: each figure you may use, with its period, unit, basis, address and the words or row it came from. The checker works from those notes.
+Sonnet helpers search and extract; you lead, analyse, write and design. Your skill names the helpers.
 
-Plan for about 45 page opens, 80 for a full company report. Some sessions have an hourly limit, about 100 pages; if refused, carry on with what you have and say what you couldn't read. Where a site refuses downloads (IDX and Bank Indonesia do), open the page with the web tool or ask the user for the PDF. US filings are easiest note by note: `FilingSummary.xml` in the filing's folder lists short pages `R2.htm`, `R3.htm` and so on.
+1. Settle the basis first by opening the newest filing or release yourself: period, group or parent, currency, unit, contract or grade.
+2. Start the helpers together, as new subagents on Sonnet at medium effort (Sonnet 5.6 when this was written), each with:
+
+   > Read `<skill>/references/collector.md` and follow it. Basis: [..]. Your part: [name]. Answer these questions: [..]. Start with: [links]. Leave to others: [..]. Already read: [links]. Open at most [12] pages. Write `<folder>/[part].md`.
+
+   Ask questions, not topics. Send a second round only for a gap the argument needs.
+3. While they run, read the main document yourself. Then read their files whole, flagged lines first, and reopen the source for the headline figures and for anything that looks odd.
+
+A report takes about 45 page opens, 80 for a full company report, shared among you and the helpers. Some sessions allow about 100 an hour; if refused, carry on and say what you couldn't read. Use connected market data tools for prices. Where a site refuses downloads (IDX and Bank Indonesia do), use the web tool or ask the user for the PDF.
+
+Keep `notes.md`: each figure you use, with period, basis, source key and its words or row. The checker works from it. Without subagents, do the helpers' parts yourself.
 
 Before you settle on a headline, look for the strongest fact against it. And ask what this reader would ask next: what did the price do, was this expected, what is normal, who is on the other side.
 
@@ -17,7 +27,7 @@ One self-contained HTML file that you write yourself, any layout that serves the
 - **Answer first.** The headline and a few lines say what happened, why, and what comes next. A reader who stops there is not misled.
 - **A reader takes about five minutes.** Cut a section before you shrink the text. Around 1,500 words in sight is plenty; long tables go in a fold.
 - **Plain words.** Explain a term where it first appears. Say doubt in the sentence ("probably", "the company's explanation, which we couldn't test"), not in boxes of hedges.
-- **Quiet sources.** A small link at the end of a paragraph, chart or table, and a list at the foot. No strings of numbers after every sentence.
+- **Numbered sources.** A small number beside the claim, figure, chart or table it supports, linking to a numbered list at the foot (title, publisher, date, address). Number in the order first used. One number is usual, two at most, never a string such as 1, 2, 3, and don't repeat the same number on every sentence of a paragraph. The number must lead to the page that really says it.
 - **Controls that answer a question.** Add the ones a reader would want to use: switch what a result is compared against, change one assumption and see the price or profit move, turn a doubtful item on and off. Each shows something the still page can't. A button that only highlights or hides is not worth having. What the text says must stay true in every position, so let the text beside a control change with it.
 - **Each number once.** Put the data in one object in the script and compute charts, tables, totals and differences from it, never by hand.
 - **Phone first.** Readable at 390 px with no sideways scroll, tap targets large enough, and nothing that needs hover.

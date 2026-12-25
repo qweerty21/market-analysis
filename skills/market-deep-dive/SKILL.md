@@ -23,4 +23,11 @@ The subject is the whole instrument, not one exchange's price of one grade: say 
 
 Then: what today's price already assumes, scenarios with their assumptions shown, the risks and dates ahead.
 
-Do the research and writing yourself, in one go. The work is best on Opus at high effort; a skill can't switch the main chat's model, so go on with what you have. Keep this folder whole.
+The lead does the analysis, writing and design, best on Opus at high effort. A skill can't switch the main chat's model, so go on with what you have. Keep this folder whole.
+
+## Helpers
+
+| Helper | Collects |
+|---|---|
+| `data` Figures | Prices by day or week for a year and by year further back, supply, demand, stocks, holdings or flows, what the market and named houses expect |
+| `why` Causes | The reasons and events behind each large move, policy, weather or regulation, the strongest case against the usual story, dates ahead |

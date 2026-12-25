@@ -9,9 +9,9 @@ Four Claude skills that research a company or a market and build an interactive 
 | `company-event-report` | One extraordinary event, such as a takeover, lawsuit, default or sale, and what it does to the accounts and the ownership | "impact of Unilever Indonesia selling its food business" |
 | `market-deep-dive` | Gold and other commodities, currencies, bonds, crypto, indexes and funds | "deep dive on gold" |
 
-One chat researches and writes the page freely, without a template. A second agent then fact-checks it once, tries every control and fixes what is wrong. Run the main chat on Opus at high effort.
+Sonnet helpers search and extract the facts. The main chat analyses them and writes the page freely, without a template, with numbered sources. Another agent then fact-checks it once, tries every control and fixes what is wrong. Run the main chat on Opus at high effort.
 
-**Why it works this way (version 4):** in a blind test of version 3.1.0 against Claude with no skill, judges preferred the page written without the skill both times, although the skill's figures were more accurate and it used about 17 times the tokens. Version 4 keeps the fact-check and drops the template, the helpers and the staged writing. So far it has had [one test](development/test-runs/2026-12-25-version-4.md), on one company's results, where two blind judges ranked it first. It has been tested on far fewer subjects than version 3.
+**Why it works this way (version 4):** in a blind test of version 3.1.0 against Claude with no skill, judges preferred the page written without the skill both times, although the skill's figures were more accurate and it used about 17 times the tokens. Version 4 keeps the fact-check and drops the template and the staged writing. Version 4.0.0, without helpers, had [one test](development/test-runs/2026-12-25-version-4.md) where two blind judges ranked it first. **Version 4.1.0 puts the helpers and numbered sources back and has not been tested.**
 
 ## What's inside
 

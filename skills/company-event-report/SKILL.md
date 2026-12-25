@@ -23,4 +23,11 @@ It must hold:
 
 Nobody is guilty before a ruling. Name a person only when an official document or several solid reports do, state the stage, and print their answer.
 
-Do the research and writing yourself, in one go. The work is best on Opus at high effort; a skill can't switch the main chat's model, so go on with what you have. Keep this folder whole.
+The lead does the analysis, writing and design, best on Opus at high effort. A skill can't switch the main chat's model, so go on with what you have. Keep this folder whole.
+
+## Helpers
+
+| Helper | Collects |
+|---|---|
+| `evt` Event | The documents and every dated step, terms, approvals, each side's statements, share price around the dates, comparable past cases |
+| `base` Before the event | The last accounts before it, and owners, board and business before and after |

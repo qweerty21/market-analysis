@@ -21,4 +21,13 @@ It must hold:
 - whether the share looks cheap, fair or dear, against what, and what must be true for that price;
 - the risks with their size, and what to watch.
 
-Do the research and writing yourself, in one go. The work is best on Opus at high effort; a skill can't switch the main chat's model, so go on with what you have. Keep this folder whole.
+The lead does the analysis, writing and design, best on Opus at high effort. A skill can't switch the main chat's model, so go on with what you have. Keep this folder whole.
+
+## Helpers
+
+| Helper | Collects |
+|---|---|
+| `fin` Financials | Five years and eight quarters of statements, segments, debt, cash flow, dividends, share price; later the same measures for the chosen competitors |
+| `own` Ownership | Everything in `references/ownership.md` |
+| `mac` Economy and industry | Rates, currency, demand, market size and shares, regulation, input prices, candidate competitors |
+| `news` Events | Dated events of the last two years, lawsuits, deals, guidance, management's explanations, the strongest criticism |
