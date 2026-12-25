@@ -44,7 +44,7 @@ Draw charts with inline SVG or canvas, without outside libraries.
 
 ## One fact-check
 
-When the page is finished, have it checked once by someone who didn't write it. Start one new subagent (Sonnet is enough) with:
+When the page is finished, have it checked once by someone who didn't write it, on Opus at high effort (Opus 5.6 when this was written). If this session has the agent `market-analysis:fact-checker`, use it: it is set that way. Otherwise start one new subagent and choose Opus and high effort, as far as the tool lets you; if it can't, say in chat what the check ran on. Give it:
 
 > Read `<skill>/references/checker.md` and follow it. The reader asked: "[their words]". Folder: `<folder>`, the page is `report.html`, my notes are `notes.md`. Report date: [date].
 

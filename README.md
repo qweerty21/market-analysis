@@ -9,7 +9,7 @@ Four Claude skills that research a company or a market and build an interactive 
 | `company-event-report` | One extraordinary event, such as a takeover, lawsuit, default or sale, and what it does to the accounts and the ownership | "impact of Unilever Indonesia selling its food business" |
 | `market-deep-dive` | Gold and other commodities, currencies, bonds, crypto, indexes and funds | "deep dive on gold" |
 
-Sonnet helpers search and extract the facts. The main chat analyses them and writes the page freely, without a template, with numbered sources. Another agent then fact-checks it once, tries every control and fixes what is wrong. Run the main chat on Opus at high effort.
+Sonnet helpers search and extract the facts. The main chat analyses them and writes the page freely, without a template, with numbered sources. An Opus agent at high effort then fact-checks it once, tries every control and fixes what is wrong. A plugin install sets that effort through `agents/fact-checker.md`; skills uploaded one by one can only ask for it. Run the main chat on Opus at high effort.
 
 **Why it works this way (version 4):** in a blind test of version 3.1.0 against Claude with no skill, judges preferred the page written without the skill both times, although the skill's figures were more accurate and it used about 17 times the tokens. Version 4 keeps the fact-check and drops the template and the staged writing. Version 4.0.0, without helpers, had [one test](development/test-runs/2026-12-25-version-4.md) where two blind judges ranked it first. **Version 4.1.0 puts the helpers and numbered sources back and has not been tested.**
 
@@ -19,6 +19,7 @@ Sonnet helpers search and extract the facts. The main chat analyses them and wri
 |---|---|
 | `skills/` | The four skills. Each folder works alone and holds the guide (`SKILL.md`), more guide pages (`references/`) and a script that the fact-checker runs (`scripts/`). Keep a folder whole. |
 | `shared/` | The master copies of the files the skills have in common. Edit them here, then run `node shared/sync.mjs`. |
+| `agents/` | The fact-checker the plugin installs, set to Opus at high effort. |
 | `.claude-plugin/` | Two small files that let Claude Code install this repository as a plugin. |
 | `examples/` | Finished test reports, as web pages. From version 3.0.0: `coffee-2026-12.html`, `brent-2026-12.html` and `lvmh-holding-merger-2026.html`. From version 2: `bbca-results-9m-2026.html`. The other ten are from the first version. Download one and open it in a browser. |
 | `development/HOW-IT-WAS-BUILT.md` | How the skill was made, step by step, and what is still weak. |
